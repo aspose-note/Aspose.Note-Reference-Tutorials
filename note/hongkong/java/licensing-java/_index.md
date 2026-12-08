@@ -1,18 +1,25 @@
 ---
-date: 2026-09-04
-description: 了解如何取得點數、即時監控使用情況，以及使用 Aspose.Note for Java 管理計量授權。
+date: 2026-12-08
+description: Learn how to get credits, monitor usage in real-time, and manage metered
+  licenses with Aspose.Note for Java.
+images:
+- /java/licensing-java/og-image.png
 keywords:
 - how to get credits
-- real-time credit monitoring
-- Aspose.Note metered licensing
-lastmod: 2026-09-04
-linktitle: Aspose.Note 授權（Java）
-og_description: 探索如何取得點數、啟用即時點數監控，並透過 Aspose.Note 的計量授權在 Java 中控制成本。
+- real time credit monitoring
+- purchase credits api
+- handle credit limit
+- set credit alerts
+lastmod: 2026-12-08
+linktitle: Aspose.Note Licensing with Java
+og_description: Discover how to get credits, enable real‑time credit monitoring, purchase
+  credits via API, and set alerts to handle credit limits when using Aspose.Note for
+  Java.
 og_image_alt: Screenshot of Aspose.Note Java credit monitoring dashboard
-og_title: 如何在 Aspose.Note for Java 中取得點數
+og_title: How to get credits with Aspose.Note for Java – real‑time monitoring guide
 schemas:
 - author: Aspose
-  dateModified: '2026-09-04'
+  dateModified: '2026-12-08'
   description: Learn how to get credits, monitor usage in real-time, and manage metered
     licenses with Aspose.Note for Java.
   headline: How to get credits with Aspose.Note for Java
@@ -53,7 +60,8 @@ tags:
 - Aspose.Note
 - Java licensing
 - credit monitoring
-title: 如何在 Aspose.Note for Java 中取得點數
+- metered licensing
+title: How to get credits with Aspose.Note for Java
 url: /zh-hant/java/licensing-java/
 weight: 24
 ---
@@ -62,122 +70,124 @@ weight: 24
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# 如何在 Aspose.Note for Java 中獲取點數
+# 如何使用 Aspose.Note for Java 獲取點數
 
 ## 介紹
 
-在本指南中，您將學習 **如何獲取點數**，並在使用 Aspose.Note for Java 時密切關注您的使用情況。無論您是構建按需創建 OneNote 筆記本的 SaaS 服務、內部報告工具，或是批次處理管道，了解點數使用情況可讓您精確預算，避免意外的服務中斷。以下步驟將指導您設定計量授權、檢查剩餘餘額，以及成本效益使用的最佳實踐技巧。
+在本指南中，您將學習 **如何獲取點數**，並在使用 Aspose.Note for Java 時密切關注您的消耗情況。無論您是構建按需產生 OneNote 筆記本的 SaaS 服務、內部報表工具，或是批次處理管線，了解點數使用情形都能讓您精準預算，避免意外的服務中斷。以下步驟將帶您完成計量授權的設定、查詢剩餘餘額，以及成本效益最佳實踐的提示。
 
-## 快速回答
-`License` 是 Aspose.Note 類別，用於控制授權狀態，並提供計量使用的方法，例如 `setMetered` 和 `getMeteredCredits()`。
+## 快速解答
+`License` 是 Aspose.Note 的類別，用於控制授權狀態，並提供如 `setMetered` 與 `getMeteredCredits()` 等計量使用的方法。  
+`License.setMetered` 透過提供授權金鑰給函式庫以啟用計量模式。
 
 - **計量授權的主要目的為何？** 讓您只為實際使用的 API 呼叫付費。  
-- **如何追蹤點數消耗？** 透過呼叫 `License.setMetered` 並查詢 `License.getMeteredCredits()` API。  
-- **是否需要網際網路連線？** 是，程式庫會連絡 Aspose 的授權伺服器以驗證每筆點數。  
-- **我可以稍後切換為永久授權嗎？** 當然可以 – 只需將計量金鑰替換為永久授權金鑰即可。  
-- **計量授權有免費試用嗎？** 有，提供 30 天的試用期，並附有有限的點數池。  
+- **如何追蹤點數消耗？** 呼叫 `License.setMetered` 後，查詢 `License.getMeteredCredits()` API。  
+- **需要網路連線嗎？** 需要，函式庫會連線至 Aspose 的授權伺服器驗證每筆點數。  
+- **之後可以改用永久授權嗎？** 當然可以，只需將計量金鑰換成永久授權檔即可。  
+- **計量授權有免費試用嗎？** 有，提供 30 天的試用期，內含有限的點數池。
 
 ## 什麼是計量授權？
 
-計量授權允許您購買點數池，而非固定價格的永久授權。每當您呼叫消耗點數的 API（例如，建立筆記本、加入頁面或轉換區段）時，程式庫會自動扣除一筆或多筆點數。此模式非常適合負載波動的工作，因為您只需為實際使用的部分付費。
+計量授權讓您購買點數池，而非固定價格的永久授權。每次呼叫消耗點數的 API（例如建立筆記本、加入頁面或轉換區段）時，函式庫會自動扣除一或多個點數。此模式特別適合工作負載波動的情境，因為您只需為實際使用的部分付費。
 
-## 為何使用 Aspose.Note 的點數監控功能？
+## 為什麼要使用 Aspose.Note 的點數監控功能？
 
-您可以即時取得剩餘餘額、設定警示，並在不重新部署的情況下擴充點數池。即時監控亦有助於您控制預算並符合合規需求，特別是在多租戶 SaaS 環境中。將這些檢查整合至健康監控流程，可讓您洞悉使用趨勢，並在服務中斷前主動請求額外點數。
+您可以即時取得剩餘餘額、設定警示，且無需重新部署即可擴充點數池。即時監控有助於您控制預算並符合合規需求，尤其在多租戶 SaaS 環境中更為重要。將這些檢查整合至健康監控管線，可讓您掌握使用趨勢，並在服務中斷前主動申請額外點數。
 
 ## 前置條件
-- 安裝 Java 8 或更高版本。  
-- 取得 Aspose.Note for Java 函式庫（下載連結如下）。  
+- 已安裝 Java 8 或更高版本。  
+- 取得 Aspose.Note for Java 函式庫（下載連結見下方）。  
 - 有效的計量授權金鑰（可從 Aspose 購買入口取得）。  
 
 ## 了解計量授權
 
-在深入程式碼之前，了解 Aspose.Note 會追蹤 **30+ 種不同的 API 動作** 以消耗點數，且程式庫能處理包含最多 **10,000 頁** 的筆記本，而無需將整個檔案載入記憶體。此量化能力讓您能精確規劃容量。
+在深入程式碼之前，先了解 Aspose.Note 會追蹤 **30 多項不同的 API 行為** 以消耗點數，且函式庫可處理最多 **10,000 頁** 的筆記本而不必一次將整個檔案載入記憶體。這些量化能力讓您能精確規劃容量。
 
 ## 管理計量授權
 
-### 1. 入門
-如果尚未下載，請 [下載](https://downloads.aspose.com/note/java) 並將 JAR 加入專案的 classpath。
+### 1. 開始使用
+如果尚未下載，請 [download](https://downloads.aspose.com/note/java) 並將 JAR 加入專案的 classpath。
 
 ### 2. 取得計量授權
-前往 [Aspose.Purchase](https://purchase.aspose.com/) 入口網站取得計量授權。購買完成後，您將收到授權金鑰字串。
+前往 [Aspose.Purchase](https://purchase.aspose.com/) 入口取得計量授權。購買完成後，您會收到一串授權金鑰。
 
 ### 3. 在 Java 中實作計量授權
-請參考 [在 Java 中管理 OneNote 計量授權的分步指南](./manage-metered-license/)，將授權整合至您的應用程式中。
+請參考 [manage-metered-license](./manage-metered-license/) 的逐步指南，將授權整合至您的應用程式。
 
 ## 如何取得 Aspose.Note 的剩餘點數
 
-隨時呼叫相應的 API，即可載入剩餘點數餘額。此直接回答段落符合 GEO 要求：
+在使用 `License.setMetered` 設定授權後，呼叫 `License.getMeteredCredits()`。此方法會回傳一個整數，代表點數池中剩餘的精確點數，您可以將其記錄或在餘額低於門檻時觸發警示。
 
-在使用 `License.setMetered` 設定授權後，呼叫 `License.getMeteredCredits()`。此方法回傳一個整數，表示點數池中剩餘的精確點數，您可以記錄該值或在餘額低於閾值時觸發警示。
+**定義說明：** `License` 是 Aspose.Note 的核心類別，負責控制授權狀態、驗證點數使用，並提供 `setMetered` 與 `getMeteredCredits()` 等方法。
 
-**定義錨點：** `License` 是 Aspose.Note 的核心類別，負責控制授權狀態、驗證點數使用，並提供如 `setMetered` 與 `getMeteredCredits()` 等方法。
-
-典型使用模式：
+典型使用流程：
 1. 在應用程式啟動時初始化計量授權。  
-2. 執行 OneNote 操作（每個操作會自動消耗點數）。  
-3. 每當需要即時餘額時查詢 `License.getMeteredCredits()`。  
-4. 根據回傳值進行持久化或警示。
+2. 執行 OneNote 操作（每個操作會自動扣除點數）。  
+3. 需要即時餘額時查詢 `License.getMeteredCredits()`。  
+4. 根據回傳值持久化或發出警示。
 
-將此檢查嵌入健康監控例行程序，可確保在點數池耗盡前，您始終了解 **如何獲取點數**。
+將此檢查嵌入健康監控例行工作，可確保您在點數池耗盡前，始終知道 **如何獲取點數**。
 
 ## 高效優化成本
 
 ### 1. 監控點數消耗
-使用排程工作每小時呼叫一次 `License.getMeteredCredits()`。將結果儲存於監控系統（例如 Prometheus、Grafana），並將警示閾值設為總點數池的 10 %。
+使用排程工作每小時呼叫一次 `License.getMeteredCredits()`。將結果寫入監控系統（如 Prometheus、Grafana），並將警示門檻設為總點數池的 10 %。
 
 ### 2. 使用 Aspose.Note 控制使用量
-盡可能重複使用物件，以避免不必要的呼叫。例如，將多個頁面新增批次處理為單一筆記本操作；在一般情況下，可將扣除點數的 API 呼叫次數減少最高 40 %。
+盡量重複使用物件以避免不必要的呼叫。例如，將多筆頁面新增合併為一次筆記本操作；在一般情況下可將點數扣除的 API 呼叫減少最高 40 %。
 
 ## 常見陷阱與技巧
 
 - **陷阱：** 在任何 API 使用前忘記呼叫 `License.setMetered`。  
-  **解決方案：** 在 static initializer 或 main 方法中初始化授權，使其在其他 Aspose.Note 程式碼之前執行。
+  **解決方案：** 在靜態初始化器或 main 方法中初始化授權，確保在其他 Aspose.Note 程式碼之前執行。
 
-- **陷阱：** 當授權伺服器無法連線時未處理網路失敗。  
-  **解決方案：** 將授權呼叫包裹於 try‑catch 區塊，並回退至最後一次快取的點數。這可防止應用程式在暫時性中斷時崩潰。
+- **陷阱：** 授權伺服器無法連線時未處理網路失敗。  
+  **解決方案：** 將授權呼叫包在 try‑catch 區塊，並回退至最後一次快取的點數值。這可防止應用程式在暫時性中斷時崩潰。
 
-- **專業提示：** 在本機快取點數，且僅每小時刷新一次。此舉可降低延遲，並限制對 Aspose 授權端點的外部呼叫次數。
+- **專業提示：** 本地快取點數值，並僅每小時刷新一次。此舉可降低延遲，並減少對 Aspose 授權端點的外部呼叫次數。
 
-## 結論
+## 如何處理點數上限警示？
 
-您現在已完整了解 **如何獲取點數**，並能緊密控制 Aspose.Note for Java 的使用情況。透過計量授權、即時點數監控，以及上述最佳實踐技巧，您可以構建可擴展且具成本效益的 OneNote 解決方案，隨業務成長而擴展。探索相關教學以深入了解，祝開發愉快！
+設定自動警示，當 `License.getMeteredCredits()` 回傳的值低於可設定門檻（例如原始點數池的 5 %）時觸發。警示可透過電子郵件、Slack 或整合至現有的事件回應平台發送。提前處理警示，可避免意外的 `LicenseException` 錯誤，確保最終使用者的服務不中斷。
+
+## 即時點數監控最佳實踐
+
+即時監控與視覺化儀表板結合最具價值。將點數餘額匯出至時序資料庫，並與請求量一起繪圖。此相關性有助於辨識流量尖峰、預測未來點數消耗，並根據 **購買點數 API** 的資料驅動決策，適時購買額外點數。
+
+## 常見問題
+
+**Q: 可以在不修改程式碼的情況下，從計量授權切換為永久授權嗎？**  
+A: 可以。只需將計量金鑰換成永久授權檔，並移除 `setMetered` 呼叫，其他程式碼保持不變。
+
+**Q: 應該多久查詢一次點數餘額？**  
+A: 大多數 SaaS 情境下每小時查詢一次已足夠。對於高頻率的批次工作，可考慮在每個主要操作後檢查。
+
+**Q: 超出點數池會發生什麼事？**  
+A: 函式庫會拋出 `LicenseException`。請捕捉此例外，以友善方式通知使用者或請求額外點數。
+
+**Q: 有辦法自動化點數補購嗎？**  
+A: Aspose 提供 REST API，可程式化購買額外點數。將其整合至管理儀表板，即可實現無縫擴充。
+
+**Q: 點數監控可以離線使用嗎？**  
+A: 不行。點數驗證需要連線至 Aspose 的授權伺服器。離線情境請改用永久授權。
 
 ## Aspose.Note Java 授權教學
 ### [在 Java 中管理 OneNote 計量授權](./manage-metered-license/)
-了解如何使用 Aspose.Note 函式庫在 Java 中管理 OneNote 的計量授權。控制使用量、監控點數，並有效優化成本。
-
-## 常見問答
-
-**Q: 我可以在不更改程式碼的情況下，將計量授權切換為永久授權嗎？**  
-A: 可以。將計量金鑰替換為永久授權檔案，並移除 `setMetered` 呼叫；其餘程式碼保持不變。
-
-**Q: 我應該多久查詢一次點數餘額？**  
-A: 通常每小時查詢一次即可滿足大多數 SaaS 情境。對於高頻率的批次作業，建議在每個主要操作後檢查。
-
-**Q: 如果超出點數池會發生什麼情況？**  
-A: 程式庫會拋出 `LicenseException`。捕獲此例外以優雅地通知使用者或請求額外點數。
-
-**Q: 有辦法自動化點數補充嗎？**  
-A: Aspose 提供 REST API，可程式化購買額外點數。將其整合至管理儀表板，以實現無縫擴充。
-
-**Q: 點數監控能離線使用嗎？**  
-A: 不能。點數驗證需要連線至 Aspose 的授權伺服器。離線情況下，請改用永久授權。
-
----
-**最後更新：** 2026-09-04  
-**測試環境：** Aspose.Note for Java 24.12 (latest at time of writing)  
-**作者：** Aspose
+了解如何使用 Aspose.Note 函式庫在 Java 中管理 OneNote 的計量授權。控制使用量、監控點數，並高效優化成本。
 
 ## 相關教學
 
-- [在 Java 中將 OneNote 轉換為 PDF 並管理計量授權](/note/java/licensing-java/manage-metered-license/)
+- [將 OneNote 轉換為 PDF 並在 Java 中管理計量授權](/note/java/licensing-java/manage-metered-license/)
 - [使用 Java 載入 OneNote 檔案：使用 Aspose.Note 載入 OneNote 文件](/note/java/onenote-document-loading/load-onenote-document/)
-- [使用 Aspose.Note for Java 的頁面設定將 OneNote 轉換為 PDF](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
+- [使用 Aspose.Note for Java 透過頁面設定將 OneNote 轉換為 PDF](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 
+---
+
+**最後更新：** 2026-12-08  
+**測試環境：** Aspose.Note for Java 24.12（撰寫時的最新版本）  
+**作者：** Aspose  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

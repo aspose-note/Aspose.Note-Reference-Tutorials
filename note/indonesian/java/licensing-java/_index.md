@@ -1,20 +1,26 @@
 ---
-date: 2026-09-04
-description: Pelajari cara mendapatkan credits, memantau penggunaan secara real-time,
-  dan mengelola lisensi metered dengan Aspose.Note untuk Java.
+date: 2026-12-08
+description: Pelajari cara mendapatkan kredit, memantau penggunaan secara real‑time,
+  dan mengelola lisensi bermeter dengan Aspose.Note untuk Java.
+images:
+- /java/licensing-java/og-image.png
 keywords:
 - how to get credits
-- real-time credit monitoring
-- Aspose.Note metered licensing
-lastmod: 2026-09-04
+- real time credit monitoring
+- purchase credits api
+- handle credit limit
+- set credit alerts
+lastmod: 2026-12-08
 linktitle: Lisensi Aspose.Note dengan Java
-og_description: Temukan cara mendapatkan credits, mengaktifkan pemantauan kredit secara
-  real-time, dan mengendalikan biaya menggunakan lisensi metered Aspose.Note di Java.
+og_description: Temukan cara mendapatkan kredit, mengaktifkan pemantauan kredit secara
+  real‑time, membeli kredit melalui API, dan mengatur peringatan untuk menangani batas
+  kredit saat menggunakan Aspose.Note untuk Java.
 og_image_alt: Screenshot of Aspose.Note Java credit monitoring dashboard
-og_title: Cara mendapatkan credits dengan Aspose.Note untuk Java
+og_title: Cara mendapatkan kredit dengan Aspose.Note untuk Java – panduan pemantauan
+  real‑time
 schemas:
 - author: Aspose
-  dateModified: '2026-09-04'
+  dateModified: '2026-12-08'
   description: Learn how to get credits, monitor usage in real-time, and manage metered
     licenses with Aspose.Note for Java.
   headline: How to get credits with Aspose.Note for Java
@@ -55,7 +61,8 @@ tags:
 - Aspose.Note
 - Java licensing
 - credit monitoring
-title: Cara mendapatkan credits dengan Aspose.Note untuk Java
+- metered licensing
+title: Cara mendapatkan kredit dengan Aspose.Note untuk Java
 url: /id/java/licensing-java/
 weight: 24
 ---
@@ -68,68 +75,67 @@ weight: 24
 
 ## Pendahuluan
 
-Dalam panduan ini Anda akan belajar **cara mendapatkan kredit** dan memantau konsumsi Anda secara cermat saat menggunakan Aspose.Note untuk Java. Baik Anda membangun layanan SaaS yang membuat notebook OneNote sesuai permintaan, alat pelaporan internal, atau pipeline pemrosesan batch, memahami penggunaan kredit memungkinkan Anda menganggarkan dengan tepat dan menghindari gangguan layanan yang tidak terduga. Langkah‑langkah di bawah ini akan memandu Anda menyiapkan lisensi bermeter, memeriksa saldo yang tersisa, dan memberikan tip praktik terbaik untuk penggunaan yang hemat biaya.
+Dalam panduan ini Anda akan belajar **cara mendapatkan kredit** dan memantau konsumsi Anda secara cermat saat menggunakan Aspose.Note untuk Java. Baik Anda membangun layanan SaaS yang membuat notebook OneNote sesuai permintaan, alat pelaporan internal, atau pipeline pemrosesan batch, memahami penggunaan kredit memungkinkan Anda menganggarkan dengan tepat dan menghindari gangguan layanan yang tidak terduga. Langkah‑langkah di bawah ini akan memandu Anda menyiapkan lisensi terukur, memeriksa saldo yang tersisa, dan memberikan tip praktik terbaik untuk penggunaan yang hemat biaya.
 
 ## Jawaban Cepat
-`License` adalah kelas Aspose.Note yang mengontrol status lisensi dan menyediakan metode untuk penggunaan bermeter seperti `setMetered` dan `getMeteredCredits()`.
+`License` adalah kelas Aspose.Note yang mengontrol status lisensi dan menyediakan metode untuk penggunaan terukur seperti `setMetered` dan `getMeteredCredits()`.  
+`License.setMetered` mengaktifkan mode terukur dengan menyediakan kunci lisensi Anda ke pustaka.
 
-- **Apa tujuan utama lisensi bermeter?** Untuk memungkinkan Anda membayar hanya untuk panggilan API yang benar‑benar Anda gunakan.  
-- **Bagaimana cara melacak konsumsi kredit?** Dengan memanggil `License.setMetered` dan menanyakan API `License.getMeteredCredits()`.  
-- **Apakah saya memerlukan koneksi internet?** Ya, perpustakaan menghubungi server lisensi Aspose untuk memvalidasi setiap kredit.  
-- **Bisakah saya beralih ke lisensi permanen nanti?** Tentu – cukup ganti kunci bermeter dengan kunci permanen.  
-- **Apakah ada percobaan gratis untuk lisensi bermeter?** Ya, percobaan 30 hari dengan kumpulan kredit terbatas tersedia.
+- **Apa tujuan utama lisensi terukur?** Untuk memungkinkan Anda membayar hanya untuk panggilan API yang benar‑benar Anda gunakan.  
+- **Bagaimana saya dapat melacak konsumsi kredit?** Dengan memanggil `License.setMetered` dan menanyakan API `License.getMeteredCredits()`.  
+- **Apakah saya memerlukan koneksi internet?** Ya, pustaka menghubungi server lisensi Aspose untuk memvalidasi setiap kredit.  
+- **Bisakah saya beralih ke lisensi perpetual nanti?** Tentu – cukup ganti kunci terukur dengan lisensi perpetual.  
+- **Apakah ada percobaan gratis untuk lisensi terukur?** Ya, percobaan 30 hari dengan kumpulan kredit terbatas tersedia.
 
-## Apa itu metered licensing?
+## Apa itu lisensi terukur?
 
-Metered licensing memungkinkan Anda membeli kumpulan kredit alih‑alih lisensi permanen dengan harga tetap. Setiap kali Anda memanggil API yang mengonsumsi kredit (misalnya, membuat notebook, menambahkan halaman, atau mengonversi bagian), perpustakaan secara otomatis mengurangi satu atau lebih kredit. Model ini ideal untuk beban kerja yang berfluktuasi, karena Anda hanya membayar apa yang benar‑benar Anda gunakan.
+Lisensi terukur memungkinkan Anda membeli kumpulan kredit alih‑alih lisensi perpetual dengan harga tetap. Setiap kali Anda memanggil API yang mengonsumsi kredit (misalnya, membuat notebook, menambahkan halaman, atau mengonversi bagian), pustaka secara otomatis mengurangi satu atau lebih kredit. Model ini ideal untuk beban kerja yang berfluktuasi, karena Anda hanya membayar apa yang benar‑benar Anda gunakan.
 
 ## Mengapa menggunakan fitur pemantauan kredit Aspose.Note?
 
-Anda dapat memperoleh saldo yang tersisa secara instan, mengatur peringatan, dan memperluas kumpulan kredit tanpa harus menyebarkan ulang. Pemantauan waktu nyata juga membantu Anda tetap dalam batas anggaran dan memenuhi persyaratan kepatuhan, terutama di lingkungan SaaS multi‑tenant. Dengan mengintegrasikan pemeriksaan ini ke dalam pipeline pemantauan kesehatan Anda, Anda mendapatkan visibilitas terhadap tren penggunaan dan dapat secara proaktif meminta tambahan kredit sebelum terjadi gangguan layanan.
+Anda dapat memperoleh saldo yang tersisa secara instan, mengatur peringatan, dan memperluas kumpulan kredit tanpa harus melakukan redeploy. Pemantauan waktu nyata juga membantu Anda tetap berada dalam batas anggaran dan memenuhi persyaratan kepatuhan, terutama di lingkungan SaaS multi‑tenant. Dengan mengintegrasikan pemeriksaan ini ke dalam pipeline pemantauan kesehatan Anda, Anda mendapatkan visibilitas terhadap tren penggunaan dan dapat secara proaktif meminta kredit tambahan sebelum terjadi gangguan layanan.
 
 ## Prasyarat
 - Java 8 atau lebih tinggi terpasang.  
-- Akses ke perpustakaan Aspose.Note untuk Java (tautan unduhan di bawah).  
-- Kunci lisensi bermeter yang valid (dapat diperoleh dari portal pembelian Aspose).  
+- Akses ke pustaka Aspose.Note untuk Java (tautan unduhan di bawah).  
+- Kunci lisensi terukur yang valid (dapat diperoleh dari portal pembelian Aspose).  
 
-## Memahami metered licensing
+## Memahami lisensi terukur
 
-Sebelum kita masuk ke kode, penting untuk diketahui bahwa Aspose.Note melacak **lebih dari 30 aksi API** yang mengonsumsi kredit, dan perpustakaan dapat memproses notebook yang berisi hingga **10.000 halaman** tanpa memuat seluruh file ke memori. Kapabilitas yang terkuantifikasi ini memungkinkan Anda merencanakan kapasitas dengan tepat.
+Sebelum kita masuk ke kode, penting untuk diketahui bahwa Aspose.Note melacak **lebih dari 30 aksi API** yang mengonsumsi kredit, dan pustaka dapat memproses notebook yang berisi hingga **10.000 halaman** tanpa memuat seluruh file ke memori. Kapasitas yang terkuantifikasi ini memungkinkan Anda merencanakan kapasitas dengan tepat.
 
-## Mengelola metered licenses
+## Mengelola lisensi terukur
 
 ### 1. Memulai
-Jika belum, [download](https://downloads.aspose.com/note/java) dan tambahkan JAR ke classpath proyek Anda.
+Jika Anda belum melakukannya, [download](https://downloads.aspose.com/note/java) dan tambahkan JAR ke classpath proyek Anda.
 
-### 2. Dapatkan lisensi bermeter
-Peroleh lisensi bermeter dengan mengunjungi portal [Aspose.Purchase](https://purchase.aspose.com/). Setelah pembelian Anda akan menerima string kunci lisensi.
+### 2. Dapatkan lisensi terukur
+Dapatkan lisensi terukur dengan mengunjungi portal [Aspose.Purchase](https://purchase.aspose.com/). Setelah pembelian Anda akan menerima string kunci lisensi.
 
-### 3. Implementasi metered licensing di Java
-Ikuti panduan langkah‑demi‑langkah pada [managing metered licenses for OneNote](./manage-metered-license/) untuk mengintegrasikan lisensi ke dalam aplikasi Anda.
+### 3. Implementasikan lisensi terukur di Java
+Ikuti panduan langkah‑demi‑langkah pada [Kelola Lisensi Terukur untuk OneNote di Java](./manage-metered-license/) untuk mengintegrasikan lisensi ke dalam aplikasi Anda.
 
 ## Cara mendapatkan kredit yang tersisa dengan Aspose.Note
 
-Muat saldo kredit yang tersisa kapan saja dengan memanggil API yang sesuai. Paragraf jawaban langsung ini memenuhi persyaratan GEO:  
+Panggil `License.getMeteredCredits()` setelah Anda menetapkan lisensi dengan `License.setMetered`. Metode ini mengembalikan integer yang mewakili jumlah tepat kredit yang tersisa dalam kumpulan Anda, memungkinkan Anda mencatat nilai tersebut atau memicu peringatan ketika saldo turun di bawah ambang batas.
 
-Panggil `License.getMeteredCredits()` setelah Anda menetapkan lisensi dengan `License.setMetered`. Metode ini mengembalikan integer yang mewakili jumlah kredit tepat yang tersisa dalam kumpulan Anda, memungkinkan Anda mencatat nilai tersebut atau memicu peringatan ketika saldo turun di bawah ambang batas.
+**Anchor definisi:** `License` adalah kelas pusat Aspose.Note yang mengontrol status lisensi, memvalidasi penggunaan kredit, dan menyediakan metode seperti `setMetered` dan `getMeteredCredits()`.
 
-**Definition anchor:** `License` adalah kelas pusat Aspose.Note yang mengontrol status lisensi, memvalidasi penggunaan kredit, dan menyediakan metode seperti `setMetered` dan `getMeteredCredits()`.
-
-Pola penggunaan umum:
-1. Inisialisasi lisensi bermeter saat aplikasi mulai.  
+Pola penggunaan tipikal:
+1. Inisialisasi lisensi terukur saat aplikasi dimulai.  
 2. Lakukan operasi OneNote (setiap operasi secara otomatis mengonsumsi kredit).  
-3. Tanyakan `License.getMeteredCredits()` kapan pun Anda memerlukan saldo terkini.  
+3. Query `License.getMeteredCredits()` kapan pun Anda membutuhkan saldo terkini.  
 4. Simpan atau beri peringatan berdasarkan nilai yang dikembalikan.
 
 Menyematkan pemeriksaan ini ke dalam rutinitas pemantauan kesehatan Anda menjamin Anda selalu tahu **cara mendapatkan kredit** sebelum kumpulan habis.
 
 ## Mengoptimalkan biaya secara efisien
 
-### 1. Memantau konsumsi kredit
-Gunakan pekerjaan terjadwal untuk memanggil `License.getMeteredCredits()` sekali per jam. Simpan hasilnya dalam sistem pemantauan (misalnya, Prometheus, Grafana) dan tetapkan ambang peringatan pada 10 % dari total kumpulan.
+### 1. Pantau konsumsi kredit
+Gunakan pekerjaan terjadwal untuk memanggil `License.getMeteredCredits()` sekali per jam. Simpan hasilnya di sistem pemantauan (mis., Prometheus, Grafana) dan tetapkan ambang peringatan pada 10 % dari total kumpulan.
 
-### 2. Mengontrol penggunaan dengan Aspose.Note
-Hindari panggilan yang tidak perlu dengan menggunakan kembali objek bila memungkinkan. Misalnya, kumpulkan beberapa penambahan halaman menjadi satu operasi notebook; ini mengurangi jumlah panggilan API yang mengurangi kredit hingga 40 % dalam skenario tipikal.
+### 2. Kontrol penggunaan dengan Aspose.Note
+Hindari panggilan yang tidak diperlukan dengan menggunakan kembali objek bila memungkinkan. Misalnya, kumpulkan beberapa penambahan halaman menjadi satu operasi notebook; ini mengurangi jumlah panggilan API yang mengurangi kredit hingga 40 % dalam skenario tipikal.
 
 ## Kesalahan umum & tips
 
@@ -139,47 +145,51 @@ Hindari panggilan yang tidak perlu dengan menggunakan kembali objek bila memungk
 - **Pitfall:** Tidak menangani kegagalan jaringan ketika server lisensi tidak dapat dijangkau.  
   **Solution:** Bungkus panggilan lisensi dalam blok try‑catch dan gunakan hitungan kredit yang terakhir di‑cache. Ini mencegah aplikasi Anda crash selama gangguan sementara.
 
-- **Pro tip:** Cache hitungan kredit secara lokal dan hanya perbarui sekali per jam. Ini mengurangi latensi dan membatasi jumlah panggilan keluar ke endpoint lisensi Aspose.
+- **Pro tip:** Cache jumlah kredit secara lokal dan hanya menyegarkannya sekali per jam. Ini mengurangi latensi dan membatasi jumlah panggilan keluar ke endpoint lisensi Aspose.
 
-## Kesimpulan
+## Cara menangani peringatan batas kredit?
 
-Anda kini memiliki gambaran lengkap tentang **cara mendapatkan kredit** dan menjaga penggunaan Aspose.Note untuk Java tetap terkendali. Dengan memanfaatkan lisensi bermeter, pemantauan kredit waktu nyata, dan tip praktik terbaik di atas, Anda dapat membangun solusi OneNote yang skalabel dan hemat biaya yang tumbuh bersama bisnis Anda. Jelajahi tutorial yang ditautkan untuk pendalaman lebih lanjut, dan selamat coding!
+Siapkan peringatan otomatis yang dipicu ketika `License.getMeteredCredits()` mengembalikan nilai lebih rendah daripada ambang yang dapat dikonfigurasi (misalnya, 5 % dari kumpulan kredit asli). Peringatan dapat dikirim via email, Slack, atau diintegrasikan ke platform respons insiden Anda yang ada. Dengan menanggapi peringatan lebih awal, Anda menghindari kesalahan `LicenseException` yang tidak terduga dan menjaga layanan tetap berjalan tanpa gangguan bagi pengguna akhir.
+
+## Praktik terbaik pemantauan kredit waktu nyata
+
+Pemantauan waktu nyata paling berharga bila digabungkan dengan dasbor visual. Ekspor saldo kredit ke basis data deret waktu dan plot bersama volume permintaan. Korelasi ini membantu Anda mengidentifikasi lonjakan, memprediksi konsumsi kredit di masa depan, dan membuat keputusan berbasis data tentang kapan membeli kredit tambahan melalui **purchase credits API**.
+
+## Pertanyaan yang sering diajukan
+
+**Q: Bisakah saya beralih dari lisensi terukur ke lisensi perpetual tanpa mengubah kode?**  
+A: Ya. Ganti kunci terukur dengan file lisensi perpetual dan hapus panggilan `setMetered`; sisanya kode Anda tetap tidak berubah.
+
+**Q: Seberapa sering saya harus mem-poll saldo kredit?**  
+A: Polling sekali per jam biasanya cukup untuk kebanyakan skenario SaaS. Untuk pekerjaan batch berfrekuensi tinggi, pertimbangkan memeriksa setelah setiap operasi utama.
+
+**Q: Apa yang terjadi jika saya melebihi kumpulan kredit saya?**  
+A: Pustaka melempar `LicenseException`. Tangkap pengecualian ini untuk memberi tahu pengguna secara elegan atau untuk meminta kredit tambahan.
+
+**Q: Apakah ada cara mengotomatisasi penambahan kredit?**  
+A: Aspose menyediakan REST API untuk membeli kredit tambahan secara programatik. Integrasikan ke dalam dasbor admin Anda untuk skala yang mulus.
+
+**Q: Apakah pemantauan kredit berfungsi secara offline?**  
+A: Tidak. Validasi kredit memerlukan panggilan online ke server lisensi Aspose. Untuk skenario offline, gunakan lisensi perpetual sebagai gantinya.
 
 ## Tutorial lisensi Aspose.Note dengan Java
-### [Manage Metered License for OneNote in Java](./manage-metered-license/)
-Pelajari cara mengelola lisensi bermeter untuk OneNote di Java menggunakan perpustakaan Aspose.Note. Kontrol penggunaan, pantau kredit, dan optimalkan biaya secara efisien.
 
-## Pertanyaan yang Sering Diajukan
-
-**T: Bisakah saya beralih dari lisensi bermeter ke lisensi permanen tanpa mengubah kode?**  
-J: Ya. Ganti kunci bermeter dengan file lisensi permanen dan hapus panggilan `setMetered`; sisanya tetap tidak berubah.
-
-**T: Seberapa sering saya harus memeriksa saldo kredit?**  
-J: Memeriksa sekali per jam biasanya cukup untuk kebanyakan skenario SaaS. Untuk pekerjaan batch berfrekuensi tinggi, pertimbangkan memeriksa setelah setiap operasi utama.
-
-**T: Apa yang terjadi jika saya melebihi kumpulan kredit saya?**  
-J: Perpustakaan akan melempar `LicenseException`. Tangkap pengecualian ini untuk memberi tahu pengguna secara elegan atau meminta kredit tambahan.
-
-**T: Apakah ada cara mengotomatisasi penambahan kredit?**  
-J: Aspose menyediakan REST API untuk membeli kredit tambahan secara programatis. Integrasikan ke dalam dasbor admin Anda untuk skala yang mulus.
-
-**T: Apakah pemantauan kredit berfungsi secara offline?**  
-J: Tidak. Validasi kredit memerlukan panggilan online ke server lisensi Aspose. Untuk skenario offline, gunakan lisensi permanen sebagai gantinya.
-
----
-**Last Updated:** 2026-09-04  
-**Diuji Dengan:** Aspose.Note for Java 24.12 (terbaru pada saat penulisan)  
-**Penulis:** Aspose
+### [Kelola Lisensi Terukur untuk OneNote di Java](./manage-metered-license/)
+Pelajari cara mengelola lisensi terukur untuk OneNote di Java menggunakan pustaka Aspose.Note. Kontrol penggunaan, pantau kredit, dan optimalkan biaya secara efisien.
 
 ## Tutorial Terkait
 
-- [Convert OneNote to PDF and Manage Metered License in Java](/note/java/licensing-java/manage-metered-license/)
-- [Load OneNote File with Java: Use Aspose.Note to Load OneNote Documents](/note/java/onenote-document-loading/load-onenote-document/)
-- [Convert OneNote to PDF Using Page Settings with Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
+- [Konversi OneNote ke PDF dan Kelola Lisensi Terukur di Java](/note/java/licensing-java/manage-metered-license/)
+- [Muat File OneNote dengan Java: Gunakan Aspose.Note untuk Memuat Dokumen OneNote](/note/java/onenote-document-loading/load-onenote-document/)
+- [Konversi OneNote ke PDF Menggunakan Pengaturan Halaman dengan Aspose.Note untuk Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 
+---
+
+**Last Updated:** 2026-12-08  
+**Tested With:** Aspose.Note for Java 24.12 (latest at time of writing)  
+**Author:** Aspose  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 
