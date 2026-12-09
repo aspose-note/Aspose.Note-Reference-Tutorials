@@ -1,27 +1,30 @@
 ---
-date: 2026-09-04
-description: Erfahren Sie, wie Sie Credits erhalten, die Nutzung in Echtzeit überwachen
-  und Metered-Lizenzen mit Aspose.Note für Java verwalten.
+date: 2026-12-09
+description: Erfahren Sie, wie Sie real time credit monitoring implementieren, Credits
+  erhalten und die metered licensing in Aspose.Note für Java verwalten, um kosteneffektive
+  OneNote‑Automatisierung zu gewährleisten.
+images:
+- /java/licensing-java/og-image.png
 keywords:
-- how to get credits
-- real-time credit monitoring
-- Aspose.Note metered licensing
-lastmod: 2026-09-04
-linktitle: Aspose.Note Lizenzierung mit Java
-og_description: Entdecken Sie, wie Sie Credits erhalten, das real-time Credit Monitoring
-  aktivieren und Kosten mit der Metered licensing von Aspose.Note in Java kontrollieren.
+- real time credit monitoring
+- Aspose.Note licensing
+- Java metered license
+lastmod: 2026-12-09
+linktitle: Aspose.Note Licensing mit Java
+og_description: Entdecken Sie, wie Sie real time credit monitoring implementieren,
+  Credits erhalten und Kosten mit Aspose.Note's metered licensing in Java kontrollieren.
 og_image_alt: Screenshot of Aspose.Note Java credit monitoring dashboard
-og_title: So erhalten Sie Credits mit Aspose.Note für Java
+og_title: Real time credit monitoring mit Aspose.Note für Java
 schemas:
 - author: Aspose
-  dateModified: '2026-09-04'
-  description: Learn how to get credits, monitor usage in real-time, and manage metered
-    licenses with Aspose.Note for Java.
-  headline: How to get credits with Aspose.Note for Java
+  dateModified: '2026-12-09'
+  description: Learn how to implement real time credit monitoring, obtain credits,
+    and manage metered licensing in Aspose.Note for Java.
+  headline: Real time credit monitoring with Aspose.Note for Java
   type: TechArticle
-- description: Learn how to get credits, monitor usage in real-time, and manage metered
-    licenses with Aspose.Note for Java.
-  name: How to get credits with Aspose.Note for Java
+- description: Learn how to implement real time credit monitoring, obtain credits,
+    and manage metered licensing in Aspose.Note for Java.
+  name: Real time credit monitoring with Aspose.Note for Java
   steps:
   - name: Initialise the metered license at application startup.
     text: Initialise the metered license at application startup.
@@ -55,7 +58,7 @@ tags:
 - Aspose.Note
 - Java licensing
 - credit monitoring
-title: So erhalten Sie Credits mit Aspose.Note für Java
+title: Real time credit monitoring mit Aspose.Note für Java
 url: /de/java/licensing-java/
 weight: 24
 ---
@@ -64,118 +67,116 @@ weight: 24
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Wie man Credits mit Aspose.Note für Java erhält
+# Echtzeit-Credit-Überwachung mit Aspose.Note für Java
 
 ## Einführung
 
-In diesem Leitfaden lernen Sie **wie man Credits erhält** und behalten Ihren Verbrauch im Blick, wenn Sie Aspose.Note für Java verwenden. Egal, ob Sie einen SaaS‑Dienst bauen, der OneNote‑Notizbücher auf Abruf erstellt, ein internes Reporting‑Tool oder eine Batch‑Verarbeitungspipeline, das Verständnis des Credit‑Verbrauchs ermöglicht Ihnen eine genaue Budgetierung und verhindert unerwartete Serviceunterbrechungen. Die nachstehenden Schritte führen Sie durch die Einrichtung einer nutzungsbasierten Lizenz, das Prüfen des verbleibenden Guthabens und Best‑Practice‑Tipps für kosteneffiziente Nutzung.
+In diesem Leitfaden lernen Sie **Echtzeit-Credit-Überwachung** und die genauen Schritte, um Credits zu erhalten, wenn Sie Aspose.Note für Java verwenden. Egal, ob Sie einen SaaS-Dienst bauen, der OneNote-Notizbücher auf Abruf erstellt, ein internes Reporting-Tool oder eine Batch‑Verarbeitungspipeline, das Verständnis der Credit‑Nutzung ermöglicht Ihnen eine genaue Budgetierung und verhindert unerwartete Serviceunterbrechungen. Die nachfolgenden Abschnitte führen Sie durch die Einrichtung einer nutzungsbasierten Lizenz, das Prüfen des verbleibenden Guthabens und Best‑Practice‑Tipps für kosteneffiziente Nutzung.
 
 ## Schnelle Antworten
-`License` is the Aspose.Note class that controls licensing state and provides methods for metered usage such as `setMetered` and `getMeteredCredits()`.
+`License` ist die Aspose.Note‑Klasse, die den Lizenzstatus steuert und Methoden für nutzungsbasierte Nutzung bereitstellt, wie `setMetered` und `getMeteredCredits()`.
 
-- **Was ist der Hauptzweck einer metered license?** Damit Sie nur für die API‑Aufrufe bezahlen, die Sie tatsächlich nutzen.  
-- **Wie kann ich den Credit‑Verbrauch verfolgen?** Durch Aufrufen von `License.setMetered` und Abfragen der `License.getMeteredCredits()`‑API.  
-- **Benötige ich eine Internetverbindung?** Ja, die Bibliothek kontaktiert Asposes Lizenzierungs‑Server, um jeden Credit zu validieren.  
-- **Kann ich später zu einer perpetual license wechseln?** Absolut – ersetzen Sie einfach den metered‑Schlüssel durch einen perpetual‑Schlüssel.  
-- **Gibt es eine kostenlose Testversion für metered licensing?** Ja, es gibt eine 30‑tägige Testversion mit einem begrenzten Credit‑Pool.
+- **Was ist der Hauptzweck einer nutzungsbasierten Lizenz?** Um nur für die API‑Aufrufe zu zahlen, die Sie tatsächlich nutzen.  
+- **Wie kann ich den Credit‑Verbrauch verfolgen?** Indem Sie `License.setMetered` aufrufen und die `License.getMeteredCredits()`‑API abfragen.  
+- **Benötige ich eine Internetverbindung?** Ja, die Bibliothek kontaktiert Asposes Lizenzserver, um jeden Credit zu validieren.  
+- **Kann ich später zu einer unbefristeten Lizenz wechseln?** Absolut – ersetzen Sie einfach den nutzungsbasierten Schlüssel durch einen unbefristeten.  
+- **Gibt es eine kostenlose Testversion für nutzungsbasierte Lizenzen?** Ja, ein 30‑tägiger Test mit einem begrenzten Credit‑Pool ist verfügbar.
 
-## Was ist metered licensing?
+## Was ist nutzungsbasierte Lizenzierung?
 
-Metered licensing ermöglicht es Ihnen, einen Pool von Credits zu kaufen, anstatt einer festpreisigen perpetual license. Jedes Mal, wenn Sie eine credit‑verbrauchende API aufrufen (z. B. das Erstellen eines Notizbuchs, das Hinzufügen einer Seite oder das Konvertieren eines Abschnitts), zieht die Bibliothek automatisch einen oder mehrere Credits ab. Dieses Modell ist ideal für schwankende Workloads, da Sie nur für das zahlen, was Sie tatsächlich nutzen.
+Nutzungsbasierte Lizenzierung ermöglicht es Ihnen, einen Pool von Credits zu kaufen, anstatt einer Festpreis‑unbefristeten Lizenz. **Sie zahlen nur für die API‑Aufrufe, die Sie tatsächlich ausführen**, was die Budgetierung bei schwankenden Arbeitslasten vorhersehbar macht.
 
-## Warum die credit‑Monitoring‑Funktionen von Aspose.Note nutzen?
+## Warum die Credit‑Überwachungsfunktionen von Aspose.Note nutzen?
 
-Sie können das verbleibende Guthaben sofort abrufen, Alarme setzen und Ihren Credit‑Pool skalieren, ohne die Anwendung neu zu deployen. Echtzeit‑Monitoring hilft Ihnen zudem, im Budget zu bleiben und Compliance‑Anforderungen zu erfüllen, insbesondere in Multi‑Tenant‑SaaS‑Umgebungen. Durch die Integration dieser Prüfungen in Ihre Health‑Monitoring‑Pipeline erhalten Sie Sichtbarkeit über Nutzungstrends und können proaktiv zusätzliche Credits anfordern, bevor es zu Serviceunterbrechungen kommt.
+Echtzeit‑Credit‑Überwachung bietet Ihnen sofortige Sichtbarkeit auf verbleibende Credits, ermöglicht das Setzen automatischer Alarme und erlaubt es Ihnen, den Credit‑Pool zu skalieren, ohne neu zu deployen. Dieser proaktive Ansatz hilft Ihnen, im Budget zu bleiben, Compliance‑Anforderungen zu erfüllen und Serviceunterbrechungen in Multi‑Tenant‑SaaS‑Umgebungen zu vermeiden.
 
 ## Voraussetzungen
 - Java 8 oder höher installiert.  
-- Zugriff auf die Aspose.Note für Java Bibliothek (Download‑Link unten).  
-- Ein gültiger metered license‑Schlüssel (erhältlich im Aspose‑Kaufportal).  
+- Zugriff auf die Aspose.Note für Java‑Bibliothek (Download‑Link unten).  
+- Ein gültiger nutzungsbasierter Lizenzschlüssel (erhältlich im Aspose‑Kaufportal).  
 
-## Verständnis von metered licensing
+## Verständnis der nutzungsbasierten Lizenzierung
 
-Bevor wir in den Code eintauchen, ist es hilfreich zu wissen, dass Aspose.Note **30+ distinct API actions** verfolgt, die Credits verbrauchen, und die Bibliothek Notizbücher mit bis zu **10,000 pages** verarbeiten kann, ohne die gesamte Datei in den Speicher zu laden. Diese quantifizierte Fähigkeit ermöglicht Ihnen eine präzise Kapazitätsplanung.
+Bevor wir in den Code eintauchen, ist es hilfreich zu wissen, dass Aspose.Note **30+ verschiedene API‑Aktionen** verfolgt, die Credits verbrauchen, und die Bibliothek Notizbücher mit bis zu **10.000 Seiten** verarbeiten kann, ohne die gesamte Datei in den Speicher zu laden. Diese quantifizierte Fähigkeit ermöglicht Ihnen eine präzise Kapazitätsplanung.
 
-## Verwaltung von metered licenses
+## Verwaltung nutzungsbasierter Lizenzen
 
 ### 1. Erste Schritte
-Falls Sie es noch nicht getan haben, [herunterladen](https://downloads.aspose.com/note/java) Sie die JAR und fügen Sie sie dem Klassenpfad Ihres Projekts hinzu.
+Falls Sie das noch nicht getan haben, [laden Sie herunter](https://downloads.aspose.com/note/java) und fügen Sie das JAR Ihrem Projekt‑Classpath hinzu.
 
-### 2. Eine metered license erwerben
-Erwerben Sie eine metered license, indem Sie das [Aspose.Purchase](https://purchase.aspose.com/)‑Portal besuchen. Nach dem Kauf erhalten Sie einen Lizenzschlüssel‑String.
+### 2. Eine nutzungsbasierte Lizenz erwerben
+Erhalten Sie eine nutzungsbasierte Lizenz, indem Sie das [Aspose.Purchase](https://purchase.aspose.com/)‑Portal besuchen. Nach dem Kauf erhalten Sie einen Lizenzschlüssel‑String.
 
-### 3. Metered licensing in Java implementieren
-Befolgen Sie die Schritt‑für‑Schritt‑Anleitung zu [Metered-Lizenzverwaltung für OneNote](./manage-metered-license/), um die Lizenz in Ihre Anwendung zu integrieren.
+### 3. Nutzungsbasierte Lizenzierung in Java implementieren
+Befolgen Sie die Schritt‑für‑Schritt‑Anleitung unter [Nutzungsbasierte Lizenz für OneNote in Java verwalten](./manage-metered-license/), um die Lizenz in Ihre Anwendung zu integrieren.
 
 ## Wie man verbleibende Credits mit Aspose.Note erhält
 
-Laden Sie das verbleibende Credit‑Guthaben jederzeit, indem Sie die passende API aufrufen. Dieser direkte Antwortabsatz erfüllt die GEO‑Anforderung:
+Rufen Sie `License.getMeteredCredits()` auf, nachdem Sie die Lizenz mit `License.setMetered` gesetzt haben. Die Methode gibt einen Integer zurück, der die genaue Anzahl verbleibender Credits in Ihrem Pool darstellt, sodass Sie den Wert protokollieren oder Alarme auslösen können, wenn das Guthaben unter einen Schwellenwert fällt.
 
-Rufen Sie `License.getMeteredCredits()` auf, nachdem Sie die Lizenz mit `License.setMetered` gesetzt haben. Die Methode gibt einen Integer zurück, der die genaue Anzahl der noch im Pool vorhandenen Credits darstellt, sodass Sie den Wert protokollieren oder Alarme auslösen können, wenn das Guthaben unter einen Schwellenwert fällt.
-
-**Definition anchor:** `License` ist Aspose.Note’s zentrale Klasse, die den Lizenzierungsstatus steuert, die Credit‑Nutzung validiert und Methoden wie `setMetered` und `getMeteredCredits()` bereitstellt.
+**Definition Anchor:** `License` ist die zentrale Klasse von Aspose.Note, die den Lizenzstatus steuert, die Credit‑Nutzung validiert und Methoden wie `setMetered` und `getMeteredCredits()` bereitstellt.
 
 Typisches Nutzungsmuster:
-1. Initialisieren Sie die metered license beim Anwendungsstart.  
+1. Initialisieren Sie die nutzungsbasierte Lizenz beim Anwendungsstart.  
 2. Führen Sie OneNote‑Operationen aus (jede Operation verbraucht automatisch Credits).  
-3. Rufen Sie `License.getMeteredCredits()` ab, wann immer Sie einen aktuellen Kontostand benötigen.  
-4. Speichern oder benachrichtigen Sie basierend auf dem zurückgegebenen Wert.  
+3. Fragen Sie `License.getMeteredCredits()` ab, wann immer Sie ein aktuelles Guthaben benötigen.  
+4. Speichern Sie das Ergebnis oder lösen Sie Alarme basierend auf dem zurückgegebenen Wert aus.
 
-Das Einbinden dieser Prüfung in Ihre Gesundheits‑Monitoring‑Routine stellt sicher, dass Sie stets **wie man Credits erhält** kennen, bevor der Pool erschöpft ist.
+Das Einbetten dieser Prüfung in Ihre Gesundheits‑Monitoring‑Routine stellt sicher, dass Sie stets wissen, **wie man Credits erhält**, bevor der Pool erschöpft ist.
 
 ## Kosten effizient optimieren
 
 ### 1. Credit‑Verbrauch überwachen
-Verwenden Sie einen geplanten Job, um `License.getMeteredCredits()` einmal pro Stunde aufzurufen. Speichern Sie das Ergebnis in einem Monitoring‑System (z. B. Prometheus, Grafana) und setzen Sie einen Warnschwellenwert bei 10 % des Gesamtpools.
+Verwenden Sie einen geplanten Job, um `License.getMeteredCredits()` einmal pro Stunde aufzurufen. Speichern Sie das Ergebnis in einem Monitoring‑System (z. B. Prometheus, Grafana) und setzen Sie einen Warnschwellenwert bei 10 % des gesamten Pools.
 
 ### 2. Nutzung mit Aspose.Note steuern
-Vermeiden Sie unnötige Aufrufe, indem Sie Objekte nach Möglichkeit wiederverwenden. Beispielsweise können Sie mehrere Seiten‑Hinzufügungen zu einer einzigen Notizbuch‑Operation bündeln; das reduziert die Anzahl der credit‑abzugs‑API‑Aufrufe um bis zu 40 % in typischen Szenarien.
+Vermeiden Sie unnötige Aufrufe, indem Sie Objekte nach Möglichkeit wiederverwenden. Zum Beispiel mehrere Seitenhinzufügungen zu einer einzigen Notizbuch‑Operation bündeln; dies reduziert die Anzahl der Credit‑abzugs‑API‑Aufrufe um bis zu 40 % in typischen Szenarien.
 
 ## Häufige Fallstricke & Tipps
 
-- **Pitfall:** Vergessen, `License.setMetered` vor irgendeiner API‑Nutzung aufzurufen.  
-  **Solution:** Initialisieren Sie die Lizenz in einem statischen Initialisierer oder in der `main`‑Methode, sodass sie vor jeglichem anderen Aspose.Note‑Code ausgeführt wird.
+- **Fallstrick:** Vergessen, `License.setMetered` vor jeglicher API‑Nutzung aufzurufen.  
+  **Lösung:** Initialisieren Sie die Lizenz in einem statischen Initialisierer oder in der main‑Methode, sodass sie vor anderem Aspose.Note‑Code ausgeführt wird.
 
-- **Pitfall:** Keine Behandlung von Netzwerkfehlern, wenn der Lizenzierungs‑Server nicht erreichbar ist.  
-  **Solution:** Umschließen Sie Lizenz‑Aufrufe mit try‑catch‑Blöcken und greifen Sie auf den zuletzt zwischengespeicherten Credit‑Wert zurück. Das verhindert, dass Ihre Anwendung bei vorübergehenden Ausfällen abstürzt.
+- **Fallstrick:** Keine Behandlung von Netzwerkfehlern, wenn der Lizenzserver nicht erreichbar ist.  
+  **Lösung:** Umschließen Sie Lizenzaufrufe mit try‑catch‑Blöcken und greifen Sie auf den zuletzt zwischengespeicherten Credit‑Wert zurück. Dies verhindert, dass Ihre Anwendung bei vorübergehenden Ausfällen abstürzt.
 
-- **Pro tip:** Cachen Sie den Credit‑Wert lokal und aktualisieren Sie ihn nur einmal pro Stunde. Das reduziert die Latenz und begrenzt die Anzahl ausgehender Aufrufe an Asposes Lizenzierungs‑Endpunkt.
+- **Pro‑Tipp:** Zwischenspeichern Sie den Credit‑Wert lokal und aktualisieren Sie ihn nur einmal pro Stunde. Dies reduziert die Latenz und begrenzt die Anzahl ausgehender Aufrufe zum Lizenz‑Endpunkt von Aspose.
 
 ## Fazit
 
-Sie haben nun ein vollständiges Bild davon, **wie man Credits erhält** und die Nutzung von Aspose.Note für Java streng kontrolliert. Durch die Nutzung von metered licensing, Echtzeit‑Credit‑Monitoring und den oben genannten Best‑Practice‑Tipps können Sie skalierbare, kosteneffiziente OneNote‑Lösungen bauen, die mit Ihrem Unternehmen wachsen. Erkunden Sie die verlinkten Tutorials für tiefere Einblicke, und happy coding!
+Sie haben nun ein vollständiges Bild davon, **wie man Credits erhält** und die Nutzung von Aspose.Note für Java streng kontrolliert. Durch die Nutzung nutzungsbasierter Lizenzierung, Echtzeit‑Credit‑Überwachung und der oben genannten Best‑Practice‑Tipps können Sie skalierbare, kosteneffiziente OneNote‑Lösungen bauen, die mit Ihrem Unternehmen wachsen. Erkunden Sie die verlinkten Tutorials für tiefere Einblicke, und viel Spaß beim Programmieren!
 
 ## Aspose.Note Lizenzierung mit Java‑Tutorials
-### [Metered-Lizenzverwaltung für OneNote in Java](./manage-metered-license/)
-Erfahren Sie, wie Sie metered licenses für OneNote in Java mit der Aspose.Note‑Bibliothek verwalten. Steuern Sie die Nutzung, überwachen Sie Credits und optimieren Sie Kosten effizient.
+### [Nutzungsbasierte Lizenz für OneNote in Java verwalten](./manage-metered-license/)
+Erfahren Sie, wie Sie nutzungsbasierte Lizenzen für OneNote in Java mit der Aspose.Note‑Bibliothek verwalten. Nutzung steuern, Credits überwachen und Kosten effizient optimieren.
 
 ## Häufig gestellte Fragen
 
-**F: Kann ich von einer metered license zu einer perpetual license wechseln, ohne Codeänderungen?**  
-A: Ja. Ersetzen Sie den metered‑Schlüssel durch eine perpetual‑Lizenzdatei und entfernen Sie den Aufruf `setMetered`; der Rest Ihres Codes bleibt unverändert.
+**Q: Kann ich von einer nutzungsbasierten Lizenz zu einer unbefristeten Lizenz wechseln, ohne Code‑Änderungen?**  
+A: Ja. Ersetzen Sie den nutzungsbasierten Schlüssel durch eine unbefristete Lizenzdatei und entfernen Sie den Aufruf `setMetered`; der Rest Ihres Codes bleibt unverändert.
 
-**F: Wie oft sollte ich den Credit‑Kontostand abfragen?**  
-A: Einmal pro Stunde ist in den meisten SaaS‑Szenarien ausreichend. Für hochfrequente Batch‑Jobs sollten Sie nach jeder größeren Operation prüfen.
+**Q: Wie oft sollte ich das Credit‑Guthaben abfragen?**  
+A: Einmal pro Stunde abzufragen ist in den meisten SaaS‑Szenarien ausreichend. Für hochfrequente Batch‑Jobs sollten Sie nach jeder größeren Operation prüfen.
 
-**F: Was passiert, wenn ich meinen Credit‑Pool überschreite?**  
+**Q: Was passiert, wenn ich meinen Credit‑Pool überschreite?**  
 A: Die Bibliothek wirft eine `LicenseException`. Fangen Sie diese Ausnahme, um Benutzer freundlich zu informieren oder zusätzliche Credits anzufordern.
 
-**F: Gibt es eine Möglichkeit, Credit‑Aufstockungen zu automatisieren?**  
-A: Aspose bietet eine REST‑API zum programmgesteuerten Kauf zusätzlicher Credits. Integrieren Sie sie in Ihr Admin‑Dashboard für nahtloses Skalieren.
+**Q: Gibt es eine Möglichkeit, Credit‑Aufstockungen zu automatisieren?**  
+A: Aspose stellt eine REST‑API zum programmatischen Kauf zusätzlicher Credits bereit. Integrieren Sie sie in Ihr Admin‑Dashboard für nahtloses Skalieren.
 
-**F: Funktioniert das Credit‑Monitoring offline?**  
-A: Nein. Die Credit‑Validierung erfordert einen Online‑Aufruf zum Aspose‑Lizenzierungs‑Server. Für Offline‑Szenarien verwenden Sie stattdessen eine perpetual license.
+**Q: Funktioniert die Credit‑Überwachung offline?**  
+A: Nein. Die Credit‑Validierung erfordert einen Online‑Aufruf zum Lizenzserver von Aspose. Für Offline‑Szenarien verwenden Sie stattdessen eine unbefristete Lizenz.
 
 ---
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Note for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Letzte Aktualisierung:** 2026-12-09  
+**Getestet mit:** Aspose.Note für Java 24.12 (aktuell zum Zeitpunkt der Erstellung)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 
-- [OneNote nach PDF konvertieren und metered license in Java verwalten](/note/java/licensing-java/manage-metered-license/)
-- [OneNote‑Datei mit Java laden: Aspose.Note zum Laden von OneNote‑Dokumenten verwenden](/note/java/onenote-document-loading/load-onenote-document/)
-- [OneNote nach PDF konvertieren unter Verwendung von Seiteneinstellungen mit Aspose.Note für Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
+- [OneNote nach PDF konvertieren und nutzungsbasierte Lizenz in Java verwalten](/note/java/licensing-java/manage-metered-license/)
+- [OneNote-Datei mit Java laden: Aspose.Note zum Laden von OneNote-Dokumenten verwenden](/note/java/onenote-document-loading/load-onenote-document/)
+- [OneNote mit Aspose.Note für Java unter Verwendung von Seiteneinstellungen nach PDF konvertieren](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 
 
 {{< /blocks/products/pf/tutorial-page-section >}}

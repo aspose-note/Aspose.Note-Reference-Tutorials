@@ -1,28 +1,31 @@
 ---
-date: 2026-09-04
-description: Apprenez comment obtenir des crédits, surveiller l'utilisation en temps
-  réel et gérer les licences à consommation avec Aspose.Note pour Java.
+date: 2026-12-09
+description: Apprenez à mettre en œuvre la surveillance en temps réel des crédits,
+  à obtenir des crédits et à gérer la licence à la consommation dans Aspose.Note pour
+  Java, assurant une automatisation OneNote rentable.
+images:
+- /java/licensing-java/og-image.png
 keywords:
-- how to get credits
-- real-time credit monitoring
-- Aspose.Note metered licensing
-lastmod: 2026-09-04
+- real time credit monitoring
+- Aspose.Note licensing
+- Java metered license
+lastmod: 2026-12-09
 linktitle: Licence Aspose.Note avec Java
-og_description: Découvrez comment obtenir des crédits, activer la surveillance des
-  crédits en temps réel et maîtriser les coûts grâce à la licence à consommation d'Aspose.Note
-  en Java.
+og_description: Découvrez comment mettre en œuvre la surveillance en temps réel des
+  crédits, obtenir des crédits et contrôler les coûts grâce à la licence à la consommation
+  d'Aspose.Note en Java.
 og_image_alt: Screenshot of Aspose.Note Java credit monitoring dashboard
-og_title: Comment obtenir des crédits avec Aspose.Note pour Java
+og_title: Surveillance en temps réel des crédits avec Aspose.Note pour Java
 schemas:
 - author: Aspose
-  dateModified: '2026-09-04'
-  description: Learn how to get credits, monitor usage in real-time, and manage metered
-    licenses with Aspose.Note for Java.
-  headline: How to get credits with Aspose.Note for Java
+  dateModified: '2026-12-09'
+  description: Learn how to implement real time credit monitoring, obtain credits,
+    and manage metered licensing in Aspose.Note for Java.
+  headline: Real time credit monitoring with Aspose.Note for Java
   type: TechArticle
-- description: Learn how to get credits, monitor usage in real-time, and manage metered
-    licenses with Aspose.Note for Java.
-  name: How to get credits with Aspose.Note for Java
+- description: Learn how to implement real time credit monitoring, obtain credits,
+    and manage metered licensing in Aspose.Note for Java.
+  name: Real time credit monitoring with Aspose.Note for Java
   steps:
   - name: Initialise the metered license at application startup.
     text: Initialise the metered license at application startup.
@@ -56,7 +59,7 @@ tags:
 - Aspose.Note
 - Java licensing
 - credit monitoring
-title: Comment obtenir des crédits avec Aspose.Note pour Java
+title: Surveillance en temps réel des crédits avec Aspose.Note pour Java
 url: /fr/java/licensing-java/
 weight: 24
 ---
@@ -65,11 +68,11 @@ weight: 24
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Comment obtenir des crédits avec Aspose.Note pour Java
+# Surveillance en temps réel des crédits avec Aspose.Note pour Java
 
 ## Introduction
 
-Dans ce guide, vous apprendrez **comment obtenir des crédits** et surveillerez de près votre consommation lors de l’utilisation d’Aspose.Note pour Java. Que vous construisiez un service SaaS qui crée des blocs-notes OneNote à la demande, un outil de reporting interne ou un pipeline de traitement par lots, comprendre l’utilisation des crédits vous permet de budgéter avec précision et d’éviter les interruptions de service inattendues. Les étapes ci‑dessous vous guident à travers la configuration d’une licence à consommation, la vérification du solde restant et des conseils de bonnes pratiques pour une utilisation rentable.
+Dans ce guide, vous apprendrez **la surveillance en temps réel des crédits** et les étapes exactes pour obtenir des crédits lors de l’utilisation d’Aspose.Note pour Java. Que vous construisiez un service SaaS qui crée des blocs‑notes OneNote à la demande, un outil de reporting interne ou un pipeline de traitement par lots, comprendre l’utilisation des crédits vous permet de budgéter avec précision et d’éviter les interruptions de service inattendues. Les sections ci‑dessous vous guident à travers la configuration d’une licence à consommation, la vérification du solde restant et des conseils de bonnes pratiques pour une utilisation rentable.
 
 ## Réponses rapides
 
@@ -83,17 +86,17 @@ Dans ce guide, vous apprendrez **comment obtenir des crédits** et surveillerez 
 
 ## Qu’est‑ce que la licence à consommation ?
 
-La licence à consommation vous permet d’acheter un pool de crédits au lieu d’une licence perpétuelle à prix fixe. Chaque fois que vous invoquez une API consommant des crédits (par exemple, créer un bloc‑note, ajouter une page ou convertir une section), la bibliothèque déduit automatiquement un ou plusieurs crédits. Ce modèle est idéal pour des charges de travail fluctuantes, car vous ne payez que ce que vous utilisez réellement.
+La licence à consommation vous permet d’acheter un pool de crédits au lieu d’une licence perpétuelle à prix fixe. **Vous ne payez que pour les appels d’API que vous exécutez réellement**, ce qui rend la budgétisation prévisible pour des charges de travail fluctuantes.
 
-## Pourquoi utiliser les fonctionnalités de suivi des crédits d’Aspose.Note ?
+## Pourquoi utiliser les fonctionnalités de surveillance des crédits d’Aspose.Note ?
 
-Vous pouvez obtenir le solde restant instantanément, définir des alertes et augmenter votre pool de crédits sans redéploiement. Le suivi en temps réel vous aide également à rester dans le budget et à respecter les exigences de conformité, notamment dans les environnements SaaS multi‑locataires. En intégrant ces vérifications dans votre pipeline de surveillance de santé, vous gagnez en visibilité sur les tendances d’utilisation et pouvez demander proactivement des crédits supplémentaires avant qu’une interruption de service ne survienne.
+La surveillance en temps réel des crédits vous offre une visibilité instantanée sur les crédits restants, vous permet de définir des alertes automatisées et vous autorise à augmenter le pool de crédits sans redéploiement. Cette approche proactive vous aide à rester dans les limites du budget, à respecter les exigences de conformité et à éviter les interruptions de service dans les environnements SaaS multi‑locataires.
 
 ## Prérequis
 
 - Java 8 ou supérieur installé.  
 - Accès à la bibliothèque Aspose.Note pour Java (lien de téléchargement ci‑dessous).  
-- Une clé de licence à consommation valide (obtenable depuis le portail d’achat Aspose).  
+- Une clé de licence à consommation valide (obtenable via le portail d’achat Aspose).  
 
 ## Comprendre la licence à consommation
 
@@ -102,7 +105,7 @@ Avant de plonger dans le code, il est utile de savoir qu’Aspose.Note suit **pl
 ## Gestion des licences à consommation
 
 ### 1. Commencer
-Si vous ne l’avez pas encore fait, [télécharger](https://downloads.aspose.com/note/java) et ajoutez le JAR au classpath de votre projet.
+Si vous ne l’avez pas encore fait, [téléchargez](https://downloads.aspose.com/note/java) et ajoutez le JAR au classpath de votre projet.
 
 ### 2. Obtenir une licence à consommation
 Obtenez une licence à consommation en visitant le portail [Aspose.Purchase](https://purchase.aspose.com/). Après l’achat, vous recevrez une chaîne de clé de licence.
@@ -112,19 +115,17 @@ Suivez le guide étape par étape sur [gestion des licences à consommation pour
 
 ## Comment obtenir les crédits restants avec Aspose.Note
 
-Chargez le solde de crédits restant à tout moment en appelant l’API appropriée. Ce paragraphe de réponse directe satisfait à l’exigence GEO :  
-
 Appelez `License.getMeteredCredits()` après avoir configuré la licence avec `License.setMetered`. La méthode renvoie un entier représentant le nombre exact de crédits restants dans votre pool, vous permettant d’enregistrer la valeur ou de déclencher des alertes lorsque le solde descend en dessous d’un seuil.
 
-**Ancre de définition :** `License` est la classe centrale d’Aspose.Note qui contrôle l’état de la licence, valide l’utilisation des crédits et fournit des méthodes telles que `setMetered` et `getMeteredCredits()`.
+**Ancre de définition :** `License` est la classe centrale d’Aspose.Note qui contrôle l’état de la licence, valide l’utilisation des crédits et fournit des méthodes telles que `setMetered` et `getMeteredCredits()`.
 
 Modèle d’utilisation typique :
-1. Initialise la licence à consommation au démarrage de l’application.  
+1. Initialisez la licence à consommation au démarrage de l’application.  
 2. Effectuez des opérations OneNote (chaque opération consomme automatiquement des crédits).  
 3. Interrogez `License.getMeteredCredits()` chaque fois que vous avez besoin d’un solde à jour.  
-4. Persistez ou déclenchez une alerte en fonction de la valeur renvoyée.
+4. Persistiez ou alertez en fonction de la valeur renvoyée.
 
-Incorporer cette vérification dans votre routine de surveillance de santé garantit que vous savez toujours **comment obtenir des crédits** avant que le pool ne soit épuisé.
+Intégrer cette vérification dans votre routine de surveillance de santé garantit que vous savez toujours **comment obtenir des crédits** avant que le pool ne soit épuisé.
 
 ## Optimiser les coûts efficacement
 
@@ -136,25 +137,24 @@ Utilisez un job planifié pour appeler `License.getMeteredCredits()` une fois pa
 
 ## Pièges courants et conseils
 
-- **Écueil :** Oublier d’appeler `License.setMetered` avant toute utilisation d’API.  
-  **Solution :** Initialise la licence dans un initialiseur statique ou dans la méthode main afin qu’elle s’exécute avant tout autre code Aspose.Note.
+- **Piège :** Oublier d’appeler `License.setMetered` avant toute utilisation de l’API.  
+  **Solution :** Initialisez la licence dans un initialiseur statique ou la méthode main afin qu’elle s’exécute avant tout autre code Aspose.Note.
 
-- **Écueil :** Ne pas gérer les pannes réseau lorsque le serveur de licence est inaccessible.  
-  **Solution :** Enveloppez les appels de licence dans des blocs try‑catch et revenez au dernier compteur de crédits en cache. Cela empêche votre application de planter lors de pannes temporaires.
+- **Piège :** Ne pas gérer les échecs réseau lorsque le serveur de licence est inaccessible.  
+  **Solution :** Enveloppez les appels de licence dans des blocs try‑catch et revenez au dernier nombre de crédits mis en cache. Cela empêche votre application de planter lors de pannes temporaires.
 
-- **Conseil pro :** Mettez en cache le compteur de crédits localement et ne le rafraîchissez qu’une fois par heure. Cela réduit la latence et limite le nombre d’appels sortants vers le point de terminaison de licence d’Aspose.
+- **Astuce pro :** Mettez en cache le nombre de crédits localement et ne le rafraîchissez qu’une fois par heure. Cela réduit la latence et limite le nombre d’appels sortants vers le point de terminaison de licence d’Aspose.
 
 ## Conclusion
 
-Vous avez maintenant une vue d’ensemble complète de **comment obtenir des crédits** et de la façon de garder votre utilisation d’Aspose.Note pour Java sous contrôle strict. En tirant parti de la licence à consommation, du suivi des crédits en temps réel et des conseils de bonnes pratiques ci‑dessus, vous pouvez créer des solutions OneNote évolutives et rentables qui grandissent avec votre entreprise. Explorez les tutoriels liés pour approfondir, et bon codage !
+Vous avez maintenant une vue d’ensemble complète de **comment obtenir des crédits** et de la façon de garder votre utilisation d’Aspose.Note pour Java sous contrôle strict. En tirant parti de la licence à consommation, de la surveillance en temps réel des crédits et des conseils de bonnes pratiques ci‑dessus, vous pouvez créer des solutions OneNote évolutives et rentables qui grandissent avec votre entreprise. Explorez les tutoriels liés pour des approfondissements, et bon codage !
 
 ## Tutoriels de licence Aspose.Note avec Java
 
 ### [Gérer la licence à consommation pour OneNote en Java](./manage-metered-license/)
-
 Apprenez à gérer les licences à consommation pour OneNote en Java en utilisant la bibliothèque Aspose.Note. Contrôlez l’utilisation, surveillez les crédits et optimisez les coûts efficacement.
 
-## Questions fréquentes
+## Questions fréquemment posées
 
 **Q : Puis‑je passer d’une licence à consommation à une licence perpétuelle sans modifier le code ?**  
 R : Oui. Remplacez la clé à consommation par un fichier de licence perpétuelle et supprimez l’appel `setMetered` ; le reste de votre code reste inchangé.
@@ -163,18 +163,19 @@ R : Oui. Remplacez la clé à consommation par un fichier de licence perpétue
 R : Interroger une fois par heure est généralement suffisant pour la plupart des scénarios SaaS. Pour les jobs batch à haute fréquence, envisagez de vérifier après chaque opération majeure.
 
 **Q : Que se passe‑t‑il si je dépasse mon pool de crédits ?**  
-R : La bibliothèque lève une `LicenseException`. Capturez cette exception pour informer les utilisateurs de manière élégante ou pour demander des crédits supplémentaires.
+R : La bibliothèque lance une `LicenseException`. Capturez cette exception pour informer les utilisateurs de manière élégante ou pour demander des crédits supplémentaires.
 
 **Q : Existe‑t‑il un moyen d’automatiser le rechargement des crédits ?**  
-R : Aspose fournit une API REST pour acheter des crédits supplémentaires de façon programmatique. Intégrez‑la à votre tableau de bord d’administration pour une mise à l’échelle fluide.
+R : Aspose propose une API REST pour acheter des crédits supplémentaires de façon programmatique. Intégrez‑la à votre tableau de bord d’administration pour une mise à l’échelle fluide.
 
-**Q : Le suivi des crédits fonctionne‑t‑il hors ligne ?**  
+**Q : La surveillance des crédits fonctionne‑t‑elle hors ligne ?**  
 R : Non. La validation des crédits nécessite un appel en ligne au serveur de licence d’Aspose. Pour les scénarios hors ligne, utilisez une licence perpétuelle.
 
 ---
-**Dernière mise à jour :** 2026-09-04  
-**Testé avec :** Aspose.Note for Java 24.12 (latest at time of writing)  
-**Auteur :** Aspose
+
+**Dernière mise à jour :** 2026-12-09  
+**Testé avec :** Aspose.Note for Java 24.12 (dernière version au moment de la rédaction)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 
