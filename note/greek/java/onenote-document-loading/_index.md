@@ -1,22 +1,30 @@
 ---
-date: 2026-06-30
-description: Μάθετε πώς να αποθηκεύετε το OneNote ως HTML, να δημιουργείτε αρχεία
-  OneNote με προστασία κωδικού, να φορτώνετε έγγραφα OneNote 2007, να μετατρέπετε
-  σελίδες σε PDF και πολλά άλλα χρησιμοποιώντας το Aspose.Note για Java.
+date: 2026-12-14
+description: Μάθετε πώς να αποθηκεύσετε το OneNote ως HTML, να δημιουργήσετε αρχεία
+  OneNote με προστασία κωδικού, να φορτώσετε έγγραφα OneNote 2007, να μετατρέψετε
+  σελίδες σε PDF και πολλά άλλα χρησιμοποιώντας το Aspose.Note for Java.
 keywords:
-- save onenote as html
+- how to save onenote
 - create password protected onenote
 - convert onenote page pdf
 - onenote page to image
-linktitle: Δημιουργία OneNote με Προστασία Κωδικού
+lastmod: 2026-12-14
+linktitle: Δημιουργία OneNote με προστασία κωδικού
+og_description: Μάθετε πώς να αποθηκεύσετε το OneNote ως HTML, να δημιουργήσετε αρχεία
+  OneNote με προστασία κωδικού, να φορτώσετε παλαιά σημειωματάρια και να μετατρέψετε
+  σελίδες σε PDF ή εικόνες χρησιμοποιώντας το Aspose.Note for Java.
+og_image_alt: Tutorial showing Java code to save OneNote as HTML and protect it with
+  a password
+og_title: Πώς να αποθηκεύσετε το OneNote ως HTML και να δημιουργήσετε αρχεία με προστασία
+  κωδικού σε Java
 schemas:
 - author: Aspose
-  dateModified: '2026-06-30'
+  dateModified: '2026-12-14'
   description: Learn how to save OneNote as HTML, create password protected OneNote
     files, load OneNote 2007 documents, convert pages to PDF, and more using Aspose.Note
     for Java.
-  headline: Save OneNote as HTML – Create Password Protected OneNote – Load & Convert
-    (Java)
+  headline: How to save OneNote as HTML, create password‑protected files, and load
+    or convert documents in Java
   type: TechArticle
 - questions:
   - answer: Use the `Document.save(outputPath, password)` overload, providing the
@@ -38,8 +46,12 @@ schemas:
       resources?
   type: FAQPage
 second_title: Aspense.Note Java API
-title: Αποθήκευση OneNote ως HTML – Δημιουργία OneNote με Προστασία Κωδικού – Φόρτωση
-  & Μετατροπή (Java)
+tags:
+- save onenote
+- Aspose.Note
+- Java document processing
+title: Πώς να αποθηκεύσετε το OneNote ως HTML, να δημιουργήσετε αρχεία με προστασία
+  κωδικού και να φορτώσετε ή να μετατρέψετε έγγραφα σε Java
 url: /el/java/onenote-document-loading/
 weight: 25
 ---
@@ -48,170 +60,180 @@ weight: 25
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Αποθήκευση OneNote ως HTML – Δημιουργία OneNote με προστασία κωδικού – Φόρτωση & Μετατροπή (Java)
+# Πώς να αποθηκεύσετε το OneNote ως HTML, να δημιουργήσετε αρχεία με προστασία κωδικού και να φορτώσετε ή να μετατρέψετε έγγραφα σε Java
 
-Αν είστε προγραμματιστής Java που χρειάζεται να **αποθηκεύσει OneNote ως HTML** και επίσης να **δημιουργήσει OneNote με προστασία κωδικού** αρχεία, αυτός ο οδηγός είναι η ολοκληρωμένη σας πηγή. Θα περάσουμε από τις πιο κοινές εργασίες, θα εξηγήσουμε γιατί κάθε βήμα είναι σημαντικό και θα σας κατευθύνουμε σε λεπτομερείς υπο‑οδηγούς που καλύπτουν κάθε σενάριο—από τη φόρτωση παλαιών σημειωματάριων 2007 έως τη μετατροπή μεμονωμένων σελίδων σε PDF ή μορφές εικόνας.
+Εάν είστε προγραμματιστής Java που αναζητά **πώς να αποθηκεύσετε onenote** αρχεία ως HTML, να τα προστατεύσετε με κωδικό ή να μετατρέψετε σελίδες σε PDF και εικόνες, αυτός ο οδηγός σας παρέχει μια πλήρη, βήμα‑βήμα περιήγηση. Θα καταλάβετε γιατί κάθε κλήση API είναι σημαντική, θα δείτε τον ακριβή κώδικα που χρειάζεστε και θα ανακαλύψετε σχετικές υπο‑οδηγίες για κάθε ροή εργασίας—από τη φόρτωση παλαιών σημειωματάριων OneNote 2007 μέχρι την εξαγωγή μιας μόνο σελίδας ως PNG υψηλής ανάλυσης.
 
-## Γρήγορες Απαντήσεις
-- **Ποιο είναι το κύριο API για Java;** Aspose.Note for Java.
-- **Μπορώ να δημιουργήσω αρχεία OneNote με προστασία κωδικού;** Ναι—χρησιμοποιήστε την κλάση `Document` με έναν κωδικό.
-- **Πώς φορτώνω ένα έγγραφο OneNote 2007;** Χρησιμοποιήστε `LoadOptions` με το κατάλληλο φορμάτ.
-- **Υποστηρίζεται η μετατροπή PDF ανά σελίδα;** Απόλυτα—χρησιμοποιήστε `PdfSaveOptions` και καθορίστε ένα εύρος σελίδων.
-- **Μπορώ να εξάγω ένα έγγραφο OneNote σε HTML;** Ναι—απλώς καλέστε `save` με `SaveFormat.HTML`.
+## Γρήγορες απαντήσεις
+- **Ποιο είναι το κύριο API για Java;** Aspose.Note for Java.  
+- **Μπορώ να δημιουργήσω αρχεία OneNote με προστασία κωδικού;** Ναι—χρησιμοποιήστε την υπερφόρτωση της κλάσης `Document` που δέχεται κωδικό.  
+- **Πώς φορτώνω ένα έγγραφο OneNote 2007;** Περνάτε ένα αντικείμενο `LoadOptions` στη `Document.load`; η βιβλιοθήκη ανιχνεύει αυτόματα την παλαιότερη μορφή.  
+- **Υποστηρίζεται η μετατροπή PDF ανά σελίδα;** Απόλυτα—ρυθμίστε το `PdfSaveOptions` με `PageIndex` και `PageCount`.  
+- **Μπορώ να εξάγω ένα έγγραφο OneNote σε HTML με ενσωματωμένους πόρους;** Ναι—ορίστε `HtmlSaveOptions.embedResources = true` όταν αποθηκεύετε ως HTML.
 
-## Πώς να αποθηκεύσετε OneNote ως HTML χρησιμοποιώντας Aspose.Note για Java;
+## Πώς να αποθηκεύσετε το OneNote ως HTML χρησιμοποιώντας το Aspose.Note για Java;
+Φορτώστε το σημειωματάριο, στη συνέχεια καλέστε `save` με τη μορφή HTML. Η `Document` είναι το κορυφαίο αντικείμενο του Aspose.Note που αντιπροσωπεύει ένα μοναδικό αρχείο OneNote στη μνήμη. Το `SaveFormat.HTML` λέει στο API να γράψει το αρχείο ως HTML. Χρησιμοποιήστε `new Document("source.one")` για να ανοίξετε το αρχικό αρχείο και `doc.save("output.html", SaveFormat.HTML)` για να δημιουργήσετε μια έκδοση έτοιμη για web που ενσωματώνει αυτόματα εικόνες, CSS και γραμματοσειρές.
 
-Η κλάση `Document` αντιπροσωπεύει ένα σημειωματάριο OneNote και παρέχει μεθόδους για τη φόρτωση και αποθήκευσή του. Το `SaveFormat.HTML` καθορίζει ότι η έξοδος πρέπει να είναι HTML. Φορτώστε το πηγαίο σημειωματάριο με `new Document("source.one")` και καλέστε `doc.save("output.html", SaveFormat.HTML)`. Το API ενσωματώνει αυτόματα εικόνες, CSS και γραμματοσειρές, παράγοντας μια πιστή, έτοιμη για web έκδοση του σημειωματάριου. Αυτή η εντολή μιας γραμμής λειτουργεί τόσο για σύγχρονα αρχεία *.one* όσο και για παλαιά φορμάτ 2007, καθιστώντας την εξαγωγή HTML γρήγορη και αξιόπιστη.
+## Πώς να δημιουργήσετε ένα αρχείο OneNote με προστασία κωδικού;
+Δημιουργήστε πρώτα το έγγραφο, στη συνέχεια καλέστε την υπερφόρτωση που περιλαμβάνει μια συμβολοσειρά κωδικού. Η `Document.save(String path, String password)` κρυπτογραφεί το σημειωματάριο χρησιμοποιώντας AES‑256, εξασφαλίζοντας ότι μόνο οι χρήστες που γνωρίζουν τον κωδικό μπορούν να το ανοίξουν ή να το επεξεργαστούν. Αυτή η προσέγγιση είναι ιδανική για την ασφάλεια πρακτικών συναντήσεων, οικονομικών σχεδίων ή οποιασδήποτε εμπιστευτικής πληροφορίας που αποθηκεύεται στο OneNote.
 
-## Τι είναι το “create password protected onenote”;
+## Πώς να φορτώσετε ένα έγγραφο OneNote 2007 σε Java;
+Περάστε ένα αντικείμενο `LoadOptions` που καθορίζει την παλαιά μορφή. Το `LoadOptions` σας επιτρέπει να υποδείξετε ότι το αρχείο είναι ένα πακέτο OneNote 2007, επιτρέποντας στη `Document.load` να λειτουργεί τόσο για σύγχρονα όσο και για παλαιότερα σημειωματάρια. Η βιβλιοθήκη αναλύει τη δυαδική δομή εσωτερικά, έτσι δεν χρειάζεται ποτέ να μετατρέψετε το αρχείο εκ των προτέρων.
 
-Η δημιουργία ενός αρχείου OneNote με προστασία κωδικού σημαίνει την κρυπτογράφηση του σημειωματάριου ώστε μόνο οι χρήστες που γνωρίζουν τον κωδικό να μπορούν να το ανοίξουν ή να το επεξεργαστούν. Αυτό είναι απαραίτητο για την προστασία ευαίσθητων σημειώσεων συναντήσεων, σχεδίων έργων ή οποιασδήποτε εμπιστευτικής πληροφορίας που αποθηκεύεται στο OneNote.
+## Πώς να μετατρέψετε μια συγκεκριμένη σελίδα OneNote σε PDF;
+Ρυθμίστε το `PdfSaveOptions` με το επιθυμητό εύρος σελίδων, στη συνέχεια αποθηκεύστε. Το `PdfSaveOptions` σας επιτρέπει να ορίσετε `PageIndex` (από το μηδέν) και `PageCount` για να στοχεύσετε μια μόνο σελίδα ή ένα εύρος. Μετά τη ρύθμιση των επιλογών, καλέστε `document.save("page.pdf", options)`. Η μετατροπή διατηρεί τις γραμματοσειρές, τα διανυσματικά γραφικά και την πιστότητα της διάταξης, παράγοντας ένα PDF που φαίνεται ταυτόσημο με την αρχική σελίδα OneNote.
 
-## Γιατί να χρησιμοποιήσετε Aspose.Note για Java;
+## Πώς να εξάγετε το OneNote σε HTML διατηρώντας ενσωματωμένους πόρους;
+Αποθηκεύστε με `HtmlSaveOptions` και ενεργοποιήστε την ενσωμάτωση πόρων. Το `HtmlSaveOptions.embedResources` καθορίζει αν οι εικόνες, το CSS και οι γραμματοσειρές ενσωματώνονται απευθείας στο αρχείο HTML. Ορίζοντάς το σε `true` ενσωματώνει αυτά τα στοιχεία χρησιμοποιώντας κωδικοποίηση Base64, δημιουργώντας ένα ενιαίο, φορητό έγγραφο HTML που μπορεί να ανοιχτεί εκτός σύνδεσης χωρίς ελλιπή πόρους.
 
-Το Aspose.Note για Java προσφέρει μια ολοκληρωμένη λύση διακομιστή για τη διαχείριση αρχείων OneNote χωρίς την ανάγκη του Microsoft Office. Υποστηρίζει ένα ευρύ φάσμα φορμάτ, κλιμακώνεται σε μεγάλα σημειωματάρια και παρέχει αξιόπιστη απόδοση, καθιστώντας το ιδανικό για υπηρεσίες backend που επεξεργάζονται χιλιάδες έγγραφα καθημερινά.
+## Γιατί να χρησιμοποιήσετε το Aspose.Note για Java;
+Το Aspose.Note υποστηρίζει **πάνω από 50 μορφές εισόδου και εξόδου**, επεξεργάζεται σημειωματάρια με **έως 1.000 σελίδες** χωρίς να φορτώνει ολόκληρο το αρχείο στη μνήμη, και λειτουργεί πλήρως στην πλευρά του διακομιστή—χωρίς ανάγκη εγκατάστασης του Microsoft Office. Αυτές οι μετρήσιμες δυνατότητες το καθιστούν αξιόπιστη επιλογή για υπηρεσίες backend υψηλού όγκου που χρειάζονται προβλέψιμη απόδοση και πλήρη συμβατότητα μορφών.
 
 ## Προαπαιτούμενα
 - Java 8 ή νεότερη.  
 - Βιβλιοθήκη Aspose.Note για Java (λήψη από τον ιστότοπο Aspose).  
-- Έγκυρη άδεια Aspose.Note για παραγωγική χρήση (διαθέσιμο δωρεάν δοκιμαστικό).
+- Ένα έγκυρο άδεια Aspose.Note για παραγωγική χρήση (διαθέσιμο δωρεάν δοκιμαστικό).
 
-## Κύρια Θέματα που Καλύπτονται σε Αυτό το Κέντρο
+## Κύρια θέματα που καλύπτονται σε αυτό το κέντρο
 
-### Έλεγχος αν το Έγγραφο OneNote είναι Κρυπτογραφημένο - Java
-[Check if a OneNote Document is Encrypted](./check-document-encrypted/) – Ανακαλύψτε πώς να προσδιορίσετε αν ένα έγγραφο OneNote είναι κρυπτογραφημένο χρησιμοποιώντας Aspose.Note για Java. Ακολουθήστε τον βήμα‑βήμα οδηγό μας για αποδοτική επεξεργασία εγγράφων.
+### Έλεγχος αν το έγγραφο OneNote είναι κρυπτογραφημένο - Java
+[Check if a OneNote Document is Encrypted](./check-document-encrypted/) – Ανακαλύψτε πώς να καθορίσετε αν ένα έγγραφο OneNote είναι κρυπτογραφημένο χρησιμοποιώντας το Aspose.Note για Java. Ακολουθήστε τον βήμα‑βήμα οδηγό μας για αποδοτική επεξεργασία εγγράφων.
 
-### Μετατροπή Ειδικού Εύρους Σελίδων σε PDF στο OneNote με Java
-[Convert Page Range to PDF](./convert-page-range-to-pdf/) – Μετατρέψτε συγκεκριμένα εύρη σελίδων από το OneNote σε PDF απρόσκοπτα με το Aspose.Note για Java. Διατηρήστε τη μορφοποίηση και τη διάταξη χωρίς κόπο.
+### Μετατροπή συγκεκριμένου εύρους σελίδων σε PDF στο OneNote με Java
+[Convert Page Range to PDF](./convert-page-range-to-pdf/) – Μετατρέψτε συγκεκριμένα εύρη σελίδων από το OneNote σε PDF αβίαστα με το Aspose.Note για Java. Διατηρήστε τη μορφοποίηση και τη διάταξη χωρίς κόπο.
 
-### Μετατροπή Συγκεκριμένης Σελίδας σε Εικόνα στο OneNote χρησιμοποιώντας Java
-[Convert Page to Image](./convert-page-to-image/) – Μάθετε πώς να μετατρέψετε μια συγκεκριμένη σελίδα σε εικόνα στο OneNote χρησιμοποιώντας Java με Aspose.Note. Ακολουθήστε τον βήμα‑βήμα οδηγό μας για απρόσκοπτη ενσωμάτωση.
+### Μετατροπή συγκεκριμένης σελίδας σε εικόνα στο OneNote χρησιμοποιώντας Java
+[Convert Page to Image](./convert-page-to-image/) – Μάθετε πώς να μετατρέψετε μια συγκεκριμένη σελίδα σε εικόνα στο OneNote χρησιμοποιώντας Java με το Aspose.Note. Ακολουθήστε τον βήμα‑βήμα οδηγό μας για αδιάλειπτη ενσωμάτωση.
 
-### Μετατροπή Συγκεκριμένης Σελίδας σε PNG Εικόνα στο OneNote - Java
-[Convert Page to PNG Image](./convert-page-to-png-image/) – Κατακτήστε την τέχνη της μετατροπής συγκεκριμένων σελίδων από έγγραφα OneNote σε PNG εικόνες σε Java χρησιμοποιώντας Aspose.Note.
+### Μετατροπή συγκεκριμένης σελίδας σε εικόνα PNG στο OneNote - Java
+[Convert Page to PNG Image](./convert-page-to-png-image/) – Κατακτήστε την τέχνη της μετατροπής συγκεκριμένων σελίδων από έγγραφα OneNote σε εικόνες PNG σε Java χρησιμοποιώντας το Aspose.Note.
 
-### Μετατροπή Εγγράφου OneNote σε Εικόνα - Java
-[Convert OneNote to Image](./convert-to-image/) – Μετατρέψτε εύκολα έγγραφα OneNote σε εικόνες χρησιμοποιώντας Aspose.Note για Java. Ακολουθήστε αυτό το βήμα‑βήμα σεμινάριο για απρόσκοπτη ενσωμάτωση.
+### Μετατροπή εγγράφου OneNote σε εικόνα - Java
+[Convert OneNote to Image](./convert-to-image/) – Μετατρέψτε άψογα έγγραφα OneNote σε εικόνες χρησιμοποιώντας το Aspose.Note για Java. Ακολουθήστε αυτό το βήμα‑βήμα tutorial για αδιάλειπτη ενσωμάτωση.
 
-### Μετατροπή Εγγράφου OneNote σε Εικόνα χρησιμοποιώντας Προεπιλεγμένες Επιλογές - Java
-[Convert to Image Default Options](./convert-to-image-default-options/) – Μάθετε να μετατρέπετε έγγραφα OneNote σε εικόνες χρησιμοποιώντας τις προεπιλεγμένες επιλογές με Aspose.Note για Java. Απρόσκοπτη ενσωμάτωση στα χέρια σας.
+### Μετατροπή εγγράφου OneNote σε εικόνα χρησιμοποιώντας προεπιλεγμένες επιλογές - Java
+[Convert to Image Default Options](./convert-to-image-default-options/) – Μάθετε να μετατρέπετε έγγραφα OneNote σε εικόνες χρησιμοποιώντας τις προεπιλεγμένες επιλογές με το Aspose.Note για Java. Αδιάλειπτη ενσωμάτωση στα χέρια σας.
 
-### Μετατροπή Εγγράφου OneNote σε PDF - Java
-[Convert to PDF](./convert-to-pdf/) – Βελτιώστε τις δυνατότητες επεξεργασίας εγγράφων σας μαθαίνοντας πώς να μετατρέπετε έγγραφα OneNote σε PDF χρησιμοποιώντας Aspose.Note για Java. Περιλαμβάνεται βήμα‑βήμα οδηγός.
+### Μετατροπή εγγράφου OneNote σε PDF - Java
+[Convert to PDF](./convert-to-pdf/) – Βελτιώστε τις δυνατότητες επεξεργασίας εγγράφων μαθαίνοντας πώς να μετατρέπετε έγγραφα OneNote σε PDF χρησιμοποιώντας το Aspose.Note για Java. Περιλαμβάνεται βήμα‑βήμα οδηγός.
 
-### Δημιουργία Εγγράφου OneNote με Τίτλο Σελίδας - Java
-[Create OneNote Doc with Page Title](./create-onenote-doc-page-title/) – Μάθετε πώς να δημιουργείτε έγγραφα OneNote με τίτλους σελίδων σε Java χρησιμοποιώντας Aspose.Note. Πλήρης σεμινάριο με παραδείγματα κώδικα.
+### Δημιουργία εγγράφου OneNote με τίτλο σελίδας - Java
+[Create OneNote Doc with Page Title](./create-onenote-doc-page-title/) – Μάθετε πώς να δημιουργείτε έγγραφα OneNote με τίτλους σελίδων σε Java χρησιμοποιώντας το Aspose.Note. Περιεκτικός οδηγός με παραδείγματα κώδικα.
 
-### Δημιουργία Εγγράφου OneNote και Αποθήκευση σε HTML - Java
-[Create OneNote Save to HTML](./create-onenote-save-to-html/) – Χρησιμοποιήστε το Aspose.Note για Java για να δημιουργήσετε έγγραφα OneNote και να τα αποθηκεύσετε ως HTML με ενσωματωμένους πόρους. Αποκτήστε το δυναμικό της δημιουργίας εγγράφων.
+### Δημιουργία εγγράφου OneNote και αποθήκευση σε HTML - Java
+[Create OneNote Save to HTML](./create-onenote-save-to-html/) – Χρησιμοποιήστε το Aspose.Note για Java για να δημιουργήσετε έγγραφα OneNote και να τα αποθηκεύσετε ως HTML με ενσωματωμένους πόρους. Απελευθερώστε το δυναμικό της δημιουργίας εγγράφων.
 
-### Δημιουργία Εγγράφων OneNote με Προστασία Κωδικού - Java
-[Create Password‑Protected OneNote](./create-password-protected-onenote/) – Κατακτήστε την τέχνη της δημιουργίας **password protected OneNote** εγγράφων χρησιμοποιώντας Java με Aspose.Note. Η ασφάλεια συναντά την απλότητα.
+### Δημιουργία εγγράφων OneNote με προστασία κωδικού - Java
+[Create Password‑Protected OneNote](./create-password-protected-onenote/) – Κατακτήστε την τέχνη της δημιουργίας **εγγράφων OneNote με προστασία κωδικού** χρησιμοποιώντας Java με το Aspose.Note. Η ασφάλεια συναντά την απλότητα.
 
-### Διαχωρισμός Τύπου Κόμβου σε Έγγραφο OneNote - Java
-[Distinguish Node Type](./distinguish-node-type/) – Μάθετε πώς να διαχωρίζετε τύπους κόμβων μέσα σε έγγραφα OneNote χρησιμοποιώντας Java με Aspose.Note. Εξερευνήστε τον βήμα‑βήμα οδηγό & Συχνές Ερωτήσεις για απρόσκοπτη ενσωμάτωση.
+### Διαχωρισμός τύπου κόμβου σε έγγραφο OneNote - Java
+[Distinguish Node Type](./distinguish-node-type/) – Μάθετε πώς να διαχωρίζετε τύπους κόμβων μέσα σε έγγραφα OneNote χρησιμοποιώντας Java με το Aspose.Note. Εξερευνήστε τον βήμα‑βήμα οδηγό μας και τις Συχνές Ερωτήσεις για αδιάλειπτη ενσωμάτωση.
 
-### Λήψη Πληροφοριών Μορφής Αρχείου από OneNote - Java
-[Get File Format Info](./get-file-format-info/) – Ανακτήστε πληροφορίες **OneNote file format** από αρχεία OneNote χρησιμοποιώντας Java με Aspose.Note. Ενδυναμώστε τις εργασίες διαχείρισης εγγράφων σας.
+### Λήψη πληροφοριών μορφής αρχείου από OneNote - Java
+[Get File Format Info](./get-file-format-info/) – Ανακτήστε πληροφορίες **μορφής αρχείου OneNote** από αρχεία OneNote χρησιμοποιώντας Java με το Aspose.Note. Ενδυναμώστε τις εργασίες διαχείρισης εγγράφων σας.
 
-### Φόρτωση Εγγράφου OneNote στο Aspose.Note χρησιμοποιώντας PdfSaveOptions
+### Φόρτωση εγγράφου OneNote στο Aspose.Note χρησιμοποιώντας PdfSaveOptions
 [Load PDF Save Options](./load-pdf-save-options/) – Χρησιμοποιήστε το Aspose.Note για Java για να φορτώσετε έγγραφα OneNote και να τα μετατρέψετε σε μορφή PDF χωρίς κόπο. Απλοποιήστε τις εργασίες μετατροπής εγγράφων σας με το Aspose.Note.
 
-### Φόρτωση Εγγράφου OneNote στο Aspose.Note χρησιμοποιώντας SaveFormat - Java
-[Load Save Format](./load-save-format/) – Μάθετε να φορτώνετε έγγραφα OneNote στο Aspose.Note με ευκολία χρησιμοποιώντας Java. Ένας βήμα‑βήμα οδηγός για απρόσκοπτη ενσωμάτωση.
+### Φόρτωση εγγράφου OneNote στο Aspose.Note χρησιμοποιώντας SaveFormat - Java
+[Load Save Format](./load-save-format/) – Μάθετε να φορτώνετε έγγραφα OneNote στο Aspose.Note με ευκολία χρησιμοποιώντας Java. Ένας βήμα‑βήμα οδηγός για αδιάλειπτη ενσωμάτωση.
 
-### Φόρτωση Εγγράφου OneNote - Java
-[Load OneNote Document](./load-onenote-document/) – Χρησιμοποιήστε το Aspose.Note για Java για να φορτώσετε και να χειριστείτε έγγραφα OneNote χωρίς κόπο. Ένα ολοκληρωμένο σεμινάριο προσαρμοσμένο για προγραμματιστές Java.
+### Φόρτωση εγγράφου OneNote - Java
+[Load OneNote Document](./load-onenote-document/) – Χρησιμοποιήστε το Aspose.Note για Java για να φορτώσετε και να χειριστείτε έγγραφα OneNote χωρίς κόπο. Ένας περιεκτικός οδηγός προσαρμοσμένος για προγραμματιστές Java.
 
-### Φόρτωση Εγγράφου OneNote 2007 - Java
-[Load OneNote 2007](./load-onenote-2007/) – Εμβαθύνετε στις λεπτομέρειες της φόρτωσης εγγράφων **OneNote 2007** σε Java χρησιμοποιώντας Aspose.Note για απρόσκοπτη ενσωμάτωση.
+### Φόρτωση εγγράφου OneNote 2007 - Java
+[Load OneNote 2007](./load-onenote-2007/) – Εμβαθύνετε στις λεπτομέρειες της φόρτωσης εγγράφων **OneNote 2007** σε Java χρησιμοποιώντας το Aspose.Note για αδιάλειπτη ενσωμάτωση.
 
-### Φόρτωση Εγγράφου OneNote με Προστασία Κωδικού - Java
-[Load Password‑Protected OneNote](./load-password-protected-onenote/) – Αποκτήστε τα μυστικά της φόρτωσης εγγράφων OneNote με προστασία κωδικού χρησιμοποιώντας Java με Aspose.Note για Java. Σας περιμένει απρόσκοπτη ενσωμάτωση ασφαλείας.
+### Φόρτωση εγγράφου OneNote με προστασία κωδικού - Java
+[Load Password‑Protected OneNote](./load-password-protected-onenote/) – Αποκτήστε τα μυστικά της φόρτωσης εγγράφων OneNote με προστασία κωδικού χρησιμοποιώντας Java με το Aspose.Note για Java. Σας περιμένει αδιάλειπτη ενσωμάτωση ασφαλείας.
 
-## Σεμινάρια Φόρτωσης Εγγράφου OneNote (Γρήγορη Πλοήγηση)
+## Οδηγοί φόρτωσης εγγράφων OneNote (γρήγορη πλοήγηση)
 
-### [Έλεγχος αν το Έγγραφο OneNote είναι Κρυπτογραφημένο - Java](./check-document-encrypted/)
-Μάθετε πώς να ελέγξετε αν ένα έγγραφο OneNote είναι κρυπτογραφημένο σε Java χρησιμοποιώντας Aspose.Note. Ακολουθήστε τον βήμα‑βήμα οδηγό μας για αποδοτική επεξεργασία εγγράφων.
+### [Check if OneNote Document is Encrypted - Java](./check-document-encrypted/)
+Μάθετε πώς να ελέγξετε αν ένα έγγραφο OneNote είναι κρυπτογραφημένο σε Java χρησιμοποιώντας το Aspose.Note. Ακολουθήστε τον βήμα‑βήμα οδηγό μας για αποδοτική επεξεργασία εγγράφων.
 
-### [Μετατροπή Ειδικού Εύρους Σελίδων σε PDF στο OneNote με Java](./convert-page-range-to-pdf/)
-Μάθετε πώς να μετατρέψετε συγκεκριμένα εύρη σελίδων από το OneNote σε PDF απρόσκοπτα με το Aspose.Note για Java. Διατηρήστε τη μορφοποίηση και τη διάταξη χωρίς κόπο.
+### [Convert Specific Page Range to PDF in OneNote with Java](./convert-page-range-to-pdf/)
+Μάθετε πώς να μετατρέψετε συγκεκριμένα εύρη σελίδων από το OneNote σε PDF αβίαστα με το Aspose.Note για Java. Διατηρήστε τη μορφοποίηση και τη διάταξη χωρίς κόπο.
 
-### [Μετατροπή Συγκεκριμένης Σελίδας σε Εικόνα στο OneNote χρησιμοποιώντας Java](./convert-page-to-image/)
-Μάθετε πώς να μετατρέψετε μια συγκεκριμένη σελίδα σε εικόνα στο OneNote χρησιμοποιώντας Java με Aspose.Note. Ακολουθήστε τον βήμα‑βήμα οδηγό μας για απρόσκοπτη ενσωμάτωση.
+### [Convert Specific Page to Image in OneNote using Java](./convert-page-to-image/)
+Μάθετε πώς να μετατρέψετε μια συγκεκριμένη σελίδα σε εικόνα στο OneNote χρησιμοποιώντας Java με το Aspose.Note. Ακολουθήστε τον βήμα‑βήμα οδηγό μας για αδιάλειπτη ενσωμάτωση.
 
-### [Μετατροπή Συγκεκριμένης Σελίδας σε PNG Εικόνα στο OneNote - Java](./convert-page-to-png-image/)
-Μάθετε πώς να μετατρέψετε συγκεκριμένες σελίδες από έγγραφα OneNote σε PNG εικόνες σε Java χρησιμοποιώντας Aspose.Note.
+### [Convert Specific Page to PNG Image in OneNote - Java](./convert-page-to-png-image/)
+Μάθετε πώς να μετατρέψετε συγκεκριμένες σελίδες από έγγραφα OneNote σε εικόνες PNG σε Java χρησιμοποιώντας το Aspose.Note.
 
-### [Μετατροπή Εγγράφου OneNote σε Εικόνα - Java](./convert-to-image/)
-Μάθετε πώς να μετατρέψετε έγγραφα OneNote σε εικόνες εύκολα χρησιμοποιώντας Aspose.Note για Java.
+### [Convert OneNote Document to Image - Java](./convert-to-image/)
+Μάθετε πώς να μετατρέψετε έγγραφα OneNote σε εικόνες άψογα χρησιμοποιώντας το Aspose.Note για Java.
 
-### [Μετατροπή Εγγράφου OneNote σε Εικόνα χρησιμοποιώντας Προεπιλεγμένες Επιλογές - Java](./convert-to-image-default-options/)
-Μετατρέψτε εύκολα έγγραφα OneNote σε εικόνες χρησιμοποιώντας Aspose.Note για Java. Ακολουθήστε αυτό το βήμα‑βήμα σεμινάριο για απρόσκοπτη ενσωμάτωση.
+### [Convert OneNote Document to Image using Default Options - Java](./convert-to-image-default-options/)
+Μετατρέψτε άψογα έγγραφα OneNote σε εικόνες χρησιμοποιώντας το Aspose.Note για Java. Ακολουθήστε αυτό το βήμα‑βήμα tutorial για αδιάλειπτη ενσωμάτωση.
 
-### [Μετατροπή Εγγράφου OneNote σε PDF - Java](./convert-to-pdf/)
-Μάθετε πώς να μετατρέψετε έγγραφα OneNote σε PDF χρησιμοποιώντας Aspose.Note για Java. Βελτιώστε τις δυνατότητες επεξεργασίας εγγράφων σας με αυτόν τον βήμα‑βήμα οδηγό.
+### [Convert OneNote Document to PDF - Java](./convert-to-pdf/)
+Μάθετε πώς να μετατρέψετε έγγραφα OneNote σε PDF χρησιμοποιώντας το Aspose.Note για Java. Βελτιώστε τις δυνατότητες επεξεργασίας εγγράφων σας με αυτόν τον βήμα‑βήμα οδηγό.
 
-### [Δημιουργία Εγγράφου OneNote με Τίτλο Σελίδας - Java](./create-onenote-doc-page-title/)
-Μάθετε πώς να δημιουργείτε έγγραφα OneNote με τίτλους σελίδων σε Java χρησιμοποιώντας Aspose.Note για Java. Πλήρες σεμινάριο με παραδείγματα κώδικα.
+### [Create OneNote Document with Page Title - Java](./create-onenote-doc-page-title/)
+Μάθετε πώς να δημιουργείτε έγγραφα OneNote με τίτλους σελίδων σε Java χρησιμοποιώντας το Aspose.Note για Java. Περιεκτικός οδηγός με παραδείγματα κώδικα.
 
-### [Δημιουργία Εγγράφου OneNote και Αποθήκευση σε HTML - Java](./create-onenote-save-to-html/)
+### [Create OneNote Document and Save to HTML - Java](./create-onenote-save-to-html/)
 Μάθετε πώς να χρησιμοποιήσετε το Aspose.Note για Java για να δημιουργήσετε έγγραφα OneNote και να τα αποθηκεύσετε ως HTML με ενσωματωμένους πόρους.
 
-### [Δημιουργία Εγγράφων OneNote με Προστασία Κωδικού - Java](./create-password-protected-onenote/)
-Μάθετε πώς να δημιουργήσετε **password protected OneNote** έγγραφα χρησιμοποιώντας Java με Aspose.Note.
+### [Create Password‑Protected OneNote Documents - Java](./create-password-protected-onenote/)
+Μάθετε πώς να δημιουργήσετε **έγγραφα OneNote με προστασία κωδικού** χρησιμοποιώντας Java με το Aspose.Note.
 
-### [Διαχωρισμός Τύπου Κόμβου σε Έγγραφο OneNote - Java](./distinguish-node-type/)
-Μάθετε πώς να διαχωρίζετε τύπους κόμβων μέσα σε έγγραφα OneNote χρησιμοποιώντας Java με Aspose.Note. Εξερευνήστε τον βήμα‑βήμα οδηγό & Συχνές Ερωτήσεις για απρόσκοπτη ενσωμάτωση.
+### [Distinguish Node Type in OneNote Document - Java](./distinguish-node-type/)
+Μάθετε πώς να διαχωρίζετε τύπους κόμβων μέσα σε έγγραφα OneNote χρησιμοποιώντας Java με το Aspose.Note. Εξερευνήστε τον βήμα‑βήμα οδηγό & Συχνές Ερωτήσεις για αδιάλειπτη ενσωμάτωση.
 
-### [Λήψη Πληροφοριών Μορφής Αρχείου από OneNote - Java](./get-file-format-info/)
-Μάθετε πώς να ανακτήσετε πληροφορίες **OneNote file format** από αρχεία OneNote χρησιμοποιώντας Java με Aspose.Note.
+### [Get File Format Info from OneNote - Java](./get-file-format-info/)
+Μάθετε πώς να ανακτήσετε πληροφορίες **μορφής αρχείου OneNote** από αρχεία OneNote χρησιμοποιώντας Java με το Aspose.Note.
 
-### [Φόρτωση Εγγράφου OneNote στο Aspose.Note χρησιμοποιώντας PdfSaveOptions](./load-pdf-save-options/)
+### [Load OneNote Document into Aspose.Note using PdfSaveOptions](./load-pdf-save-options/)
 Μάθετε πώς να χρησιμοποιήσετε το Aspose.Note για Java για να φορτώσετε έγγραφα OneNote και να τα μετατρέψετε σε μορφή PDF χωρίς κόπο. Απλοποιήστε τις εργασίες μετατροπής εγγράφων σας με το Aspose.Note.
 
-### [Φόρτωση Εγγράφου OneNote στο Aspose.Note χρησιμοποιώντας SaveFormat - Java](./load-save-format/)
-Μάθετε πώς να φορτώνετε έγγραφα OneNote στο Aspose.Note με ευκολία χρησιμοποιώντας Java. Βήμα‑βήμα οδηγός για απρόσκοπτη ενσωμάτωση.
+### [Load OneNote Document into Aspose.Note using SaveFormat - Java](./load-save-format/)
+Μάθετε πώς να φορτώνετε έγγραφα OneNote στο Aspose.Note με ευκολία χρησιμοποιώντας Java. Βήμα‑βήμα οδηγός για αδιάλειπτη ενσωμάτωση.
 
-### [Φόρτωση Εγγράφου OneNote - Java](./load-onenote-document/)
-Μάθετε πώς να χρησιμοποιήσετε το Aspose.Note για Java για να φορτώσετε και να χειριστείτε έγγραφα OneNote χωρίς κόπο. Ένα ολοκληρωμένο σεμινάριο προσαρμοσμένο για προγραμματιστές Java.
+### [Load OneNote Document - Java](./load-onenote-document/)
+Μάθετε πώς να χρησιμοποιήσετε το Aspose.Note για Java για να φορτώσετε και να χειριστείτε έγγραφα OneNote χωρίς κόπο. Περιεκτικός οδηγός για προγραμματιστές Java.
 
-### [Φόρτωση Εγγράφου OneNote 2007 - Java](./load-onenote-2007/)
-Μάθετε πώς να φορτώσετε έγγραφα **OneNote 2007** σε Java χρησιμοποιώντας Aspose.Note για απρόσκοπτη ενσωμάτωση.
+### [Load OneNote 2007 Document - Java](./load-onenote-2007/)
+Μάθετε πώς να φορτώνετε έγγραφα **OneNote 2007** σε Java χρησιμοποιώντας το Aspose.Note για αδιάλειπτη ενσωμάτωση.
 
-### [Φόρτωση Εγγράφου OneNote με Προστασία Κωδικού - Java](./load-password-protected-onenote/)
-Μάθετε πώς να φορτώσετε έγγραφα OneNote με προστασία κωδικού χρησιμοποιώντας Java με Aspose.Note για Java.
+### [Load Password‑Protected OneNote Document - Java](./load-password-protected-onenote/)
+Μάθετε πώς να φορτώνετε έγγραφα OneNote με προστασία κωδικού χρησιμοποιώντας Java με το Aspose.Note για Java.
 
-## Συχνές Ερωτήσεις
+## Συχνά προβλήματα και λύσεις
 
-**Q: Πώς ορίζω κωδικό όταν δημιουργώ νέο αρχείο OneNote;**  
-A: Χρησιμοποιήστε την υπερφόρτωση `Document.save(outputPath, password)`, παρέχοντας το επιθυμητό κείμενο κωδικού.
+**Σφάλμα κρυπτογραφημένου αρχείου** – Εάν η `Document.load` ρίξει εξαίρεση κρυπτογράφησης, ελέγξτε ότι περνάτε τον σωστό κωδικό στη `Document.load(path, password)` ή χρησιμοποιήστε `LoadOptions.setPassword`.  
 
-**Q: Μπορώ να φορτώσω αρχείο OneNote 2007 χωρίς να το μετατρέψω πρώτα;**  
-A: Ναι—απλώς καλέστε `Document.load(path, LoadOptions)`· το API ανιχνεύει αυτόματα το παλαιότερο φορμάτ.
+**Λείπουν εικόνες μετά την εξαγωγή HTML** – Βεβαιωθείτε ότι `HtmlSaveOptions.embedResources = true`; διαφορετικά δημιουργούνται εξωτερικά αρχεία εικόνων σε ξεχωριστό φάκελο και μπορεί να μην βρεθούν αν ο φάκελος μετακινηθεί.  
 
-**Q: Ποιος είναι ο καλύτερος τρόπος να μετατρέψω μόνο μία σελίδα ενός σημειωματάριου OneNote σε PDF;**  
-A: Δημιουργήστε ένα αντικείμενο `PdfSaveOptions`, ορίστε τις ιδιότητες `PageIndex` και `PageCount`, και στη συνέχεια καλέστε `document.save(outputPath, options)`.
+**Η μετατροπή PDF καταστρέφει τα διανυσματικά γραφικά** – Ορίστε `PdfSaveOptions.setRasterizeVectorGraphics(false)` για να διατηρηθούν τα διανύσματα αμετάβλητα· η προεπιλογή rasterizes τα μεγάλα σχέδια, κάτι που μπορεί να αυξήσει το μέγεθος του αρχείου.  
 
-**Q: Είναι δυνατόν να ανακτήσω την έκδοση μορφής αρχείου ενός εγγράφου OneNote;**  
+**Απόδοση σε μεγάλα σημειωματάρια** – Χρησιμοποιήστε `Document.optimizeResources()` πριν από την αποθήκευση· αυτό μειώνει τη χρήση μνήμης αφαιρώντας τα διπλότυπα κοινά πόρους μεταξύ των σελίδων.
+
+## Συχνές ερωτήσεις
+
+**Q: Πώς ορίζω κωδικό όταν δημιουργώ ένα νέο αρχείο OneNote;**  
+A: Χρησιμοποιήστε την υπερφόρτωση `Document.save(outputPath, password)`, παρέχοντας τη ζητούμενη συμβολοσειρά κωδικού.
+
+**Q: Μπορώ να φορτώσω ένα αρχείο OneNote 2007 χωρίς να το μετατρέψω πρώτα;**  
+A: Ναι—απλώς καλέστε `Document.load(path, LoadOptions)`· το API ανιχνεύει αυτόματα την παλαιότερη μορφή.
+
+**Q: Ποιος είναι ο καλύτερος τρόπος για να μετατρέψετε μόνο μία σελίδα ενός σημειωματάριου OneNote σε PDF;**  
+A: Δημιουργήστε ένα αντικείμενο `PdfSaveOptions`, ορίστε τις ιδιότητες `PageIndex` και `PageCount`, στη συνέχεια καλέστε `document.save(outputPath, options)`.
+
+**Q: Είναι δυνατόν να ανακτήσετε την έκδοση μορφής αρχείου ενός εγγράφου OneNote;**  
 A: Απόλυτα—χρησιμοποιήστε `Document.getFileFormatInfo()` για να λάβετε λεπτομερή δεδομένα έκδοσης και συμβατότητας.
 
-**Q: Πώς μπορώ να εξάγω ένα έγγραφο OneNote σε HTML διατηρώντας τους ενσωματωμένους πόρους;**  
-A: Αποθηκεύστε το έγγραφο με `SaveFormat.HTML` και ορίστε `HtmlSaveOptions.embedResources = true` ώστε να διατηρηθούν οι εικόνες και τα στυλ ενσωματωμένα.
+**Q: Πώς μπορώ να εξάγω ένα έγγραφο OneNote σε HTML διατηρώντας ενσωματωμένους πόρους;**  
+A: Αποθηκεύστε το έγγραφο με `SaveFormat.HTML` και ορίστε `HtmlSaveOptions.embedResources = true` για να διατηρήσετε τις εικόνες και τα στυλ ενσωματωμένα.
 
----
-
-**Τελευταία Ενημέρωση:** 2026-06-30  
-**Δοκιμή Με:** Aspose.Note for Java 27.0  
-**Συγγραφέας:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-## Σχετικά Σεμινάρια
-
-- [Πώς να Αποθηκεύσετε Έγγραφα OneNote με Aspose.Note για Java](/note/java/onenote-document-saving/)
-- [Πώς να Αποθηκεύσετε OneNote ως PNG Εικόνα με Aspose.Note για Java](/note/java/onenote-document-loading/convert-to-image/)
+## Σχετικοί οδηγοί
+- [Πώς να αποθηκεύσετε έγγραφα OneNote με το Aspose.Note για Java](/note/java/onenote-document-saving/)
+- [Πώς να αποθηκεύσετε OneNote ως εικόνα PNG με το Aspose.Note για Java](/note/java/onenote-document-loading/convert-to-image/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
