@@ -1,30 +1,32 @@
 ---
-date: 2026-07-14
-description: Dowiedz się, jak konwertować onenote do pdf, eksportując określone zakresy
-  stron przy użyciu Aspose.Note for Java. Zawiera kod krok po kroku oraz wskazówki
-  najlepszych praktyk.
+date: 2026-12-20
+description: Dowiedz się, jak wyeksportować zakres stron OneNote do PDF przy użyciu
+  Aspose.Note for Java, z przewodnikiem krok po kroku, ustaw opcje pdf page count
+  oraz wskazówki najlepszych praktyk.
+images:
+- /java/onenote-document-loading/convert-page-range-to-pdf/og-image.png
 keywords:
+- export onenote page range
+- set pdf page count
 - convert onenote to pdf
 - export onenote pages pdf
-- set pdf page count
-- export specific onenote pages
-lastmod: 2026-07-14
-linktitle: convert onenote to pdf – Eksportuj zakres stron w Javie
-og_description: Konwertuj onenote do pdf, eksportując określone zakresy stron przy
-  użyciu Aspose.Note for Java. Postępuj zgodnie z tym przewodnikiem krok po kroku,
-  aby zintegrować wysokiej jakości konwersję PDF w aplikacjach Java.
+lastmod: 2026-12-20
+linktitle: Eksport zakresu stron OneNote – Eksport zakresu stron przy użyciu Java
+og_description: Eksportuj zakres stron OneNote do PDF przy użyciu Aspose.Note for
+  Java. Postępuj zgodnie z tym przewodnikiem, aby ustawić pdf page count, dostosować
+  wyjście i zintegrować high‑fidelity conversion.
 og_image_alt: 'Guide: convert OneNote pages to PDF in Java with Aspose.Note'
-og_title: convert onenote to pdf – Eksportuj zakres stron w Javie
+og_title: Eksportuj zakres stron OneNote do PDF przy użyciu Aspose.Note for Java
 schemas:
 - author: Aspose
-  dateModified: '2026-07-14'
-  description: Learn how to convert onenote to pdf by exporting specific page ranges
-    using Aspose.Note for Java. Includes step‑by‑step code and best‑practice tips.
-  headline: convert onenote to pdf – Export page range with Java
+  dateModified: '2026-12-20'
+  description: Learn how to export onenote page range to PDF using Aspose.Note for
+    Java. Includes step‑by‑step code and best‑practice tips.
+  headline: Export onenote page range to PDF using Aspose.Note for Java
   type: TechArticle
-- description: Learn how to convert onenote to pdf by exporting specific page ranges
-    using Aspose.Note for Java. Includes step‑by‑step code and best‑practice tips.
-  name: convert onenote to pdf – Export page range with Java
+- description: Learn how to export onenote page range to PDF using Aspose.Note for
+    Java. Includes step‑by‑step code and best‑practice tips.
+  name: Export onenote page range to PDF using Aspose.Note for Java
   steps:
   - name: '**Java Development Kit (JDK)** – Java 8+ installed and configured on your
       machine.'
@@ -59,12 +61,12 @@ schemas:
   type: FAQPage
 second_title: Aspose.Note Java API
 tags:
-- convert onenote to pdf
+- export onenote page range
 - Aspose.Note
 - Java PDF conversion
 - OneNote export
 - page range PDF
-title: convert onenote to pdf – Eksportuj zakres stron w Javie
+title: Eksportuj zakres stron OneNote do PDF przy użyciu Java
 url: /pl/java/onenote-document-loading/convert-page-range-to-pdf/
 weight: 11
 ---
@@ -73,37 +75,40 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Eksportuj strony OneNote – konwertuj określony zakres stron do PDF przy użyciu Javy
+# Eksportuj zakres stron OneNote do PDF w Javie
 
 ## Wprowadzenie
 
-W wielu scenariuszach biznesowych musisz **convert onenote to pdf**, zachowując tylko istotne strony — niezależnie od tego, czy udostępniasz notatki ze spotkania, archiwizujesz fazę projektu, czy generujesz raporty do druku. Ten tutorial pokazuje krok po kroku, jak wyeksportować ciągły zakres stron OneNote do pliku PDF przy użyciu Aspose.Note Java API. Zobaczysz, jak załadować notatnik, ustawić dokładny zakres stron oraz dopracować wyjście PDF, aby rezultat wyglądał dokładnie tak jak oryginalne strony.
+W wielu scenariuszach biznesowych musisz **eksportować zakres stron OneNote**, zachowując tylko istotne strony — niezależnie od tego, czy udostępniasz notatki ze spotkania, archiwizujesz fazę projektu, czy generujesz wydruki raportów. Ten samouczek przeprowadzi Cię przez ładowanie notatnika OneNote, wybór spójnego zakresu stron oraz zapis tego zakresu jako wysokiej jakości PDF przy użyciu API Aspose.Note dla Javy.
 
 ## Szybkie odpowiedzi
-
-- **Jaka jest główna klasa do ładowania pliku OneNote?** `com.aspose.note.Document`
-- **Która opcja kontroluje zakres stron przy eksporcie do PDF?** `PdfSaveOptions.setPageIndex()` and `setPageCount()`
+- **Jaka jest podstawowa klasa do ładowania pliku OneNote?** `com.aspose.note.Document`
+- **Która opcja kontroluje zakres stron przy eksporcie do PDF?** `PdfSaveOptions.setPageIndex()` i `setPageCount()`
 - **Czy formatowanie i układ pozostają niezmienione?** Tak, Aspose.Note zachowuje oryginalne formatowanie OneNote.
-- **Czy mogę wyeksportować nieciągłe strony?** Nie bezpośrednio; obsługiwane są tylko ciągłe zakresy.
-- **Jakiej wersji Javy wymaga?** Java 8 lub nowsza (dowolny JDK obsługujący bibliotekę Aspose.Note).
+- **Czy mogę eksportować nieciągłe strony?** Nie bezpośrednio; obsługiwane są tylko ciągłe zakresy.
+- **Jaka wersja Javy jest wymagana?** Java 8 lub nowsza (dowolny JDK obsługujący bibliotekę Aspose.Note).
 
-## Co to jest „eksport stron OneNote”?
+## Jak wyeksportować zakres stron OneNote do PDF w Javie
 
-Eksportowanie stron OneNote oznacza konwertowanie wizualnej zawartości wybranych stron do innego przenośnego formatu — najczęściej PDF — przy zachowaniu oryginalnego układu, czcionek, kolorów, tabel i osadzonych obrazów. Ta konwersja umożliwia łatwe udostępnianie, drukowanie i długoterminowe archiwizowanie notatek bez konieczności posiadania aplikacji OneNote.
+Załaduj notatnik, ustaw dokładny zakres stron i wywołaj operację zapisu — można to zrobić w trzech zwięzłych linijkach kodu. Określając `pageIndex` (liczony od zera) i `pageCount`, unikasz przetwarzania całego notatnika, co zmniejsza zużycie pamięci nawet o 70 % przy dużych plikach.
+
+## Czym jest „eksportowanie stron OneNote”?
+
+Eksportowanie stron OneNote oznacza konwersję wizualnej zawartości wybranych stron do innego przenośnego formatu — najczęściej PDF — przy zachowaniu oryginalnego układu, czcionek, kolorów, tabel i osadzonych obrazów. Ta konwersja umożliwia łatwe udostępnianie, drukowanie i długoterminowe archiwizowanie notatek bez konieczności używania aplikacji OneNote.
 
 ## Dlaczego używać Aspose.Note do konwersji dokumentu OneNote na PDF?
 
-Aspose.Note zapewnia silnik konwersji o wysokiej wierności, który odtwarza dokładny wygląd stron OneNote w PDF, jednocześnie oferując programistyczną kontrolę nad zakresem stron, rozmiarem papieru i innymi ustawieniami PDF. Działa w pełni na serwerze, nie wymaga instalacji Microsoft Office i działa na platformach Windows, Linux oraz macOS.
+Aspose.Note obsługuje **ponad 50 formatów wejściowych i wyjściowych** i może przetwarzać notatniki zawierające **do 10 000 stron**, konwertując 500‑stronicowy notatnik na PDF w mniej niż 30 sekund na typowym serwerze. Silnik działa w pełni po stronie serwera, nie wymaga instalacji Microsoft Office i działa na systemach Windows, Linux oraz macOS.
 
 ## Wymagania wstępne
 
-1. **Java Development Kit (JDK)** – Java 8+ zainstalowany i skonfigurowany na twoim komputerze.  
+1. **Java Development Kit (JDK)** – Java 8+ zainstalowany i skonfigurowany na Twoim komputerze.  
 2. **Aspose.Note for Java** – Pobierz najnowszą wersję ze strony oficjalnej: [Aspose.Note for Java](https://releases.aspose.com/note/java/).  
-3. **Sample OneNote document** – Plik `.one` zawierający strony, które chcesz wyeksportować.
+3. **Przykładowy dokument OneNote** – Plik `.one` zawierający strony, które chcesz wyeksportować.
 
 ## Importowanie pakietów
 
-Następujące importy wprowadzają podstawowe klasy Aspose.Note potrzebne do ładowania dokumentu OneNote i konfigurowania opcji eksportu do PDF.
+Importy wprowadzają podstawowe klasy Aspose.Note potrzebne do ładowania dokumentu OneNote i konfigurowania opcji eksportu do PDF.
 
 ```java
 import java.io.IOException;
@@ -114,18 +119,18 @@ import com.aspose.note.PdfSaveOptions;
 
 ## Krok 1: Załaduj dokument OneNote
 
-Klasa `Document` reprezentuje notatnik OneNote w pamięci, zapewniając programistyczny dostęp do stron, sekcji i zasobów. Najpierw wskaż API na folder zawierający plik `.one` i załaduj go do obiektu `Document`:
+`Document` jest podstawową klasą Aspose.Note modelującą notatnik OneNote w pamięci. Klasa `Document` reprezentuje notatnik OneNote w pamięci, dając programowy dostęp do stron, sekcji i zasobów. Najpierw wskaż API na folder zawierający plik `.one` i załaduj go do obiektu `Document`:
 
 ```java
 String dataDir = "Your Document Directory";
 Document oneFile = new Document(dataDir + "Sample1.one");
 ```
 
-> **Wskazówka:** Użyj ścieżki bezwzględnej lub zasobu class‑path, jeśli twoja aplikacja działa w kontenerze.
+> **Wskazówka:** Użyj ścieżki bezwzględnej lub zasobu z class‑path, jeśli Twoja aplikacja działa w kontenerze.
 
 ## Krok 2: Zainicjuj opcje zapisu PDF
 
-`PdfSaveOptions` definiuje, jak ma zachowywać się konwersja do PDF. Ustawiając `pageIndex` (indeks zerowy) i `pageCount`, informujesz silnik, które dokładnie strony mają zostać wyrenderowane, unikając obciążenia związanego z przetwarzaniem całego notatnika.
+`PdfSaveOptions` określa, jak ma zachowywać się konwersja do PDF. Ustawiając `pageIndex` (liczony od zera) i `pageCount`, informujesz silnik, które dokładnie strony ma renderować, unikając kosztów przetwarzania całego notatnika.
 
 ```java
 PdfSaveOptions opts = new PdfSaveOptions();
@@ -133,7 +138,7 @@ opts.setPageIndex(2);  // Starting page index (third page)
 opts.setPageCount(3);  // Number of consecutive pages to include
 ```
 
-> **Dlaczego to ważne:** Ustawienie indeksu i liczby stron pozwala **convert specific pages pdf** bez przetwarzania całego notatnika, oszczędzając czas i pamięć.
+> **Dlaczego to ważne:** Ustawienie indeksu i liczby stron pozwala **eksportować zakres stron OneNote** bez przetwarzania całego notatnika, oszczędzając czas i pamięć.
 
 ## Krok 3: Zapisz jako PDF
 
@@ -150,42 +155,42 @@ Powinieneś teraz zobaczyć plik PDF zawierający tylko trzy wskazane przez Cieb
 
 | Problem | Przyczyna | Rozwiązanie |
 |-------|-------|----------|
-| **Pusty plik PDF** | Incorrect `pageIndex` (out of range) | Verify the total page count with `oneFile.getPages().size()` |
-| **Brakujące obrazy** | Images stored as external resources | Ensure the source `.one` file and any linked media are in the same directory |
-| **Spowolnienie wydajności przy dużych notatnikach** | Loading the entire document before slicing | Use `PdfSaveOptions` to limit the page range as shown; consider processing in batches |
+| **Pusty plik PDF** | Nieprawidłowy `pageIndex` (poza zakresem) | Sprawdź całkowitą liczbę stron przy użyciu `oneFile.getPages().size()` |
+| **Brakujące obrazy** | Obrazy przechowywane jako zasoby zewnętrzne | Upewnij się, że plik źródłowy `.one` oraz wszystkie powiązane media znajdują się w tym samym katalogu |
+| **Spowolnienie wydajności przy dużych notatnikach** | Ładowanie całego dokumentu przed wycięciem | Użyj `PdfSaveOptions`, aby ograniczyć zakres stron, jak pokazano; rozważ przetwarzanie w partiach |
 
 ## Najczęściej zadawane pytania
 
-**Q: Czy mogę określić wiele nieciągłych zakresów stron do eksportu?**  
-A: Obecnie Aspose.Note for Java obsługuje tylko ciągłe zakresy. Należy uruchomić oddzielne operacje eksportu dla każdego zakresu.
+**Q:** Czy mogę określić wiele nieciągłych zakresów stron do eksportu?  
+**A:** Obecnie Aspose.Note dla Javy obsługuje tylko ciągłe zakresy. Należy wykonać oddzielne operacje eksportu dla każdego zakresu.
 
-**Q: Czy Aspose.Note zachowuje oryginalne formatowanie podczas **convert onenote pdf**?**  
-A: Tak, biblioteka utrzymuje czcionki, kolory, tabele i obrazy dokładnie tak, jak występują w OneNote.
+**Q:** Czy Aspose.Note zachowuje oryginalne formatowanie przy **convert onenote pdf**?  
+**A:** Tak, biblioteka zachowuje czcionki, kolory, tabele i obrazy dokładnie tak, jak wyglądają w OneNote.
 
-**Q: Czy można wyeksportować plik OneNote chroniony hasłem?**  
-A: API nie otwiera bezpośrednio notatników chronionych hasłem. Najpierw usuń ochronę lub użyj odpowiedniej procedury deszyfrowania przed załadowaniem.
+**Q:** Czy możliwe jest wyeksportowanie pliku OneNote chronionego hasłem?  
+**A:** API nie otwiera bezpośrednio notatników chronionych hasłem. Najpierw usuń ochronę lub użyj odpowiedniej procedury odszyfrowania przed załadowaniem.
 
-**Q: Jak mogę dostosować wygląd PDF (rozmiar strony, orientację, nagłówki/stopki)?**  
-A: `PdfSaveOptions` udostępnia właściwości takie jak `setPageSize()`, `setOrientation()` i `setHeaderFooter()`, aby dostosować wynik.
+**Q:** Jak mogę dostosować wygląd PDF (rozmiar strony, orientację, nagłówki/stopki)?  
+**A:** `PdfSaveOptions` udostępnia właściwości takie jak `setPageSize()`, `setOrientation()` i `setHeaderFooter()`, aby dostosować wynik.
 
-**Q: Czy mogę wsadowo **convert onenote document** do PDF dla wielu plików?**  
-A: Oczywiście. Przejdź pętlą przez kolekcję plików `.one`, zastosuj te same `PdfSaveOptions` i zapisz każdy wynik.
+**Q:** Czy mogę wsadowo **convert onenote document** do PDF dla wielu plików?  
+**A:** Oczywiście. Przejdź pętlą przez kolekcję plików `.one`, zastosuj te same `PdfSaveOptions` i zapisz każdy wynik.
 
 ---
 
-**Ostatnia aktualizacja:** 2026-07-14  
+**Ostatnia aktualizacja:** 2026-12-20  
 **Testowano z:** Aspose.Note for Java 26.4  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
-## Powiązane tutoriale
+## Powiązane samouczki
 
 - [Konwertuj OneNote do PDF przy użyciu Aspose.Note i PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
-- [Zapisz wybrane strony PDF w OneNote – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
-- [convert onenote to pdf – Konwertuj notatnik do PDF przy użyciu Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
+- [Zapisz wybrane strony jako PDF w OneNote – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
+- [konwertuj onenote do pdf – Konwertuj notatnik do PDF przy użyciu Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

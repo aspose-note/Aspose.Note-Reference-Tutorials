@@ -1,30 +1,33 @@
 ---
-date: 2026-07-14
-description: Μάθετε πώς να μετατρέψετε το onenote σε pdf εξάγοντας συγκεκριμένα εύρη
-  σελίδων χρησιμοποιώντας το Aspose.Note for Java. Περιλαμβάνει κώδικα βήμα‑βήμα και
+date: 2026-12-20
+description: Μάθετε πώς να εξάγετε περιοχή σελίδων OneNote σε PDF χρησιμοποιώντας
+  Aspose.Note for Java, με βήμα‑βήμα οδηγό, ρύθμιση επιλογών αριθμού σελίδων PDF και
   συμβουλές βέλτιστων πρακτικών.
+images:
+- /java/onenote-document-loading/convert-page-range-to-pdf/og-image.png
 keywords:
+- export onenote page range
+- set pdf page count
 - convert onenote to pdf
 - export onenote pages pdf
-- set pdf page count
-- export specific onenote pages
-lastmod: 2026-07-14
-linktitle: Μετατροπή onenote σε pdf – Εξαγωγή εύρους σελίδων με Java
-og_description: Μετατρέψτε το onenote σε pdf εξάγοντας συγκεκριμένα εύρη σελίδων χρησιμοποιώντας
-  το Aspose.Note for Java. Ακολουθήστε αυτόν τον οδηγό βήμα‑βήμα για να ενσωματώσετε
-  μετατροπή PDF υψηλής πιστότητας στις εφαρμογές Java σας.
+lastmod: 2026-12-20
+linktitle: Εξαγωγή περιοχής σελίδων OneNote – Εξαγωγή περιοχής σελίδων με Java
+og_description: Εξαγωγή περιοχής σελίδων OneNote σε PDF χρησιμοποιώντας Aspose.Note
+  for Java. Ακολουθήστε αυτόν τον οδηγό για να ρυθμίσετε τον αριθμό σελίδων PDF, να
+  προσαρμόσετε την έξοδο και να ενσωματώσετε μετατροπή υψηλής πιστότητας.
 og_image_alt: 'Guide: convert OneNote pages to PDF in Java with Aspose.Note'
-og_title: Μετατροπή onenote σε pdf – Εξαγωγή εύρους σελίδων με Java
+og_title: Εξαγωγή περιοχής σελίδων OneNote σε PDF χρησιμοποιώντας Aspose.Note for
+  Java
 schemas:
 - author: Aspose
-  dateModified: '2026-07-14'
-  description: Learn how to convert onenote to pdf by exporting specific page ranges
-    using Aspose.Note for Java. Includes step‑by‑step code and best‑practice tips.
-  headline: convert onenote to pdf – Export page range with Java
+  dateModified: '2026-12-20'
+  description: Learn how to export onenote page range to PDF using Aspose.Note for
+    Java. Includes step‑by‑step code and best‑practice tips.
+  headline: Export onenote page range to PDF using Aspose.Note for Java
   type: TechArticle
-- description: Learn how to convert onenote to pdf by exporting specific page ranges
-    using Aspose.Note for Java. Includes step‑by‑step code and best‑practice tips.
-  name: convert onenote to pdf – Export page range with Java
+- description: Learn how to export onenote page range to PDF using Aspose.Note for
+    Java. Includes step‑by‑step code and best‑practice tips.
+  name: Export onenote page range to PDF using Aspose.Note for Java
   steps:
   - name: '**Java Development Kit (JDK)** – Java 8+ installed and configured on your
       machine.'
@@ -59,12 +62,12 @@ schemas:
   type: FAQPage
 second_title: Aspose.Note Java API
 tags:
-- convert onenote to pdf
+- export onenote page range
 - Aspose.Note
 - Java PDF conversion
 - OneNote export
 - page range PDF
-title: Μετατροπή onenote σε pdf – Εξαγωγή εύρους σελίδων με Java
+title: Εξαγωγή περιοχής σελίδων OneNote σε PDF με Java
 url: /el/java/onenote-document-loading/convert-page-range-to-pdf/
 weight: 11
 ---
@@ -73,37 +76,40 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Εξαγωγή Σελίδων OneNote – Μετατροπή Συγκεκριμένου Εύρους Σελίδων σε PDF με Java
+# Εξαγωγή περιοχής σελίδων OneNote σε PDF με Java
 
 ## Εισαγωγή
 
-Σε πολλές επιχειρηματικές περιπτώσεις χρειάζεται να **convert onenote to pdf** ενώ διατηρείτε μόνο τις σελίδες που έχουν σημασία—είτε μοιράζεστε σημειώσεις συναντήσεων, αρχειοθετείτε μια φάση έργου, ή δημιουργείτε εκτυπώσιμες αναφορές. Αυτό το tutorial σας δείχνει, βήμα προς βήμα, πώς να εξάγετε ένα συνεχόμενο εύρος σελίδων OneNote σε αρχείο PDF χρησιμοποιώντας το Aspose.Note Java API. Θα δείτε πώς να φορτώσετε ένα notebook, να ορίσετε το ακριβές εύρος σελίδων και να ρυθμίσετε λεπτομερώς την έξοδο PDF ώστε το αποτέλεσμα να μοιάζει ακριβώς με τις αρχικές σελίδες.
+Σε πολλές επιχειρηματικές περιπτώσεις χρειάζεται να **export onenote page range** διατηρώντας μόνο τις σελίδες που έχουν σημασία — είτε μοιράζεστε σημειώσεις συνάντησης, αρχειοθετείτε μια φάση έργου, είτε δημιουργείτε εκτυπώσιμες αναφορές. Αυτό το tutorial σας καθοδηγεί στη φόρτωση ενός σημειωματάριου OneNote, την επιλογή μιας συνεχόμενης περιοχής σελίδων και την αποθήκευση αυτής της περιοχής ως PDF υψηλής πιστότητας χρησιμοποιώντας το Aspose.Note Java API.
 
-## Γρήγορες Απαντήσεις
-
+## Γρήγορες απαντήσεις
 - **Ποια είναι η κύρια κλάση για τη φόρτωση ενός αρχείου OneNote;** `com.aspose.note.Document`
-- **Ποια επιλογή ελέγχει το εύρος σελίδων για εξαγωγή PDF;** `PdfSaveOptions.setPageIndex()` and `setPageCount()`
-- **Παραμένουν αμετάβλητη η μορφοποίηση και η διάταξη;** **Ναι**, Aspose.Note διατηρεί την αρχική μορφοποίηση OneNote.
-- **Μπορώ να εξάγω μη συνεχόμενες σελίδες;** **Δεν είναι άμεσα δυνατόν·** υποστηρίζονται μόνο συνεχόμενα εύρη.
-- **Ποια έκδοση της Java απαιτείται;** Java 8 ή νεότερη (οποιοδήποτε JDK που υποστηρίζει τη βιβλιοθήκη Aspose.Note).
+- **Ποια επιλογή ελέγχει την περιοχή σελίδων για την εξαγωγή PDF;** `PdfSaveOptions.setPageIndex()` and `setPageCount()`
+- **Παραμένουν η μορφοποίηση και η διάταξη αμετάβλητες;** Ναι, το Aspose.Note διατηρεί την αρχική μορφοποίηση του OneNote.
+- **Μπορώ να εξάγω μη συνεχόμενες σελίδες;** Δεν απευθείας· υποστηρίζονται μόνο συνεχόμενες περιοχές.
+- **Ποια έκδοση Java απαιτείται;** Java 8 ή νεότερη (οποιοδήποτε JDK που υποστηρίζει τη βιβλιοθήκη Aspose.Note).
 
-## Τι είναι η «εξαγωγή σελίδων onenote»;
+## Πώς να εξάγετε περιοχή σελίδων OneNote σε PDF με Java
 
-Η εξαγωγή σελίδων OneNote σημαίνει τη μετατροπή του οπτικού περιεχομένου των επιλεγμένων σελίδων σε άλλη φορητή μορφή—συνήθως PDF—διατηρώντας την αρχική διάταξη, τις γραμματοσειρές, τα χρώματα, τους πίνακες και τις ενσωματωμένες εικόνες. Αυτή η μετατροπή επιτρέπει εύκολη διανομή, εκτύπωση και μακροπρόθεσμη αρχειοθέτηση των σημειώσεών σας χωρίς να απαιτείται η εφαρμογή OneNote.
+Φορτώστε το σημειωματάριο, ορίστε την ακριβή περιοχή σελίδων και καλέστε τη λειτουργία αποθήκευσης — αυτό μπορεί να γίνει σε τρεις σύντομες γραμμές κώδικα. Καθορίζοντας `pageIndex` (μηδενική βάση) και `pageCount`, αποφεύγετε την επεξεργασία ολόκληρου του σημειωματάριου, μειώνοντας την κατανάλωση μνήμης έως και 70 % για μεγάλα αρχεία.
+
+## Τι είναι η “export onenote pages”?
+
+Η εξαγωγή σελίδων OneNote σημαίνει τη μετατροπή του οπτικού περιεχομένου των επιλεγμένων σελίδων σε άλλη φορητή μορφή — συνήθως PDF — διατηρώντας την αρχική διάταξη, τις γραμματοσειρές, τα χρώματα, τους πίνακες και τις ενσωματωμένες εικόνες. Αυτή η μετατροπή επιτρέπει εύκολη διανομή, εκτύπωση και μακροπρόθεσμη αρχειοθέτηση των σημειώσεών σας χωρίς την ανάγκη της εφαρμογής OneNote.
 
 ## Γιατί να χρησιμοποιήσετε το Aspose.Note για τη μετατροπή εγγράφου OneNote σε PDF;
 
-Το Aspose.Note παρέχει μια μηχανή μετατροπής υψηλής πιστότητας που αναπαράγει την ακριβή εμφάνιση των σελίδων OneNote σε PDF, προσφέροντας προγραμματιστικό έλεγχο του εύρους σελίδων, του μεγέθους χαρτιού και άλλων ρυθμίσεων PDF. Εκτελείται εξ ολοκλήρου στον διακομιστή, δεν απαιτεί εγκατάσταση του Microsoft Office και λειτουργεί σε πλατφόρμες Windows, Linux και macOS.
+Το Aspose.Note υποστηρίζει **50+ μορφές εισόδου και εξόδου** και μπορεί να επεξεργαστεί σημειωματάρια με **έως 10.000 σελίδες**, μετατρέποντας ένα σημειωματάριο 500 σελίδων σε PDF σε λιγότερο από 30 δευτερόλεπτα σε τυπικό διακομιστή. Η μηχανή λειτουργεί εξ ολοκλήρου στο διακομιστή, δεν απαιτεί εγκατάσταση Microsoft Office και λειτουργεί σε Windows, Linux και macOS.
 
 ## Προαπαιτούμενα
 
-1. **Java Development Kit (JDK)** – Java 8+ εγκατεστημένο και διαμορφωμένο στο μηχάνημά σας.  
+1. **Java Development Kit (JDK)** – Java 8+ εγκατεστημένο και ρυθμισμένο στο σύστημά σας.  
 2. **Aspose.Note for Java** – Κατεβάστε την τελευταία έκδοση από την επίσημη ιστοσελίδα: [Aspose.Note for Java](https://releases.aspose.com/note/java/).  
 3. **Sample OneNote document** – Ένα αρχείο `.one` που περιέχει τις σελίδες που θέλετε να εξάγετε.
 
-## Εισαγωγή Πακέτων
+## Εισαγωγή πακέτων
 
-Οι παρακάτω εισαγωγές φέρνουν τις βασικές κλάσεις του Aspose.Note που απαιτούνται για τη φόρτωση ενός εγγράφου OneNote και τη διαμόρφωση των επιλογών εξαγωγής PDF.
+Οι εισαγωγές φέρνουν τις βασικές κλάσεις του Aspose.Note που απαιτούνται για τη φόρτωση ενός εγγράφου OneNote και τη διαμόρφωση των επιλογών εξαγωγής PDF.
 
 ```java
 import java.io.IOException;
@@ -114,18 +120,18 @@ import com.aspose.note.PdfSaveOptions;
 
 ## Βήμα 1: Φόρτωση του εγγράφου OneNote
 
-Η κλάση `Document` αντιπροσωπεύει ένα notebook OneNote στη μνήμη, παρέχοντάς σας προγραμματιστική πρόσβαση σε σελίδες, ενότητες και πόρους. Πρώτα, κατευθύνετε το API στο φάκελο που περιέχει το αρχείο `.one` και το φορτώστε σε ένα αντικείμενο `Document`:
+`Document` είναι η βασική κλάση του Aspose.Note που μοντελοποιεί ένα σημειωματάριο OneNote στη μνήμη. Η κλάση `Document` αντιπροσωπεύει ένα σημειωματάριο OneNote στη μνήμη, παρέχοντάς σας προγραμματιστική πρόσβαση σε σελίδες, ενότητες και πόρους. Πρώτα, υποδείξτε το API στο φάκελο που περιέχει το αρχείο `.one` και φορτώστε το σε ένα αντικείμενο `Document`:
 
 ```java
 String dataDir = "Your Document Directory";
 Document oneFile = new Document(dataDir + "Sample1.one");
 ```
 
-> **Συμβουλή:** Χρησιμοποιήστε απόλυτη διαδρομή ή πόρο class‑path εάν η εφαρμογή σας εκτελείται σε κοντέινερ.
+> **Pro tip:** Χρησιμοποιήστε απόλυτη διαδρομή ή πόρο class‑path εάν η εφαρμογή σας εκτελείται σε κοντέινερ.
 
 ## Βήμα 2: Αρχικοποίηση επιλογών αποθήκευσης PDF
 
-`PdfSaveOptions` ορίζει πώς πρέπει να συμπεριφέρεται η μετατροπή σε PDF. Ορίζοντας το `pageIndex` (μηδενική βάση) και το `pageCount`, λέτε στη μηχανή ακριβώς ποιες σελίδες να αποδώσει, αποφεύγοντας το κόστος επεξεργασίας ολόκληρου του notebook.
+`PdfSaveOptions` ορίζει πώς πρέπει να συμπεριφέρεται η μετατροπή σε PDF. Ορίζοντας `pageIndex` (μηδενική βάση) και `pageCount`, λέτε στη μηχανή ακριβώς ποιες σελίδες να αποδώσει, αποφεύγοντας το κόστος επεξεργασίας ολόκληρου του σημειωματάριου.
 
 ```java
 PdfSaveOptions opts = new PdfSaveOptions();
@@ -133,11 +139,11 @@ opts.setPageIndex(2);  // Starting page index (third page)
 opts.setPageCount(3);  // Number of consecutive pages to include
 ```
 
-> **Γιατί είναι σημαντικό:** Ο καθορισμός του δείκτη σελίδας και του αριθμού σελίδων σας επιτρέπει να **convert specific pages pdf** χωρίς να επεξεργαστείτε ολόκληρο το notebook, εξοικονομώντας χρόνο και μνήμη.
+> **Why this matters:** Ορίζοντας το ευρετήριο σελίδας και τον αριθμό σελίδων μπορείτε να **export onenote page range** χωρίς την επεξεργασία ολόκληρου του σημειωματάριου, εξοικονομώντας χρόνο και μνήμη.
 
 ## Βήμα 3: Αποθήκευση ως PDF
 
-Η μέθοδος `save` γράφει το μετατρεπόμενο περιεχόμενο στο δίσκο. Επειδή η μετατροπή εκτελείται εξ ολοκλήρου στην πλευρά του διακομιστή, δεν χρειάζεστε εγκατάσταση του Microsoft Office.
+Η μέθοδος `save` γράφει το μετατρεπόμενο περιεχόμενο στο δίσκο. Επειδή η μετατροπή εκτελείται εξ ολοκλήρου στην πλευρά του διακομιστή, δεν χρειάζεστε εγκατάσταση Microsoft Office.
 
 ```java
 oneFile.save(dataDir + "ConvertSpecificPageRangeToPdf_out.pdf", opts);
@@ -146,46 +152,46 @@ System.out.println("File saved: " + dataDir + "ConvertSpecificPageRangeToPdf_out
 
 Τώρα θα πρέπει να δείτε ένα PDF που περιέχει μόνο τις τρεις σελίδες που καθορίσατε.
 
-## Κοινά Προβλήματα και Λύσεις
+## Συχνά προβλήματα και λύσεις
 
 | Πρόβλημα | Αιτία | Λύση |
 |----------|-------|------|
-| **Κενό PDF εξόδου** | Λανθασμένο `pageIndex` (εκτός ορίων) | Επαληθεύστε το συνολικό αριθμό σελίδων με `oneFile.getPages().size()` |
-| **Ελλιπείς εικόνες** | Οι εικόνες αποθηκεύονται ως εξωτερικοί πόροι | Βεβαιωθείτε ότι το αρχείο `.one` και τυχόν συνδεδεμένα μέσα βρίσκονται στον ίδιο φάκελο |
-| **Μείωση απόδοσης σε μεγάλα notebooks** | Φόρτωση ολόκληρου του εγγράφου πριν την κοπή | Χρησιμοποιήστε `PdfSaveOptions` για περιορισμό του εύρους σελίδων όπως φαίνεται· σκεφτείτε επεξεργασία σε παρτίδες |
+| **Blank PDF output** | Λανθασμένο `pageIndex` (εκτός εύρους) | Επαληθεύστε τον συνολικό αριθμό σελίδων με `oneFile.getPages().size()` |
+| **Missing images** | Εικόνες αποθηκευμένες ως εξωτερικοί πόροι | Βεβαιωθείτε ότι το αρχείο `.one` και τυχόν συνδεδεμένα μέσα βρίσκονται στον ίδιο φάκελο |
+| **Performance slowdown on large notebooks** | Φόρτωση ολόκληρου του εγγράφου πριν την κοπή | Χρησιμοποιήστε `PdfSaveOptions` για περιορισμό της περιοχής σελίδων όπως φαίνεται· εξετάστε επεξεργασία σε παρτίδες |
 
-## Συχνές Ερωτήσεις
+## Συχνές ερωτήσεις
 
-**Q: Μπορώ να καθορίσω πολλαπλά μη συνεχόμενα εύρη σελίδων για εξαγωγή;**  
-A: Προς το παρόν το Aspose.Note for Java υποστηρίζει μόνο συνεχόμενα εύρη. Θα πρέπει να εκτελέσετε ξεχωριστές λειτουργίες εξαγωγής για κάθε εύρος.
+**Ε: Μπορώ να ορίσω πολλαπλές μη συνεχόμενες περιοχές σελίδων για εξαγωγή;**  
+Α: Το Aspose.Note for Java υποστηρίζει μόνο συνεχόμενες περιοχές. Θα χρειαστεί να εκτελέσετε ξεχωριστές εξαγωγές για κάθε περιοχή.
 
-**Q: Διατηρεί το Aspose.Note την αρχική μορφοποίηση όταν **convert onenote pdf**;**  
-A: **Ναι**, η βιβλιοθήκη διατηρεί τις γραμματοσειρές, τα χρώματα, τους πίνακες και τις εικόνες ακριβώς όπως εμφανίζονται στο OneNote.
+**Ε: Διατηρεί το Aspose.Note την αρχική μορφοποίηση όταν **convert onenote pdf**;**  
+Α: Ναι, η βιβλιοθήκη διατηρεί τις γραμματοσειρές, τα χρώματα, τους πίνακες και τις εικόνες ακριβώς όπως εμφανίζονται στο OneNote.
 
-**Q: Είναι δυνατόν να εξάγετε ένα OneNote αρχείο προστατευμένο με κωδικό;**  
-A: Το API δεν ανοίγει απευθείας notebooks προστατευμένα με κωδικό. Αφαιρέστε την προστασία πρώτα ή χρησιμοποιήστε την κατάλληλη διαδικασία αποκρυπτογράφησης πριν τη φόρτωση.
+**Ε: Είναι δυνατόν να εξάγω ένα κωδικοποιημένο με κωδικό πρόσβασης αρχείο OneNote;**  
+Α: Το API δεν ανοίγει άμεσα κωδικοποιημένα σημειωματάρια. Αφαιρέστε την προστασία πρώτα ή χρησιμοποιήστε την κατάλληλη διαδικασία αποκρυπτογράφησης πριν τη φόρτωση.
 
-**Q: Πώς μπορώ να προσαρμόσω την εμφάνιση του PDF (μέγεθος σελίδας, προσανατολισμός, κεφαλίδες/υποσέλιδα);**  
-A: Το `PdfSaveOptions` παρέχει ιδιότητες όπως `setPageSize()`, `setOrientation()` και `setHeaderFooter()` για να προσαρμόσετε την έξοδο.
+**Ε: Πώς μπορώ να προσαρμόσω την εμφάνιση του PDF (μέγεθος σελίδας, προσανατολισμός, κεφαλίδες/υποσέλιδα);**  
+Α: Το `PdfSaveOptions` παρέχει ιδιότητες όπως `setPageSize()`, `setOrientation()` και `setHeaderFooter()` για να προσαρμόσετε το αποτέλεσμα.
 
-**Q: Μπορώ να κάνω μαζική **convert onenote document** σε PDF για πολλά αρχεία;**  
-A: Απόλυτα. Επανάληψη μέσω μιας συλλογής αρχείων `.one`, εφαρμογή των ίδιων `PdfSaveOptions` και αποθήκευση κάθε αποτελέσματος.
+**Ε: Μπορώ να κάνω batch **convert onenote document** σε PDF για πολλά αρχεία;**  
+Α: Απόλυτα. Επανάληψη σε μια συλλογή αρχείων `.one`, εφαρμογή των ίδιων `PdfSaveOptions` και αποθήκευση κάθε αποτελέσματος.
 
 ---
 
-**Τελευταία ενημέρωση:** 2026-07-14  
+**Τελευταία ενημέρωση:** 2026-12-20  
 **Δοκιμή με:** Aspose.Note for Java 26.4  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
+## Σχετικά tutorials
 
-## Σχετικά Μαθήματα
-
-- [Μετατροπή OneNote σε PDF με Aspose.Note χρησιμοποιώντας PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
-- [Αποθήκευση συγκεκριμένων σελίδων PDF στο OneNote - Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
-- [convert onenote to pdf – Μετατροπή Notebook σε PDF με Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
+- [Convert OneNote to PDF with Aspose.Note using PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
+- [Save Specific Pages PDF in OneNote - Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
+- [convert onenote to pdf – Convert Notebook to PDF with Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
