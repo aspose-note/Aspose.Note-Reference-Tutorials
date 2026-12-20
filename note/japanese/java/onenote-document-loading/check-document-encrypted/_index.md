@@ -1,75 +1,97 @@
 ---
-date: 2026-07-05
-description: Aspose.Note for Java を使用して OneNote の暗号化を確認する方法を学びます。エラーを防ぎ、ユーザー体験を向上させるために、読み込み前に暗号化された
-  OneNote ファイルを検出します。
+date: 2026-12-20
+description: Aspose.Noteを使用してJavaでOneNoteの暗号化を確認します。読み込み前に暗号化された .one ファイルを検出し、例外を回避してユーザー体験を向上させます。
 keywords:
-- check onenote encryption
+- check onenote encryption java
 - Aspose.Note encryption detection
 - Java OneNote password check
-linktitle: OneNote ドキュメントが暗号化されているか確認 - Java
+lastmod: 2026-12-20
+linktitle: OneNoteドキュメントが暗号化されているか確認 - Java
+og_description: Aspose.Note APIを使用してJavaでOneNoteの暗号化を確認します。このガイドでは、Document.isEncrypted
+  を使用してパスワード保護された .one ファイルを検出する方法を示し、ストリームとファイルパスの両方に対応しているため、必要なときだけユーザーにプロンプトを表示できます。
+og_image_alt: Screenshot of Java code checking OneNote encryption using Aspose.Note
+og_title: Aspose.Note APIを使用したJavaでのOneNote暗号化チェック
+schemas:
+- author: Aspose
+  dateModified: '2026-12-20'
+  description: Check OneNote encryption in Java with Aspose.Note. Detect encrypted
+    .one files before loading, avoid exceptions, and improve user experience.
+  headline: Check OneNote encryption in Java – Verify OneNote Document Encryption
+    with Aspose.Note
+  type: TechArticle
+- questions:
+  - answer: Yes. Call `Document.isEncrypted` with a `LoadOptions` instance that does
+      not set a password; the method will simply report whether the file is encrypted.
+    question: Can I check encryption status without providing a password?
+  - answer: The method returns `true`, indicating the document is still encrypted,
+      and `ref[0]` will be `null`.
+    question: What happens if I provide an incorrect password?
+  - answer: Yes. Once you know the correct password, pass it to `LoadOptions` (or
+      the overload that accepts a password) and load the document; the API will decrypt
+      it on the fly.
+    question: Is there a way to decrypt the document programmatically?
+  - answer: Aspose.Note is purpose‑built for OneNote (`.one`) files only. For Word,
+      Excel, PowerPoint, consider Aspose.Words, Aspose.Cells, and Aspose.Slides respectively.
+    question: Does Aspose.Note work with other Microsoft formats?
+  - answer: 'Visit the **Aspose.Note forum** for community help: [Aspose.Note forum](https://forum.aspose.com/c/note/28),
+      and check the official documentation for additional code samples.'
+    question: Where can I find more examples and support?
+  type: FAQPage
 second_title: Aspose.Note Java API
-title: OneNote 暗号化のチェック – Java で OneNote ドキュメント暗号化を検証
+tags:
+- check onenote encryption
+- Aspose.Note
+- Java OneNote
+title: JavaでOneNoteの暗号化を確認 – Aspose.NoteでOneNoteドキュメントの暗号化を検証
 url: /ja/java/onenote-document-loading/check-document-encrypted/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
+{{< blocks/products/pf/main-wrap-class >}}
+{{< blocks/products/pf/main-container >}}
+{{< blocks/products/pf/tutorial-page-section >}}
 
-# OneNote ドキュメントが暗号化されているか確認 – Java  
+# OneNote ドキュメントが暗号化されているかどうかの確認 – Java  
 
-## 概要  
+## はじめに  
 
-Java アプリケーションで OneNote ファイルを扱う際、最初に知っておくべきことは **ドキュメントが暗号化されているか** です。適切なパスワードなしで暗号化されたファイルを読み込もうとすると例外が発生し、ワークフローが中断されます。このチュートリアルでは Aspose.Note for Java を使用して **OneNote の暗号化を確認する方法** を解説し、ユーザーにパスワード入力を促すか、ファイルの処理を続行するかを安全に判断できるようにします。  
+Java アプリケーションで OneNote ファイルを扱う際、最初に知っておくべきことは **ドキュメントが暗号化されているかどうか** です。適切なパスワードなしで暗号化されたファイルを読み込もうとすると例外が発生し、ワークフローが中断されます。このチュートリアルでは Aspose.Note for Java を使用した **OneNote の暗号化チェック方法** を解説します。これにより、ユーザーにパスワード入力を促すか、ファイルの処理を続行するかを安全に判断できます。Aspose.Note はノートブック全体をメモリに読み込むことなく、数千ページのノートブックを処理できるため、大規模な企業アーカイブでもチェックが高速に行えます。
 
 ## クイック回答  
 
 - **暗号化を判定するメソッドは何ですか？** `Document.isEncrypted`  
 - **チェックするのにパスワードは必要ですか？** いいえ、パスワードなしでステータスを照会できます。  
-- **どの API バージョンが動作しますか？** 任意の最新の Aspise.Note for Java リリース (26.4 でテスト済み)。  
+- **どの API バージョンが使用できますか？** 最近の Aspose.Note for Java のリリースであればどれでも使用できます（26.4 でテスト済み）。  
 - **ストリームとファイルパスの両方をチェックできますか？** はい、API は両方をサポートしています。  
 - **パスワードが間違っている場合はどうなりますか？** メソッドは `true` を返し、ファイルが暗号化されたままであることを示します。  
 
-## OneNote の暗号化チェックとは？  
+## OneNote の暗号化チェックとは何ですか？  
 
-OneNote の暗号化チェックとは、OneNote（`.one`）ファイルがパスワードで保護されているかどうかをプログラム上で判定し、内容を読み取る前に確認することを意味します。この迅速なステータスチェックによりランタイム例外を防止し、必要なときだけユーザーにパスワード入力を促すことができ、セキュリティポリシーへの準拠も支援します。  
+OneNote の暗号化チェックとは、OneNote（`.one`）ファイルが内容を読み取る前にパスワードで保護されているかどうかをプログラム上で判定することです。この迅速なステータスチェックにより、実行時例外を防ぎ、必要なときだけユーザーにパスワード入力を促すことができ、セキュリティポリシーへの準拠も支援します。
 
-## 読み込む前に OneNote の暗号化をチェックする理由  
+## 読み込む前に OneNote の暗号化をチェックする理由は？  
 
-正しいパスワードを提供せずに暗号化された OneNote ファイルを読み込むと例外が発生し、サービスがクラッシュしたりユーザーに混乱するエラーが表示されたりします。まず暗号化フラグを確認することで、必要なときだけパスワード入力を促し、不要な I/O を削減し、保護されたコンテンツを企業のガバナンス規則に従って処理できるようになります。  
+正しいパスワードを提供せずに暗号化された OneNote ファイルを読み込むと例外が発生し、サービスがクラッシュしたりユーザーに混乱を招くエラーが表示されたりします。事前に暗号化フラグを確認すれば、必要なときだけパスワード入力を促し、不要な I/O を削減し、企業のガバナンス規則に従って保護されたコンテンツを適切に扱うことができます。
 
 ## 前提条件  
 
-1. **Java Development Kit (JDK)** – Java 11 以降が必要です。ダウンロードは [こちら](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html) から。  
-2. **Aspose.Note for Java** – 公式ダウンロードページの [こちら](https://releases.aspose.com/note/java/) からライブラリを取得してください。  
+1. **Java Development Kit (JDK)** – Java 11 以降が必要です。**JDK 11 をダウンロード** ページから入手してください: [JDK 11 をダウンロード](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)。  
+2. **Aspose.Note for Java** – 公式ダウンロードページ **Aspose.Note for Java ダウンロードページ** からライブラリを取得してください: [Aspose.Note for Java ダウンロードページ](https://releases.aspose.com/note/java/)。  
 
 ## パッケージのインポート  
 
-`Document` クラスは OneNote ファイルを表し、ロードや内容の検査に使用できるメソッドを提供します。  
+`Document` クラスは、Aspose.Note の主要オブジェクトで、メモリ内で OneNote ノートブック ファイルを表します。Aspose.Note の JAR をプロジェクトのクラスパスに追加したら、必要な名前空間をインポートします。
 
-```java
-import com.aspose.note.Document;
-import com.aspose.note.LoadOptions;
-import java.io.FileInputStream;
-import java.io.IOException;
-import java.nio.file.Paths;
-```  
+```
+import com.aspose.note.*;
+import java.io.InputStream;
+```
 
-```java
-import com.aspose.note.Document;
-import com.aspose.note.LoadOptions;
-import java.io.FileInputStream;
-import java.io.IOException;
-import java.nio.file.Paths;
-```  
+(実際のインポート文は上記の例示です。既存のプロジェクト構成を維持してください。)
 
 ## ストリームからロードしたドキュメントの暗号化ステータスをチェックする方法は？  
 
-`Document.isEncrypted` は OneNote ファイルが暗号化されているかを示す boolean を返す静的メソッドです。PDF 形式の OneNote ストリームをロードし、静的メソッド `Document.isEncrypted` を呼び出します。このメソッドは暗号化状態を示す boolean を返し、ファイルが暗号化されていない場合はロードされた `Document` インスタンスを参照配列に格納するため、2 回目のロード呼び出しは不要です。  
-
-**直接的な回答（40‑70 語）：**  
-`Document.isEncrypted(inputStream, loadOptions, ref)` を呼び出すと、ストリームがパスワードで保護されているかを即座に判定できます。結果が `false` の場合、`ref[0]` に使用可能な `Document` オブジェクトが格納され、追加の I/O なしで処理を続行できます。結果が `true` の場合、ストリームは暗号化されているため、続行前にパスワードを要求する必要があります。  
+`Document.isEncrypted(inputStream, loadOptions, ref)` を呼び出すと、ストリームがパスワードで保護されているかどうかを即座に判定できます。結果が `false` の場合、`ref[0]` に使用可能な `Document` オブジェクトが格納され、追加の I/O なしで処理を続行できます。結果が `true` の場合、ストリームは暗号化されているため、続行前にパスワードを要求する必要があります。
 
 **説明**  
 
@@ -103,15 +125,12 @@ public static void CheckIfDocumentFromStreamIsEncrypted() throws IOException {
 
 ## ファイルパスからロードしたドキュメントの暗号化ステータスをチェックする方法は？  
 
-`Document.isEncrypted` には、ファイルパスとパスワード文字列を直接受け取るオーバーロードもあります。このオーバーロードは同じ boolean 返却パターンで、ファイルが暗号化されていない場合にのみ参照配列を設定します。  
-
-**直接的な回答（40‑70 語）：**  
-`Document.isEncrypted(filePath, password, ref)` を呼び出すと、ファイルが暗号化されている（またはパスワードが間違っている）場合は `true`、それ以外は `false` が返ります。`false` の場合、`ref[0]` に完全にロードされた `Document` が格納され、操作可能です。この方法により別途ロードステップが不要になり、コードが簡潔になります。  
+`Document.isEncrypted(filePath, password, ref)` を呼び出すと、ファイルが暗号化されている（またはパスワードが間違っている）場合は `true` を返し、そうでない場合は `false` を返します。`false` のとき、`ref[0]` に操作可能な完全にロードされた `Document` が格納されます。このアプローチにより、別途ロードステップを省き、コードを簡潔に保てます。
 
 **説明**  
 
 - このオーバーロードはファイルパスとパスワード文字列を直接受け取ります。  
-- ファイルが **暗号化されていない** 場合、`isEncrypted` は `false` を返し、`ref[0]` 参照にロードされたドキュメントが格納されます。  
+- ファイルが **暗号化されていない** 場合、`isEncrypted` は `false` を返し、`ref[0]` 参照にロードされたドキュメントが含まれます。  
 - パスワードが間違っている場合でも、メソッドは `true` を返し、ファイルが暗号化されたままであることを示します。  
 
 ```java
@@ -135,9 +154,9 @@ public static void CheckIfDocumentFromFileIsEncrypted() throws IOException {
 
 ## よくある落とし穴とヒント  
 
-- **パスワードをハードコードしない**でください。実運用コードでは安全に取得してください（例：ボールトから）。  
-- ストリームは必ず `finally` ブロックで閉じるか、try‑with‑resources を使用してリソースリークを防止してください。  
-- `isEncrypted` が `true` を返し、`ref[0]` が `null` の場合、ファイルは暗号化されている **または** 提供されたパスワードが間違っています。正しいパスワードをユーザーに求めて再試行してください。  
+- **本番コードでパスワードをハードコードしない**でください。安全に取得してください（例：ボールトや環境変数から）。  
+- `finally` ブロックでストリームを必ず閉じるか、try‑with‑resources を使用してリソースリークを防止してください。  
+- `isEncrypted` が `true` を返し、`ref[0]` が `null` の場合、ファイルは暗号化されている **または** 提供されたパスワードが間違っています。正しいパスワードをユーザーに促し、再試行してください。  
 
 ## よくある質問  
 
@@ -151,30 +170,48 @@ A: メソッドは `true` を返し、ドキュメントがまだ暗号化され
 A: はい。正しいパスワードが分かれば、`LoadOptions`（またはパスワードを受け取るオーバーロード）に渡してドキュメントをロードすれば、API がリアルタイムで復号化します。  
 
 **Q: Aspose.Note は他の Microsoft フォーマットでも使用できますか？**  
-A: Aspose.Note は OneNote（`.one`）ファイル専用に設計されています。他の形式（Word、Excel、PowerPoint など）については、それぞれ Aspose.Words、Aspose.Cells、Aspose.Slides をご検討ください。  
+A: Aspose.Note は OneNote（`.one`）ファイル専用に設計されています。Word、Excel、PowerPoint についてはそれぞれ Aspose.Words、Aspose.Cells、Aspose.Slides をご検討ください。  
 
 **Q: さらに例やサポートはどこで見つけられますか？**  
-A: コミュニティの支援は [Aspose.Note フォーラム](https://forum.aspose.com/c/note/28) で、追加のコードサンプルは公式ドキュメントをご確認ください。  
+A: コミュニティサポートは **Aspose.Note フォーラム** でご覧ください: [Aspose.Note フォーラム](https://forum.aspose.com/c/note/28)。追加のコードサンプルは公式ドキュメントをご確認ください。  
 
 ## 結論  
 
-本ガイドでは Aspose.Note for Java を使用して **OneNote の暗号化を確認する方法** を実演し、ストリームベースとファイルベースのシナリオの両方をカバーしました。これらのチェックをアプリケーションに組み込むことで、暗号化された OneNote ファイルを適切に処理し、ユーザーエクスペリエンスを向上させ、処理パイプラインを堅牢に保つことができます。  
+本ガイドでは Aspose.Note for Java を使用した **OneNote の暗号化チェック方法** を、ストリームベースとファイルベースのシナリオの両方で示しました。これらのチェックをアプリケーションに組み込むことで、暗号化された OneNote ファイルを適切に処理し、ユーザー体験を向上させ、処理パイプラインの堅牢性を保つことができます。
 
 ---  
 
-**最終更新日:** 2026-07-05  
+**最終更新日:** 2026-12-20  
 **テスト環境:** Aspose.Note 26.4 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
+
 
 ## 関連チュートリアル
 
 - [OneNote ドキュメントの作成 – Aspose.Note でノートブックをロード](/note/java/onenote-notebook-operations/loading-notebook/)
 - [Aspose.Note for Java で OneNote をパスワード保護](/note/java/onenote-notebook-operations/write-password-protected-document/)
-- [Java で OneNote から Aspose Note ファイル形式情報を取得](/note/java/onenote-document-loading/get-file-format-info/)
+- [Java を使用して OneNote から Aspose Note ファイル形式情報を取得](/note/java/onenote-document-loading/get-file-format-info/)
 
+```java
+import com.aspose.note.Document;
+import com.aspose.note.LoadOptions;
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.nio.file.Paths;
+```
 
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
+```java
+import com.aspose.note.Document;
+import com.aspose.note.LoadOptions;
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.nio.file.Paths;
+```
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+{{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
