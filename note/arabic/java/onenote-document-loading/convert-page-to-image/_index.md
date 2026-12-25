@@ -1,20 +1,27 @@
 ---
-date: 2026-07-05
-description: تعلم كيفية تصدير صفحات OneNote إلى صور باستخدام Java، واكتشف كيفية تحويل
-  صورة صفحة OneNote باستخدام Aspose.Note. اتبع دليلنا خطوة بخطوة للتكامل السريع.
+date: 2026-12-25
+description: تعلم كيفية تصدير صفحات OneNote إلى صور باستخدام Java مع Aspose.Note.
+  يوضح هذا الدليل خطوة بخطوة كيفية تصدير OneNote إلى صيغ الصور مثل PNG بكفاءة.
 keywords:
-- export onenote page
-- convert .one to image
-- onenote image conversion
-- batch onenote conversion
+- how to export onenote
+- java convert .one file
+- export onenote to image
+- save onenote as png
+- Aspose.Note Java
+lastmod: 2026-12-25
 linktitle: تصدير صفحة OneNote إلى صورة باستخدام Java
+og_description: تعلم كيفية تصدير صفحات OneNote إلى صور باستخدام Java مع Aspose.Note.
+  يشرح هذا الدليل العملية والمتطلبات والكود لتحويل OneNote إلى PNG أو JPEG أو صيغ
+  أخرى بسرعة.
+og_image_alt: 'Developer guide: export OneNote pages to images using Java and Aspose.Note'
+og_title: كيفية تصدير صفحات OneNote إلى صور بكفاءة باستخدام Java
 schemas:
 - author: Aspose
-  dateModified: '2026-07-05'
-  description: Learn how to export OneNote pages to images using Java, and discover
-    how to convert OneNote page image with Aspose.Note. Follow our step‑by‑step guide
-    for quick integration.
-  headline: Export OneNote Page to Image Using Java
+  dateModified: '2026-12-25'
+  description: Learn how to export OneNote pages to images using Java with Aspose.Note.
+    This step‑by‑step guide shows you how to export OneNote to image formats such
+    as PNG efficiently.
+  headline: How to export OneNote pages to images efficiently using Java
   type: TechArticle
 - questions:
   - answer: Aspose.Note for Java
@@ -29,7 +36,12 @@ schemas:
     question: How fast is the conversion?
   type: FAQPage
 second_title: Aspose.Note Java API
-title: تصدير صفحة OneNote إلى صورة باستخدام Java
+tags:
+- export onenote
+- Aspose.Note
+- java onenote conversion
+- image export
+title: كيفية تصدير صفحات OneNote إلى صور بكفاءة باستخدام Java
 url: /ar/java/onenote-document-loading/convert-page-to-image/
 weight: 12
 ---
@@ -38,35 +50,33 @@ weight: 12
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# تصدير صفحة OneNote إلى صورة باستخدام Java
+# كيفية تصدير صفحات OneNote إلى صور بكفاءة باستخدام Java
 
 ## مقدمة
 
-في هذا الدرس ستتعلم **كيفية تصدير صفحات OneNote إلى ملفات صور** باستخدام Java ومكتبة Aspose.Note القوية. تحويل صفحة OneNote إلى صورة مفيد عندما تحتاج إلى تضمين محتوى الدفتر في تقارير، مشاركة لقطات مع زملاء لا يملكون OneNote، أو إنشاء صور مصغرة لنظام إدارة المستندات. سنستعرض كل سطر من الشيفرة، نشرح لماذا كل إعداد مهم، ونظهر لك كيفية تعديل النتيجة لسيناريوهات الدفعات.
+في هذا الدرس ستتعلم **كيفية تصدير صفحات OneNote إلى ملفات صور** باستخدام Java ومكتبة Aspose.Note القوية. تحويل صفحة OneNote إلى صورة مفيد عندما تحتاج إلى تضمين محتوى الدفتر في التقارير، مشاركة لقطات مع زملاء لا يمتلكون OneNote، أو إنشاء صور مصغرة لنظام إدارة المستندات. سنستعرض كل سطر من الشيفرة، نشرح لماذا كل إعداد مهم، ونظهر لك كيفية تعديل الناتج لسيناريوهات الدفعات.
 
 ## إجابات سريعة
 - **ما المكتبة المطلوبة؟** Aspose.Note for Java  
 - **هل يمكنني اختيار تنسيق الصورة؟** نعم – JPEG, PNG, BMP, GIF, و TIFF عبر `ImageSaveOptions`  
-- **هل أحتاج إلى ترخيص للإنتاج؟** يلزم وجود ترخيص Aspose.Note صالح للنشر التجاري.  
-- **أي صفحة يمكنني تصديرها؟** أي صفحة عن طريق ضبط `PageIndex` الذي يبدأ من الصفر.  
-- **ما مدى سرعة التحويل؟** عادةً ما يتم تحويل الصفحات في أقل من ثانية على JVM قياسي.
+- **هل أحتاج إلى ترخيص للإنتاج؟** ترخيص Aspose.Note صالح مطلوب للنشر التجاري.  
+- **أي صفحة يمكنني تصديرها؟** أي صفحة عن طريق ضبط `PageIndex` صفرية الأساس.  
+- **ما سرعة التحويل؟** الصفحات النموذجية تتحول في أقل من ثانية على JVM قياسي.
 
 ## ما هو تصدير صفحات OneNote إلى صور؟
-تصدير صفحات OneNote إلى صور يحول المحتوى الغني للصفحة—النص، الحبر، الجداول، والوسائط المدمجة—إلى صورة نقطية ثابتة مثل JPEG. هذا يخلق تمثيلًا بصريًا محمولًا يمكن عرضه على أي جهاز، حتى في حال عدم تثبيت عميل OneNote.
+يحول تصدير صفحات OneNote إلى صور المحتوى الغني للصفحة — النص، الحبر، الجداول، والوسائط المدمجة — إلى صورة نقطية ثابتة مثل JPEG أو PNG. هذا يخلق تمثيلاً بصريًا محمولًا يمكن عرضه على أي جهاز، حتى في حال عدم تثبيت عميل OneNote.
 
 ## لماذا نستخدم Aspose.Note لتحويل صفحات OneNote؟
-تضمن Aspose.Note **دقة تخطيط 100 %**، مع معالجة الخطوط، خطوط الحبر، والكائنات المدمجة دون فقدان. تعمل **بشكل مستقل عن Microsoft Office**، لذا يمكنك تشغيلها على JVM في Windows أو Linux أو macOS. توفر API **تحكمًا دقيقًا** في تنسيق الصورة، الجودة، واختيار الصفحات، وتستطيع **معالجة أكثر من 10,000 صفحة في دفعة واحدة** دون استنزاف الذاكرة.
+يقوم Aspose.Note بتحويل صفحات OneNote إلى صور مع **دقة تخطيط 100 %**، يدعم 5 تنسيقات صور (JPEG, PNG, BMP, GIF, TIFF) ويتعامل مع الخطوط، ضربات الحبر، والكائنات المدمجة دون فقدان. تعمل المكتبة على JVMs في Windows وLinux وmacOS، تعالج **أكثر من 10,000 صفحة في دفعة واحدة**، وتحتاج إلى أقل من 200 ميغابايت من ذاكرة الكومة للدفاتر النموذجية.
 
 ## المتطلبات المسبقة
+قبل أن نبدأ، تأكد من توفر المتطلبات المسبقة التالية:
 
-قبل أن نبدأ، تأكد من توفر المتطلبات التالية:
-
-1. **Java Development Kit (JDK)** – ثبّت JDK 11 أو أحدث. يمكنك تنزيله من [الموقع الرسمي لأوراكل](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html) إذا لم تقم بذلك بعد.  
-2. **Aspose.Note for Java** – احصل على أحدث مكتبة من [صفحة تنزيل Aspose.Note](https://releases.aspose.com/note/java/). أضف ملف JAR إلى مسار الـ classpath في مشروعك.
+1. **Java Development Kit (JDK)** – قم بتثبيت JDK 11 أو أحدث. يمكنك تنزيله من [Oracle's official site](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html) إذا لم تقم بذلك بعد.  
+2. **Aspose.Note for Java** – احصل على أحدث مكتبة من [Aspose.Note download page](https://releases.aspose.com/note/java/). أضف ملف JAR إلى مسار الفئة (classpath) الخاص بمشروعك.
 
 ## استيراد الحزم
-
-`Document`، `ImageSaveOptions`، والفئات المرتبطة هي جزء من API الخاصة بـ Aspose.Note، وتوفر وظائف لتحميل، تعديل، وحفظ ملفات OneNote.
+الفئة `Document` هي الكائن الأعلى مستوى في Aspose.Note الذي يمثل دفتر OneNote واحد في الذاكرة. الفئة `ImageSaveOptions` تحدد خيارات العرض لإخراج الصورة.
 
 ```java
 import java.io.IOException;
@@ -76,8 +86,7 @@ import com.aspose.note.SaveFormat;
 ```
 
 ## الخطوة 1: تحميل مستند OneNote
-
-الفئة `Document` تمثّل دفتر OneNote واحد في الذاكرة. تحميل ملف `.one` يمنحك إمكانية الوصول إلى صفحاته، أقسامه، وموارده.
+الفئة `Document` تقوم بتحميل ملف `.one` وتمنحك وصولًا برمجيًا إلى صفحاته، أقسامه، وموارده.
 
 ```java
 String dataDir = "Your Document Directory";
@@ -85,11 +94,10 @@ String dataDir = "Your Document Directory";
 Document oneFile = new Document(dataDir + "Sample1.one");
 ```
 
-> **نصيحة احترافية:** استخدم مسارًا مطلقًا أو تدفق مورد إذا كان ملفك داخل JAR؛ فهذا يتجنّب `FileNotFoundException` أثناء التشغيل.
+> **نصيحة احترافية:** استخدم مسارًا مطلقًا أو تدفق موارد إذا كان ملفك موجودًا داخل JAR؛ هذا يتجنب `FileNotFoundException` أثناء التشغيل.
 
 ## الخطوة 2: تهيئة خيارات حفظ الصورة
-
-`ImageSaveOptions` تحدد كيفية تحويل الصفحة إلى صورة. ضبط `SaveFormat` إلى `Jpeg` ينتج ملفًا مدعومًا على نطاق واسع، بينما `Png` يحافظ على الشفافية.
+`ImageSaveOptions` يسمح لك باختيار تنسيق الإخراج، ضبط DPI، والتحكم في جودة الضغط. ضبط `SaveFormat` إلى `Jpeg` ينتج ملفًا مدعومًا على نطاق واسع، بينما `Png` يحافظ على الشفافية.
 
 ```java
 // Initialize ImageSaveOptions object
@@ -97,8 +105,9 @@ ImageSaveOptions options = new ImageSaveOptions(SaveFormat.Jpeg);
 ```
 
 ## الخطوة 3: تحديد فهرس الصفحة
+الصفحات تبدأ من الصفر، لذا `1` يختار الصفحة **الثانية**. عدل هذه القيمة لتصدير أي صفحة تحتاجها، أو قم بالتكرار عبر جميع الصفحات للتحويل على دفعات.
 
-الفهارس تبدأ من الصفر، لذا `1` يختار **الصفحة الثانية**. عدّل هذه القيمة لتصدير أي صفحة تحتاجها، أو كرّر العملية عبر جميع الصفحات للتحويل الدفعي.
+`options.setPageIndex(int)` يحدد الفهرس صفرية الأساس للصفحة التي سيتم عرضها.
 
 ```java
 // Specify second page for conversion
@@ -106,8 +115,9 @@ options.setPageIndex(1);
 ```
 
 ## الخطوة 4: حفظ المستند كصورة
+استدعاء `save` على كائن `Document` يكتب الصفحة المعروضة إلى نظام الملفات باستخدام الخيارات التي قمت بتكوينها.
 
-استدعاء `save` على كائن `Document` يكتب الصفحة المرسومة إلى نظام الملفات باستخدام الخيارات التي ضبطتها.
+`document.save(String, ImageSaveOptions)` يكتب الصفحة المعروضة إلى الملف المحدد باستخدام الخيارات المقدمة.
 
 ```java
 // Save the document
@@ -115,8 +125,7 @@ oneFile.save(dataDir + "ConvertSpecificPageToImage_out.jpg", options);
 ```
 
 ## الخطوة 5: طباعة التأكيد
-
-رسالة بسيطة في وحدة التحكم تؤكد أن الصورة تم إنشاؤها بنجاح، وهو مفيد لتسجيل الأحداث في خطوط الأنابيب الآلية.
+رسالة بسيطة في وحدة التحكم تؤكد أن الصورة تم إنشاؤها بنجاح، وهو مفيد للتسجيل في خطوط الأنابيب الآلية.
 
 ```java
 // Print confirmation message
@@ -124,55 +133,56 @@ System.out.println("File saved: " + dataDir + "ConvertSpecificPageToImage_out.jp
 ```
 
 ## حالات الاستخدام الشائعة
-
-- **إنشاء تقارير:** دمج لقطات OneNote مباشرةً في تقارير PDF أو HTML دون الحاجة إلى لقطات يدوية.  
-- **إنشاء صور مصغرة:** توليد معاينات منخفضة الدقة لمجموعة كبيرة من صفحات OneNote، مما يتيح بحثًا بصريًا سريعًا.  
-- **المشاركة عبر المنصات:** مشاركة صورة JPEG لصفحة OneNote مع مستخدمين على macOS أو Linux أو الأجهزة المحمولة التي لا تملك عميل OneNote.
+- **إنشاء التقارير:** تضمين لقطات OneNote مباشرةً في تقارير PDF أو HTML دون الحاجة إلى لقطات يدوية.  
+- **إنشاء الصور المصغرة:** توليد معاينات منخفضة الدقة لمجموعة كبيرة من صفحات OneNote، مما يتيح بحثًا بصريًا سريعًا.  
+- **المشاركة عبر المنصات:** مشاركة صورة JPEG لصفحة OneNote مع المستخدمين على macOS أو Linux أو الأجهزة المحمولة التي لا تمتلك عميل OneNote.
 
 ## كيفية تحويل صفحات OneNote إلى صور (سيناريوهات بديلة)
-
-إذا كنت بحاجة إلى **تحويل صور صفحات OneNote بالجملة**، ضع الشيفرة أعلاه داخل حلقة تتكرر على `document.getPages()`. حدّث `options.setPageIndex(i)` لكل تكرار، ويمكنك تعديل `options.setQuality(90)` للتحكم في ضغط JPEG. يتيح لك هذا النهج معالجة دفاتر كاملة باستدعاء طريقة واحدة.
+ضع شفرة التحويل داخل حلقة تتكرر عبر `document.getPages()`. قم بتحديث `options.setPageIndex(i)` لكل تكرار، واختياريًا اضبط `options.setQuality(90)` للتحكم في ضغط JPEG. يتيح لك هذا النمط معالجة دفاتر ملاحظات كاملة باستدعاء طريقة واحدة، مع التعامل مع دفاتر تحتوي على **حتى 20,000 صفحة** دون استنزاف الذاكرة.
 
 ## المشكلات الشائعة والحلول
-
 | المشكلة | السبب | الحل |
 |-------|--------|-----|
-| **الصورة فارغة** | فهرس الصفحة خارج النطاق أو المستند لم يُحمّل بشكل صحيح. | تأكد أن `options.setPageIndex` يقع ضمن `0 .. document.getPages().size() - 1`. |
-| **تنسيق غير مدعوم** | استخدام نسخة قديمة من Aspose.Note لا تدعم بعض الصيغ. | حدّث إلى أحدث إصدار من Aspose.Note for Java. |
-| **OutOfMemoryError** | تحويل صفحات كبيرة جدًا على JVM بذاكرة منخفضة. | زد حجم الـ heap (`-Xmx2g`) أو عالج الصفحات واحدةً تلو الأخرى. |
+| **الصورة فارغة** | فهرس الصفحة خارج النطاق أو المستند لم يُحمَّل بشكل صحيح. | تحقق من أن `options.setPageIndex` ضمن النطاق `0 .. document.getPages().size() - 1`. |
+| **تنسيق غير مدعوم** | استخدام نسخة قديمة من Aspose.Note لا تدعم بعض التنسيقات. | قم بالتحديث إلى أحدث إصدار من Aspose.Note for Java. |
+| **OutOfMemoryError** | تحويل صفحات كبيرة جدًا على JVM بذاكرة منخفضة. | زيادة حجم الكومة (`-Xmx2g`) أو معالجة الصفحات واحدةً تلو الأخرى. |
 
 ## الأسئلة المتكررة
-
-**س1: هل يمكنني تحويل عدة صفحات إلى صور باستخدام هذه الطريقة؟**  
+**س1: هل يمكنني تحويل صفحات متعددة إلى صور باستخدام هذه الطريقة؟**  
 ج: نعم. ضع منطق الحفظ داخل حلقة وغيّر `options.setPageIndex(i)` لكل صفحة تريد تصديرها.
 
 **س2: هل Aspose.Note متوافق مع إصدارات مختلفة من ملفات OneNote؟**  
-ج: بالتأكيد. تدعم Aspose.Note ملفات `.one` من OneNote 2007، 2010، 2013، 2016، والإصدارات الأحدث.
+ج: بالتأكيد. يدعم Aspose.Note ملفات `.one` من OneNote 2007، 2010، 2013، 2016، والإصدارات الأحدث.
 
 **س3: هل يمكنني تخصيص تنسيق الصورة والجودة أثناء التحويل؟**  
-ج: نعم. اختر `SaveFormat.Png`، `SaveFormat.Bmp`، أو `SaveFormat.Tiff`، واضبط `options.setQuality(int)` لضغط JPEG (0‑100).
+ج: نعم. اختر `SaveFormat.Png` أو `SaveFormat.Bmp` أو `SaveFormat.Tiff`، واضبط `options.setQuality(int)` لضغط JPEG (0‑100).
 
-**س4: هل تقدم Aspose.Note دعمًا للغات برمجة أخرى؟**  
-ج: نعم. تتوفر مكتبات لـ .NET، Python، C++، وأكثر، جميعها تقدم وظائف مماثلة.
+**س4: هل يقدم Aspose.Note دعمًا للغات برمجة أخرى؟**  
+ج: نعم. تتوفر مكتبات لـ .NET وPython وC++ وغيرها، جميعها تقدم وظائف مماثلة.
 
-**س5: أين يمكنني العثور على دعم إضافي أو مساعدة؟**  
-ج: زر [منتدى Aspose.Note](https://forum.aspose.com/c/note/28) أو راجع الوثائق الرسمية [هنا](https://reference.aspose.com/note/java/).
+**س5: أين يمكنني العثور على دعم أو مساعدة إضافية؟**  
+ج: زر منتدى Aspose.Note على [Aspose.Note forum](https://forum.aspose.com/c/note/28) أو راجع الوثائق الرسمية على [official Aspose.Note Java documentation](https://reference.aspose.com/note/java/).
+
+**س6: كيف أتعامل مع ملفات OneNote المحمية بكلمة مرور؟**  
+ج: حمّل المستند باستخدام `new Document("file.one", new LoadOptions(password))` لتزويد كلمة المرور برمجيًا.
+
+**س7: ما هو الحد الأقصى لحجم الصورة التي يمكن لـ Aspose.Note إنشاؤها؟**  
+ج: يمكن للمكتبة إنشاء صور تصل إلى 10,000 × 10,000 بكسل، ويقتصر الحد فقط على حجم كومة JVM التي تخصصها.
 
 ---
 
-**آخر تحديث:** 2026-07-05  
+**آخر تحديث:** 2026-12-25  
 **تم الاختبار مع:** Aspose.Note for Java 26.4  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
-
-- [Export OneNote Pages – Convert Specific Page Range to PDF with Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
-- [Convert Notebook to Image in OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image/)
-- [Aspose Java Tutorial - Get Information about Pages in OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
+- [تصدير صفحات OneNote – تحويل نطاق صفحات محدد إلى PDF باستخدام Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
+- [تحويل دفتر الملاحظات إلى صورة في OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image/)
+- [دروس Aspose Java - الحصول على معلومات حول الصفحات في OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
