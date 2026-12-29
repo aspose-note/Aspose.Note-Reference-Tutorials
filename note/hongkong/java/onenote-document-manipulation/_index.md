@@ -8,20 +8,6 @@ url: /zh-hant/java/onenote-document-manipulation/
 weight: 21
 ---
 
-撰寫時的最新版本）"
-
-**Author:** Aspose -> "**作者：** Aspose"
-
-Make sure to keep bold formatting.
-
-Now ensure all shortcodes and markdown remain.
-
-Check for any code blocks: none.
-
-Check for images: none.
-
-Now produce final content.
-
 # Aspose Note Java – 建立 OneNote 文件（Java）
 
 Aspose.Note for Java（通常稱為 **aspose note java**）為開發人員提供功能強大、完整管理的 API，可用於建立、編輯及自動化 OneNote 檔案，且無需桌面應用程式。**在本指南中，您將學習如何使用 Aspose.Note 於 Java 建立 OneNote 文件**，無論您是需要產生會議記錄、製作培訓手冊，或批次處理現有筆記本。

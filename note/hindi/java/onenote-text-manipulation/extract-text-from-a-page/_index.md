@@ -10,23 +10,6 @@ url: /hi/java/onenote-text-manipulation/extract-text-from-a-page/
 weight: 16
 ---
 
-ed With:** Aspose.Note for Java 24.10 (latest at time of writing)  
-**Author:** Aspose  
-
-We need to translate the last lines? The instruction says translate all text content. So translate "Last Updated", "Tested With", "Author". Keep dates unchanged.
-
-Translate:
-
-**Last Updated:** 2026-03-08 -> "**अंतिम अपडेट:** 2026-03-08"
-
-**Tested With:** Aspose.Note for Java 24.10 (latest at time of writing) -> "**परीक्षित संस्करण:** Aspose.Note for Java 24.10 (लेखन समय पर नवीनतम)"
-
-**Author:** Aspose -> "**लेखक:** Aspose"
-
-Make sure to keep bold formatting.
-
-Now produce final content with all shortcodes and markdown preserved.
-
 # OneNote पृष्ठ से टेक्स्ट निकालने का तरीका – Aspose.Note Java
 
 ## परिचय

@@ -10,10 +10,6 @@ url: /es/java/onenote-text-manipulation/extract-text-from-a-page/
 weight: 16
 ---
 
- as in original.
-
-Let's assemble.
-
 # Cómo extraer texto de OneNote de una página – Aspose.Note Java
 
 ## Introduction

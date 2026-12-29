@@ -10,12 +10,6 @@ url: /fr/java/onenote-text-manipulation/extract-text-from-a-page/
 weight: 16
 ---
 
-Now ensure we keep all shortcodes and code block placeholders unchanged.
-
-Also note rule 5: "For French, ensure proper RTL formatting if needed" - not needed.
-
-Now produce final content.
-
 # Comment extraire le texte OneNote d'une page – Aspose.Note Java
 
 ## Introduction

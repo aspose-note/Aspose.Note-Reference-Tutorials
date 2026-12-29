@@ -10,8 +10,6 @@ url: /nl/java/onenote-text-manipulation/create-chinese-numbered-list/
 weight: 13
 ---
 
-Now produce final content with all translations.
-
 # OneNote opslaan als PDF met Chinese genummerde lijst – Aspose.Note
 
 ## Introductie

@@ -10,12 +10,6 @@ url: /cs/java/onenote-text-manipulation/extract-text-from-a-page/
 weight: 16
 ---
 
- .one etc keep.
-
-Check for code block placeholders: keep.
-
-Now produce translation.
-
 # Jak extrahovat text z OneNote stránky – Aspose.Note Java
 
 ## Úvod

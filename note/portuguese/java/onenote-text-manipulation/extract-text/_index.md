@@ -9,12 +9,6 @@ url: /pt/java/onenote-text-manipulation/extract-text/
 weight: 17
 ---
 
- "Introdução"
-
-- etc.
-
-Let's produce.
-
 # Converter OneNote para Texto com Aspose.Note
 
 ## Introdução

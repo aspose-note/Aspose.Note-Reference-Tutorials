@@ -9,16 +9,6 @@ url: /tr/java/onenote-text-manipulation/extract-text/
 weight: 17
 ---
 
-Note files?" translate to Turkish.
-
-But we must keep URLs unchanged.
-
-Also the "Q:" and "A:" lines: translate the question and answer.
-
-Make sure to keep code block placeholders unchanged.
-
-Let's produce.
-
 # Aspose.Note ile OneNote’u Metne Dönüştürme
 
 ## Giriş
