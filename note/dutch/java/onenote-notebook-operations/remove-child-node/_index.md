@@ -165,12 +165,10 @@ U kunt een tijdelijke licentie voor Aspose.Note krijgen via [here](https://purch
 
 U kunt de volledige documentatie voor Aspose.Note for Java raadplegen via [here](https://reference.aspose.com/note/java/).
 
-**Aanvullende V&A**
-
-**V: Verwijdert het verwijderen van een knooppunt ook de onderliggende pagina's?**  
+### Q6: Verwijdert het verwijderen van een knooppunt ook de onderliggende pagina's?
 A: Ja. Wanneer u een sectieknooppunt verwijdert, worden alle pagina's die zich in die sectie bevinden ook verwijderd als onderdeel van de bewerking.
 
-**V: Kan ik een verwijdering ongedaan maken na het aanroepen van `removeChild`?**  
+### Q7: Kan ik een verwijdering ongedaan maken na het aanroepen van `removeChild`?
 A: Niet direct. Maak een back‑up van het notebook of het specifieke knooppunt vóór het verwijderen als u later wilt herstellen.
 
 ## Conclusie

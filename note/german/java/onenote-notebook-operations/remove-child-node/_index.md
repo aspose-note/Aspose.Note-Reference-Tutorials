@@ -166,12 +166,10 @@ Sie können eine temporäre Lizenz für Aspose.Note von [hier](https://purchase.
 
 Sie können die vollständige Dokumentation für Aspose.Note für Java [hier](https://reference.aspose.com/note/java/) einsehen.
 
-**Additional Q&A**
-
-**Q: Löscht das Entfernen eines Knotens auch seine Unterseiten?**  
+### Q6: Löscht das Entfernen eines Knotens auch seine Unterseiten?
 A: Ja. Wenn Sie einen Abschnittsknoten löschen, werden alle darin enthaltenen Seiten im Rahmen des Vorgangs entfernt.
 
-**Q: Kann ich ein Entfernen nach dem Aufruf von `removeChild` rückgängig machen?**  
+### Q7: Kann ich ein Entfernen nach dem Aufruf von `removeChild` rückgängig machen?
 A: Nicht direkt. Bewahren Sie eine Sicherung des Notizbuchs oder des spezifischen Knotens vor dem Löschen auf, falls Sie es später wiederherstellen müssen.
 
 ## Fazit

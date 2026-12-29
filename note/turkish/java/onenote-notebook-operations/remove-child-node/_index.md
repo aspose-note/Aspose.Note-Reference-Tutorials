@@ -157,12 +157,10 @@ Aspose.Note için geçici bir lisansı [buradan](https://purchase.aspose.com/tem
 ### S5: Aspose.Note for Java için ayrıntılı belgeleri nerede bulabilirim?
 Aspose.Note for Java için tam belgeleri [buradan](https://reference.aspose.com/note/java/) erişebilirsiniz.
 
-**Ek Soru&Cevap**
-
-**S: Bir düğümü kaldırmak aynı zamanda onun alt sayfalarını da siler mi?**  
+### Q6: Bir düğümü kaldırmak aynı zamanda onun alt sayfalarını da siler mi?
 C: Evet. Bir bölüm düğümünü sildiğinizde, o bölümde bulunan tüm sayfalar işlem kapsamında kaldırılır.
 
-**S: `removeChild` çağrısından sonra bir kaldırmayı geri alabilir miyim?**  
+### Q7: `removeChild` çağrısından sonra bir kaldırmayı geri alabilir miyim?
 C: Doğrudan değil. Daha sonra geri yüklemeniz gerekirse, silmeden önce defterin ya da belirli düğümün bir yedeğini tutun.
 
 ## Sonuç

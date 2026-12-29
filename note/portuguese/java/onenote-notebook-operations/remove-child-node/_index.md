@@ -164,10 +164,10 @@ Você pode obter uma licença temporária para Aspose.Note [aqui](https://purcha
 
 Você pode acessar a documentação completa do Aspose.Note for Java [aqui](https://reference.aspose.com/note/java/).
 
-**Q: Remover um nó também exclui suas páginas filhas?**  
+### Q6: Remover um nó também exclui suas páginas filhas?
 **A:** Sim. Quando você exclui um nó de seção, todas as páginas contidas nessa seção são removidas como parte da operação.
 
-**Q: Posso desfazer a remoção após chamar `removeChild`?**  
+### Q7: Posso desfazer a remoção após chamar `removeChild`?
 **A:** Não diretamente. Mantenha um backup do caderno ou do nó específico antes da exclusão se precisar restaurá‑lo posteriormente.
 
 ## Conclusão

@@ -159,12 +159,10 @@ Bạn có thể lấy giấy phép tạm thời cho Aspose.Note từ [tại đâ
 ### Q5: Tôi có thể tìm tài liệu chi tiết cho Aspose.Note cho Java ở đâu?
 Bạn có thể truy cập tài liệu đầy đủ cho Aspose.Note cho Java [tại đây](https://reference.aspose.com/note/java/).
 
-**Câu hỏi bổ sung**
-
-**Q: Việc xóa một nút có đồng thời xóa các trang con không?**  
+### Q6: Việc xóa một nút có đồng thời xóa các trang con không?
 A: Có. Khi bạn xóa một nút phần, tất cả các trang nằm trong phần đó sẽ bị xóa cùng trong quá trình thực hiện.
 
-**Q: Tôi có thể hoàn tác việc xóa sau khi gọi `removeChild` không?**  
+### Q7: Tôi có thể hoàn tác việc xóa sau khi gọi `removeChild` không?
 A: Không trực tiếp. Hãy giữ bản sao lưu của sổ hoặc nút cụ thể trước khi xóa nếu bạn cần khôi phục sau này.
 
 ## Kết luận

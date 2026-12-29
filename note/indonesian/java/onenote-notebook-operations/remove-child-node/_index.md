@@ -166,12 +166,10 @@ Anda dapat mendapatkan lisensi sementara untuk Aspose.Note dari [here](https://p
 
 Anda dapat mengakses dokumentasi lengkap untuk Aspose.Note untuk Java [here](https://reference.aspose.com/note/java/).
 
-**Pertanyaan Tambahan**
-
-**Q: Apakah menghapus node juga menghapus halaman anaknya?**  
+### Q6: Apakah menghapus node juga menghapus halaman anaknya?
 A: Ya. Ketika Anda menghapus node bagian, semua halaman yang terdapat dalam bagian tersebut dihapus sebagai bagian dari operasi.
 
-**Q: Bisakah saya membatalkan penghapusan setelah memanggil `removeChild`?**  
+### Q7: Bisakah saya membatalkan penghapusan setelah memanggil `removeChild`?
 A: Tidak secara langsung. Simpan cadangan notebook atau node spesifik sebelum penghapusan jika Anda perlu memulihkannya nanti.
 
 ## Kesimpulan

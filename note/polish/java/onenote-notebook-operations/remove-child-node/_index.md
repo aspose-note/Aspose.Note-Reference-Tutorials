@@ -164,12 +164,10 @@ Tymczasową licencję dla Aspose.Note możesz uzyskać [tutaj](https://purchase.
 
 Kompletną dokumentację Aspose.Note for Java znajdziesz [tutaj](https://reference.aspose.com/note/java/).
 
-**Dodatkowe pytania i odpowiedzi**
-
-**P: Czy usunięcie węzła usuwa również jego podstrony?**  
+### Q6: Czy usunięcie węzła usuwa również jego podstrony?
 O: Tak. Gdy usuniesz węzeł sekcji, wszystkie strony znajdujące się w tej sekcji zostaną usunięte w ramach tej operacji.
 
-**P: Czy mogę cofnąć usunięcie po wywołaniu `removeChild`?**  
+### Q7: Czy mogę cofnąć usunięcie po wywołaniu `removeChild`?
 O: Nie bezpośrednio. Przed usunięciem zachowaj kopię zapasową notesu lub konkretnego węzła, jeśli później będziesz potrzebował przywrócić go.
 
 ## Zakończenie

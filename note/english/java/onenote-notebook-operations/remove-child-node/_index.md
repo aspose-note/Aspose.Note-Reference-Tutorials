@@ -165,12 +165,10 @@ You can get a temporary license for Aspose.Note from [here](https://purchase.asp
 
 You can access the complete documentation for Aspose.Note for Java [here](https://reference.aspose.com/note/java/).
 
-**Additional Q&A**
-
-**Q: Does removing a node also delete its child pages?**  
+### Q6: Does removing a node also delete its child pages?
 A: Yes. When you delete a section node, all pages contained within that section are removed as part of the operation.
 
-**Q: Can I undo a removal after calling `removeChild`?**  
+### Q7: Can I undo a removal after calling `removeChild`?
 A: Not directly. Keep a backup of the notebook or the specific node before deletion if you need to restore it later.
 
 ## Conclusion

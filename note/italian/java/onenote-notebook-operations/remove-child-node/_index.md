@@ -166,10 +166,10 @@ Puoi ottenere una licenza temporanea per Aspose.Note da [qui](https://purchase.a
 
 Puoi accedere alla documentazione completa per Aspose.Note per Java [qui](https://reference.aspose.com/note/java/).
 
-**Q: La rimozione di un nodo elimina anche le sue pagine figlie?**  
+### Q6: La rimozione di un nodo elimina anche le sue pagine figlie?
 A: Sì. Quando elimini un nodo sezione, tutte le pagine contenute in quella sezione vengono rimosse come parte dell'operazione.
 
-**Q: Posso annullare una rimozione dopo aver chiamato `removeChild`?**  
+### Q7: Posso annullare una rimozione dopo aver chiamato `removeChild`?
 A: Non direttamente. Conserva un backup del notebook o del nodo specifico prima dell'eliminazione se devi ripristinarlo in seguito.
 
 ## Conclusione

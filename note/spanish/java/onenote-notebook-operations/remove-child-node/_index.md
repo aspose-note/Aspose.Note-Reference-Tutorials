@@ -165,12 +165,10 @@ Puedes obtener una licencia temporal para Aspose.Note desde [aquí](https://purc
 
 Puedes acceder a la documentación completa de Aspose.Note for Java [aquí](https://reference.aspose.com/note/java/).
 
-**Preguntas adicionales**
-
-**P: ¿Eliminar un nodo también borra sus páginas hijas?**  
+### Q6: ¿Eliminar un nodo también borra sus páginas hijas?
 R: Sí. Cuando eliminas un nodo de sección, todas las páginas contenidas dentro de esa sección se eliminan como parte de la operación.
 
-**P: ¿Puedo deshacer una eliminación después de llamar a `removeChild`?**  
+### Q7: ¿Puedo deshacer una eliminación después de llamar a `removeChild`?
 R: No directamente. Mantén una copia de seguridad del cuaderno o del nodo específico antes de la eliminación si necesitas restaurarlo más tarde.
 
 ## Conclusión

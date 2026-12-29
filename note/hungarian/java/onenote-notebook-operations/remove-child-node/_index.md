@@ -164,12 +164,10 @@ Ideiglenes licencet az Aspose.Note-hoz szerezhet [itt](https://purchase.aspose.c
 
 A teljes dokumentációt az Aspose.Note for Java-hoz elérheti [itt](https://reference.aspose.com/note/java/).
 
-**További kérdések és válaszok**
-
-**Q: A csomópont eltávolítása törli-e a gyermekoldalakat is?**  
+### Q6: A csomópont eltávolítása törli-e a gyermekoldalakat is?
 A: Igen. Ha egy szakasz csomópontot töröl, az adott szakaszban lévő összes oldal is eltávolításra kerül a művelet részeként.
 
-**Q: Visszavonhatom az eltávolítást a `removeChild` meghívása után?**  
+### Q7: Visszavonhatom az eltávolítást a `removeChild` meghívása után?
 A: Nem közvetlenül. Tartson biztonsági mentést a jegyzetfüzetről vagy a konkrét csomópontról a törlés előtt, ha később vissza szeretné állítani.
 
 ## Következtetés

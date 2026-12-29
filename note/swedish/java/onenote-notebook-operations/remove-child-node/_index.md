@@ -164,12 +164,10 @@ Du kan få en tillfällig licens för Aspose.Note från [here](https://purchase.
 
 Du kan komma åt den kompletta dokumentationen för Aspose.Note för Java [here](https://reference.aspose.com/note/java/).
 
-**Additional Q&A**
-
-**Q: Tar bort en nod också dess barn‑sidor?**  
+### Q6: Tar bort en nod också dess barn‑sidor?
 A: Ja. När du tar bort en sektion‑nod tas alla sidor som finns i den sektionen bort som en del av operationen.
 
-**Q: Kan jag ångra en borttagning efter att ha anropat `removeChild`?**  
+### Q7: Kan jag ångra en borttagning efter att ha anropat `removeChild`?
 A: Inte direkt. Spara en backup av anteckningsboken eller den specifika noden innan borttagning om du behöver återställa den senare.
 
 ## Slutsats
