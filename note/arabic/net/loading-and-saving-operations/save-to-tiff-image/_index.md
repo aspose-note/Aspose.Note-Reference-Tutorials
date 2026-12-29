@@ -7,10 +7,6 @@ weight: 27
 url: /ar/net/loading-and-saving-operations/save-to-tiff-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احفظ في صورة TIFF في Aspose.Note
 
 ## مقدمة
@@ -137,9 +133,3 @@ A1: نعم، يمكنك ضبط معلمة الجودة عند الحفظ باس�
 ### س5: هل هناك نسخة تجريبية متاحة لـ Aspose.Note؟
 
 ج5: نعم، يمكنك الحصول على نسخة تجريبية مجانية من Aspose.Note من[هنا](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

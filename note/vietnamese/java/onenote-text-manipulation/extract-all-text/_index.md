@@ -10,10 +10,6 @@ url: /vi/java/onenote-text-manipulation/extract-all-text/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi OneNote Sang Văn Bản Thuần – Trích Xuất Tất Cả Văn Bản Với Aspose.Note
 
 ## Giới thiệu
@@ -113,13 +109,6 @@ A: Aspose.Note cho Java được thiết kế để xử lý các tệp OneNote 
 
 ### Q: Tôi có thể tìm thêm hỗ trợ hoặc thảo luận cộng đồng ở đâu?
 A: Truy cập [Aspose.Note forum](https://forum.aspose.com/c/note/28) để được hỗ trợ và thảo luận.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

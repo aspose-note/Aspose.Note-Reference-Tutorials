@@ -65,10 +65,6 @@ url: /ar/net/loading-and-saving-operations/page-splitting/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل OneNote إلى PDF مع تقسيم الصفحات في Aspose.Note
 
 ## مقدمة
@@ -182,11 +178,3 @@ doc.Save(outputFilePath, pdfSaveOptions);
 - [تحويل دفاتر الملاحظات إلى PDF في Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [تحويل دفاتر الملاحظات إلى PDF مع الخيارات في Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [تحويل دفاتر الملاحظات إلى PDF (مسطح) في Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-flattened/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

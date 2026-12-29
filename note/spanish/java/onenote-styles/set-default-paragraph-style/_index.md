@@ -52,10 +52,6 @@ url: /es/java/onenote-styles/set-default-paragraph-style/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer tamaño de fuente predeterminado en OneNote – Establecer estilo de párrafo predeterminado en OneNote
 
 ## Introducción
@@ -230,10 +226,3 @@ A: Sí, puede acceder a una prueba gratuita de Aspose.Note desde el [website](ht
 - [Cambiar estilo de texto en OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Establecer estilo de párrafo al crear documento OneNote en Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Establecer configuración regional predeterminada en OneNote – Aspose.Note Java](/note/java/onenote-notebook-operations/working-with-locales/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ja/java/onenote-text-manipulation/extract-text-from-a-page/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ページから OneNote テキストを抽出する方法 – Aspose.Note Java
 
 ## Introduction
@@ -121,13 +117,6 @@ Aspose.Note は主に Java をサポートしていますが、.NET など他の
 
 ### Do I need a temporary license for Aspose.Note for Java?
 一時的なライセンスが必要な場合は、[here](https://purchase.aspose.com/temporary-license/) から取得できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

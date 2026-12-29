@@ -7,10 +7,6 @@ weight: 29
 url: /sv/net/loading-and-saving-operations/save-with-default-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara med standardinställningar i Aspose.Note
 
 ## Introduktion
@@ -92,9 +88,3 @@ A3: Absolut! Aspose.Note erbjuder robusta funktioner och prestanda, vilket gör 
 ### F5: Kan jag prova Aspose.Note innan jag köper?
 
  S5: Ja, du kan ladda ner en gratis testversion från[hemsida](https://releases.aspose.com/) för att utforska Aspose.Notes funktioner innan du gör ett köp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

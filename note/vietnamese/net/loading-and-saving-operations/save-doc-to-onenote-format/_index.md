@@ -61,10 +61,6 @@ url: /vi/net/loading-and-saving-operations/save-doc-to-onenote-format/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tệp onenote bằng lập trình với Aspose.Note
 
 ## Giới thiệu
@@ -168,11 +164,3 @@ doc.Save(dataDir + outputFile);
 - [Tạo tài liệu Văn bản Định dạng phong phú với Aspose.Note cho .NET](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
 - [Tạo tài liệu OneNote & Đính kèm tệp bằng Đường dẫn sử dụng API Aspose.Note](/note/net/attachments/attach-file-by-path/)
 - [Tạo tài liệu OneNote và Chèn hình ảnh sử dụng Aspose.Note](/note/net/images/build-doc-insert-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

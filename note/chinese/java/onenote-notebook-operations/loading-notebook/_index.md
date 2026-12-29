@@ -60,10 +60,6 @@ url: /zh/java/onenote-notebook-operations/loading-notebook/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 OneNote 文档（Java） – 使用 Aspose.Note 加载笔记本
 
 ## 介绍
@@ -200,11 +196,3 @@ A: 完全可以。加载 `Document` 后，遍历其 `Page` 对象并通过 `getI
 - [How to Create OneNote Notebook - Aspose.Note](/note/java/onenote-notebook-operations/create-notebook/)
 - [Create Notebook Object and Load OneNote File with Options - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Instant Loading OneNote Notebook – Aspose.Note for Java](/note/java/onenote-notebook-operations/load-notebook-instantly/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

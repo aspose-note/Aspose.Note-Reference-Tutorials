@@ -49,10 +49,6 @@ url: /cs/java/onenote-text-manipulation/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahujte veškerý text v OneNote a manipulujte s textem OneNote
 
 ## Úvod
@@ -205,10 +201,3 @@ Naučte se, jak nastavit názvy stránek ve stylu Microsoft OneNote pomocí Aspo
 - [Jak extrahovat text OneNote ze stránky – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [Extrahovat text v OneNote – Číst formátovaný text ze sešitu OneNote pomocí Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Extrahovat text řádku z tabulky OneNote pomocí Aspose.Note for Java – extrahovat text řádku v OneNote](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /fr/net/notebook-operations/convert-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir des blocs-notes en image dans Aspose Note .NET
 
 ## Introduction
@@ -87,9 +83,3 @@ A3 : Oui, vous pouvez télécharger une version d'essai gratuite à partir de[
 ### Q5 : Puis-je utiliser Aspose.Note pour .NET dans des projets commerciaux ?
 
  A5 : Oui, vous pouvez acheter une licence auprès de[ici](https://purchase.aspose.com/buy) pour utiliser Aspose.Note pour .NET dans des projets commerciaux.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

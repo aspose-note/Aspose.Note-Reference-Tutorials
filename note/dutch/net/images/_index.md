@@ -15,10 +15,6 @@ url: /nl/net/images/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding invoegen in OneNote – OneNote-afbeeldingsmanipulatie beheersen
 
 ## Introductie
@@ -97,10 +93,3 @@ Leer hoe je naadloos afbeeldingen in Aspose.Note‑documenten kunt invoegen met 
 **Last Updated:** 2026-04-06  
 **Tested With:** Aspose.Note for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

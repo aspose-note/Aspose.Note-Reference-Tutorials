@@ -52,10 +52,6 @@ url: /ar/java/onenote-tag-operations/generate-template-for-meeting-notes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مربعات اختيار OneNote وإنشاء قالب ملاحظات في Java
 
 ## مقدمة
@@ -250,10 +246,3 @@ d.save(Paths.get(dataDir, "meetingNotes.one").toString());
 - [إضافة علامات إلى OneNote – إنشاء مستند OneNote مع علامات باستخدام Aspose.Note](/note/java/onenote-tag-operations/)
 - [كيفية تخصيص أنماط OneNote باستخدام Aspose.Note for Java](/note/java/onenote-styles/)
 - [إنشاء مستند OneNote Java – درس Aspose Note Java](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

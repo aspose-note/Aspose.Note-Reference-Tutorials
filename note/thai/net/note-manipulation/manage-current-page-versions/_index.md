@@ -7,10 +7,6 @@ weight: 17
 url: /th/net/note-manipulation/manage-current-page-versions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # พุชและจัดการเวอร์ชันของเพจปัจจุบันใน Aspose.Note
 
 ## การแนะนำ
@@ -96,9 +92,3 @@ A4: ใช่ Aspose.Note สำหรับ .NET มี API ที่ครอ�
 ### คำถามที่ 5: ฉันสามารถทำให้กระบวนการพุชเวอร์ชันเพจโดยใช้ Aspose.Note สำหรับ .NET เป็นแบบอัตโนมัติได้หรือไม่
 
 A5: แน่นอน! Aspose.Note สำหรับ .NET นำเสนอความสามารถอัตโนมัติที่แข็งแกร่ง ช่วยให้คุณสามารถรวมการควบคุมเวอร์ชันเข้ากับแอปพลิเคชันของคุณได้อย่างราบรื่น
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

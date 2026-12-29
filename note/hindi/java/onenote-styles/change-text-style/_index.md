@@ -62,10 +62,6 @@ url: /hi/java/onenote-styles/change-text-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote में फ़ॉन्ट आकार बदलें - Aspose.Note
 
 ## परिचय
@@ -190,9 +186,3 @@ System.out.printf("File saved: %s\n", "Your Document Directory/ChangeTextStyle_o
 - [OneNote में डिफ़ॉल्ट पैराग्राफ स्टाइल सेट करें - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [OneNote में टेक्स्ट के लिए प्रूफिंग लैंग्वेज सेट करें - Aspose.Note](/note/java/onenote-text-manipulation/set-proofing-language-for-text/)
 - [Microsoft OneNote स्टाइल में पेज टाइटल सेट करना - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

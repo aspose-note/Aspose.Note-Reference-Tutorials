@@ -51,10 +51,6 @@ url: /zh/net/hyperlinks/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Note for .NET 中添加超链接
 
 在本教程中，您将学习 **如何添加超链接** 到 Aspose.Note 文档，使用 .NET API，使您能够 **创建交互式笔记** 体验，引导读者访问外部资源、相关页面或 OneNote 部分。我们将逐步讲解概念、实际操作以及最佳实践，让您在几分钟内提升文档的交互性。
@@ -135,11 +131,3 @@ A: 在附加 `Hyperlink` 之前，对段落应用 `RichText` 样式；视觉外�
 - [在 Aspose.Note 文档中添加超链接](/note/net/hyperlinks/add-hyperlinks/)
 - [在 Aspose.Note 中插入带超链接的图像](/note/net/images/insert-image-hyperlink/)
 - [使用 Aspose.Note 创建带富文本的文档](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /ko/java/onenote-page-manipulation/insert-pages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote에 페이지 추가 - Aspose.Note
 
 ## 소개
@@ -236,14 +232,7 @@ A: 예. 페이지 여백, 배경 색, 기본 글꼴을 설정하고 API를 통�
 **테스트 환경:** Aspose.Note for Java 24.11  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Microsoft OneNote 스타일에서 페이지 제목 설정 - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
 - [Aspose Java 튜토리얼 - OneNote 페이지 정보 가져오기 - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

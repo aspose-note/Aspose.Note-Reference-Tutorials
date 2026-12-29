@@ -14,10 +14,6 @@ url: /cs/java/onenote-page-manipulation/create-document-with-root-and-sub-pages/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit OneNote jako PDF a přidat podstránky
 
 ## Úvod
@@ -214,10 +210,3 @@ Organizace vašich OneNote sešitů s jasnou hierarchickou strukturou a jejich e
 **Poslední aktualizace:** 2026-04-30  
 **Testováno s:** Aspose.Note for Java 24.11 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

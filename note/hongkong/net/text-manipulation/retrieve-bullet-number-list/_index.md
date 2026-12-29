@@ -7,10 +7,6 @@ weight: 23
 url: /zh-hant/net/text-manipulation/retrieve-bullet-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 檢索 Aspose.Note 文字中的項目符號或編號列表
 
 ## 介紹
@@ -93,9 +89,3 @@ Aspose.Note 主要支援 .NET，但該程式庫還有其他針對不同平台和
 您可以探索並尋求幫助[Aspose.Note 論壇](https://forum.aspose.com/c/note/28)對於您可能遇到的任何疑問或問題。
 ### Aspose.Note for .NET 有免費試用版嗎？
 是的，您可以存取 Aspose.Note for .NET 的免費試用版[這裡](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

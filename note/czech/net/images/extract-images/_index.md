@@ -13,10 +13,6 @@ url: /cs/net/images/extract-images/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat obrázky z dokumentů Aspose.Note
 
 ## Úvod
@@ -140,10 +136,3 @@ Po provedení výše uvedených kroků nyní víte **jak extrahovat obrázky** z
 **Poslední aktualizace:** 2026-04-06  
 **Testováno s:** Aspose.Note 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

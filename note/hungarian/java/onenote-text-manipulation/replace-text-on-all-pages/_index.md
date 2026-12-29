@@ -83,10 +83,6 @@ url: /hu/java/onenote-text-manipulation/replace-text-on-all-pages/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote mentése PDF-ként és szöveg cseréje az összes oldalon – Aspose.Note
 
 ## Bevezetés
@@ -222,11 +218,3 @@ A: Igen, az Aspose.Note for Java-t a [Aspose.Note purchase page](https://purchas
 - [Használja az Aspose.Note for Java-t OneNote PDF-ként mentéshez meghatározott betűkészlet alrendszerrel](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [Specifikus oldalak PDF-ként mentése OneNote-ban – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [OneNote konvertálása PDF-re oldalbeállítások használatával az Aspose.Note for Java-val](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

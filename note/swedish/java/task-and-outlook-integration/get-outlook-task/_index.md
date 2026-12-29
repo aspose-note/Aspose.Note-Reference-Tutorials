@@ -13,10 +13,6 @@ url: /sv/java/task-and-outlook-integration/get-outlook-task/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta Outlook‑uppgift i OneNote - Aspose.Note
 
 ## Introduktion
@@ -131,10 +127,3 @@ A: Du kan hitta exempel‑dokument i Aspose.Note‑dokumentationen [here](https:
 **Senast uppdaterad:** 2026-04-01  
 **Testad med:** Aspose.Note for Java 24.12 (senaste vid skrivtillfället)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

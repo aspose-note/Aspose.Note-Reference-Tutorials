@@ -61,10 +61,6 @@ url: /cs/java/onenote-java-integration/attach-file-and-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření OneNote dokumentu v Javě: Připojení souboru a nastavení ikony
 
 OneNote je populární nástroj pro psaní poznámek a organizaci informací a s **Aspose.Note for Java** můžete **programově vytvořit OneNote dokument v Javě**. V tomto tutoriálu vás provedeme připojením souboru a nastavením vlastní ikony, aby vaše poznámky vypadaly úhledně a byly okamžitě rozpoznatelné. Na konci pochopíte, proč tento přístup šetří čas a jak se čistě integruje do jakéhokoli Java projektu.
@@ -226,11 +222,3 @@ Aspose.Note podporuje **více než 50** vstupních a výstupních formátů, dok
 - [Nastavit styl odstavce při vytváření OneNote dokumentu v Javě](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Jak uložit OneNote dokumenty pomocí Aspose.Note pro Javu](/note/java/onenote-document-saving/)
 - [Jak vytvořit OneNote dokument v Javě – vytvořit dokument a vložit obrázek pomocí streamu](/note/java/onenote-hyperlinks-images/build-doc-insert-image-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

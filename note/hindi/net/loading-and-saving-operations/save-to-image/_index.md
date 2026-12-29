@@ -68,10 +68,6 @@ url: /hi/net/loading-and-saving-operations/save-to-image/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note के साथ OneNote को BMP में बदलें
 
 ## परिचय
@@ -185,11 +181,3 @@ Aspose.Note for .NET के साथ OneNote को BMP में बदलन�
 - [Aspose.Note के साथ OneNote पेज इमेज बदलें](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Aspose Note .NET में नोटबुक्स को इमेज में बदलें](/note/net/notebook-operations/convert-to-image/)
 - [Aspose.Note में बाइनरी इमेज सहेजें](/note/net/loading-and-saving-operations/save-to-binary-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

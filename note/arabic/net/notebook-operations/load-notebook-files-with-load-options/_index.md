@@ -7,10 +7,6 @@ weight: 20
 url: /ar/net/notebook-operations/load-notebook-files-with-load-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قم بتحميل ملفات دفتر الملاحظات باستخدام خيارات التحميل في Aspose Note .NET
 
 ## مقدمة
@@ -100,9 +96,3 @@ foreach (var notebookChildNode in notebook.OfType<Document>())
 ### س5: أين يمكنني طلب المساعدة إذا واجهت أية مشكلات أو كانت لدي استفسارات تتعلق بـ Aspose.Note for .NET؟
 
  ج5: يمكنك زيارة منتدى Aspose.Note[هنا](https://forum.aspose.com/c/note/28) لطلب الدعم وطرح الأسئلة والتفاعل مع زملائك المطورين والخبراء.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

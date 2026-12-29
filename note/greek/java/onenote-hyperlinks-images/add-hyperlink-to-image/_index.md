@@ -65,10 +65,6 @@ url: /el/java/onenote-hyperlinks-images/add-hyperlink-to-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη υπερσυνδέσμου σε εικόνα στο OneNote χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -243,11 +239,3 @@ A: Ναι. Μπορεί να μετατρέπει αρχεία OneNote σε PDF,
 - [Πώς να προσθέσετε εικόνα στο OneNote χρησιμοποιώντας Java](/note/java/onenote-hyperlinks-images/insert-image/)
 - [Πώς να προσθέσετε εικόνα στο OneNote χρησιμοποιώντας Java – Δημιουργία Εγγράφου και Εισαγωγή Εικόνας](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [Πώς να προσθέσετε εναλλακτικό κείμενο σε εικόνα στο OneNote χρησιμοποιώντας Java](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

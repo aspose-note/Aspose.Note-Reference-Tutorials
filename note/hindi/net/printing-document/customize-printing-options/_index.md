@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/printing-document/customize-printing-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note प्रिंट विकल्पों के साथ मुद्रण को अनुकूलित करें
 
 ## परिचय
@@ -101,9 +97,3 @@ A4: Aspose.Note .NET फ्रेमवर्क के साथ संगत �
 ### Q5: क्या मैं Aspose.Note का उपयोग करके मुद्रण कार्यों को स्वचालित कर सकता हूँ?
 
 A5: हाँ, Aspose.Note डेवलपर्स को अपने .NET अनुप्रयोगों में प्रिंट विकल्पों को एकीकृत करके मुद्रण कार्यों को स्वचालित करने की अनुमति देता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

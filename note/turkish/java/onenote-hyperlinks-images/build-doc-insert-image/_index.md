@@ -10,10 +10,6 @@ url: /tr/java/onenote-hyperlinks-images/build-doc-insert-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak OneNote'a resim ekleme – Belge Oluşturma ve Resim Ekleme
 
 ## Introduction
@@ -159,10 +155,3 @@ A7: Yes, PNG files with alpha channels are fully supported and retain transparen
 **Son Güncelleme:** 2025-12-20  
 **Test Edilen Sürüm:** Aspose.Note for Java 26.4 (en yeni)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

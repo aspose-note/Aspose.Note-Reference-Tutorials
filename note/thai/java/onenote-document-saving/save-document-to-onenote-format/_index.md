@@ -77,10 +77,6 @@ url: /th/java/onenote-document-saving/save-document-to-onenote-format/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสารเป็นรูปแบบ OneNote – วิธีบันทึก onenote
 
 ## บทนำ
@@ -218,11 +214,3 @@ doc.save(dataDir + "SaveDocToOneNoteFormat_out.one");
 - [บันทึก onenote java: บันทึกเอกสาร OneNote ด้วย OneSaveOptions - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [บันทึกเอกสาร OneNote Java ด้วย SaveFormat – Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-saveformat/)
 - [บันทึก OneNote PDF ไปยัง Stream - Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

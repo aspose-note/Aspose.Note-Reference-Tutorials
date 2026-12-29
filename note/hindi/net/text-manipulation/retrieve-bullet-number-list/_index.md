@@ -7,10 +7,6 @@ weight: 23
 url: /hi/net/text-manipulation/retrieve-bullet-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note टेक्स्ट में बुलेट या नंबर सूची पुनः प्राप्त करें
 
 ## परिचय
@@ -93,9 +89,3 @@ Aspose.Note मुख्य रूप से .NET का समर्थन क�
 आप इसका अन्वेषण कर सकते हैं और सहायता प्राप्त कर सकते हैं[Aspose.नोट फोरम](https://forum.aspose.com/c/note/28) आपके सामने आने वाले किसी भी प्रश्न या समस्या के लिए।
 ### क्या .NET के लिए Aspose.Note का कोई निःशुल्क परीक्षण संस्करण है?
  हां, आप .NET के लिए Aspose.Note के निःशुल्क परीक्षण संस्करण तक पहुंच सकते हैं[यहाँ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

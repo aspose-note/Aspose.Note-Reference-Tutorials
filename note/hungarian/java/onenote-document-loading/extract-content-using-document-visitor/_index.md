@@ -72,10 +72,6 @@ url: /hu/java/onenote-document-loading/extract-content-using-document-visitor/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk OneNote-ot szöveggé és vonjunk ki képeket Java-ban
 
 ## Bevezetés
@@ -260,11 +256,3 @@ A: Miután a `myConverter.GetText()` egy `String`‑et ad vissza, írja ki egy f
 - [Extract Text onenote – Read Rich Text from OneNote Notebook using Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [How to Extract OneNote Text from a Page – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [Learn to Convert OneNote to PDF with Aspose.Note using PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

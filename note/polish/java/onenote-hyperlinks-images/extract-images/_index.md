@@ -10,10 +10,6 @@ url: /pl/java/onenote-hyperlinks-images/extract-images/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract onenote images java – Jak wyodrębnić obrazy z dokumentu OneNote przy użyciu Javy
 
 ## Introduction
@@ -121,10 +117,3 @@ for (int i = 0; i < list.size(); i++) {
 **Ostatnia aktualizacja:** 2025-12-21  
 **Testowano z:** Aspose.Note for Java 26.4  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

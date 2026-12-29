@@ -7,10 +7,6 @@ weight: 15
 url: /nl/net/table-manipulation/extract-text-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraheer tekst uit tabellen in Aspose.Note
 
 ## Invoering
@@ -105,9 +101,3 @@ A4: Ja, Aspose.Note is beschikbaar voor meerdere platforms en programmeertalen, 
 ### V5: Waar kan ik meer bronnen en ondersteuning voor Aspose.Note vinden?
 
  A5: U kunt uitgebreide documentatie, tutorials en ondersteuningsforums vinden op de[Aspose.Note-forum](https://forum.aspose.com/c/note/28), zodat u eventuele vragen of problemen die u tijdens de ontwikkeling tegenkomt, kunt onderzoeken en oplossen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

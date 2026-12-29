@@ -7,12 +7,7 @@ weight: 27
 url: /hi/net/note-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Note के साथ OneNote एकीकरण में महारत हासिल करना
-
 
 ## परिचय
 
@@ -75,9 +70,3 @@ C# का उपयोग करके अपने Aspose.Note दस्ता�
 चरण-दर-चरण मार्गदर्शिका के साथ C# प्रोग्रामिंग भाषा का उपयोग करके Aspose.Note दस्तावेज़ों में पृष्ठों का पृष्ठभूमि रंग कैसे सेट करें, सीखें।
 ### [पृष्ठ संशोधनों के साथ कार्य करना - Aspose.Note युक्तियाँ](./working-with-page-revisions/)
 Aspose.Note के साथ Microsoft OneNote पृष्ठ संशोधनों को प्रबंधित करना सीखें। आपके .NET अनुप्रयोगों में निर्बाध एकीकरण और संस्करण नियंत्रण के लिए चरण-दर-चरण मार्गदर्शिका।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

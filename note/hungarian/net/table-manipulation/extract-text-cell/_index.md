@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/table-manipulation/extract-text-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kibontása az Aspose.Note táblázatcelláiból
 
 ## Bevezetés
@@ -101,9 +97,3 @@ Ebben az oktatóanyagban megvizsgáltuk a táblázatcellákból a szöveg Aspose
 ### 5. kérdés: Az Aspose.Note alkalmas személyes és kereskedelmi használatra is?
 
 5. válasz: Igen, az Aspose.Note személyes és kereskedelmi használatra egyaránt alkalmas licencelési lehetőségeket kínál, rugalmasságot és méretezhetőséget biztosítva.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

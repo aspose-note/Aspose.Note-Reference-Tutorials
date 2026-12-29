@@ -62,10 +62,6 @@ url: /zh-hant/net/loading-and-saving-operations/password-protected-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Note 中載入受密碼保護的文件
 
 在本教學中，您將學習 **如何載入受密碼保護的文件**，使用 Aspose.Note for .NET。密碼保護為文件增加了一層額外的安全性，且 Aspose.Note 提供簡易的 API，讓您在程式碼中不必透露密碼即可開啟這些檔案。
@@ -165,11 +161,3 @@ Aspose.Note 支援 **30 多種輸入格式**（包括 OneNote *.one* 與 *.one
 - [在 Aspose Note .NET 中建立受密碼保護的文件](/note/net/notebook-operations/create-password-protected-documents/)
 - [在 Aspose Note .NET 中寫入受密碼保護的文件](/note/net/notebook-operations/write-password-protected-documents/)
 - [在 Aspose Note .NET 中使用載入選項載入筆記本檔案](/note/net/notebook-operations/load-notebook-files-with-load-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

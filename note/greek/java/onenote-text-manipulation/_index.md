@@ -49,10 +49,6 @@ url: /el/java/onenote-text-manipulation/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή όλου του κειμένου onenote και διαχείριση κειμένου OneNote
 
 ## Εισαγωγή
@@ -205,10 +201,3 @@ weight: 34
 - [Πώς να εξάγετε κείμενο OneNote από μια σελίδα – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [Εξαγωγή κειμένου onenote – Ανάγνωση εμπλουτισμένου κειμένου από σημειωματάριο OneNote χρησιμοποιώντας το Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Εξαγωγή κειμένου γραμμής από πίνακα OneNote χρησιμοποιώντας το Aspose.Note for Java - εξαγωγή κειμένου γραμμής onenote](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

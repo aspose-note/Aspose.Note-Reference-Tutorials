@@ -7,10 +7,6 @@ weight: 13
 url: /ko/net/table-manipulation/extract-text-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note의 테이블 셀에서 텍스트 추출
 
 ## 소개
@@ -101,9 +97,3 @@ A4: 예, 요구 사항에 따라 추출 프로세스를 사용자 정의하여 �
 ### Q5: Aspose.Note는 개인용과 상업용 모두에 적합합니까?
 
 A5: 예, Aspose.Note는 개인 및 상업용 모두에 적합한 라이선스 옵션을 제공하여 유연성과 확장성을 제공합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

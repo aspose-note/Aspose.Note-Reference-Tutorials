@@ -16,10 +16,6 @@ url: /nl/net/attachments/attach-file-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepast pictogram instellen en bestand bijvoegen in Aspose.Note
 
 ## Introductie
@@ -172,10 +168,3 @@ A: Aspose.Note zelf legt geen harde limiet op, maar zeer grote bestanden kunnen 
 **Laatst bijgewerkt:** 2026-04-03  
 **Getest met:** Aspose.Note 24.11 voor .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

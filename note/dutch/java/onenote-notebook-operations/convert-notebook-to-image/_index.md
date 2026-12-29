@@ -10,10 +10,6 @@ url: /nl/java/onenote-notebook-operations/convert-notebook-to-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote opslaan als afbeelding – Notebook converteren naar afbeelding met Aspise.Note
 
 ## Introduction
@@ -128,10 +124,3 @@ A5: Voor meer documentatie, voorbeelden en community‑ondersteuning, bezoek het
 **Last Updated:** 2026-03-24  
 **Tested With:** Aspose.Note for Java 24.8  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

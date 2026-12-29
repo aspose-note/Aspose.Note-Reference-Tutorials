@@ -65,10 +65,6 @@ url: /sv/java/onenote-page-manipulation/get-page-revisions/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spåra ändringar i OneNote – sidrevisioner med Aspose.Note
 
 I den här handledningen lär du dig hur du **spårar ändringar i OneNote** genom att extrahera den fullständiga revisionshistoriken för en sida med Aspose.Note Java‑API. Vi går igenom allt från att konfigurera din utvecklingsmiljö till att skriva ut varje revisions författare, tidsstämplar och titel, så att du kan bygga pålitliga audit‑trail‑funktioner för vilken OneNote‑baserad lösning som helst.
@@ -178,15 +174,8 @@ A5: Ja, du kan ladda ner en gratis provversion från [website](https://releases.
 **Testad med:** Aspose.Note för Java (senaste utgåvan)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [track changes onenote – Manage Page Revisions with Aspose.Note](/note/java/onenote-page-manipulation/working-with-page-revisions/)
 - [Aspose Java Tutorial - Get Information about Pages in OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [Change OneNote Page Background – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -14,10 +14,6 @@ url: /tr/net/licensing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote Entegrasyonu için Aspose.Note Lisanslamasını Ustalıkla Yönetme
 
 ## Giriş
@@ -96,10 +92,3 @@ A: Faturalama döngünüzü doğruladıktan sonra `License.SetMeteredLicenseUsag
 **Son Güncelleme:** 2026-05-05  
 **Test Edilen:** Aspose.Note 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

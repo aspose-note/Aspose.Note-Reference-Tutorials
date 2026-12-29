@@ -110,10 +110,6 @@ url: /id/java/licensing-java/manage-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan OneNote sebagai PDF dengan lisensi meteran di Java
 
 ## Pendahuluan
@@ -216,8 +212,6 @@ System.out.println(String.format("Consumption quantity before operation: %.02f",
 
 Menjalankan pemanggilan yang sama setelah operasi `save` akan menampilkan nilai yang diperbarui, memungkinkan Anda memverifikasi bahwa lisensi meteran melacak penggunaan dengan benar.
 
-
-
 ## Masalah umum dan solusi
 
 | Masalah | Mengapa terjadi | Solusi |
@@ -258,10 +252,3 @@ Anda kini memiliki alur kerja lengkap yang siap produksi untuk **save OneNote as
 - [Lisensi Aspose.Note dengan Java – Cara Memantau Kredit](/note/java/licensing-java/)
 - [konversi onenote ke pdf – Konversi Notebook ke PDF dengan Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 - [Konversi Notebook ke PDF dengan Opsi di OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

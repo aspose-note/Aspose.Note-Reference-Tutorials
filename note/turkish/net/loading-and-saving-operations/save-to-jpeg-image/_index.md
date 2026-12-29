@@ -49,10 +49,6 @@ url: /tr/net/loading-and-saving-operations/save-to-jpeg-image/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note kullanarak OneNote'u JPEG görüntüsü olarak kaydetme
 
 Bu öğreticide **Aspose.Note nasıl kullanılacağını** .NET kullanarak bir OneNote defteri sayfasını JPEG görüntüsü olarak dışa aktarmayı öğreneceksiniz. Kütüphane, metin, mürekkep, tablolar ve gömülü medya gibi karmaşık sayfa öğelerini işleyerek Microsoft OneNote kurmadan yüksek doğrulukta görüntüler oluşturmanızı sağlar. Aşağıdaki adım adım kılavuzu izleyerek birkaç dakika içinde çalışan bir çözüm elde edin.
@@ -146,11 +142,3 @@ oneFile.Save(dataDir, SaveFormat.Jpeg);
 - [Aspose.Note ile OneNote Sayfa Görüntüsünü Dönüştür](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Aspose.Note'ta TIFF Görüntüsü Olarak Kaydet](/note/net/loading-and-saving-operations/save-to-tiff-image/)
 - [Aspose Note .NET'te Defterleri Görüntüye Dönüştür](/note/net/notebook-operations/convert-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

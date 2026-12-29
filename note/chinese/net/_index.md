@@ -14,10 +14,6 @@ url: /zh/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 OneNote 中嵌入超链接（使用 Aspose.Note for .NET）
 
 ## 介绍
@@ -146,10 +142,3 @@ weight: 10
 
 ### [文本操作](./text-manipulation/)
 使用 Aspose.Note for .NET 改造您的 OneNote 文档！学习文本操作技术，从应用项目符号和编号到更改样式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

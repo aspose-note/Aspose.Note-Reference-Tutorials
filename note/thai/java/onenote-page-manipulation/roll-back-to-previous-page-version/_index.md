@@ -53,10 +53,6 @@ url: /th/java/onenote-page-manipulation/roll-back-to-previous-page-version/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีกู้คืนเวอร์ชัน OneNote ก่อนหน้า – Aspose.Note
 
 ## บทนำ
@@ -177,14 +173,8 @@ A: มี คุณสามารถเยี่ยมชม [ฟอรั่�
 **ทดสอบกับ:** Aspose.Note for Java (latest release)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีบันทึกเวอร์ชันหน้า OneNote – ดันเวอร์ชันหน้าปัจจุบันใน OneNote - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [บทแนะนำ Aspose Java - รับข้อมูลเกี่ยวกับหน้าต่างใน OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [รับจำนวนหน้าของ OneNote ด้วย Aspose.Note สำหรับ Java](/note/java/onenote-page-manipulation/get-page-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

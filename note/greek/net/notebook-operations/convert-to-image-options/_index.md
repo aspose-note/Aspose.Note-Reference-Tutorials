@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/notebook-operations/convert-to-image-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή σημειωματάριων σε εικόνα με επιλογές στο Aspose Note .NET
 
 ## Εισαγωγή
@@ -101,9 +97,3 @@ A4: Ναι, το Aspose.Note για .NET παρέχει διάφορες επι�
 ### Ε5: Το Aspose.Note για .NET υποστηρίζει άλλες μορφές εικόνας εκτός από το PNG;
 
 A5: Ναι, το Aspose.Note για .NET υποστηρίζει διάφορες μορφές εικόνας, συμπεριλαμβανομένων των JPEG, BMP, GIF και TIFF.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

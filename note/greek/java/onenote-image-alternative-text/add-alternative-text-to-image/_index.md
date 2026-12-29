@@ -11,10 +11,6 @@ url: /el/java/onenote-image-alternative-text/add-alternative-text-to-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου OneNote & Προσθήκη εναλλακτικού κειμένου σε εικόνες σε Java
 
 ## Εισαγωγή
@@ -171,10 +167,3 @@ A: Ναι. Φορτώστε το υπάρχον έγγραφο με `new Documen
 **Τελευταία ενημέρωση:** 2025-12-23  
 **Δοκιμή με:** Aspose.Note for Java 26.4  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

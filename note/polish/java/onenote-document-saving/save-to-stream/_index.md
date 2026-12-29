@@ -63,10 +63,6 @@ url: /pl/java/onenote-document-saving/save-to-stream/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać OneNote do strumienia – Aspose.Note
 
 ## Wprowadzenie
@@ -186,16 +182,8 @@ A: Yes, Aspose.Note preserves images, charts, and other embedded objects during 
 **Tested With:** Aspose.Note for Java 26.4 (latest)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak zapisać dokumenty OneNote przy użyciu Aspose.Note dla Javy](/note/java/onenote-document-saving/)
 - [Jak zapisać dokument OneNote przy użyciu OneSaveOptions – Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [Jak zapisać notes OneNote do strumienia przy użyciu Aspose.Note](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

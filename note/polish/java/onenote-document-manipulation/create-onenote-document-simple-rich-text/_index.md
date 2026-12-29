@@ -88,10 +88,6 @@ url: /pl/java/onenote-document-manipulation/create-onenote-document-simple-rich-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw styl akapitu podczas tworzenia dokumentu OneNote w Javie
 
 ## Wprowadzenie
@@ -296,11 +292,3 @@ Widzisz już, jak **set paragraph style**, **add outline element** i **export On
 - [Jak zapisać OneNote jako PDF przy użyciu Aspose.Note dla Javy](/note/java/onenote-document-loading/load-save-format/)
 - [Naucz się konwertować OneNote do PDF przy użyciu Aspose.Note i PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Ustaw domyślny styl akapitu w OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

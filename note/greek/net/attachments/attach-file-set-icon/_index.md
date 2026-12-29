@@ -16,10 +16,6 @@ url: /el/net/attachments/attach-file-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Προσαρμοσμένου Εικονιδίου και Επισύναψη Αρχείου στο Aspose.Note
 
 ## Εισαγωγή
@@ -171,10 +167,3 @@ A: Το ίδιο το Aspose.Note δεν επιβάλλει σκληρό όρι�
 **Τελευταία Ενημέρωση:** 2026-04-03  
 **Δοκιμή με:** Aspose.Note 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

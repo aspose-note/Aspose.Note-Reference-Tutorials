@@ -64,10 +64,6 @@ url: /tr/java/onenote-notebook-operations/loading-notebook/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote Belgesi Java Oluştur – Aspose.Note ile Defteri Yükle
 
 ## Giriş
@@ -199,10 +195,3 @@ Cevap: Kesinlikle. Bir `Document` yüklendikten sonra, `Page` nesneleri üzerind
 - [OneNote Defteri Nasıl Oluşturulur - Aspose.Note](/note/java/onenote-notebook-operations/create-notebook/)
 - [Notebook Nesnesi Oluştur ve Seçeneklerle OneNote Dosyasını Yükle - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [OneNote Defterini Anında Yükleme – Aspose.Note for Java](/note/java/onenote-notebook-operations/load-notebook-instantly/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

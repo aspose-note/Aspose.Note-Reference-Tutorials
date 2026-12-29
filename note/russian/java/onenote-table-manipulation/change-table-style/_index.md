@@ -61,10 +61,6 @@ url: /ru/java/onenote-table-manipulation/change-table-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить цвет фона строки в таблицах OneNote – Aspose.Note
 
 ## Введение
@@ -192,11 +188,3 @@ A: Вы можете приобрести библиотеку на [Aspose.Note
 - [Установка цвета фона ячейки в OneNote - Aspose.Note](/note/java/onenote-table-manipulation/setting-cell-background-color/)
 - [Извлечение текста строки из таблицы в документе OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Вставка строки таблицы Java - Добавление узла таблицы с тегом в OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

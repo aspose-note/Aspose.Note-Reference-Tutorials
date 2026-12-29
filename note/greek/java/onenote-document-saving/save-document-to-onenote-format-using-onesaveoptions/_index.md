@@ -65,10 +65,6 @@ url: /el/java/onenote-document-saving/save-document-to-onenote-format-using-ones
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε onenote
 
 ## Εισαγωγή
@@ -168,11 +164,3 @@ A: Μπορείτε να βρείτε εκτενή τεκμηρίωση, tutoria
 - [Φόρτωση αρχείου OneNote με Java: Χρησιμοποιήστε Aspose.Note για τη φόρτωση εγγράφων OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [Πώς να ανιχνεύσετε τη μορφή αρχείου OneNote με Aspose.Note – Java](/note/java/onenote-document-loading/get-file-format-info/)
 - [μετατροπή onenote σε pdf – Μετατροπή σημειωματάριου σε PDF με Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

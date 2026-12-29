@@ -11,15 +11,6 @@ url: /fr/java/onenote-text-manipulation/generate-document-from-template/
 weight: 18
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer un document à partir d'un modèle dans OneNote - Aspose.Note
 
 ## Introduction
@@ -144,10 +135,3 @@ Oui, vous pouvez accéder à un [essai gratuit](https://releases.aspose.com/) po
 **Dernière mise à jour :** 2026-03-08  
 **Testé avec :** Aspose.Note pour Java 24.12  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

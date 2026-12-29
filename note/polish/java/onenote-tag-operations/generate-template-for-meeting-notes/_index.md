@@ -54,10 +54,6 @@ url: /pl/java/onenote-tag-operations/generate-template-for-meeting-notes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj pola wyboru OneNote i utwórz szablon notatek w Javie
 
 ## Wprowadzenie
@@ -250,10 +246,3 @@ A: Możesz ustawić stan pola wyboru, dodając znacznik `NoteCheckBox` z właśc
 - [Dodaj tagi do OneNote – Utwórz oznaczony dokument OneNote przy użyciu Aspose.Note](/note/java/onenote-tag-operations/)
 - [Jak dostosować style OneNote przy użyciu Aspose.Note for Java](/note/java/onenote-styles/)
 - [Utwórz dokument OneNote w Javie – Samouczek Aspose Note Java](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

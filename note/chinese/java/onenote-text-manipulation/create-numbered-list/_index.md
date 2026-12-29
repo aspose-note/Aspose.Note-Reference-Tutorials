@@ -8,10 +8,6 @@ url: /zh/java/onenote-text-manipulation/create-numbered-list/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 OneNote 保存为 PDF – 使用 Aspose.Note 创建编号列表
 
 ## 介绍
@@ -154,13 +150,6 @@ System.out.printf("File saved: %s\n", dataDir + "CreateNumberedList_out.pdf");
 
 ## 结论
 本教程演示了如何在使用 Aspose.Note for Java 时 **将 OneNote 保存为 PDF** 并创建整洁的编号列表。通过设置默认文本样式、定制编号格式并遵循步骤指南，您可以快速、可靠地从 OneNote 页面生成专业 PDF。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

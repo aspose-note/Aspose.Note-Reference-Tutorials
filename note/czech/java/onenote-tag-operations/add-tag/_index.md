@@ -48,10 +48,6 @@ url: /cs/java/onenote-tag-operations/add-tag/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat značku onenote a vytvořit osnovu v OneNote
 
 ## Úvod
@@ -204,11 +200,3 @@ A: Rozhodně. Zavolejte `richText.getTags().add()` vícekrát s různými instan
 - [Přidat značky do OneNote – Vytvořit označený OneNote dokument s Aspose.Note](/note/java/onenote-tag-operations/)
 - [Jak vytvořit OneNote dokument – Přidat textový uzel se značkou pomocí Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Vytvořit šablonu poznámek ze schůzky s Aspose.Note pro Java – Vytvořit osnovu v OneNote](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

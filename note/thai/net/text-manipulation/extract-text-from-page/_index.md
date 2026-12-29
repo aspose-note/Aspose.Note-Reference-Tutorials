@@ -7,10 +7,6 @@ weight: 17
 url: /th/net/text-manipulation/extract-text-from-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกข้อความจากเพจใน Aspose.Note
 
 ## การแนะนำ
@@ -67,9 +63,3 @@ if (page != null)
 ตอบ: ได้ Aspose.Note มีความสามารถในการแก้ไขที่ครอบคลุม ช่วยให้คุณสามารถแก้ไขและบันทึกเอกสารหลังจากการแยกข้อความได้
 ### ถาม: ฉันจะขอความช่วยเหลือหรือความช่วยเหลือเพิ่มเติมได้จากที่ไหน
  ตอบ: เยี่ยมชม[ฟอรั่ม Aspose.Note](https://forum.aspose.com/c/note/28) สำหรับการสนับสนุนและการอภิปรายที่ขับเคลื่อนโดยชุมชน
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

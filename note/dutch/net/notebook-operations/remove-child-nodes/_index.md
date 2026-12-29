@@ -7,10 +7,6 @@ weight: 24
 url: /nl/net/notebook-operations/remove-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwijder onderliggende knooppunten in Aspose Note .NET
 
 ## Invoering
@@ -98,9 +94,3 @@ A4: Absoluut! Aspose.Note biedt robuuste functies voor het maken, lezen en wijzi
 ### V5: Waar kan ik aanvullende ondersteuning vinden voor Aspose.Note?
 
  A5: Voor verdere hulp of vragen kunt u terecht op de[Aspose.Note-forum](https://forum.aspose.com/c/note/28) waar experts en collega-ontwikkelaars beschikbaar zijn om te helpen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

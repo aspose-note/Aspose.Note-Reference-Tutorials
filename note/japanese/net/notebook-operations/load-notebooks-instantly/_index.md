@@ -7,10 +7,6 @@ weight: 21
 url: /ja/net/notebook-operations/load-notebooks-instantly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET にノートブックを即座にロードする
 
 ## 導入
@@ -90,9 +86,3 @@ A1: はい、Aspose.Note for .NET は、最新バージョンを含む複数の�
 ### Q5: Aspose.Note for .NET のフル ライセンスはどこで購入できますか?
 
  A5: Aspose.Note for .NET のフル ライセンスは、以下から購入できます。[ここ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

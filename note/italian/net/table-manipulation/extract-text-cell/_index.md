@@ -7,10 +7,6 @@ weight: 13
 url: /it/net/table-manipulation/extract-text-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai testo dalle celle della tabella in Aspose.Note
 
 ## introduzione
@@ -101,9 +97,3 @@ R4: Sì, puoi personalizzare il processo di estrazione in base alle tue esigenze
 ### Q5: Aspose.Note è adatto sia per uso personale che commerciale?
 
 A5: Sì, Aspose.Note offre opzioni di licenza adatte sia per uso personale che commerciale, fornendo flessibilità e scalabilità.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

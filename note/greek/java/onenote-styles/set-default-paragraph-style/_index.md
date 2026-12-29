@@ -52,10 +52,6 @@ url: /el/java/onenote-styles/set-default-paragraph-style/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Προεπιλεγμένου Μεγέθους Γραμματοσειράς onenote – Ορισμός Προεπιλεγμένου Στυλ Παραγράφου στο OneNote
 
 ## Εισαγωγή
@@ -234,10 +230,3 @@ document.save(Paths.get(dataDir, "SetDefaultParagraphStyle.one").toString());
 - [Αλλαγή Στυλ Κειμένου στο OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Ορισμός Στυλ Παραγράφου κατά τη Δημιουργία Εγγράφου OneNote σε Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Ορισμός Προεπιλεγμένης Τοπικής Ρυθμίσης στο OneNote – Aspose.Note Java](/note/java/onenote-notebook-operations/working-with-locales/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

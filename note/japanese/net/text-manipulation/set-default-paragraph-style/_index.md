@@ -7,10 +7,6 @@ weight: 24
 url: /ja/net/text-manipulation/set-default-paragraph-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note でデフォルトの段落スタイルを設定する
 
 ## 導入
@@ -86,9 +82,3 @@ Aspose.Note for .NET を使用してデフォルトの段落スタイルを設�
 はい。Aspose.Note は、最新の .NET フレームワークとの互換性を確保するために定期的に更新されます。
 ### Aspose.Note の一時ライセンスは利用できますか?
 はい、Aspose.Note の一時ライセンスは次のサイトから取得できます。[ここ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

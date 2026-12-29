@@ -63,10 +63,6 @@ url: /hu/net/loading-and-saving-operations/save-doc-to-onenote-format/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre OneNote fájlt programozottan az Aspose.Note segítségével
 
 ## Bevezetés
@@ -170,11 +166,3 @@ doc.Save(dataDir + outputFile);
 - [Rich Text dokumentum létrehozása Aspose.Note for .NET használatával](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
 - [OneNote dokumentum létrehozása és fájl csatolása útvonal alapján az Aspose.Note API-val](/note/net/attachments/attach-file-by-path/)
 - [OneNote dokumentum létrehozása és kép beszúrása az Aspose.Note használatával](/note/net/images/build-doc-insert-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

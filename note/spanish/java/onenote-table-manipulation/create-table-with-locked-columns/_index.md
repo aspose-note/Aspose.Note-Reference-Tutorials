@@ -52,10 +52,6 @@ url: /es/java/onenote-table-manipulation/create-table-with-locked-columns/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar tabla a OneNote con columnas bloqueadas – Aspose.Note Java
 
 ## Introducción
@@ -195,12 +191,3 @@ A: Visite la [página de licencia temporal](https://purchase.aspose.com/temporar
 - [Convertir tabla a texto en OneNote con Aspose.Note (Java)](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [Insertar fila de tabla Java - Añadir nodo de tabla con etiqueta en OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
 - [Aspose Note Java: Manipulación de documentos OneNote](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -59,10 +59,6 @@ url: /pl/java/onenote-printing-documents/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak drukować dokumenty OneNote przy użyciu Aspose.Note dla Javy
 
 ## Wprowadzenie
@@ -180,8 +176,3 @@ Dowiedz się, jak drukować dokumenty w OneNote przy użyciu Aspose.Note dla Jav
 - [Jak zapisać OneNote jako PDF przy użyciu Aspose.Note dla Javy](/note/java/onenote-document-loading/load-save-format/)
 - [Jak zapisać OneNote jako obraz PNG przy użyciu Aspose.Note dla Javy](/note/java/onenote-document-loading/convert-to-image/)
 - [Aspose Note Java: Manipulacja dokumentem OneNote](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

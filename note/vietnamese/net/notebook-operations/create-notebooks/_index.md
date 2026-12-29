@@ -7,10 +7,6 @@ weight: 17
 url: /vi/net/notebook-operations/create-notebooks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo sổ ghi chép trong Aspose Note .NET
 
 ## Giới thiệu
@@ -103,12 +99,3 @@ Câu trả lời 4: Có, bạn có thể lấy giấy phép tạm thời từ tr
 ### Câu hỏi 5: Tôi có thể tìm tài liệu toàn diện về Aspose.Note cho .NET ở đâu?
 
  A5: Bạn có thể tham khảo tài liệu có sẵn tại:[Tài liệu](https://reference.aspose.com/note/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ url: /vi/java/onenote-performance-optimization/optimize-performance-consequent-e
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất OneNote – Tối ưu hiệu suất trong Java
 
 Việc xuất sổ ghi chú OneNote có thể trở thành nút thắt khi bạn có hàng trăm trang hoặc cần tạo PDF, HTML, hoặc hình ảnh một cách nhanh chóng. Trong hướng dẫn này, chúng tôi sẽ chỉ **cách xuất OneNote** nhanh chóng và đáng tin cậy bằng cách sử dụng Aspose.Note for Java, đồng thời trình bày cách **đặt kiểu văn bản mặc định** để định dạng nhất quán. Khi kết thúc, bạn sẽ có một mẫu sẵn sàng cho sản xuất giúp giảm thiểu việc sử dụng bộ nhớ và tối đa hoá tốc độ xử lý.
@@ -208,15 +204,8 @@ A: Bạn có thể tìm hỗ trợ cho Aspose.Note cho Java trên [diễn đàn]
 **Đã kiểm tra với:** Aspose.Note for Java 23.10  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Xuất trang OneNote sang hình ảnh PNG trong Java bằng Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Cách lưu OneNote dưới dạng PDF với Aspose.Note cho Java](/note/java/onenote-document-loading/load-save-format/)
 - [Xuất các trang OneNote bằng phương pháp thuật toán chia tách – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

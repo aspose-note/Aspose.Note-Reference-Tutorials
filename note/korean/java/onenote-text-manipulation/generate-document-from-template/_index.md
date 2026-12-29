@@ -9,10 +9,6 @@ url: /ko/java/onenote-text-manipulation/generate-document-from-template/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 템플릿을 사용하여 OneNote 문서 생성 - Aspose.Note
 
 ## 소개
@@ -137,10 +133,3 @@ Aspose.Note는 주로 Java를 지원하지만, .NET 등 다른 언어용 버전�
 **마지막 업데이트:** 2026-03-08  
 **테스트 환경:** Aspose.Note for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

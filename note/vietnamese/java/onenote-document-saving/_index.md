@@ -55,10 +55,6 @@ url: /vi/java/onenote-document-saving/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt độ phân giải hình ảnh khi lưu OneNote với Aspose.Note
 
 ## Giới thiệu
@@ -227,10 +223,3 @@ A: The library’s streaming API combined with `ImageSaveOptions` and the Splitt
 - [Cách xuất trang OneNote thành ảnh PNG trong Java bằng Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Cách điều chỉnh ngưỡng khi lưu OneNote thành ảnh nhị phân](/note/java/onenote-document-saving/save-to-binary-image-using-fixed-threshold/)
 - [Cách lưu OneNote vào luồng – Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

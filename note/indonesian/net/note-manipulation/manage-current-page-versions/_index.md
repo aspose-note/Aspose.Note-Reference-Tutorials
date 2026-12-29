@@ -7,10 +7,6 @@ weight: 17
 url: /id/net/note-manipulation/manage-current-page-versions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dorong dan Kelola Versi Halaman Saat Ini di Aspose.Note
 
 ## Perkenalan
@@ -96,9 +92,3 @@ A4: Ya, Aspose.Note untuk .NET menyediakan API komprehensif untuk mengelola bagi
 ### Q5: Dapatkah saya mengotomatiskan proses mendorong versi halaman menggunakan Aspose.Note untuk .NET?
 
 A5: Tentu saja! Aspose.Note untuk .NET menawarkan kemampuan otomatisasi yang kuat, memungkinkan Anda mengintegrasikan kontrol versi dengan lancar ke dalam aplikasi Anda.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

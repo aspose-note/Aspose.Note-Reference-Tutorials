@@ -10,10 +10,6 @@ url: /hi/java/onenote-text-manipulation/extract-all-text/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote को प्लेन टेक्स्ट में बदलें – Aspose.Note के साथ सभी टेक्स्ट निकालें
 
 ## Introduction
@@ -113,13 +109,6 @@ A: Aspose.Note for Java बड़े OneNote फ़ाइलों को कु
 
 ### Q: अतिरिक्त सपोर्ट या कम्युनिटी डिस्कशन कहाँ मिल सकते हैं?
 A: सपोर्ट और डिस्कशन के लिए [Aspose.Note forum](https://forum.aspose.com/c/note/28) पर जाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

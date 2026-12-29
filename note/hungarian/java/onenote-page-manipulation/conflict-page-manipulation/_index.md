@@ -14,10 +14,6 @@ url: /hu/java/onenote-page-manipulation/conflict-page-manipulation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote oldalak konfliktuskezelési stratégiája – Aspose.Note
 
 ## Bevezetés
@@ -157,10 +153,3 @@ A: Nem. A konfliktus jelző módosítása csak azt befolyásolja, hogy a mentés
 **Legutóbb frissítve:** 2026-04-30  
 **Tesztelve ezzel:** Aspose.Note for Java 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

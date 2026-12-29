@@ -7,10 +7,6 @@ weight: 24
 url: /ru/net/notebook-operations/remove-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удаление дочерних узлов в Aspose Note .NET
 
 ## Введение
@@ -98,9 +94,3 @@ A2: Aspose.Note в первую очередь ориентирован на р�
 ### Вопрос 5: Где я могу найти дополнительную поддержку для Aspose.Note?
 
  A5: Для получения дополнительной помощи или вопросов вы можете посетить[Форум Aspose.Note](https://forum.aspose.com/c/note/28) где эксперты и коллеги-разработчики могут помочь.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

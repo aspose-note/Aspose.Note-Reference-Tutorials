@@ -110,10 +110,6 @@ url: /nl/java/licensing-java/manage-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OneNote opslaan als PDF met een metered licentie in Java
 
 ## Introductie
@@ -256,10 +252,3 @@ Je hebt nu een volledige, productie‑klare workflow om **OneNote op te slaan al
 - [Aspose.Note licentiëren met Java – Hoe credits monitoren](/note/java/licensing-java/)
 - [convert onenote to pdf – Notebook naar PDF converteren met Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 - [Notebook naar PDF converteren met opties in OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

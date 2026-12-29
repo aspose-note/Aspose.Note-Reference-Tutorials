@@ -54,10 +54,6 @@ url: /tr/net/loading-and-saving-operations/convert-specific-page-to-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note ile OneNote Sayfa Görselini Dönüştür
 
 ## Giriş
@@ -189,14 +185,7 @@ Yukarıdaki adımları izleyerek **convert onenote page image** işlemini PNG, J
 **Tested With:** Aspose.Note 23.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose Note .NET'te Not Defterlerini Görsele Dönüştür](/note/net/notebook-operations/convert-to-image/)
 - [Aspose.Note for .NET ile Sayfa Bilgilerini Çıkar](/note/net/note-manipulation/extract-page-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

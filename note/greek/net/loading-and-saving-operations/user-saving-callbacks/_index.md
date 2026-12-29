@@ -7,10 +7,6 @@ weight: 31
 url: /el/net/loading-and-saving-operations/user-saving-callbacks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επανακλήσεις εξοικονόμησης χρήστη στο Aspose.Note
 
 ## Εισαγωγή
@@ -124,9 +120,3 @@ A4: Αν και αυτές οι επανακλήσεις προσφέρουν ε
 ### Ε5: Μπορώ να αλλάξω δυναμικά τη συμπεριφορά αποθήκευσης με βάση τα δεδομένα του χρήστη ή άλλες συνθήκες;
 
 A5: Ναι, μπορείτε να ενσωματώσετε τη λογική υπό όρους στις μεθόδους επανάκλησης για να προσαρμόσετε τη συμπεριφορά αποθήκευσης δυναμικά με βάση διάφορους παράγοντες.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

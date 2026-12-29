@@ -15,10 +15,6 @@ url: /sv/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in hyperlänk i OneNote med Aspose.Note för .NET
 
 ## Introduktion
@@ -136,10 +132,3 @@ Skapa visuellt tilltalande dokument med Aspose.Note för .NET! Utforska handledn
 Behärska Aspose.Note med tagghantering. Lägg till bilder, tabeller, textnoder och generera mötesanteckningar. Hämta taggdetaljer och förbättra dokumentmanipulation.
 ### [Textmanipulation](./text-manipulation/)
 Transformera dina OneNote‑dokument med Aspose.Note för .NET! Lär dig tekniker för textmanipulation, från att använda punkter och numrering till att ändra stilar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

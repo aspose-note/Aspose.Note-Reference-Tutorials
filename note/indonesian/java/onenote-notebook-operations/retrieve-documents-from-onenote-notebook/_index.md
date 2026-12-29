@@ -49,10 +49,6 @@ url: /id/java/onenote-notebook-operations/retrieve-documents-from-onenote-notebo
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengambil Halaman OneNote Secara Programatis – Aspose.Note Java
 
 ## Pendahuluan
@@ -170,12 +166,3 @@ A: Dokumentasi Aspose.Note dan repositori contoh resmi berisi skenario yang lebi
 - [Tutorial Java Aspose - Dapatkan Informasi tentang Halaman di OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [Cara Mengekspor Halaman OneNote ke Gambar PNG di Java menggunakan Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Simpan Halaman PDF Tertentu di OneNote - Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

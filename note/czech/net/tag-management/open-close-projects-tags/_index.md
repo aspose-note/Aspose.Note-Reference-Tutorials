@@ -7,10 +7,6 @@ weight: 15
 url: /cs/net/tag-management/open-close-projects-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otevřít a zavřít projekty pomocí značek v Aspose.Note
 
 ## Úvod
@@ -118,9 +114,3 @@ Odpověď 1: Aspose.Note podporuje Microsoft OneNote 2010 a novější verze.
 ### Q5: Kde mohu získat podporu pro Aspose.Note?
 
  A5: Pro podporu můžete navštívit Aspose.Note[Fórum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

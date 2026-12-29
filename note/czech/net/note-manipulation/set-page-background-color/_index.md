@@ -7,10 +7,6 @@ weight: 19
 url: /cs/net/note-manipulation/set-page-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte barvu pozadí stránek v Aspose.Note
 
 ## Úvod
@@ -103,9 +99,3 @@ A3: Ano, můžete si stáhnout bezplatnou zkušební verzi z[tady](https://relea
 ### Q5: Kde mohu najít další podporu nebo se zeptat na otázky týkající se Aspose.Note?
 
  A5: Můžete navštívit[Aspose.Note fórum](https://forum.aspose.com/c/note/28) pro podporu a spojení s ostatními uživateli.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

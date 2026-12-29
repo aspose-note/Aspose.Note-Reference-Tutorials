@@ -7,10 +7,6 @@ weight: 10
 url: /de/net/import/import-pdf-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importieren Sie PDF-Dokumente in Aspose.Note
 
 ## Einführung
@@ -157,9 +153,3 @@ A4: Ja, Aspose.Note ist mit .NET Core kompatibel, sodass Sie PDF-Importfunktione
 ### F5: Wo finde ich zusätzliche Unterstützung oder Ressourcen?
 
  A5: Weitere Unterstützung, Dokumentation oder Community-Unterstützung finden Sie unter[Aspose.Note-Forum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

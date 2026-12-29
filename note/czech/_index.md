@@ -38,10 +38,6 @@ url: /cs/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Import PDF do OneNote pomocí Aspose.Note
 
 Vítejte v tutoriálu Aspose.Note, kde vám ukážeme **jak importovat PDF do OneNote** a plně využít bohatý soubor funkcí OneNote. Ať už vytváříte .NET desktopovou aplikaci nebo Java webovou službu, tyto krok‑za‑krokem průvodce vám pomohou zefektivnit zpracování dokumentů, od licencování a práce s obrázky až po tisk dokumentů OneNote a správu značek. Na konci tohoto návodu budete přesně vědět, jak přenést PDF do OneNote, vytvořit hypertextové odkazy, sestavit tabulky a dokonce integrovat úkoly Outlooku — vše bez opuštění vývojového prostředí.
@@ -88,9 +84,8 @@ Metoda `ImportPdf` poskytuje jednoduchý způsob, jak přenést PDF do OneNote. 
 - **Integrace úkolů Outlooku v OneNote:** Převést označené položky na úkoly v Outlooku pro následné zpracování.
 
 ## Aspose.Note for .NET Tutorials
-{{% alert color="primary" %}}
-Vydejte se na transformační cestu s Aspose.Note pro .NET, kde komplexní tutoriály předefinují váš přístup k manipulaci s dokumenty OneNote. Od složitostí licencování po brilantní práci s obrázky, prozkoumejte krok‑za‑krokem průvodce, které posílí vaše .NET aplikace. Zvyšte své dovednosti v přílohách, hypertextových odkazech a manipulaci s textem, odemkněte plný potenciál Aspose.Note pro bezproblémový vývoj dokumentů. Uvolněte sílu precizního vytváření tabulek, efektivního importu PDF a mistrovské správy značek. Tiskněte své výtvory v OneNote s možnostmi přizpůsobení a ponořte se do načítání, ukládání a operací sešitu bez námahy. S Aspose.Note revolučně změňte své zkušenosti s manipulací dokumentů, jeden tutoriál po druhém.
-{{% /alert %}}
+> [!NOTE]
+> Vydejte se na transformační cestu s Aspose.Note pro .NET, kde komplexní tutoriály předefinují váš přístup k manipulaci s dokumenty OneNote. Od složitostí licencování po brilantní práci s obrázky, prozkoumejte krok‑za‑krokem průvodce, které posílí vaše .NET aplikace. Zvyšte své dovednosti v přílohách, hypertextových odkazech a manipulaci s textem, odemkněte plný potenciál Aspose.Note pro bezproblémový vývoj dokumentů. Uvolněte sílu precizního vytváření tabulek, efektivního importu PDF a mistrovské správy značek. Tiskněte své výtvory v OneNote s možnostmi přizpůsobení a ponořte se do načítání, ukládání a operací sešitu bez námahy. S Aspose.Note revolučně změňte své zkušenosti s manipulací dokumentů, jeden tutoriál po druhém.
 
 These are links to some useful resources:
  
@@ -108,9 +103,8 @@ These are links to some useful resources:
 - [Text Manipulation](./net/text-manipulation/)
 
 ## Aspose.Note for Java Tutorials
-{{% alert color="primary" %}}
-Vydejte se na transformační cestu s tutoriály Aspose.Note pro Java, navrženými k posílení vašeho zážitku z OneNote a zefektivnění vývoje v Javě. Ponořte se do komplexních průvodců pokrývajících integraci Java, manipulaci s dokumenty, hypertextové odkazy, obrázky, licencování, optimalizaci výkonu, ukládání dokumentů, operace sešitu, manipulaci se stránkami, tisk, styly, manipulaci s tabulkami, operace se značkami, manipulaci s textem a integraci s Outlookem. Uvolněte plný potenciál Aspose.Note, rozšiřte své schopnosti zpracování dokumentů a osvojte si umění efektivního vývoje v Javě.
-{{% /alert %}}
+> [!NOTE]
+> Vydejte se na transformační cestu s tutoriály Aspose.Note pro Java, navrženými k posílení vašeho zážitku z OneNote a zefektivnění vývoje v Javě. Ponořte se do komplexních průvodců pokrývajících integraci Java, manipulaci s dokumenty, hypertextové odkazy, obrázky, licencování, optimalizaci výkonu, ukládání dokumentů, operace sešitu, manipulaci se stránkami, tisk, styly, manipulaci s tabulkami, operace se značkami, manipulaci s textem a integraci s Outlookem. Uvolněte plný potenciál Aspose.Note, rozšiřte své schopnosti zpracování dokumentů a osvojte si umění efektivního vývoje v Javě.
 
 These are links to some useful resources:
  
@@ -151,9 +145,3 @@ A: Zpracovávejte PDF po částech (např. po jedné stránce) a uvolňujte mezi
 **Last Updated:** 2026-06-30  
 **Tested With:** Aspose.Note 26.4 for .NET & Java  
 **Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

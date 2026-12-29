@@ -13,10 +13,6 @@ url: /ar/net/images/extract-images/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج الصور من مستندات Aspose.Note
 
 ## مقدمة
@@ -138,10 +134,3 @@ foreach (Aspose.Note.Image image in nodes)
 **آخر تحديث:** 2026-04-06  
 **تم الاختبار مع:** Aspose.Note 24.12 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

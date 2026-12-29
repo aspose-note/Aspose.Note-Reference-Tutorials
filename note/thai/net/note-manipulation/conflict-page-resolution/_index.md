@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/note-manipulation/conflict-page-resolution/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แก้ไขข้อขัดแย้งในเอกสาร Aspose.Note
 
 ## การแนะนำ
@@ -106,9 +102,3 @@ A3: ในขณะที่ Aspose.Note มีความสามารถใ
 ### คำถามที่ 5: Aspose.Note รองรับฟีเจอร์การทำงานร่วมกันแบบเรียลไทม์หรือไม่
 
 A5: Aspose.Note มุ่งเน้นไปที่การจัดการเอกสารเป็นหลัก และไม่มีฟีเจอร์การทำงานร่วมกันแบบเรียลไทม์นอกกรอบ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

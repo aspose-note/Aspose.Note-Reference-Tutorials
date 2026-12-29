@@ -9,10 +9,6 @@ url: /ar/java/onenote-text-manipulation/create-numbered-list/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ OneNote كملف PDF – إنشاء قائمة مرقمة باستخدام Aspose.Note
 
 ## المقدمة
@@ -155,13 +151,6 @@ System.out.printf("File saved: %s\n", dataDir + "CreateNumberedList_out.pdf");
 
 ## الخلاصة
 في هذا البرنامج التعليمي أظهرنا كيفية **حفظ OneNote كملف PDF** مع إنشاء قائمة مرقمة نظيفة باستخدام Aspose.Note for Java. من خلال تعيين نمط النص الافتراضي، تخصيص تنسيق الترقيم، واتباع الدليل خطوة بخطوة، يمكنك توليد ملفات PDF احترافية من صفحات OneNote بسرعة وموثوقية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

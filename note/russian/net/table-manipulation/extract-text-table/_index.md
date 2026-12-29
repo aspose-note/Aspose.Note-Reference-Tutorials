@@ -7,10 +7,6 @@ weight: 15
 url: /ru/net/table-manipulation/extract-text-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из таблиц в Aspose.Note
 
 ## Введение
@@ -105,9 +101,3 @@ A3: Конечно, вы можете манипулировать извлеч�
 ### Вопрос 5: Где я могу найти дополнительные ресурсы и поддержку для Aspose.Note?
 
  О5: Вы можете найти обширную документацию, учебные пособия и форумы поддержки на[Форум Aspose.Note](https://forum.aspose.com/c/note/28), что позволяет вам исследовать и решать любые вопросы или проблемы, с которыми вы можете столкнуться во время разработки.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

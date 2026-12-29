@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/notebook-operations/add-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose Note .NET 中新增子節點
 
 ## 介紹
@@ -95,9 +91,3 @@ notebook.Save(dataDir);
 ### Q5：Aspose.Note for .NET 附帶文件嗎？
 
  A5：是的，您可以找到詳細的文檔[這裡](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /hi/net/images/insert-images/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note दस्तावेज़ों में .NET के साथ छवि कैसे डालें
 
 ## परिचय
@@ -149,9 +145,3 @@ A: सुनिश्चित करें कि स्रोत छवि क
 **Last Updated:** 2026-05-05  
 **Tested With:** Aspose.Note 23.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

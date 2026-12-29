@@ -9,10 +9,6 @@ url: /sv/java/onenote-notebook-operations/add-child-node/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till OneNote-undernod – Hur man lägger till Onenote med Aspise.Note
 
 ## Introduktion
@@ -145,10 +141,3 @@ I den här handledningen har vi gått igenom **how to add onenote** undernoder m
 **Last Updated:** 2025-12-25  
 **Tested With:** Aspose.Note for Java 26.4  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

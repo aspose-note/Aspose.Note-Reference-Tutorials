@@ -9,10 +9,6 @@ url: /hi/java/onenote-text-manipulation/extract-text/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note के साथ OneNote को टेक्स्ट में बदलें
 
 ## परिचय
@@ -143,10 +139,3 @@ for (Page p : pages) {
 **Last Updated:** 2026-03-08  
 **Tested With:** Aspose.Note for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

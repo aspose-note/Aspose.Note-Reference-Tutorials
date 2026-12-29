@@ -7,10 +7,6 @@ weight: 24
 url: /es/net/text-manipulation/set-default-paragraph-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer estilo de párrafo predeterminado en Aspose.Note
 
 ## Introducción
@@ -86,9 +82,3 @@ Sí, puedes crear varios esquemas o páginas con distintos estilos de párrafo p
 Sí, Aspose.Note se actualiza periódicamente para garantizar la compatibilidad con los últimos marcos .NET.
 ### ¿Hay licencias temporales disponibles para Aspose.Note?
  Sí, puede obtener una licencia temporal para Aspose.Note de[aquí](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /id/java/onenote-text-manipulation/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak semua teks OneNote dan manipulasi teks OneNote
 
 ## Pendahuluan
@@ -206,10 +202,3 @@ A: Tidak. JAR Aspose.Note yang sama bekerja dengan Java 8, 11, 17, dan ver
 - [Cara Mengekstrak Teks OneNote dari Halaman – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [Ekstrak Teks OneNote – Baca Teks Kaya dari Notebook OneNote menggunakan Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Ekstrak Teks Baris dari Tabel OneNote menggunakan Aspose.Note untuk Java - ekstrak teks baris OneNote](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -17,10 +17,6 @@ url: /hu/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be hiperhivatkozást a OneNote-ba az Aspose.Note for .NET
 
 ## Bevezetés
@@ -149,10 +145,3 @@ Mesterezz az Aspose.Note címke kezelésével. Adj hozzá képeket, táblázatok
 
 ### [Szövegmanipuláció](./text-manipulation/)
 Alakítsd át OneNote dokumentumaidat az Aspose.Note for .NET segítségével! Tanulj szövegmanipulációs technikákat, a felsorolások és számozás alkalmazásától a stílusok módosításáig.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

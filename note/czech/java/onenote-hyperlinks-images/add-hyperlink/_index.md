@@ -50,10 +50,6 @@ url: /cs/java/onenote-hyperlinks-images/add-hyperlink/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte OneNote jako PDF a přidejte hypertextový odkaz v OneNote pomocí Javy
 
 ## Úvod
@@ -242,11 +238,3 @@ import com.aspose.note.Title;
 - [Jak uložit OneNote jako PDF pomocí Aspose.Note pro Javu](/note/java/onenote-document-loading/load-save-format/)
 - [Převést OneNote na PDF pomocí Aspose.Note s PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Přidat hypertextový odkaz k obrázku v OneNote pomocí Javy](/note/java/onenote-hyperlinks-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

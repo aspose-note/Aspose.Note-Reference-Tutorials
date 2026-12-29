@@ -52,10 +52,6 @@ schemas:
       entire notebook into memory.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Restore Previous OneNote Version – Aspose.Note
 
 ## Introduction
@@ -182,10 +178,3 @@ A: Yes, you can visit the [Aspose.Note forum](https://forum.aspose.com/c/note/28
 - [How to Save OneNote Page Version – Push Current Page Version in OneNote - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [Aspose Java Tutorial - Get Information about Pages in OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [Get OneNote Page Count with Aspose.Note for Java](/note/java/onenote-page-manipulation/get-page-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /tr/java/onenote-notebook-operations/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note OneNote Defter Öğreticisi
 
 ## Giriş
@@ -168,10 +164,3 @@ A: Bağlantılı her öğretici, belirli API çağrısını gösteren eksiksiz, 
 - [OneNote Nasıl Okunur - OneNote Defterinden Zengin Metin Okuma - Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Şifre Koruması Olan OneNote Oluşturma – Yükle & Dönüştür (Java)](/note/java/onenote-document-loading/)
 - [OneNote Defterine Çocuk Düğüm Ekleme - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

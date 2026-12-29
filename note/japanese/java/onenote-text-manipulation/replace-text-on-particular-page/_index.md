@@ -42,10 +42,6 @@ url: /ja/java/onenote-text-manipulation/replace-text-on-particular-page/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote を PDF として保存し、ページテキストを Aspose.Note で置換
 
 ## はじめに
@@ -163,11 +159,3 @@ A: 公式ダウンロードページ [Aspose.Note Java download page](https://re
 - [OneNote を PDF として保存し、すべてのページのテキストを置換 – Aspose.Note](/note/java/onenote-text-manipulation/replace-text-on-all-pages/)
 - [Aspose.Note for Java を使用してページ設定で OneNote を PDF に変換](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [ページから OneNote テキストを抽出する方法 – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ url: /th/java/onenote-document-saving/save-document-to-onenote-format-using-save
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ OneNote ด้วย Java ด้วย Aspose.Note
 
 ## บันทึกเอกสาร OneNote ด้วย Java – บทนำ
@@ -169,11 +165,3 @@ A5: มี, คุณสามารถขอรับไลเซนส์ช�
 - [โหลดไฟล์ OneNote ด้วย Java: ใช้ Aspose.Note เพื่อโหลดเอกสาร OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [บันทึก onenote java: บันทึกเอกสาร OneNote ด้วย OneSaveOptions - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [สร้างเอกสาร OneNote ด้วย Java – บทเรียน Aspose Note Java](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

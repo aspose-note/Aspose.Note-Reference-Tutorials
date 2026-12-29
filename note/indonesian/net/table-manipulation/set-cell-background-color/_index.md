@@ -7,10 +7,6 @@ weight: 17
 url: /id/net/table-manipulation/set-cell-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Warna Latar Belakang Sel di Tabel Aspose.Note
 
 ## Perkenalan
@@ -128,9 +124,3 @@ A4: Aspose.Note untuk .NET secara khusus menargetkan format file OneNote. Untuk 
 ### Q5: Di mana saya dapat menemukan lebih banyak sumber daya dan dukungan untuk Aspose.Note untuk .NET?
 
  A5: Anda dapat menjelajahi[Dokumentasi Aspose.Note](https://reference.aspose.com/note/net/) untuk referensi dan contoh API terperinci. Selain itu, Anda dapat mencari bantuan dari komunitas Aspose di[Aspose.Catatan forum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

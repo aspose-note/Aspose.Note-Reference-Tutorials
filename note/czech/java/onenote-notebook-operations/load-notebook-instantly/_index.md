@@ -9,10 +9,6 @@ url: /cs/java/onenote-notebook-operations/load-notebook-instantly/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zlepšení výkonu OneNote – Okamžité načítání sešitu s Aspose.Note pro Java
 
 ## Úvod
@@ -123,10 +119,3 @@ A5: Můžete požádat o dočasnou licenci na [stránce dočasné licence](https
 **Poslední aktualizace:** 2025-12-31  
 **Testováno s:** Aspose.Note pro Java 26.4 (nejnovější)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

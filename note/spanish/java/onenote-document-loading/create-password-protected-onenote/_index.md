@@ -50,10 +50,6 @@ url: /es/java/onenote-document-loading/create-password-protected-onenote/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo proteger con contraseña documentos OneNote usando Java
 
 En este tutorial aprenderá a **proteger con contraseña archivos OneNote** con Java y la biblioteca Aspose.Note. Ya sea que almacene actas confidenciales de reuniones, planes financieros o investigaciones personales, añadir una contraseña le brinda una capa extra de cifrado que impide que ojos no autorizados abran el cuaderno. Recorreremos cada paso—desde la instalación del SDK hasta guardar un cuaderno bloqueado—para que pueda asegurar sus cuadernos OneNote en menos de diez minutos.
@@ -152,11 +148,3 @@ Ahora sabe **cómo proteger con contraseña OneNote** creando un archivo protegi
 - [Cargar documentos OneNote protegidos con contraseña – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Crear objeto Notebook Java – Cargar archivo OneNote con opciones - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Crear cuaderno OneNote – Operaciones con Aspose.Note for Java](/note/java/onenote-notebook-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /ru/java/onenote-page-manipulation/push-current-page-version/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить версию страницы OneNote – добавить текущую версию страницы в OneNote
 
 В этом руководстве вы узнаете **как сохранить версию страницы OneNote**, добавляя текущую версию страницы с помощью Aspose.Note for Java. Независимо от того, нужен ли вам журнал аудита для соответствия требованиям, история совместных правок или надёжная стратегия резервного копирования, ниже приведённые шаги покажут, как загрузить файл OneNote, добавить записи истории, клонировать страницу и программно сохранить обновлённую версию.
@@ -192,11 +188,3 @@ document.save(dataDir + "PushCurrentPageVersion_out.one");
 - [Как изменить историю страниц OneNote с помощью Aspose.Note](/note/java/onenote-page-manipulation/modify-page-history/)
 - [Изменить фон страницы OneNote – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Aspose Note Java: Манипуляция документом OneNote](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

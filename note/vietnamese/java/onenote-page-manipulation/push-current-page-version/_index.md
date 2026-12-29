@@ -69,10 +69,6 @@ url: /vi/java/onenote-page-manipulation/push-current-page-version/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu phiên bản trang OneNote – đẩy phiên bản trang hiện tại trong OneNote
 
 Trong hướng dẫn này, bạn sẽ học **cách lưu phiên bản trang OneNote** bằng cách đẩy phiên bản trang hiện tại sử dụng Aspose.Note cho Java. Cho dù bạn cần một chuỗi kiểm toán cho tuân thủ, lịch sử chỉnh sửa hợp tác, hay chiến lược sao lưu đáng tin cậy, các bước dưới đây sẽ hướng dẫn bạn tải tệp OneNote, thêm mục lịch sử, sao chép trang và lưu phiên bản cập nhật một cách lập trình.
@@ -189,11 +185,3 @@ C: Truy cập [diễn đàn Aspose.Note](https://forum.aspose.com/c/note/28) đ�
 - [Cách sửa lịch sử trang onenote với Aspose.Note](/note/java/onenote-page-manipulation/modify-page-history/)
 - [Thay đổi nền trang OneNote – Aspose.Note cho Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Aspose Note Java: Thao tác tài liệu OneNote](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

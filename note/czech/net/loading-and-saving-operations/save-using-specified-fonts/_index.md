@@ -7,10 +7,6 @@ weight: 28
 url: /cs/net/loading-and-saving-operations/save-using-specified-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit pomocí specifikovaných písem v Aspose.Note
 
 ## Úvod
@@ -137,9 +133,3 @@ Odpověď 4: Ano, Aspose.Note umožňuje vkládání písem, aby byla zajištěn
 ### Q5: Kde mohu získat další pomoc s Aspose.Note?
 
  A5: Pro další pomoc nebo technickou podporu můžete navštívit stránku[Aspose.Note fórum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

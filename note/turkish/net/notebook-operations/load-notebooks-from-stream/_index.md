@@ -7,10 +7,6 @@ weight: 19
 url: /tr/net/notebook-operations/load-notebooks-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET'teki Akıştan Not Defterlerini Yükleme
 
 ## giriiş
@@ -98,9 +94,3 @@ Cevap1: Evet, Aspose.Note for .NET, .one, .onetoc2 ve daha fazlası dahil olmak 
 ### S5: Geçici lisanslama seçeneği var mı?
 
  Cevap5: Evet, adresinden geçici lisans alabilirsiniz.[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

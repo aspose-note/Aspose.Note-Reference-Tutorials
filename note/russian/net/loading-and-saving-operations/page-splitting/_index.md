@@ -66,10 +66,6 @@ url: /ru/net/loading-and-saving-operations/page-splitting/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать OneNote в PDF с разбиением страниц в Aspose.Note
 
 ## Введение
@@ -183,11 +179,3 @@ doc.Save(outputFilePath, pdfSaveOptions);
 - [Конвертировать блокноты в PDF в Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Конвертировать блокноты в PDF с параметрами в Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Конвертировать блокноты в PDF (плоский) в Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-flattened/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

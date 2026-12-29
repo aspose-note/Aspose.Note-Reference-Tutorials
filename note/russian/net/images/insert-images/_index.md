@@ -14,10 +14,6 @@ url: /ru/net/images/insert-images/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вставить изображение в документы Aspose.Note с помощью .NET
 
 ## Введение
@@ -144,9 +140,3 @@ A: Убедитесь, что исходное изображение имеет
 **Last Updated:** 2026-05-05  
 **Tested With:** Aspose.Note 23.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

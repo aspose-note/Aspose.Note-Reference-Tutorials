@@ -7,10 +7,6 @@ weight: 16
 url: /pl/net/text-manipulation/extract-all-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przewodnik wyodrębniania tekstu dla programu OneNote przy użyciu Aspose.Note
 
 ## Wstęp
@@ -61,9 +57,3 @@ O: Oczywiście, masz pełną kontrolę nad formatowaniem wyodrębnionego tekstu 
 Odp.: Nie, Aspose.Note dla .NET może obsługiwać dokumenty o różnych rozmiarach bez ograniczeń.
 ### P: Czy podczas wyodrębniania tekstu z dużych dokumentów uwzględniane są jakieś kwestie związane z wydajnością?
 Odp.: Aspose.Note dla .NET jest zoptymalizowany pod kątem wydajności, zapewniając efektywne wyodrębnianie tekstu nawet z dużych dokumentów.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

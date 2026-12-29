@@ -42,10 +42,6 @@ url: /cs/java/onenote-hyperlinks-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote hypertextové odkazy a obrázky
 
 ## Úvod
@@ -143,15 +139,8 @@ A: Jeden obrázek může obsahovat pouze jeden hypertextový odkaz. Pro více od
 **Testováno s:** Aspose.Note for Java 26.4  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Uložit OneNote jako PDF a přidat hypertextový odkaz v OneNote pomocí Javy](/note/java/onenote-hyperlinks-images/add-hyperlink/)
 - [Jak přidat obrázek do OneNote pomocí Javy – Vytvořit dokument a vložit obrázek](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [Extrahovat obrázky z OneNote pomocí Document Visitor – Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

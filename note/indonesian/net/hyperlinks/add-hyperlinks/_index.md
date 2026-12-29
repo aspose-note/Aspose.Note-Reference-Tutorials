@@ -16,10 +16,6 @@ url: /id/net/hyperlinks/add-hyperlinks/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Hyperlink dalam Dokumen Aspose.Note
 
 ## Pendahuluan
@@ -166,10 +162,3 @@ A: Perpustakaan ini bekerja dengan OneNote 2010 dan yang lebih baru, termasuk ve
 **Terakhir Diperbarui:** 2026-04-03  
 **Diuji Dengan:** Aspose.Note for .NET 24.11  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

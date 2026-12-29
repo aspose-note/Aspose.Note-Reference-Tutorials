@@ -7,10 +7,6 @@ weight: 16
 url: /th/net/text-manipulation/extract-all-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คู่มือการแยกข้อความสำหรับ OneNote โดยใช้ Aspose.Note
 
 ## การแนะนำ
@@ -61,9 +57,3 @@ Console.WriteLine(text);
 ตอบ: ไม่ Aspose.Note สำหรับ .NET สามารถจัดการเอกสารที่มีขนาดแตกต่างกันได้โดยไม่มีข้อจำกัด
 ### ถาม: มีข้อควรพิจารณาด้านประสิทธิภาพเมื่อแยกข้อความจากเอกสารขนาดใหญ่หรือไม่
 ตอบ: Aspose.Note สำหรับ .NET ได้รับการปรับให้เหมาะสมเพื่อประสิทธิภาพ ทำให้มั่นใจได้ว่าการแยกข้อความมีประสิทธิภาพแม้จะมาจากเอกสารขนาดใหญ่ก็ตาม
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

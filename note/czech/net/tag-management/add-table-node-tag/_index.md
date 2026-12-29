@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/tag-management/add-table-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidejte uzel tabulky s tagem v Aspose.Note
 
 ## Úvod
@@ -143,9 +139,3 @@ Odpověď 4: Ano, Aspose.Note poskytuje podporu pro šifrování dokumentů OneN
 ### Q5: Je pro uživatele Aspose.Note k dispozici technická podpora?
 
  Odpověď 5: Ano, technická podpora je poskytována prostřednictvím fór Aspose[tady](https://forum.aspose.com/c/note/28), kde můžete vyhledat pomoc od odborníků.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

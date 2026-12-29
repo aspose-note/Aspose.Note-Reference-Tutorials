@@ -9,10 +9,6 @@ url: /ar/java/onenote-notebook-operations/convert-notebook-to-flattened-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تسطيح دفتر الملاحظات – تحويل OneNote إلى PNG
 
 ## المقدمة
@@ -145,10 +141,3 @@ notebook.save(dataDir + "ExportImageasFlattenedNotebook_out.png", saveOptions);
 **آخر تحديث:** 2025-12-25  
 **تم الاختبار مع:** Aspose.Note للغة Java 26.4  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /hi/java/onenote-notebook-operations/retrieve-documents-from-onenote-notebo
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote पृष्ठों को प्रोग्रामेटिकली प्राप्त करें – Aspose.Note Java
 
 ## परिचय
@@ -170,12 +166,3 @@ A: Aspose.Note दस्तावेज़ीकरण और आधिकार
 - [Aspose Java ट्यूटोरियल - OneNote में पृष्ठों की जानकारी प्राप्त करें - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [Java में Aspose.Note का उपयोग करके OneNote पृष्ठ को PNG इमेज में निर्यात कैसे करें](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [OneNote में विशिष्ट पृष्ठों को PDF में सहेजें - Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

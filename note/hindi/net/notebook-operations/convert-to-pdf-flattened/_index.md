@@ -7,10 +7,6 @@ weight: 15
 url: /hi/net/notebook-operations/convert-to-pdf-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET में नोटबुक को पीडीएफ (चपटा) में बदलें
 
 ## परिचय
@@ -97,9 +93,3 @@ A2: हां, Aspose.Note नोटबुक को पीडीएफ, HTML, �
 ### Q5: यदि मुझे कोई समस्या आती है तो मुझे कहां से सहायता मिल सकती है?
 
  A5: आप Aspose समुदाय से समर्थन प्राप्त कर सकते हैं[Aspose.नोट फ़ोरम](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

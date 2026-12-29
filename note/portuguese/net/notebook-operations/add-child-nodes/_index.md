@@ -7,10 +7,6 @@ weight: 10
 url: /pt/net/notebook-operations/add-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar nós filhos no Aspose Note .NET
 
 ## Introdução
@@ -95,9 +91,3 @@ Parabéns! Você aprendeu com sucesso como adicionar nós filhos no Aspose Note 
 ### Q5: O Aspose.Note for .NET vem com documentação?
 
  A5: Sim, você pode encontrar documentação detalhada[aqui](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ url: /zh/java/onenote-text-manipulation/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提取所有 OneNote 文本并操作 OneNote 文本
 
 ## 介绍
@@ -203,10 +199,3 @@ A: 不需要。相同的 Aspose.Note JAR 可在 Java 8、11、17 及更高版�
 - [如何从页面提取 OneNote 文本 – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [提取 OneNote 文本 – 使用 Aspose.Note 读取 OneNote 笔记本中的富文本](/note/java/onenote-notebook-operations/read-rich-text/)
 - [从 OneNote 表格提取行文本 – 使用 Aspose.Note for Java](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

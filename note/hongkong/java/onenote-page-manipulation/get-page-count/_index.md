@@ -64,10 +64,6 @@ url: /zh-hant/java/onenote-page-manipulation/get-page-count/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note for Java API 取得 OneNote 頁面數
 
 ## 介紹
@@ -181,11 +177,3 @@ A: 可以，遍歷 `doc.getChildNodes(Page.class)`，對每個 `page` 呼叫 `pa
 - [Aspose Java 教學 - 取得 OneNote 頁面資訊 - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [aspose.note 頁面修訂教學 – 取得 OneNote 頁面修訂](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [匯出 OneNote 頁面 – 使用 Java 將特定頁面範圍轉換為 PDF](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

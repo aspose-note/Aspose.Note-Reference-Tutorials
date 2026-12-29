@@ -67,10 +67,6 @@ url: /vi/java/onenote-text-manipulation/set-proofing-language-for-text/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập ngôn ngữ onenote trong tài liệu OneNote – Aspose.Note
 
 ## Giới thiệu
@@ -182,11 +178,3 @@ document.save(Paths.get(dataDir, "SetProofingLanguageForText.one").toString());
 - [Tải tệp OneNote bằng Java: Sử dụng Aspose.Note để tải tài liệu OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [Chuyển đổi OneNote sang Văn bản thuần – Trích xuất toàn bộ văn bản với Aspose.Note for Java](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Chuyển đổi OneNote sang PDF bằng Cài đặt Trang với Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

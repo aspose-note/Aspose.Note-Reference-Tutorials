@@ -7,10 +7,6 @@ weight: 28
 url: /nl/net/printing-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheers het afdrukken in OneNote met Aspose.Note voor .NET
 
 ## Invoering
@@ -55,9 +51,3 @@ Concluderend: het beheersen van het afdrukken en aanpassen van documenten met As
 Leer hoe u OneNote-documenten kunt afdrukken met Aspose.Note voor .NET. Stapsgewijze handleiding voor naadloze integratie in uw .NET-applicaties.
 ### [Pas het afdrukken aan met Aspose.Note-afdrukopties](./customize-printing-options/)
 Leer hoe u het afdrukken van documenten kunt aanpassen met Aspose.Note voor .NET. Verfijn de instellingen voor optimale afdrukken.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

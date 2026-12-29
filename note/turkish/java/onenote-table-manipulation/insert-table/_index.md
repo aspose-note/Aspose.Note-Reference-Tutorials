@@ -38,10 +38,6 @@ url: /tr/java/onenote-table-manipulation/insert-table/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note ile OneNote'a tablo ekleme
 
 ## Giriş
@@ -126,8 +122,6 @@ Artık **add table to OneNote** ve **customize OneNote table columns** işlemler
 **Tested With:** Aspose.Note for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 import com.aspose.note.*;
 import java.awt.*;
@@ -206,8 +200,3 @@ public static OutlineElement GetOutlineElementWithText(String text)
 - [OneNote'ta Kilitli Sütunlu Tablo Oluşturma - Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
 - [OneNote'ta Tabloyu Metne Dönüştür - Aspose.Note (Java)](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [OneNote'ta Etiketli Yeni Tablo Düğümü Ekle - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -15,10 +15,6 @@ url: /it/net/images/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserire Immagine in OneNote – Padronanza della Manipolazione delle Immagini in OneNote
 
 ## Introduzione
@@ -97,10 +93,3 @@ Scopri come inserire immagini nei documenti Aspose.Note usando .NET per un conte
 **Last Updated:** 2026-04-06  
 **Tested With:** Aspose.Note per .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

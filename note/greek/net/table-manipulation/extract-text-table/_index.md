@@ -7,10 +7,6 @@ weight: 15
 url: /el/net/table-manipulation/extract-text-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου από πίνακες στο Aspose.Note
 
 ## Εισαγωγή
@@ -105,9 +101,3 @@ A4: Ναι, το Aspose.Note είναι διαθέσιμο για πολλές �
 ### Ε5: Πού μπορώ να βρω περισσότερους πόρους και υποστήριξη για το Aspose.Note;
 
  A5: Μπορείτε να βρείτε εκτενή τεκμηρίωση, σεμινάρια και φόρουμ υποστήριξης στο[Aspose.Note φόρουμ](https://forum.aspose.com/c/note/28), δίνοντάς σας τη δυνατότητα να εξερευνήσετε και να επιλύσετε τυχόν απορίες ή προβλήματα που αντιμετωπίζετε κατά την ανάπτυξη.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

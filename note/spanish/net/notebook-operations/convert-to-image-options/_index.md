@@ -7,10 +7,6 @@ weight: 13
 url: /es/net/notebook-operations/convert-to-image-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convierta cuadernos en imágenes con opciones en Aspose Note .NET
 
 ## Introducción
@@ -101,9 +97,3 @@ R4: Sí, Aspose.Note para .NET proporciona varias opciones para personalizar la 
 ### P5: ¿Aspose.Note para .NET admite otros formatos de imagen además de PNG?
 
 R5: Sí, Aspose.Note para .NET admite varios formatos de imagen, incluidos JPEG, BMP, GIF y TIFF.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

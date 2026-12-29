@@ -50,10 +50,6 @@ url: /cs/net/licensing/apply-license-using-filestream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inicializace objektu licence Aspose.Note pomocí FileStream
 
 ## Úvod
@@ -157,14 +153,8 @@ A: Ano, dočasné licence jsou k dispozici [zde](https://purchase.aspose.com/tem
 **Testováno s:** Aspose.Note 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Použít licenci Aspose.Note z vloženého zdroje](/note/net/licensing/apply-license-embedded-resource/)
 - [Mistrovství v licencování Aspose.Note pro integraci OneNote](/note/net/licensing/)
 - [Měřené licencování s Aspose.Note](/note/net/licensing/metered-licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

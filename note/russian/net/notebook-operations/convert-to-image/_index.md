@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/notebook-operations/convert-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование блокнотов в изображение в Aspose Note .NET
 
 ## Введение
@@ -87,9 +83,3 @@ Console.WriteLine("\nNotebook document converted to image successfully.\nFile sa
 ### Вопрос 5: Могу ли я использовать Aspose.Note для .NET в коммерческих проектах?
 
  О5: Да, вы можете приобрести лицензию у[здесь](https://purchase.aspose.com/buy) использовать Aspose.Note для .NET в коммерческих проектах.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /nl/net/note-manipulation/manage-current-page-versions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Push en beheer huidige paginaversies in Aspose.Note
 
 ## Invoering
@@ -96,9 +92,3 @@ A4: Ja, Aspose.Note voor .NET biedt uitgebreide API's voor het beheren van secti
 ### V5: Kan ik het proces van het pushen van paginaversies automatiseren met Aspose.Note voor .NET?
 
 A5: Absoluut! Aspose.Note voor .NET biedt robuuste automatiseringsmogelijkheden, waardoor u versiebeheer naadloos in uw applicaties kunt integreren.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

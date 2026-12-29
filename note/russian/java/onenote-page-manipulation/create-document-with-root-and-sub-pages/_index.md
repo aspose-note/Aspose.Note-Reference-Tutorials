@@ -14,10 +14,6 @@ url: /ru/java/onenote-page-manipulation/create-document-with-root-and-sub-pages/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить OneNote в PDF и добавить подстраницы
 
 ## Введение
@@ -214,10 +210,3 @@ A: Да, вы можете скачать бесплатную пробную в
 **Последнее обновление:** 2026-04-30  
 **Тестировано с:** Aspose.Note for Java 24.11 (latest)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

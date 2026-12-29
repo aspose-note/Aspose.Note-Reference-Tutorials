@@ -14,10 +14,6 @@ url: /sv/java/onenote-notebook-operations/save-notebook-to-stream/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar OneNote-anteckningsbok till ström med Aspose.Note
 
 I den här handledningen kommer du att lära dig **hur man sparar OneNote till ström** med Aspose.Note Java API. I slutet av guiden kommer du att kunna exportera en hel OneNote-anteckningsbok, hantera dess underdokument och leda den resulterande byte‑strömmen till någon efterföljande process—oavsett om det är molnlagring, en webbtjänst eller en annan Aspose-produkt.
@@ -135,10 +131,3 @@ A: Använd `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2
 **Senast uppdaterad:** 2026-04-24  
 **Testad med:** Aspose.Note för Java 24.12  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

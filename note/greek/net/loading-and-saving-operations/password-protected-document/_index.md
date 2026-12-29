@@ -64,10 +64,6 @@ url: /el/net/loading-and-saving-operations/password-protected-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε έγγραφο προστατευμένο με κωδικό στην Aspose.Note
 
 Σε αυτό το σεμινάριο θα μάθετε **πώς να φορτώνετε αρχεία εγγράφων προστατευμένα με κωδικό** χρησιμοποιώντας το Aspose.Note για .NET. Η προστασία με κωδικό προσθέτει ένα επιπλέον επίπεδο ασφαλείας, και το Aspose.Note παρέχει ένα απλό API για το άνοιγμα αυτών των αρχείων χωρίς να εκθέτετε τον κωδικό στο κώδικά σας.
@@ -165,10 +161,3 @@ Console.WriteLine("\nPassword protected document loaded successfully.");
 - [Δημιουργία εγγράφων προστατευμένων με κωδικό στο Aspose Note .NET](/note/net/notebook-operations/create-password-protected-documents/)
 - [Γραφή εγγράφων προστατευμένων με κωδικό στο Aspose Note .NET](/note/net/notebook-operations/write-password-protected-documents/)
 - [Φόρτωση αρχείων σημειωματάριου με επιλογές φόρτωσης στο Aspose Note .NET](/note/net/notebook-operations/load-notebook-files-with-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

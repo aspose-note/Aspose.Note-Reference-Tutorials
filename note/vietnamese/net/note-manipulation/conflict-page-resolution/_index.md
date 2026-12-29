@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/note-manipulation/conflict-page-resolution/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Giải quyết xung đột trong tài liệu Aspose.Note
 
 ## Giới thiệu
@@ -106,9 +102,3 @@ Câu trả lời 4: Có, bạn có thể tự động giải quyết xung đột
 ### Câu hỏi 5: Aspose.Note có hỗ trợ các tính năng cộng tác theo thời gian thực không?
 
 Câu trả lời 5: Aspose.Note chủ yếu tập trung vào thao tác tài liệu và không cung cấp các tính năng cộng tác theo thời gian thực ngay lập tức.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

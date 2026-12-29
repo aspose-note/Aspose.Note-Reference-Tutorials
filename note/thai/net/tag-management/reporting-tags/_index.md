@@ -7,10 +7,6 @@ weight: 16
 url: /th/net/tag-management/reporting-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรายงานด้วยแท็กใน Aspose.Note
 
 ## การแนะนำ
@@ -139,9 +135,3 @@ public static void GenerateReport_ItemsRelatedToSpecifiedProject()
 ## คำถามที่ 5: ฉันสามารถปรับแต่งเกณฑ์การรายงานใน Aspose.Note สำหรับ .NET ได้หรือไม่
 
 A5: ได้ คุณสามารถปรับแต่งเกณฑ์การรายงานตามความต้องการเฉพาะของคุณได้โดยใช้ API และตัวอย่างที่ให้ไว้
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

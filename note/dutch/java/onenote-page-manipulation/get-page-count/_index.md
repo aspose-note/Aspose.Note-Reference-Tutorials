@@ -67,10 +67,6 @@ url: /nl/java/onenote-page-manipulation/get-page-count/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote-pagina-aantal ophalen met Aspose.Note voor Java API
 
 ## Inleiding
@@ -184,11 +180,3 @@ A: Ja, itereren over `doc.getChildNodes(Page.class)` en voor elke pagina `page.g
 - [Aspose Java Tutorial - Informatie over pagina's in OneNote ophalen - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [aspose.note paginarevisies tutorial – Paginarevisies ophalen in OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [OneNote-pagina's exporteren – Specifiek paginabereik converteren naar PDF met Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

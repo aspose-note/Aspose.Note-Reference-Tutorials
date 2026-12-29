@@ -73,10 +73,6 @@ url: /ar/java/onenote-document-loading/convert-to-pdf/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل OneNote إلى PDF – دليل Java مع Aspose.Note
 
 ## مقدمة
@@ -203,14 +199,8 @@ System.out.println("File saved: " + dataDir + "ConvertToPdf_out.pdf");
 **تم الاختبار مع:** Aspose.Note for Java 26.4  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء مستند OneNote – تحميل دفتر الملاحظات باستخدام Aspose.Note](/note/java/onenote-notebook-operations/loading-notebook/)
 - [تصدير صفحات OneNote – تحويل نطاق صفحات محدد إلى PDF باستخدام Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [تحويل OneNote إلى PDF باستخدام Aspose.Note و PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

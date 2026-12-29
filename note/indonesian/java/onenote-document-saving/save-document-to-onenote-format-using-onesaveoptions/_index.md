@@ -63,10 +63,6 @@ url: /id/java/onenote-document-saving/save-document-to-onenote-format-using-ones
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan onenote
 
 ## Pendahuluan
@@ -168,11 +164,3 @@ A: Anda dapat menemukan dokumentasi lengkap, tutorial, dan forum komunitas di [A
 - [Muat File OneNote dengan Java: Gunakan Aspose.Note untuk Memuat Dokumen OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [Cara Mendeteksi Format File OneNote dengan Aspose.Note – Java](/note/java/onenote-document-loading/get-file-format-info/)
 - [konversi onenote ke pdf – Konversi Notebook ke PDF dengan Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

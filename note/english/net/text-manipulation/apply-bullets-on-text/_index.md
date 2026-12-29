@@ -7,10 +7,6 @@ weight: 10
 url: /net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Bullets on Text in Aspose.Note
 
 ## Introduction
@@ -92,10 +88,3 @@ Yes, you can use Aspose.Note for .NET in commercial projects. To get a license, 
 Yes, you can download a free trial [here](https://releases.aspose.com/).
 ### Where can I find additional support and resources?
 You can visit the Aspose.Note community forum [here](https://forum.aspose.com/c/note/28) for support and discussions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

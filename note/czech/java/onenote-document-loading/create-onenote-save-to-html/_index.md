@@ -75,10 +75,6 @@ url: /cs/java/onenote-document-loading/create-onenote-save-to-html/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést OneNote na HTML a exportovat písma v Javě
 
 ## Úvod
@@ -267,10 +263,3 @@ Nyní víte **how to export fonts** při **convert OneNote to HTML** pomocí Asp
 - [Použít Aspose.Note pro Java k uložení OneNote jako PDF s určeným podsystémem písem](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [Převést OneNote na text a extrahovat obrázky pomocí Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [Převést OneNote na PDF pomocí nastavení stránky s Aspose.Note pro Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

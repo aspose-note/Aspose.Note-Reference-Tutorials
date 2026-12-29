@@ -7,10 +7,6 @@ weight: 25
 url: /nl/net/notebook-operations/retrieve-documents-from-onenote-notebook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Haal documenten op uit OneNote Notebook in Aspose Note .NET
 
 ## Invoering
@@ -101,9 +97,3 @@ A4: Ja, Aspose biedt flexibele licentieopties, waaronder gratis proefversies, ti
 ### V5: Waar kan ik aanvullende ondersteuning of assistentie vinden met Aspose.Note?
 
  A5: Voor vragen of hulp kunt u het Aspose.Note-forum bezoeken op[Helpforum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

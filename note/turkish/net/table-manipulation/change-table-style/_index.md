@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/table-manipulation/change-table-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta Tablo Stilini Değiştirme
 
 ## giriiş
@@ -101,9 +97,3 @@ Cevap4: Kesinlikle Aspose.Note'un API'sini kullanarak OneNote belgeleri içinde 
 ### S5: Aspose.Note için daha fazla kaynağı ve desteği nerede bulabilirim?
 
  Cevap5: Aspose.Note belgelerini inceleyebilirsiniz[Burada](https://reference.aspose.com/note/net/) Aspose.Note topluluk forumlarından yardım isteyin[Burada](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

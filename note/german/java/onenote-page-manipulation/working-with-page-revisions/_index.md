@@ -38,10 +38,6 @@ url: /de/java/onenote-page-manipulation/working-with-page-revisions/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeiten mit Seitenrevisionen in OneNote - Aspose.Note
 
 ## Einführung
@@ -145,8 +141,6 @@ Durch die Nutzung von Aspose.Note für Java können Sie vollständig **track cha
 **Tested With:** Aspose.Note for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 pageRevisionInfo.setAuthorMostRecent("New Author");
 Calendar modifiedDate = Calendar.getInstance();
@@ -159,11 +153,6 @@ document.save(dataDir + "WorkingWithPageRevisions_out.one");
 - [aspose.note page revisions tutorial – Get Page Revisions in OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [How to modify onenote page history with Aspose.Note](/note/java/onenote-page-manipulation/modify-page-history/)
 - [Get OneNote Page Count with Aspose.Note for Java](/note/java/onenote-page-manipulation/get-page-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.note.Document;

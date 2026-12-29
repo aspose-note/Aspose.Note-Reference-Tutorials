@@ -7,10 +7,6 @@ weight: 12
 url: /ko/net/note-manipulation/retrieve-number-of-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note 문서의 페이지 수 검색
 
 ## 소개
@@ -106,9 +102,3 @@ A2: 물론 Aspose.Note는 PDF, HTML, 이미지를 포함한 다양한 형식으�
 ### Q5: Aspose.Note에 대한 기술 지원은 어떻게 받을 수 있나요?
 
  답변 5: 도움을 구하고 커뮤니티에 참여할 수 있습니다.[Aspose.Note 지원 포럼](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

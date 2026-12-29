@@ -40,10 +40,6 @@ url: /ko/java/onenote-performance-optimization/optimize-performance-consequent-e
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 내보내기 방법 – Java에서 성능 최적화
 
 Exporting OneNote notebooks can become a bottleneck when you have hundreds of pages or need to generate PDFs, HTML, or images on the fly. In this tutorial we’ll show **how to export OneNote** quickly and reliably using Aspose.Note for Java, while also demonstrating how to **set default text style** for consistent formatting. By the end you’ll have a production‑ready pattern that minimizes memory usage and maximizes throughput.
@@ -209,15 +205,8 @@ A: [forum](https://forum.aspose.com/c/note/28)에서 Aspose.Note for Java에 대
 **테스트 환경:** Aspose.Note for Java 23.10  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Note를 사용하여 Java에서 OneNote 페이지를 PNG 이미지로 내보내기](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Aspose.Note for Java로 OneNote를 PDF로 저장하는 방법](/note/java/onenote-document-loading/load-save-format/)
 - [Splitting Algorithm 방법으로 OneNote 페이지 내보내기 – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -48,10 +48,6 @@ url: /sv/java/onenote-document-saving/use-splitting-algorithm-method/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera OneNote till PDF med delningsalgoritm Aspose.Note
 
 ## Introduktion
@@ -182,11 +178,3 @@ A: Du kan begära en [tillfällig licens](https://purchase.aspose.com/temporary-
 - [Konvertera OneNote till PDF med sidinställningar med Aspose.Note för Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Hur man exporterar OneNote till PDF med Aspose.Note – Prestandaoptimeringsguide](/note/java/onenote-performance-optimization/)
 - [konvertera onenote till pdf med alternativ - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

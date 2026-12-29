@@ -7,10 +7,6 @@ weight: 25
 url: /th/net/text-manipulation/set-proofing-language-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าภาษาการพิสูจน์อักษรสำหรับข้อความใน Aspose.Note
 
 ## การแนะนำ
@@ -95,9 +91,3 @@ document.Save(Path.Combine("Your Document Directory", "SetProofingLanguageForTex
  แน่นอน! คุณสามารถเข้าถึง Aspose.Note สำหรับ .NET รุ่นทดลองใช้ฟรี[ที่นี่](https://releases.aspose.com/).
 ### ประสบปัญหาหรือต้องการความช่วยเหลือ?
  เยี่ยมชม[ฟอรัมสนับสนุน Aspose.Note](https://forum.aspose.com/c/note/28) เพื่อเชื่อมต่อกับชุมชนและรับความช่วยเหลือจากผู้เชี่ยวชาญ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

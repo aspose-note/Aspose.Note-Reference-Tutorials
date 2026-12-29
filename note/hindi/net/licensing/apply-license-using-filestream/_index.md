@@ -50,10 +50,6 @@ url: /hi/net/licensing/apply-license-using-filestream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note लाइसेंस ऑब्जेक्ट को FileStream का उपयोग करके प्रारंभ करें
 
 ## परिचय
@@ -159,14 +155,8 @@ license.SetLicense(myStream);
 **परीक्षण किया गया:** Aspose.Note 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Embedded Resource से Aspose.Note लाइसेंस लागू करें](/note/net/licensing/apply-license-embedded-resource/)
 - [OneNote इंटीग्रेशन के लिए Aspose.Note लाइसेंसिंग में महारत](/note/net/licensing/)
 - [Aspose.Note के साथ मीटरड लाइसेंसिंग](/note/net/licensing/metered-licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

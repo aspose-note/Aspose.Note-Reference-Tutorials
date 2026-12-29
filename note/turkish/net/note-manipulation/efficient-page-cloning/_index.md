@@ -7,10 +7,6 @@ weight: 16
 url: /tr/net/note-manipulation/efficient-page-cloning/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note ile Sayfaları Verimli Bir Şekilde Klonlayın
 
 ## giriiş
@@ -96,9 +92,3 @@ Cevap4: Evet, kopyalanan sayfaları yeni bir belgeye kaydetmeden önce gerektiğ
 ### S5: Aspose.Note'u kullanırken herhangi bir sorunla karşılaşırsam nereden destek alabilirim?
 
  Cevap5: Aspose.Note forumundan destek alabilirsiniz[Burada](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

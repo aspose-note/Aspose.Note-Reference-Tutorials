@@ -11,10 +11,6 @@ url: /hi/java/onenote-hyperlinks-images/build-doc-insert-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java का उपयोग करके OneNote में चित्र कैसे जोड़ें – दस्तावेज़ बनाएं और छवि सम्मिलित करें
 
 ## परिचय
@@ -160,10 +156,3 @@ try {
 **अंतिम अपडेट:** 2025-12-20  
 **परीक्षित संस्करण:** Aspose.Note for Java 26.4 (latest)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

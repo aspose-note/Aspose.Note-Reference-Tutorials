@@ -49,10 +49,6 @@ url: /ko/net/licensing/apply-license-using-filestream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # FileStream을 사용하여 Aspose.Note 라이선스 개체 초기화
 
 ## 소개
@@ -158,14 +154,8 @@ A: 예, 임시 라이선스는 [here](https://purchase.aspose.com/temporary-lice
 **테스트 환경:** Aspose.Note 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [임베디드 리소스에서 Aspose.Note 라이선스 적용](/note/net/licensing/apply-license-embedded-resource/)
 - [OneNote 통합을 위한 Aspose.Note 라이선스 마스터링](/note/net/licensing/)
 - [Aspose.Note를 사용한 사용량 기반 라이선스](/note/net/licensing/metered-licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -61,10 +61,6 @@ url: /nl/java/onenote-java-integration/attach-file-and-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote-document maken in Java: Bestand bijvoegen en pictogram instellen
 
 OneNote is een populair hulpmiddel voor het maken van notities en het organiseren van informatie, en met **Aspose.Note for Java** kun je **OneNote-document Java** programmatisch maken. In deze tutorial laten we je zien hoe je een bestand bijvoegt en een aangepast pictogram instelt, zodat je notities er netjes uitzien en direct herkenbaar zijn. Aan het einde begrijp je waarom deze aanpak tijd bespaart en hoe hij naadloos integreert in elk Java‑project.
@@ -226,11 +222,3 @@ Aspose.Note ondersteunt **50+** invoer‑ en uitvoerformaten, kan documenten met
 - [Paragraafstijl instellen tijdens het maken van OneNote-document in Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Hoe OneNote-documenten opslaan met Aspose.Note voor Java](/note/java/onenote-document-saving/)
 - [Hoe een OneNote-document in Java maken – Document bouwen en afbeelding invoegen met stream](/note/java/onenote-hyperlinks-images/build-doc-insert-image-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -38,10 +38,6 @@ url: /tr/java/onenote-table-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # programlı olarak OneNote tablosu oluşturma – OneNote Tablo Manipülasyonu
 
 ## Giriş
@@ -146,14 +142,8 @@ A: Evet, “Kilitli Sütunlu Tablo Oluştur” öğreticisi, `Table.setLockedCol
 **Test Edilen:** Aspose.Note for Java 24.11  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [OneNote'ta Tablo Oluştur - Aspose.Note](/note/java/onenote-table-manipulation/compose-table/)
 - [OneNote'ta Tablo Stilini Değiştir - Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [OneNote'ta Kilitli Sütunlu Tablo Oluştur - Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

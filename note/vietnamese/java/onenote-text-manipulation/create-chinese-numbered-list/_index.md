@@ -9,10 +9,6 @@ url: /vi/java/onenote-text-manipulation/create-chinese-numbered-list/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu OneNote dưới dạng PDF với Danh sách Đánh số Tiếng Trung – Aspose.Note
 
 ## Giới thiệu
@@ -197,10 +193,3 @@ Truy cập diễn đàn hỗ trợ [here](https://forum.aspose.com/c/note/28) đ
 **Cập nhật lần cuối:** 2026-03-08  
 **Đã kiểm tra với:** Aspose.Note cho Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

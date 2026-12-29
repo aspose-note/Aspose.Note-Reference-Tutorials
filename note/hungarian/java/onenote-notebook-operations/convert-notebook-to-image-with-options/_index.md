@@ -12,10 +12,6 @@ url: /hu/java/onenote-notebook-operations/convert-notebook-to-image-with-options
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote mentése PNG-ként beállításokkal – Jegyzetfüzet konvertálása képpé
 
 ## Bevezetés
@@ -111,13 +107,6 @@ A4: Igen, az Aspose kiváló támogatást biztosít fejlesztőknek fórumokon é
 
 ### Q5: Van ingyenes próba a Aspose.Note for Java-hoz?
 A5: Igen, ingyenes próbaverziót igényelhet a Aspose.Note for Java‑ból [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

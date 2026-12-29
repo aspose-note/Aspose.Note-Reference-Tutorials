@@ -7,10 +7,6 @@ weight: 13
 url: /ja/net/tag-management/generate-template-meeting-notes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note を使用して会議メモのテンプレートを生成する
 
 ## 導入
@@ -131,10 +127,3 @@ A4: はい、Aspose.Note for .NET は、OneNote (*.one）とPDF。
 ### Q5: Aspose.Note for .NET に利用できる無料トライアルはありますか?
 
  A5: はい、以下から無料トライアルをダウンロードできます。[このリンク](https://releases.aspose.com/).
-   
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

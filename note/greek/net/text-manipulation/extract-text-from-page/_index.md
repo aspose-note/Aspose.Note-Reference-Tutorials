@@ -7,10 +7,6 @@ weight: 17
 url: /el/net/text-manipulation/extract-text-from-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου από μια σελίδα στο Aspose.Note
 
 ## Εισαγωγή
@@ -67,9 +63,3 @@ if (page != null)
 Α: Ναι, το Aspose.Note παρέχει ολοκληρωμένες δυνατότητες επεξεργασίας, επιτρέποντάς σας να τροποποιήσετε και να αποθηκεύσετε το έγγραφο μετά την εξαγωγή κειμένου.
 ### Ε: Πού μπορώ να αναζητήσω πρόσθετη υποστήριξη ή βοήθεια;
  Α: Επισκεφθείτε το[Aspose.Note Forum](https://forum.aspose.com/c/note/28) για υποστήριξη και συζητήσεις με γνώμονα την κοινότητα.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

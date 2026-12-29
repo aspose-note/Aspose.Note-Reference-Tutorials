@@ -65,10 +65,6 @@ url: /id/java/onenote-page-manipulation/get-page-revisions/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Melacak perubahan di OneNote – revisi halaman dengan Aspose.Note
 
 Dalam tutorial ini Anda akan belajar cara **melacak perubahan di OneNote** dengan mengekstrak riwayat revisi lengkap sebuah halaman menggunakan Aspose.Note Java API. Kami akan membahas semuanya mulai dari menyiapkan lingkungan pengembangan Anda hingga mencetak penulis, stempel waktu, dan judul setiap revisi, sehingga Anda dapat membangun fitur jejak audit yang dapat diandalkan untuk solusi berbasis OneNote apa pun.
@@ -178,15 +174,8 @@ A5: Ya, Anda dapat mengunduh percobaan gratis dari [situs web](https://releases.
 **Diuji Dengan:** Aspose.Note untuk Java (rilis terbaru)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [melacak perubahan onenote – Kelola Revisi Halaman dengan Aspose.Note](/note/java/onenote-page-manipulation/working-with-page-revisions/)
 - [Tutorial Java Aspose - Dapatkan Informasi tentang Halaman di OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [Ubah Latar Belakang Halaman OneNote – Aspose.Note untuk Java](/note/java/onenote-page-manipulation/set-page-background-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

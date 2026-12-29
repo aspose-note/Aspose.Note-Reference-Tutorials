@@ -67,10 +67,6 @@ url: /es/java/onenote-document-loading/load-pdf-save-options/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir OneNote a PDF con Aspose.Note usando PdfSaveOptions
 
 ## Introducción
@@ -189,11 +185,3 @@ R: El foro de la comunidad de Aspose es un excelente lugar para hacer preguntas:
 - [Convertir OneNote a PDF usando configuración de página con Aspose.Note para Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [convertir onenote a pdf con opciones - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [Usar Aspose.Note para Java para guardar OneNote como PNG con opciones – Convertir cuaderno a imagen](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

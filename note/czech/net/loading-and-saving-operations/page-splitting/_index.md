@@ -66,10 +66,6 @@ url: /cs/net/loading-and-saving-operations/page-splitting/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod OneNote do PDF s rozdělením stránek v Aspose.Note
 
 ## Úvod
@@ -183,11 +179,3 @@ V tomto tutoriálu jste se naučili, jak převést OneNote do PDF s rozdělením
 - [Převod sešitů do PDF v Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Převod sešitů do PDF s možnostmi v Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Převod sešitů do PDF (zploštělý) v Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-flattened/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

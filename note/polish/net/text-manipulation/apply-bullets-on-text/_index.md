@@ -7,10 +7,6 @@ weight: 10
 url: /pl/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj punktory na tekście w Aspose.Note
 
 ## Wstęp
@@ -92,9 +88,3 @@ Aspose.Note obsługuje różne wersje Microsoft OneNote, zapewniając kompatybil
  Tak, możesz pobrać bezpłatną wersję próbną[Tutaj](https://releases.aspose.com/).
 ### Gdzie mogę znaleźć dodatkowe wsparcie i zasoby?
  Możesz odwiedzić forum społeczności Aspose.Note[Tutaj](https://forum.aspose.com/c/note/28) za wsparcie i dyskusje.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

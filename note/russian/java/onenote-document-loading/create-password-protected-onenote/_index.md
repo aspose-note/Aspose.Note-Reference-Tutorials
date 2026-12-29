@@ -48,10 +48,6 @@ url: /ru/java/onenote-document-loading/create-password-protected-onenote/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как защитить документы OneNote паролем с помощью Java
 
 В этом руководстве вы узнаете, как **защитить паролем OneNote** файлы с помощью Java и библиотеки Aspose.Note. Независимо от того, храните ли вы конфиденциальные протоколы встреч, финансовые планы или личные исследования, добавление пароля дает дополнительный уровень шифрования, который не позволяет неавторизованным пользователям открыть блокнот. Мы пройдем каждый шаг — от установки SDK до сохранения заблокированного блокнота — чтобы вы могли защитить свои блокноты OneNote менее чем за десять минут.
@@ -148,11 +144,3 @@ A: Абсолютно. Он разработан для высокопроизв
 - [Загрузить защищённые паролем документы OneNote – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Создать объект блокнота Java – загрузить файл OneNote с параметрами - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Создать блокнот OneNote – операции с Aspose.Note for Java](/note/java/onenote-notebook-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

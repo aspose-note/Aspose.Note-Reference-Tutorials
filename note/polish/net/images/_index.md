@@ -15,10 +15,6 @@ url: /pl/net/images/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstawianie obrazu do OneNote – Opanowanie manipulacji obrazami w OneNote
 
 ## Wprowadzenie
@@ -97,10 +93,3 @@ Dowiedz się, jak płynnie wstawiać obrazy do dokumentów Aspose.Note przy uży
 **Ostatnia aktualizacja:** 2026-04-06  
 **Testowano z:** Aspose.Note for .NET (latest release)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,10 +12,6 @@ keywords:
 - password protected OneNote
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load Password Protected OneNote Documents
 
 In this tutorial you’ll discover **how to load password protected onenote** files programmatically with Aspose.Note for Java. Whether you’re building a migration tool, a reporting engine, or a secure document viewer, being able to open encrypted OneNote sections lets you keep data confidential while still giving you full access to the notebook’s content.
@@ -106,10 +102,3 @@ By following the steps above, you now have a solid foundation for loading passwo
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Note 26.4 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

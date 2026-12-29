@@ -7,10 +7,6 @@ weight: 18
 url: /zh/net/text-manipulation/generate-document-from-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Aspose.Note 中的模板生成文档
 
 ## 介绍
@@ -86,9 +82,3 @@ templateDocument.Save(Path.Combine(dataDir, "JobOffer_out.one"));
 是的，您可以获得临时许可证[这里](https://purchase.aspose.com/temporary-license/)用于测试和评估目的。
 ### 在哪里可以找到 Aspose.Note for .NET 的综合文档？
 请参阅[文档](https://reference.aspose.com/note/net/)有关使用 Aspose.Note for .NET 的深入信息。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

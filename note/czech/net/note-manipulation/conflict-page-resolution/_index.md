@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/note-manipulation/conflict-page-resolution/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Řešení konfliktů v dokumentech Aspose.Note
 
 ## Úvod
@@ -106,9 +102,3 @@ Odpověď 4: Ano, řešení konfliktů můžete automatizovat implementací vlas
 ### Q5: Podporuje Aspose.Note funkce spolupráce v reálném čase?
 
 A5: Aspose.Note se primárně zaměřuje na manipulaci s dokumenty a nenabízí funkce spolupráce v reálném čase hned po vybalení.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

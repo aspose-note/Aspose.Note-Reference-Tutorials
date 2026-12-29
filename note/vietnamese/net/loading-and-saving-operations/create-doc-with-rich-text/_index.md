@@ -55,10 +55,6 @@ url: /vi/net/loading-and-saving-operations/create-doc-with-rich-text/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu Rich Text với Aspose.Note cho .NET
 
 ## Giới thiệu  
@@ -323,11 +319,3 @@ A: Bạn có thể khám phá [diễn đàn Aspose.Note](https://forum.aspose.co
 - [Create Document with Page Title in Aspose.Note](/note/net/loading-and-saving-operations/create-doc-with-page-title/)
 - [Save Document to OneNote Format in Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Text Manipulation in OneNote with Aspose.Note for .NET](/note/net/text-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

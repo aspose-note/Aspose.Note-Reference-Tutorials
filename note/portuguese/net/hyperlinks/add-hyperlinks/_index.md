@@ -16,10 +16,6 @@ url: /pt/net/hyperlinks/add-hyperlinks/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como adicionar hiperlink em documentos Aspose.Note
 
 ## Introdução
@@ -168,10 +164,3 @@ A: A biblioteca funciona com OneNote 2010 e posteriores, incluindo a versão UWP
 **Última atualização:** 2026-04-03  
 **Testado com:** Aspose.Note for .NET 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

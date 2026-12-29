@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/import/import-pdf-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서를 Aspose.Note로 가져오기
 
 ## 소개
@@ -157,9 +153,3 @@ A4: 예, Aspose.Note는 .NET Core와 호환되므로 PDF 가져오기 기능을 
 ### Q5: 추가 지원이나 리소스는 어디에서 찾을 수 있습니까?
 
  A5: 추가 지원, 문서 또는 커뮤니티 지원이 필요하면 다음을 방문하세요.[Aspose.Note 포럼](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

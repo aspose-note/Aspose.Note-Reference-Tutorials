@@ -70,10 +70,6 @@ url: /es/net/import/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar archivos PDF – Importar a OneNote con Aspose.Note
 
 ## Introducción
@@ -159,9 +155,3 @@ Aprende a importar documentos PDF en Aspose.Note para .NET sin esfuerzo usando v
 - [Importar documentos PDF en Aspose.Note](/note/net/import/import-pdf-documents/)
 - [Convertir cuadernos a PDF en Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Manipulación de documentos OneNote con Aspose.Note para .NET](/note/net/loading-and-saving-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

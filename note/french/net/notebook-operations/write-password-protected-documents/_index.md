@@ -7,10 +7,6 @@ weight: 26
 url: /fr/net/notebook-operations/write-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Écrivez des documents protégés par mot de passe dans Aspose Note .NET
 
 ## Introduction
@@ -96,9 +92,3 @@ A4 : Oui, Aspose.Note pour .NET utilise des algorithmes de cryptage puissants po
 ### Q5 : un support technique est-il disponible pour Aspose.Note pour .NET ?
 
  A5 : Oui, le support technique est disponible via le[Forum Aspose.Note](https://forum.aspose.com/c/note/28), où vous pouvez demander l’aide et les conseils d’experts.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

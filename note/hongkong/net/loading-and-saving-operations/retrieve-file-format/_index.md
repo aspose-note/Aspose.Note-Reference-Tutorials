@@ -47,10 +47,6 @@ url: /zh-hant/net/loading-and-saving-operations/retrieve-file-format/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note 偵測 OneNote 檔案格式
 
 ## 簡介
@@ -160,10 +156,3 @@ A: API 會回傳 `FileFormat.Unknown`；您應提示使用者確認來源檔案�
 - [如何使用 Aspose.Note for .NET 載入 OneNote 文件](/note/net/loading-and-saving-operations/)
 - [使用 Aspose.Note for .NET 從 OneNote 提取文字](/note/net/loading-and-saving-operations/extract-content/)
 - [在 Aspose.Note 中將文件儲存為 OneNote 格式](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

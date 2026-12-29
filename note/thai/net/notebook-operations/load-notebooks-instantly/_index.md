@@ -7,10 +7,6 @@ weight: 21
 url: /th/net/notebook-operations/load-notebooks-instantly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดโน้ตบุ๊กทันทีใน Aspose Note .NET
 
 ## การแนะนำ
@@ -90,9 +86,3 @@ foreach (INotebookChildNode notebookChildNode in notebook.OfType<Document>())
 ### คำถามที่ 5: ฉันจะซื้อใบอนุญาตแบบเต็มสำหรับ Aspose.Note สำหรับ .NET ได้ที่ไหน
 
  A5: คุณสามารถซื้อใบอนุญาตแบบเต็มสำหรับ Aspose.Note สำหรับ .NET ได้จาก[ที่นี่](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/net/note-manipulation/retrieve-number-of-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 檢索 Aspose.Note 文件中的頁數
 
 ## 介紹
@@ -106,9 +102,3 @@ A2：當然，Aspose.Note 支援轉換為各種格式，包括 PDF、HTML 和映
 ### Q5：如何獲得Aspose.Note的技術支援？
 
  A5：您可以尋求協助並與社群互動[Aspose.Note 支援論壇](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

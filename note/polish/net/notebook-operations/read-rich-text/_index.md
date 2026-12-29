@@ -7,10 +7,6 @@ weight: 23
 url: /pl/net/notebook-operations/read-rich-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Czytaj tekst sformatowany w Aspose Note .NET
 
 ## Wstęp
@@ -103,9 +99,3 @@ O1: Tak, Aspose.Note dla .NET umożliwia programowe tworzenie, edytowanie i mani
 ### P5: Gdzie mogę znaleźć szczegółową dokumentację Aspose.Note dla .NET?
 
  O5: Obszerną dokumentację Aspose.Note dla .NET można znaleźć na stronie[strona referencyjna](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/tag-management/open-close-projects-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projektek megnyitása és bezárása címkékkel az Aspose.Note-ban
 
 ## Bevezetés
@@ -118,9 +114,3 @@ Az Aspose.Note for .NET kényelmes módot kínál a OneNote-dokumentumok program
 ### 5. kérdés: Hol kaphatok támogatást az Aspose.Note-hoz?
 
  5. válasz: Támogatásért keresse fel az Aspose.Note oldalt[fórum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

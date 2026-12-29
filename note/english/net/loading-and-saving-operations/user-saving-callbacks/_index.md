@@ -7,10 +7,6 @@ weight: 31
 url: /net/loading-and-saving-operations/user-saving-callbacks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # User-Saving Callbacks in Aspose.Note
 
 ## Introduction
@@ -124,10 +120,3 @@ A4: While these callbacks offer flexibility, ensure they are implemented efficie
 ### Q5: Can I dynamically change the saving behavior based on user input or other conditions?
 
 A5: Yes, you can incorporate conditional logic within the callback methods to adjust the saving behavior dynamically based on various factors.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

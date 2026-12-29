@@ -7,10 +7,6 @@ weight: 14
 url: /th/net/note-manipulation/page-revisions-exploration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สำรวจการแก้ไขหน้าในเอกสาร Aspose.Note
 
 ## การแนะนำ
@@ -94,9 +90,3 @@ A3: ได้ คุณสามารถดาวน์โหลด Aspose.Note
 ### คำถามที่ 5: ฉันจะรับการสนับสนุนสำหรับ Aspose.Note สำหรับ .NET ได้ที่ไหน
 
  A5: คุณสามารถค้นหาการสนับสนุนและแหล่งข้อมูลได้ที่[ฟอรั่ม Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

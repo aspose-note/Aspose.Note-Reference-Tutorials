@@ -10,10 +10,6 @@ url: /tr/java/onenote-text-manipulation/extract-text-from-a-page/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote Sayfasından Metin Nasıl Çıkarılır – Aspose.Note Java
 
 ## Giriş
@@ -122,13 +118,6 @@ Topluluk desteği ve tartışmalar için Aspose.Note [forumuna](https://forum.as
 
 ### Aspose.Note for Java için geçici bir lisansa ihtiyacım var mı?
 Geçici lisans ihtiyacınız varsa, bunu [buradan](https://purchase.aspose.com/temporary-license/) temin edebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -51,10 +51,6 @@ url: /pl/java/onenote-tag-operations/add-text-node-with-tag/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać znacznik do dokumentu OneNote, dodając węzeł tekstowy przy użyciu Aspose.Note
 
 ## Wprowadzenie
@@ -220,11 +216,3 @@ O: Dokumentacja jest dostępna w [Aspose.Note Java API documentation](https://re
 - [Dodaj tagi do OneNote – Utwórz oznaczony dokument OneNote przy użyciu Aspose.Note](/note/java/onenote-tag-operations/)
 - [Wygeneruj szablon notatek ze spotkania przy użyciu Aspose.Note for Java – Utwórz Outline w OneNote](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
 - [Utwórz dokument OneNote w Javie – Samouczek Aspose Note Java](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

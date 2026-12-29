@@ -17,10 +17,6 @@ url: /nl/net/images/insert-image-using-image-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding toevoegen aan OneNote via Image Stream met Aspose.Note
 
 ## Inleiding
@@ -169,10 +165,3 @@ A: Je kunt uitgebreide documentatie, forums en support vinden op het [Aspose For
 **Laatst bijgewerkt:** 2026-04-13  
 **Getest met:** Aspose.Note 24.11 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

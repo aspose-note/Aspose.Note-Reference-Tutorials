@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/notebook-operations/convert-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jegyzetfüzetek konvertálása PDF-be az Aspose Note .NET-ben
 
 ## Bevezetés
@@ -92,9 +88,3 @@ A3: Abszolút! Egyszerre több jegyzetfüzetet kötegelt PDF formátumba konvert
 ### 5. kérdés: Kipróbálhatom az Aspose.Note-ot .NET-hez a vásárlás előtt?
 
 5. válasz: Igen, felfedezheti az Aspose.Note for .NET képességeit, ha letölt egy ingyenes próbaverziót a webhelyről.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

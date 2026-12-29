@@ -50,10 +50,6 @@ url: /tr/net/licensing/metered-licensing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta Ölçümlü Lisanslama ile Belgeyi PDF Olarak Kaydet
 
 ## Giriş
@@ -168,11 +164,3 @@ Console.WriteLine($"Consumption quantity before operation: {Metered.GetConsumpti
 - [Aspose.Note ile Ölçümlü Lisanslama](/note/net/licensing/metered-licensing/)
 - [Aspose.Note'ta PDF Olarak Kaydet](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [Aspose Note .NET'te Defterleri PDF'e Dönüştür](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

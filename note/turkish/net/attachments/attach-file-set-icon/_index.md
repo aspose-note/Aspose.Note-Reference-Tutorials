@@ -15,10 +15,6 @@ url: /tr/net/attachments/attach-file-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta Özel Simge Ayarlama ve Dosya Ekleme
 
 ## Giriş
@@ -170,10 +166,3 @@ doc.Save(dataDir);
 **Son Güncelleme:** 2026-04-03  
 **Test Edilen Versiyon:** Aspose.Note 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

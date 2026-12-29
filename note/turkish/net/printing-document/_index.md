@@ -7,10 +7,6 @@ weight: 28
 url: /tr/net/printing-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET ile OneNote Yazdırmada Uzmanlaşma
 
 ## giriiş
@@ -55,9 +51,3 @@ Sonuç olarak, Aspose.Note for .NET ile, özellikle de OneNote için, belge yazd
 Aspose.Note for .NET'i kullanarak OneNote belgelerini nasıl yazdıracağınızı öğrenin. .NET uygulamalarınızla kusursuz entegrasyon için adım adım kılavuz.
 ### [Aspose.Note Yazdırma Seçenekleri ile Yazdırmayı Özelleştirin](./customize-printing-options/)
 Aspose.Note for .NET ile belge yazdırmayı nasıl özelleştireceğinizi öğrenin. Optimum çıktılar için ayarlara ince ayar yapın.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

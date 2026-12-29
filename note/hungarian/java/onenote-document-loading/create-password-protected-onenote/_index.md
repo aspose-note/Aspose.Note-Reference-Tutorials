@@ -50,10 +50,6 @@ url: /hu/java/onenote-document-loading/create-password-protected-onenote/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan védhetünk jelszóval OneNote dokumentumokat Java-val
 
 Ebben az útmutatóban megtanulja, hogyan **jelszóval védheti** a OneNote fájlokat Java és az Aspose.Note könyvtár segítségével. Akár bizalmas értekezési jegyzőkönyveket, pénzügyi terveket vagy személyes kutatásokat tárol, a jelszó hozzáadása egy extra titkosítási réteget biztosít, amely megakadályozza, hogy illetéktelen szemek megnyissák a jegyzetfüzetet. Lépésről lépésre végigvezetjük – a SDK telepítésétől a zárolt jegyzetfüzet mentéséig – hogy kevesebb mint tíz perc alatt biztosíthassa OneNote jegyzetfüzeteit.
@@ -152,11 +148,3 @@ Most már tudja, **hogyan védje jelszóval a OneNote-ot** egy jelszóval védet
 - [Jelszóval védett OneNote dokumentumok betöltése – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Notebook objektum létrehozása Java – OneNote fájl betöltése opciókkal – Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [OneNote jegyzetfüzet létrehozása – Műveletek az Aspose.Note for Java-val](/note/java/onenote-notebook-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

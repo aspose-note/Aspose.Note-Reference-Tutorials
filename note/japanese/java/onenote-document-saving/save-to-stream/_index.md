@@ -62,10 +62,6 @@ url: /ja/java/onenote-document-saving/save-to-stream/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote をストリームに保存する方法 – Aspose.Note
 
 ## はじめに
@@ -188,16 +184,8 @@ A: はい、Aspose.Note は変換中に画像、チャート、その他の埋�
 **テスト対象:** Aspose.Note for Java 26.4 (latest)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Note for Java を使用して OneNote ドキュメントを保存する方法](/note/java/onenote-document-saving/)
 - [OneSaveOptions を使用して OneNote ドキュメントを保存する方法 - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [Aspose.Note で OneNote ノートブックをストリームに保存する方法](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

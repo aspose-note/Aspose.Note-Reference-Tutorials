@@ -73,10 +73,6 @@ url: /ko/java/onenote-document-loading/create-onenote-save-to-html/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote를 HTML로 변환하고 Java에서 글꼴을 내보내는 방법
 
 ## 소개
@@ -265,11 +261,3 @@ A: **Aspose 구매 페이지**([Aspose website](https://purchase.aspose.com/buy)
 - [Aspose.Note for Java를 사용해 지정된 글꼴 서브시스템으로 OneNote를 PDF로 저장하기](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [Document Visitor를 사용해 OneNote를 텍스트와 이미지로 추출하기 - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [페이지 설정을 사용해 Aspose.Note for Java로 OneNote를 PDF로 변환하기](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

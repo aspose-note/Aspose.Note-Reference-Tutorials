@@ -7,10 +7,6 @@ weight: 14
 url: /ko/net/note-manipulation/page-revisions-exploration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note 문서에서 페이지 개정 탐색
 
 ## 소개
@@ -94,9 +90,3 @@ A3: 예, 다음에서 .NET용 Aspose.Note 무료 평가판을 다운로드할 �
 ### Q5: .NET용 Aspose.Note에 대한 지원은 어디서 찾을 수 있나요?
 
  A5: 다음에서 지원과 리소스를 찾을 수 있습니다.[Aspose.Note 포럼](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /id/java/onenote-java-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Integrasi OneNote Java
 
 ## Pendahuluan
@@ -137,8 +133,3 @@ Pelajari cara mengambil lampiran dari OneNote menggunakan Java dengan Aspose.Not
 - [Create OneNote Notebook – Operations with Aspose.Note for Java](/note/java/onenote-notebook-operations/)
 - [How to Use Aspose to Retrieve OneNote Documents - Aspose.Note](/note/java/onenote-notebook-operations/retrieve-documents-from-onenote-notebook/)
 - [How to Save OneNote Documents with Aspose.Note for Java](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /de/net/notebook-operations/add-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie untergeordnete Knoten in Aspose Note .NET hinzu
 
 ## Einführung
@@ -95,9 +91,3 @@ Glückwunsch! Sie haben erfolgreich gelernt, wie Sie untergeordnete Knoten in As
 ### F5: Wird Aspose.Note für .NET mit Dokumentation geliefert?
 
  A5: Ja, Sie können eine ausführliche Dokumentation finden[Hier](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ keywords:
 - attach file by path
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Attach File OneNote: Managing Attachments and Retrieval
 
 ## Introduction
@@ -107,10 +103,3 @@ A: You can replace the attachment with a new one that includes the desired icon,
 **Last Updated:** 2026-04-01  
 **Tested With:** Aspose.Note for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

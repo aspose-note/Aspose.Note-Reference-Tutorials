@@ -16,10 +16,6 @@ url: /sv/net/images/insert-image-using-image-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till bild i OneNote via bildström med Aspose.Note
 
 ## Introduktion
@@ -168,10 +164,3 @@ A: Du kan hitta omfattande dokumentation, forum och support på den [Aspose Foru
 **Last Updated:** 2026-04-13  
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

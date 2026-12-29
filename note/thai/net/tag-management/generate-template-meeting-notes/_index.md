@@ -7,10 +7,6 @@ weight: 13
 url: /th/net/tag-management/generate-template-meeting-notes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเทมเพลตสำหรับบันทึกการประชุมด้วย Aspose.Note
 
 ## การแนะนำ
@@ -131,10 +127,3 @@ A4: ใช่ Aspose.Note สำหรับ .NET รองรับรูปแ
 ### คำถามที่ 5: Aspose.Note สำหรับ .NET มีรุ่นทดลองใช้ฟรีหรือไม่
 
  A5: ได้ คุณสามารถดาวน์โหลดรุ่นทดลองใช้ฟรีได้จาก[ลิงค์นี้](https://releases.aspose.com/).
-   
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

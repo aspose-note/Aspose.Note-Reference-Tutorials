@@ -7,10 +7,6 @@ weight: 11
 url: /zh/net/printing-document/customize-printing-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 打印选项自定义打印
 
 ## 介绍
@@ -101,9 +97,3 @@ A4：Aspose.Note 支持打印到多种与.NET 框架兼容的打印机。
 ### Q5：我可以使用 Aspose.Note 自动执行打印任务吗？
 
 A5：是的，Aspose.Note 允许开发人员通过将打印选项集成到他们的 .NET 应用程序中来自动化打印任务。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

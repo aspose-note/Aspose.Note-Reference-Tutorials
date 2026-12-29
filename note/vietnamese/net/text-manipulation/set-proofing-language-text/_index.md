@@ -7,10 +7,6 @@ weight: 25
 url: /vi/net/text-manipulation/set-proofing-language-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt ngôn ngữ soát lỗi cho văn bản trong Aspose.Note
 
 ## Giới thiệu
@@ -95,9 +91,3 @@ Tuyệt đối! Aspose.Note được cập nhật thường xuyên để đảm 
  Chắc chắn! Bạn có thể truy cập bản dùng thử miễn phí của Aspose.Note cho .NET[đây](https://releases.aspose.com/).
 ### Đối mặt với vấn đề hoặc cần hỗ trợ?
  Tham quan[Diễn đàn hỗ trợ Aspose.Note](https://forum.aspose.com/c/note/28) để kết nối với cộng đồng và nhận được sự trợ giúp của chuyên gia.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

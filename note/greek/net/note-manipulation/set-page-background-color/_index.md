@@ -7,10 +7,6 @@ weight: 19
 url: /el/net/note-manipulation/set-page-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορίστε το χρώμα φόντου των σελίδων στο Aspose.Note
 
 ## Εισαγωγή
@@ -103,9 +99,3 @@ A3: Ναι, μπορείτε να κάνετε λήψη μιας δωρεάν δ
 ### Ε5: Πού μπορώ να βρω πρόσθετη υποστήριξη ή να κάνω ερωτήσεις σχετικά με το Aspose.Note;
 
  A5: Μπορείτε να επισκεφθείτε το[Aspose.Note φόρουμ](https://forum.aspose.com/c/note/28) για υποστήριξη και σύνδεση με άλλους χρήστες.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

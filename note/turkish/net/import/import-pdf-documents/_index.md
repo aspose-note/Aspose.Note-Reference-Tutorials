@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/import/import-pdf-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgelerini Aspose.Note'a aktarın
 
 ## giriiş
@@ -157,9 +153,3 @@ Cevap4: Evet, Aspose.Note .NET Core ile uyumludur ve PDF içe aktarma işlevini 
 ### S5: Ek desteği veya kaynakları nerede bulabilirim?
 
  Cevap5: Ek destek, dokümantasyon veya topluluk yardımı için şu adresi ziyaret edin:[Aspose.Note forumu](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

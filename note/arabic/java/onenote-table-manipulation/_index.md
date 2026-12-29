@@ -38,10 +38,6 @@ url: /ar/java/onenote-table-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جدول OneNote برمجيًا – OneNote Table Manipulation
 
 ## مقدمة
@@ -134,14 +130,8 @@ Aspose.Note يدعم **أكثر من 50** تنسيقًا للإدخال والإ
 **تم الاختبار باستخدام:** Aspose.Note for Java 24.11  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء جدول في OneNote - Aspose.Note](/note/java/onenote-table-manipulation/compose-table/)
 - [تغيير نمط الجدول في OneNote - Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [إنشاء جدول بأعمدة مقفلة في OneNote - Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

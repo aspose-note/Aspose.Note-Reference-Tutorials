@@ -15,10 +15,6 @@ url: /cs/net/attachments/attach-file-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte vlastní ikonu a připojte soubor v Aspose.Note
 
 ## Úvod
@@ -171,10 +167,3 @@ A: Aspose.Note sám o sobě neklade pevný limit, ale velmi velké soubory mohou
 **Poslední aktualizace:** 2026-04-03  
 **Testováno s:** Aspose.Note 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

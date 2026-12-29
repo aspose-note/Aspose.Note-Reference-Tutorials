@@ -14,10 +14,6 @@ url: /th/java/onenote-notebook-operations/save-notebook-to-stream/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก OneNote Notebook ไปยัง Stream ด้วย Aspose.Note
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้ **วิธีบันทึก OneNote ไปยัง stream** ด้วย Aspose.Note Java API. เมื่อจบคู่มือคุณจะสามารถส่งออก OneNote notebook ทั้งหมด, จัดการเอกสารลูกของมัน, และส่งต่อ byte stream ที่ได้ไปยังกระบวนการต่อไป—ไม่ว่าจะเป็นการจัดเก็บบนคลาวด์, เว็บเซอร์วิส, หรือผลิตภัณฑ์ Aspose อื่นๆ.
@@ -135,10 +131,3 @@ A: ใช้ `Notebook notebook = new Notebook(new FileInputStream("output.oneto
 **อัปเดตล่าสุด:** 2026-04-24  
 **ทดสอบกับ:** Aspose.Note for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

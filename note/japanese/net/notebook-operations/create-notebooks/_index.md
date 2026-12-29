@@ -7,10 +7,6 @@ weight: 17
 url: /ja/net/notebook-operations/create-notebooks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET でノートブックを作成する
 
 ## 導入
@@ -103,12 +99,3 @@ A4: はい、Aspose Web サイトから一時ライセンスを取得できま�
 ### Q5: Aspose.Note for .NET の包括的なドキュメントはどこで見つけられますか?
 
  A5: 次の場所でドキュメントを参照できます。[ドキュメンテーション](https://reference.aspose.com/note/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

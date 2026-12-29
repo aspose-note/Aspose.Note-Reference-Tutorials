@@ -7,10 +7,6 @@ weight: 20
 url: /cs/net/note-manipulation/working-with-page-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí revizí stránek v dokumentech OneNotu
 
 ## Úvod
@@ -118,9 +114,3 @@ Odpověď 4: Aspose.Note je navržen tak, aby efektivně zpracovával značný p
 ### Q5: Mohu automatizovat proces správy revizí stránek pomocí Aspose.Note?
 
 Odpověď 5: Ano, Aspose.Note nabízí komplexní rozhraní API, která umožňují vývojářům automatizovat úlohy související s revizemi stránek a zjednodušit tak procesy pracovního postupu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

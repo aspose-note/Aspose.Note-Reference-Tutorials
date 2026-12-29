@@ -7,10 +7,6 @@ weight: 16
 url: /hi/net/tag-management/reporting-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note में टैग के साथ रिपोर्टिंग
 
 ## परिचय
@@ -139,9 +135,3 @@ A1: हां, .NET के लिए Aspose.Note का उपयोग अन�
 ## Q5: क्या मैं .NET के लिए Aspose.Note में रिपोर्टिंग मानदंड को अनुकूलित कर सकता हूँ?
 
 A5: हां, आप दिए गए एपीआई और उदाहरणों का उपयोग करके अपनी विशिष्ट आवश्यकताओं के अनुसार रिपोर्टिंग मानदंड तैयार कर सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

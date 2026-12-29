@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/note-manipulation/extract-page-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất thông tin trang bằng Aspose.Note cho .NET
 
 ## Giới thiệu
@@ -109,9 +105,3 @@ Câu trả lời 4: Có, bạn có thể trích xuất, sửa đổi và thêm t
 ### Câu hỏi 5: Tôi có thể tìm thêm hỗ trợ và tài nguyên cho Aspose.Note dành cho .NET ở đâu?
 
  Câu trả lời 5: Bạn có thể truy cập diễn đàn Aspose.Note dành cho .NET[đây](https://forum.aspose.com/c/note/28) cho bất kỳ trợ giúp hoặc thắc mắc nào bạn có thể có.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

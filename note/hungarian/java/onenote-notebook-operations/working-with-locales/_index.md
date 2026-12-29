@@ -53,10 +53,6 @@ url: /hu/java/onenote-notebook-operations/working-with-locales/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a területi beállítást a OneNote-ban – Aspose.Note Java
 
 ## Bevezetés
@@ -168,10 +164,3 @@ Ezeknek a lépéseknek a követésével megtanulta, hogyan **állítsa be a ter�
 - [OneNote jegyzetfüzet létrehozása – Műveletek az Aspose.Note for Java-val](/note/java/onenote-notebook-operations/)
 - [Jegyzetfüzet objektum létrehozása és OneNote fájl betöltése opciókkal – Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Jegyzetfüzet konvertálása képpé opciókkal a OneNote-ban – Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

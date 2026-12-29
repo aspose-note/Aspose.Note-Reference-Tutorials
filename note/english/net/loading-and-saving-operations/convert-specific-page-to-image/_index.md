@@ -52,10 +52,6 @@ schemas:
     answer: You can get support from the Aspose.Note for .NET community [forum](https://forum.aspose.com/c/note/28).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert OneNote Page Image with Aspose.Note
 
 ## Introduction
@@ -197,14 +193,7 @@ By following the steps above, you can **convert onenote page image** to PNG, JPE
 **Tested With:** Aspose.Note 23.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Convert Notebooks to Image in Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
 - [Extract Page Information with Aspose.Note for .NET](/note/net/note-manipulation/extract-page-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

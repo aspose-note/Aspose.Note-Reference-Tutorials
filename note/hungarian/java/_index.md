@@ -73,10 +73,6 @@ url: /hu/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote létrehozása Java-val – Átfogó útmutató
 
 ## Bevezetés
@@ -217,15 +213,8 @@ A: Engedélyezze a mérő licencelést, ahol lehetséges, újrahasználja a `Doc
 **Tested With:** Aspose.Note for Java latest release  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [How to Save OneNote Documents with Aspose.Note for Java](/note/java/onenote-document-saving/)
 - [Create OneNote Notebook – Operations with Aspose.Note for Java](/note/java/onenote-notebook-operations/)
 - [How to Add Alt Text to Image in OneNote using Java](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /net/notebook-operations/create-notebooks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Notebooks in Aspose Note .NET
 
 ## Introduction
@@ -103,13 +99,3 @@ A4: Yes, you can acquire a temporary license from the Aspose website: [Temporary
 ### Q5: Where can I find comprehensive documentation for Aspose.Note for .NET?
 
 A5: You can refer to the documentation available at: [Documentation](https://reference.aspose.com/note/net/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

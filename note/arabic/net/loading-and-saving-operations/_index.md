@@ -39,10 +39,6 @@ url: /ar/net/loading-and-saving-operations/
 weight: 25
 ---
 
-{{< blocks/products/products-backtop-button >}}
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل مستندات OneNote باستخدام Aspose.Note لـ .NET
 
 ## مقدمة
@@ -181,15 +177,8 @@ page.Save("Page1.png", ImageSaveOptions.Png);
 **تم الاختبار مع:** Aspose.Note 24.12 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/pf/main-container >}}
-
 ## دروس ذات صلة
 
 - [تحميل مستند OneNote في Aspose.Note](/note/net/loading-and-saving-operations/load-onenote-document/)
 - [حفظ المستند بصيغة OneNote في Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [تحويل دفاتر الملاحظات إلى PDF في Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

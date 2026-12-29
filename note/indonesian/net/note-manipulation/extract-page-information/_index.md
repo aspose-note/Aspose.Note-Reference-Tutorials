@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/note-manipulation/extract-page-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Informasi Halaman dengan Aspose.Note untuk .NET
 
 ## Perkenalan
@@ -109,9 +105,3 @@ A4: Ya, Anda dapat mengekstrak, memodifikasi, dan menambahkan lampiran menggunak
 ### Q5: Di mana saya dapat menemukan lebih banyak dukungan dan sumber daya untuk Aspose.Note untuk .NET?
 
  A5: Anda dapat mengunjungi forum Aspose.Note untuk .NET[Di Sini](https://forum.aspose.com/c/note/28) untuk bantuan atau pertanyaan apa pun yang mungkin Anda miliki.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

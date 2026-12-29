@@ -13,10 +13,6 @@ url: /th/net/images/insert-images/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทรกรูปภาพลงในเอกสาร Aspose.Note ด้วย .NET
 
 ## บทนำ
@@ -148,9 +144,3 @@ A: ตรวจสอบให้แน่ใจว่ารูปภาพต�
 **อัปเดตล่าสุด:** 2026-05-05  
 **ทดสอบกับ:** Aspose.Note 23.12 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

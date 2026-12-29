@@ -40,10 +40,6 @@ url: /th/java/onenote-styles/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับแต่งสไตล์ OneNote ด้วย Aspose.Note สำหรับ Java
 
 ในบทเรียนนี้คุณจะได้ค้นพบ **วิธีปรับแต่งโน้ต OneNote** อย่างโปรแกรมโดยใช้ Aspose.Note สำหรับ Java เราจะเดินผ่านการเปลี่ยนสีฟอนต์, ปรับขนาดฟอนต์, ใช้ไฮไลท์, และตั้งสไตล์ย่อหน้าเริ่มต้นเพื่อให้สมุดโน้ตของคุณดูตามที่คุณต้องการ ไม่ว่าคุณจะสร้างแอปบันทึกหรืออัตโนมัติการสร้างรายงาน เทคนิคเหล่านี้จะให้การควบคุมระดับละเอียดเหนือเนื้อหา OneNote
@@ -162,9 +158,3 @@ Aspose.Note สำหรับ Java โดดเด่นเป็นโซล�
 - [ตั้งสไตล์ย่อหน้าเริ่มต้นใน OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [เปลี่ยนสไตล์ข้อความใน OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [ตั้งสไตล์ย่อหน้าในขณะสร้างเอกสาร OneNote ด้วย Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

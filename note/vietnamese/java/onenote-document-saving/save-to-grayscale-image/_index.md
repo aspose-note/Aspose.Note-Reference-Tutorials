@@ -52,10 +52,6 @@ url: /vi/java/onenote-document-saving/save-to-grayscale-image/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu thành Hình ảnh Đen trắng trong OneNote - Aspose.Note
 
 ## Giới thiệu
@@ -155,15 +151,8 @@ Bạn đã học được **cách xuất onenote** bằng cách tải tệp OneN
 **Kiểm tra với:** Aspose.Note 27.0 for Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Xuất trang OneNote thành hình ảnh PNG trong Java bằng Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [aspnote đặt độ phân giải jpeg – Đặt độ phân giải hình ảnh đầu ra trong OneNote - Aspose.Note](/note/java/onenote-document-saving/set-output-image-resolution/)
 - [Cách lưu OneNote dưới dạng PDF với Aspose.Note cho Java](/note/java/onenote-document-loading/load-save-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

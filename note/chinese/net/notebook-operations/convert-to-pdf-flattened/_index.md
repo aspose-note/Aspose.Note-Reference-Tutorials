@@ -7,10 +7,6 @@ weight: 15
 url: /zh/net/notebook-operations/convert-to-pdf-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose Note .NET 中将笔记本转换为 PDF（扁平化）
 
 ## 介绍
@@ -97,9 +93,3 @@ A3：当然！ Aspose.Note 在转换过程中提供了广泛的自定义选项�
 ### Q5：如果遇到任何问题，我可以在哪里获得支持？
 
  A5：您可以通过以下地址寻求 Aspose 社区的支持：[Aspose.Note 论坛](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

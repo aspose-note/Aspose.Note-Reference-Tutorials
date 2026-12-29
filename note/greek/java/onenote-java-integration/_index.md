@@ -51,10 +51,6 @@ url: /el/java/onenote-java-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενσωμάτωση OneNote Java
 
 ## Εισαγωγή
@@ -135,8 +131,3 @@ A: Όχι, το Aspose.Note λειτουργεί ανεξάρτητα από τ�
 - [Δημιουργία Σημειωματάριου OneNote – Λειτουργίες με Aspose.Note for Java](/note/java/onenote-notebook-operations/)
 - [Πώς να Χρησιμοποιήσετε το Aspose για την Ανάκτηση Εγγράφων OneNote - Aspose.Note](/note/java/onenote-notebook-operations/retrieve-documents-from-onenote-notebook/)
 - [Πώς να Αποθηκεύσετε Έγγραφα OneNote με το Aspose.Note for Java](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

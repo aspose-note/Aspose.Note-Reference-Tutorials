@@ -7,10 +7,6 @@ weight: 26
 url: /el/net/loading-and-saving-operations/save-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση σε PDF στο Aspose.Note
 
 ## Εισαγωγή
@@ -39,7 +35,6 @@ using Aspose.Note.Saving;
 Τώρα που έχουμε καλύψει τις προϋποθέσεις και έχουμε εισάγει τους χώρους ονομάτων, ας προχωρήσουμε στην αποθήκευση εγγράφων σε PDF σε διαφορετικές διατάξεις σελίδας.
 
 ## Βήμα 1: Αποθήκευση σε PDF χρησιμοποιώντας τις Ρυθμίσεις σελίδας Letter
-
 
 ```csharp
 public static void SaveToPdfUsingLetterPageSettings()
@@ -116,9 +111,3 @@ A1: Ναι, το Aspose.Note υποστηρίζει διάφορες δυνατ�
 ### Ε5: Χρειάζεστε περαιτέρω βοήθεια;
 
  A5: Μη διστάσετε να κάνετε οποιεσδήποτε ερωτήσεις ή να αναζητήσετε υποστήριξη στο φόρουμ Aspose.Note[εδώ](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

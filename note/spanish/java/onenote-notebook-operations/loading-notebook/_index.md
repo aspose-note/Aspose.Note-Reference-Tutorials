@@ -64,10 +64,6 @@ url: /es/java/onenote-notebook-operations/loading-notebook/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento OneNote Java – Cargar cuaderno con Aspose.Note
 
 ## Introducción
@@ -205,10 +201,3 @@ Hemos recorrido todo el ciclo de vida de **crear documentos OneNote**, **cargar 
 - [Cómo crear un cuaderno OneNote - Aspose.Note](/note/java/onenote-notebook-operations/create-notebook/)
 - [Crear objeto Notebook y cargar archivo OneNote con opciones - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Carga instantánea de cuaderno OneNote – Aspose.Note para Java](/note/java/onenote-notebook-operations/load-notebook-instantly/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

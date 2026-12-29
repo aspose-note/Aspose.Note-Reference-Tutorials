@@ -7,10 +7,6 @@ weight: 21
 url: /vi/net/notebook-operations/load-notebooks-instantly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải sổ ghi chép ngay lập tức trong Aspose Note .NET
 
 ## Giới thiệu
@@ -90,9 +86,3 @@ Câu trả lời 1: Có, Aspose.Note for .NET tương thích với nhiều phiê
 ### Câu hỏi 5: Tôi có thể mua giấy phép đầy đủ cho Aspose.Note cho .NET ở đâu?
 
  Câu trả lời 5: Bạn có thể mua giấy phép đầy đủ cho Aspose.Note cho .NET từ[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -87,10 +87,6 @@ url: /sv/java/onenote-document-manipulation/create-onenote-document-simple-rich-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in styckeformat medan du skapar OneNote-dokument i Java
 
 ## Introduktion
@@ -288,11 +284,3 @@ Du har nu sett hur man **set paragraph style**, **add outline element** och **ex
 - [Hur man sparar OneNote som PDF med Aspose.Note för Java](/note/java/onenote-document-loading/load-save-format/)
 - [Lär dig konvertera OneNote till PDF med Aspose.Note med PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Ställ in standard styckeformat i OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

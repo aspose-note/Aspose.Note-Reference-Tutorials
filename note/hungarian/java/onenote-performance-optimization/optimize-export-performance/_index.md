@@ -81,10 +81,6 @@ url: /hu/java/onenote-performance-optimization/optimize-export-performance/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk OneNote-ot Java-val – Az exportálás teljesítményének optimalizálása
 
 ## Bevezetés
@@ -261,15 +257,8 @@ A5: Az Aspose dedikált technikai támogatást nyújt, amely 4 órán belüli 
 **Tesztelve a következővel:** Aspose.Note for Java 24.11 (legújabb a megírás időpontjában)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan exportáljunk OneNote – Teljesítményoptimalizálási útmutató](/note/java/onenote-performance-optimization/)
 - [OneNote oldalak exportálása – Specifikus oldaltartomány PDF‑re konvertálása Java‑val](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [Hogyan exportáljunk OneNote oldalt képre Java‑val](/note/java/onenote-document-loading/convert-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

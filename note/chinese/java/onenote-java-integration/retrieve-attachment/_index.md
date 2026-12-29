@@ -8,10 +8,6 @@ url: /zh/java/onenote-java-integration/retrieve-attachment/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 提取 OneNote 附件
 
 ## Introduction
@@ -157,10 +153,3 @@ A: 是的，开发者可通过 Aspose.Note 论坛获取全面支持，地址为 
 **最后更新：** 2025-12-31  
 **测试环境：** Aspose.Note for Java 26.4  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

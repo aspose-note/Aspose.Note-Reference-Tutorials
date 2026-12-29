@@ -7,10 +7,6 @@ weight: 26
 url: /zh/net/loading-and-saving-operations/save-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Note 中保存为 PDF
 
 ## 介绍
@@ -39,7 +35,6 @@ using Aspose.Note.Saving;
 现在我们已经满足了先决条件并导入了命名空间，让我们继续以不同的页面布局将文档保存为 PDF。
 
 ## 第 1 步：使用 Letter 页面设置保存为 PDF
-
 
 ```csharp
 public static void SaveToPdfUsingLetterPageSettings()
@@ -116,9 +111,3 @@ A3：是的，您可以通过免费试用版探索 Aspose.Note[这里](https://r
 ### Q5: 需要进一步帮助吗？
 
  A5：请随时在 Aspose.Note 论坛上提出任何问题或寻求支持[这里](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

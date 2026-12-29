@@ -110,10 +110,6 @@ url: /hu/java/licensing-java/manage-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a OneNote-ot PDF-ként metered licenccel Java-ban
 
 ## Bevezetés
@@ -216,8 +212,6 @@ System.out.println(String.format("Consumption quantity before operation: %.02f",
 
 A `save` művelet után ugyanazok a hívások a friss értékeket mutatják, így ellenőrizheti, hogy a metered licenc helyesen követi-e a felhasználást.
 
-
-
 ## Gyakori problémák és megoldások
 
 | Probléma | Miért fordul elő | Megoldás |
@@ -258,10 +252,3 @@ Most már rendelkezik egy teljes, termelésre kész munkafolyamattal a **save On
 - [Aspose.Note Licensing with Java – How to Monitor Credits](/note/java/licensing-java/)
 - [convert onenote to pdf – Convert Notebook to PDF with Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 - [Convert Notebook to PDF with Options in OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

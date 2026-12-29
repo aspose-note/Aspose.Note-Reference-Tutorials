@@ -63,10 +63,6 @@ url: /ar/java/licensing-java/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مراقبة الائتمان في الوقت الفعلي باستخدام Aspose.Note for Java
 
 ## مقدمة
@@ -177,11 +173,3 @@ weight: 24
 - [تحويل OneNote إلى PDF وإدارة الترخيص المقاس في Java](/note/java/licensing-java/manage-metered-license/)
 - [تحميل ملف OneNote باستخدام Java: استخدام Aspose.Note لتحميل مستندات OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [تحويل OneNote إلى PDF باستخدام إعدادات الصفحة مع Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

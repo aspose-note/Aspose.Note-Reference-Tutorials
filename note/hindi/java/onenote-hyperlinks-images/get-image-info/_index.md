@@ -77,10 +77,6 @@ url: /hi/java/onenote-hyperlinks-images/get-image-info/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote से Java में इमेज डाइमेंशन कैसे प्राप्त करें
 
 ## परिचय
@@ -241,10 +237,3 @@ A5: आप अस्थायी लाइसेंस यहाँ से प�
 - [Java का उपयोग करके OneNote दस्तावेज़ से इमेज निकालना](/note/java/onenote-hyperlinks-images/extract-images/)
 - [Aspose.Note का उपयोग करके Java में OneNote पेज को PNG इमेज में एक्सपोर्ट करना](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [OneNote में नोटबुक को इमेज में कनवर्ट करना - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

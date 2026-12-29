@@ -49,10 +49,6 @@ url: /ko/java/onenote-hyperlinks-images/add-hyperlink/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote를 PDF로 저장하고 Java로 OneNote에 하이퍼링크 추가
 
 ## 소개
@@ -241,11 +237,3 @@ import com.aspose.note.Title;
 - [Aspose.Note for Java를 사용하여 OneNote를 PDF로 저장하는 방법](/note/java/onenote-document-loading/load-save-format/)
 - [PdfSaveOptions를 사용하여 Aspose.Note로 OneNote를 PDF로 변환하기](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Java로 OneNote 이미지에 하이퍼링크 추가](/note/java/onenote-hyperlinks-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

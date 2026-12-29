@@ -7,10 +7,6 @@ weight: 20
 url: /pl/net/notebook-operations/load-notebook-files-with-load-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Załaduj pliki notatnika za pomocą opcji ładowania w Aspose Note .NET
 
 ## Wstęp
@@ -100,9 +96,3 @@ A2: Tak, możesz skorzystać z bezpłatnej wersji próbnej Aspose.Note dla .NET 
 ### P5: Gdzie mogę szukać pomocy, jeśli napotkam jakiekolwiek problemy lub mam pytania związane z Aspose.Note dla .NET?
 
  O5: Możesz odwiedzić forum Aspose.Note[Tutaj](https://forum.aspose.com/c/note/28) aby szukać wsparcia, zadawać pytania i nawiązywać kontakt z innymi programistami i ekspertami.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

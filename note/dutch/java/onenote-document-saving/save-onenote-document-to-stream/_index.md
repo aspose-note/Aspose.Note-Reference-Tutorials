@@ -45,10 +45,6 @@ url: /nl/java/onenote-document-saving/save-onenote-document-to-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer .one-bestand naar pdf en sla op in stream met Aspose.Note
 
 ## Inleiding
@@ -152,10 +148,3 @@ Je hebt nu een volledige, productie‑klare methode om **convert .one file to pd
 - [OneNote‑bestand laden met Java: Gebruik Aspose.Note om OneNote‑documenten te laden](/note/java/onenote-document-loading/load-onenote-document/)
 - [Leer OneNote naar PDF converteren met Aspose.Note met PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [OneNote naar PDF converteren met paginainstellingen met Aspose.Note voor Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

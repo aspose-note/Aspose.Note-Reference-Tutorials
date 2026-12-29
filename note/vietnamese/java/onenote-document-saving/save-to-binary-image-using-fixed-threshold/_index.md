@@ -62,10 +62,6 @@ url: /vi/java/onenote-document-saving/save-to-binary-image-using-fixed-threshold
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi OneNote sang PNG với ngưỡng có thể điều chỉnh
 
 ## Giới thiệu
@@ -206,11 +202,3 @@ Chúng tôi đã trình bày **cách chuyển đổi OneNote sang PNG** với ng
 - [Cách xuất trang OneNote sang ảnh PNG trong Java bằng Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Cách chuyển đổi OneNote sang PNG – Làm phẳng sổ tay thành ảnh với Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-flattened-image/)
 - [Đặt độ phân giải ảnh khi lưu OneNote với Aspose.Note](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

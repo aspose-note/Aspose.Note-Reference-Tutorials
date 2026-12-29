@@ -53,10 +53,6 @@ url: /el/net/hyperlinks/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Υπερσύνδεσμο στο Aspose.Note για .NET
 
 Σε αυτό το σεμινάριο θα ανακαλύψετε **πώς να προσθέσετε υπερσύνδεσμο** σε έγγραφα Aspose.Note χρησιμοποιώντας το .NET API, επιτρέποντάς σας να **δημιουργήσετε διαδραστικές σημειώσεις** που καθοδηγούν τους αναγνώστες σε εξωτερικούς πόρους, σχετικές σελίδες ή ενότητες OneNote. Θα περάσουμε από την έννοια, τα πρακτικά βήματα και τις βέλτιστες πρακτικές ώστε να ενισχύσετε την αλληλεπίδραση του εγγράφου σε λίγα λεπτά.
@@ -137,11 +133,3 @@ A: Εφαρμόστε ένα στυλ `RichText` στην παράγραφο π�
 - [Προσθήκη Υπερσυνδέσμων σε Έγγραφα Aspose.Note](/note/net/hyperlinks/add-hyperlinks/)
 - [Εισαγωγή Εικόνων με Υπερσυνδέσμους στο Aspose.Note](/note/net/images/insert-image-hyperlink/)
 - [Δημιουργία Εγγράφου με Πλούσιο Κείμενο στο Aspose.Note](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh/java/onenote-text-manipulation/generate-document-from-template/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从模板生成 OneNote 文档 - Aspose.Note
 
 ## 介绍
@@ -136,10 +132,3 @@ Aspose.Note 主要支持 Java，但也提供了 .NET 等其他语言的版本。
 **最后更新：** 2026-03-08  
 **测试环境：** Aspose.Note for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

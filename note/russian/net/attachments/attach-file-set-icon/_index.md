@@ -16,10 +16,6 @@ url: /ru/net/attachments/attach-file-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить пользовательский значок и прикрепить файл в Aspose.Note
 
 ## Введение
@@ -170,10 +166,3 @@ A: Сам Aspose.Note не накладывает жёсткого ограни�
 **Последнее обновление:** 2026-04-03  
 **Тестировано с:** Aspose.Note 24.11 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

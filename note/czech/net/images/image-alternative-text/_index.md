@@ -14,10 +14,6 @@ url: /cs/net/images/image-alternative-text/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat alternativní text k obrázkům v Aspose.Note
 
 ## Úvod
@@ -153,10 +149,3 @@ Přidání alt textu k obrázkům je malý krok, který má velký dopad na př�
 **Poslední aktualizace:** 2026-04-09  
 **Testováno s:** Aspose.Note 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

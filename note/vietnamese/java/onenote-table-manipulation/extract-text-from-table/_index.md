@@ -58,10 +58,6 @@ url: /vi/java/onenote-table-manipulation/extract-text-from-table/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ bảng OneNote – trích xuất văn bản từ onenote
 
 ## Giới thiệu
@@ -195,10 +191,3 @@ Bằng cách tận dụng Aspose.Note cho Java, bạn có thể **extract text f
 - [Trích xuất văn bản hàng từ bảng trong tài liệu OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Trích xuất toàn bộ văn bản trong OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Trích xuất văn bản từ một trang trong OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

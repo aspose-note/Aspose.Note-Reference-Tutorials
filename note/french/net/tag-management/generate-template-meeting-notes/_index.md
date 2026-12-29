@@ -7,10 +7,6 @@ weight: 13
 url: /fr/net/tag-management/generate-template-meeting-notes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer un modèle pour les notes de réunion avec Aspose.Note
 
 ## Introduction
@@ -131,10 +127,3 @@ A4 : Oui, Aspose.Note pour .NET prend en charge une variété de formats de do
 ### Q5 : Existe-t-il un essai gratuit disponible pour Aspose.Note pour .NET ?
 
  A5 : Oui, vous pouvez télécharger un essai gratuit à partir de[ce lien](https://releases.aspose.com/).
-   
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

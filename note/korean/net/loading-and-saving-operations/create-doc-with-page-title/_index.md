@@ -68,10 +68,6 @@ url: /ko/net/loading-and-saving-operations/create-doc-with-page-title/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 문서에서 페이지 제목을 설정하는 방법 (Aspose.Note 사용)
 
 ## 소개
@@ -228,11 +224,3 @@ doc.Save(dataDir);
 - [Aspose.Note에서 페이지 제목 스타일 변경](/note/net/text-manipulation/change-page-title-style/)
 - [Aspose.Note에서 MS 스타일로 제목 만들기](/note/net/text-manipulation/create-title-ms-style/)
 - [Aspose.Note에서 기본 단락 스타일 설정](/note/net/text-manipulation/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

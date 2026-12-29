@@ -69,10 +69,6 @@ url: /ar/net/loading-and-saving-operations/consequent-export-operations/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ OneNote كملف PDF باستخدام Aspose.Note
 
 ## مقدمة
@@ -204,11 +200,3 @@ doc.Save(dataDir + "ConsequentExportOperations_out.bmp");
 - [حفظ إلى PDF في Aspose.Note](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [حفظ نطاق الصفحات كـ PDF في Aspose.Note](/note/net/loading-and-saving-operations/save-range-pages-as-pdf/)
 - [تحويل دفاتر الملاحظات إلى PDF في Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

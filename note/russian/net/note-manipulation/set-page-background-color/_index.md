@@ -7,10 +7,6 @@ weight: 19
 url: /ru/net/note-manipulation/set-page-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установите цвет фона страниц в Aspose.Note
 
 ## Введение
@@ -103,9 +99,3 @@ A2: Aspose.Note в первую очередь ориентирован на р�
 ### В5: Где я могу найти дополнительную поддержку или задать вопросы об Aspose.Note?
 
  A5: Вы можете посетить[Форум Aspose.Note](https://forum.aspose.com/c/note/28) для поддержки и связи с другими пользователями.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

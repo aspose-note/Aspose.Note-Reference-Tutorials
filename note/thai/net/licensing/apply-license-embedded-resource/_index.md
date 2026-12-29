@@ -33,10 +33,6 @@ url: /th/net/licensing/apply-license-embedded-resource/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังลิขสิทธิ์ – ใช้ลิขสิทธิ์ Aspose.Note จากทรัพยากรฝังตัว
 
 ## บทนำ
@@ -138,17 +134,11 @@ A: คุณสามารถซื้อไลเซนส์ Aspose.Note ไ�
 **ทดสอบด้วย:** Aspose.Note 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [ใช้ลิขสิทธิ์ Aspose.Note จาก Path](/note/net/licensing/apply-license-from-path/)
 - [ใช้ลิขสิทธิ์ Aspose.Note ด้วย FileStream](/note/net/licensing/apply-license-using-filestream/)
 - [เชี่ยวชาญการให้ลิขสิทธิ์ Aspose.Note สำหรับการผสาน OneNote](/note/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 license.SetLicense("Aspose.Note.lic");

@@ -14,10 +14,6 @@ url: /id/net/images/insert-images/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyisipkan Gambar ke Dokumen Aspose.Note dengan .NET
 
 ## Pendahuluan
@@ -144,9 +140,3 @@ A: Pastikan gambar sumber memiliki resolusi yang cukup dan hindari memperbesarny
 **Terakhir Diperbarui:** 2026-05-05  
 **Diuji Dengan:** Aspose.Note 23.12 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

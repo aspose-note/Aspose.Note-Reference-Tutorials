@@ -53,10 +53,6 @@ url: /el/java/onenote-tag-operations/add-new-table-node-with-tag/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση OneNote ως PDF και εισαγωγή γραμμής πίνακα σε Java
 
 ## Εισαγωγή
@@ -183,13 +179,6 @@ weight: 11
 **Δοκιμασμένο με:** Aspose.Note for Java 24.12  
 **Συγγραφέας:** Aspose
 
-
-
-
-
-
-
-
 ```java
 import java.io.IOException;
 import com.aspose.note.Document;
@@ -264,11 +253,3 @@ doc.save(dataDir + "AddNewTableNodeWithTag_out.pdf", SaveFormat.Pdf);
 - [Πώς να αποθηκεύσετε το OneNote ως PDF με το Aspose.Note for Java](/note/java/onenote-document-loading/load-save-format/)
 - [Προσθήκη ετικέτας σε εικόνα στο OneNote με το Aspose.Note – Java](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
 - [Αποθήκευση OneNote ως PDF και αντικατάσταση κειμένου σε όλες τις σελίδες – Aspose.Note](/note/java/onenote-text-manipulation/replace-text-on-all-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

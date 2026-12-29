@@ -7,10 +7,6 @@ weight: 16
 url: /ar/net/table-manipulation/insert-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج الجداول في مستندات Aspose.Note
 
 ## مقدمة
@@ -137,9 +133,3 @@ A1: نعم، يمكنك ضبط خصائص مختلفة مثل نمط الحدو�
 ### س 5: هل يقدم Aspose.Note الدعم لتنسيقات الملفات المختلفة؟
 
 ج5: نعم، يدعم Aspose.Note تنسيقات الملفات المختلفة بما في ذلك تنسيقات OneNote (ONE) وPDF وHTML وتنسيقات الصور لتصدير المستندات واستيرادها.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

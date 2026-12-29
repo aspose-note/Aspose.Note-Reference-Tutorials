@@ -38,10 +38,6 @@ url: /hu/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF importálása OneNote-ba az Aspose.Note segítségével
 
 Üdvözöljük az Aspose.Note oktatóközpontban, ahol megmutatjuk, **hogyan importálhat PDF-et a OneNote-ba**, és teljes mértékben kihasználhatja a OneNote gazdag funkciókészletét. Akár .NET asztali alkalmazást, akár Java webszolgáltatást épít, ezek a lépésről‑lépésre útmutatók segítenek egyszerűsíteni a dokumentumfeldolgozást, a licenceléssel és a képek kezelésétől a OneNote dokumentumok nyomtatásáig és a címkék kezeléséig. A bemutató végére pontosan tudni fogja, hogyan hozhatja be a PDF-eket a OneNote-ba, hogyan hozhat létre hiperhivatkozásokat, táblázatokat, és még Outlook feladatokat is integrálhat – mindezt anélkül, hogy elhagyná a fejlesztői környezetet.
@@ -88,9 +84,8 @@ A PDF-ek OneNote-ba importálása lehetővé teszi a hivatkozási anyagok közpo
 - **Outlook feladat integráció OneNote-ban:** Alakítsa át a címkézett elemeket Outlook feladatokká a nyomon követéshez.  
 
 ## Aspose.Note .NET tutorialok
-{{% alert color="primary" %}}
-Induljon el egy átalakuló úton az Aspose.Note for .NET segítségével, ahol átfogó tutorialok újradefiniálják a OneNote dokumentumműveletekhez való megközelítését. A licencelés részleteitől a képek kezelésének kiválóságáig, fedezze fel a lépésről‑lépésre útmutatókat, amelyek felhatalmazzák .NET alkalmazásait. Emelje képességeit a csatolmányok, hiperhivatkozások és szövegmanipuláció terén, kiaknázva az Aspose.Note teljes potenciálját a zökkenőmentes dokumentumfejlesztéshez. Szabadítsa fel a pontos táblázatkészítés, hatékony PDF importálás és mesteri címke kezelés erejét. Nyomtassa ki OneNote alkotásait testreszabási lehetőségekkel, és merüljön el a betöltés, mentés és jegyzetfüzet műveletek könnyed kezelésében. Az Aspose.Note segítségével forradalmasítsa dokumentumműveleteit, egy tutorialonként.
-{{% /alert %}}
+> [!NOTE]
+> Induljon el egy átalakuló úton az Aspose.Note for .NET segítségével, ahol átfogó tutorialok újradefiniálják a OneNote dokumentumműveletekhez való megközelítését. A licencelés részleteitől a képek kezelésének kiválóságáig, fedezze fel a lépésről‑lépésre útmutatókat, amelyek felhatalmazzák .NET alkalmazásait. Emelje képességeit a csatolmányok, hiperhivatkozások és szövegmanipuláció terén, kiaknázva az Aspose.Note teljes potenciálját a zökkenőmentes dokumentumfejlesztéshez. Szabadítsa fel a pontos táblázatkészítés, hatékony PDF importálás és mesteri címke kezelés erejét. Nyomtassa ki OneNote alkotásait testreszabási lehetőségekkel, és merüljön el a betöltés, mentés és jegyzetfüzet műveletek könnyed kezelésében. Az Aspose.Note segítségével forradalmasítsa dokumentumműveleteit, egy tutorialonként.
 
 Az alábbiak hasznos forrásokra mutató hivatkozások:
  
@@ -108,9 +103,8 @@ Az alábbiak hasznos forrásokra mutató hivatkozások:
 - [Szöveg manipuláció](./net/text-manipulation/)
 
 ## Aspose.Note Java tutorialok
-{{% alert color="primary" %}}
-Induljon el egy átalakuló úton az Aspose.Note Java tutorialokkal, amelyek célja a OneNote élményének fokozása és a Java fejlesztés egyszerűsítése. Merüljön el átfogó útmutatókban, amelyek a Java integrációt, dokumentummanipulációt, hiperhivatkozásokat, képeket, licencelést, teljesítményoptimalizálást, dokumentum mentést, jegyzetfüzet műveleteket, oldalmanipulációt, nyomtatást, stílusokat, táblázat manipulációt, címke műveleteket, szöveg manipulációt és Outlook integrációt fedik le. Szabadítsa fel az Aspose.Note teljes potenciálját, javítva dokumentumfeldolgozási képességeit és elsajátítva a hatékony Java fejlesztés művészetét. 
-{{% /alert %}}
+> [!NOTE]
+> Induljon el egy átalakuló úton az Aspose.Note Java tutorialokkal, amelyek célja a OneNote élményének fokozása és a Java fejlesztés egyszerűsítése. Merüljön el átfogó útmutatókban, amelyek a Java integrációt, dokumentummanipulációt, hiperhivatkozásokat, képeket, licencelést, teljesítményoptimalizálást, dokumentum mentést, jegyzetfüzet műveleteket, oldalmanipulációt, nyomtatást, stílusokat, táblázat manipulációt, címke műveleteket, szöveg manipulációt és Outlook integrációt fedik le. Szabadítsa fel az Aspose.Note teljes potenciálját, javítva dokumentumfeldolgozási képességeit és elsajátítva a hatékony Java fejlesztés művészetét. 
 
 Az alábbiak hasznos forrásokra mutató hivatkozások:
  
@@ -153,9 +147,3 @@ A: A PDF-et darabokban dolgozza fel (pl. egy oldal egyszerre), és szabadítsa f
 **Utolsó frissítés:** 2026-06-30  
 **Tesztelt verzió:** Aspose.Note 26.4 for .NET & Java  
 **Szerző:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

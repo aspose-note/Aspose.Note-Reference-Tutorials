@@ -7,10 +7,6 @@ weight: 13
 url: /net/text-manipulation/change-page-title-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change Page Title Style in Aspose.Note
 
 ## Introduction
@@ -76,10 +72,3 @@ For any support-related queries, visit the [Aspose.Note forum](https://forum.asp
 You can buy a license for Aspose.Note [here](https://purchase.aspose.com/buy).
 ### Do I need a temporary license for testing purposes?
 Yes, if you're testing Aspose.Note, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

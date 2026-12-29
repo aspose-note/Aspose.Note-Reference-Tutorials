@@ -73,10 +73,6 @@ url: /nl/java/onenote-document-loading/distinguish-node-type/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OneNote‑bestanden te laden en knooptype op te halen in Java
 
 ## Introductie
@@ -197,11 +193,3 @@ A: Ja, je kunt de functies van Aspose.Note for Java verkennen met een gratis pro
 - [OneNote converteren naar platte tekst – Alle tekst extraheren met Aspose.Note voor Java](/note/java/onenote-text-manipulation/extract-all-text/)
 - [OneNote converteren naar PDF met paginainstellingen met Aspose.Note voor Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [OneNote converteren naar tekst en afbeeldingen extraheren met Document Visitor – Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

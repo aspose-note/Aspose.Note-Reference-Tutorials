@@ -7,10 +7,6 @@ weight: 13
 url: /ru/net/text-manipulation/change-page-title-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменить стиль заголовка страницы в Aspose.Note
 
 ## Введение
@@ -76,9 +72,3 @@ Console.WriteLine("\nTitle's styles are changed successfully.");
  Вы можете купить лицензию на Aspose.Note[здесь](https://purchase.aspose.com/buy).
 ### Нужна ли мне временная лицензия для целей тестирования?
  Да, если вы тестируете Aspose.Note, вы можете получить временную лицензию.[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

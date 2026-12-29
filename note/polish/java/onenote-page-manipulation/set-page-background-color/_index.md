@@ -58,10 +58,6 @@ url: /pl/java/onenote-page-manipulation/set-page-background-color/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmień tło strony OneNote – Aspose.Note dla Javy
 
 ## Wprowadzenie
@@ -187,11 +183,3 @@ Teraz wiesz, jak **zmienić tło strony OneNote** i **modyfikować kolor strony 
 - [Jak wyeksportować stronę OneNote do obrazu PNG w Javie przy użyciu Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Jak renderować obraz strony OneNote (JPEG) używając formatu zapisu z Aspose.Note dla Javy](/note/java/onenote-document-saving/save-to-jpeg-image-using-save-format/)
 - [Samouczek Aspose Java – Pobieranie informacji o stronach w OneNote – Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

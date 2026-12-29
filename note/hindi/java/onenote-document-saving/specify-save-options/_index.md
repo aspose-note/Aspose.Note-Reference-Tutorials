@@ -79,10 +79,6 @@ url: /hi/java/onenote-document-saving/specify-save-options/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote में विशिष्ट पृष्ठों का PDF सहेजें – Aspose.Note
 
 ## परिचय
@@ -226,11 +222,3 @@ doc.save(dataDir, opts);
 - [Aspose.Note for Java के साथ पेज सेटिंग्स का उपयोग करके OneNote को PDF में बदलें](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [विकल्पों के साथ OneNote को PDF में बदलें - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [स्प्लिटिंग एल्गोरिद्म विधि के साथ OneNote PDF निर्यात करें – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

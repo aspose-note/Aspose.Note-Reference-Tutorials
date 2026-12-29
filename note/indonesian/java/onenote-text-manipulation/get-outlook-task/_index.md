@@ -9,10 +9,6 @@ url: /id/java/onenote-text-manipulation/get-outlook-task/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekstrak Tugas dari OneNote Outlook Tasks
 
 ## Pendahuluan
@@ -130,10 +126,3 @@ Anda kini telah menguasai **cara mengekstrak tugas** detail dari OneNote menggun
 **Terakhir Diperbarui:** 2026-03-27  
 **Diuji Dengan:** Aspose.Note for Java 24.11 (terbaru pada saat penulisan)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

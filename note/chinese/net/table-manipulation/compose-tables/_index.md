@@ -7,10 +7,6 @@ weight: 11
 url: /zh/net/table-manipulation/compose-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 撰写表格
 
 ## 介绍
@@ -176,9 +172,3 @@ A4：是的，您可以通过从数据库、API 或用户输入获取数据来�
 ### Q5：Aspose.Note 用户可以获得技术支持吗？
    
 A5：是的，Aspose 通过其论坛和专用支持渠道提供全面的技术支持。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

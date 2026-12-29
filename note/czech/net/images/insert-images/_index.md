@@ -14,10 +14,6 @@ url: /cs/net/images/insert-images/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit obrázek do dokumentů Aspose.Note pomocí .NET
 
 ## Úvod
@@ -149,9 +145,3 @@ A: Zajistěte, aby zdrojový obrázek měl dostatečné rozlišení, a vyhněte 
 **Poslední aktualizace:** 2026-05-05  
 **Testováno s:** Aspose.Note 23.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

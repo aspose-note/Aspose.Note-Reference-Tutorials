@@ -59,10 +59,6 @@ url: /ja/java/onenote-document-saving/save-document-to-onenote-format-using-save
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note を使用した Java の OneNote ファイル作成
 
 ## Java で OneNote ドキュメントを保存 – はじめに
@@ -169,10 +165,3 @@ document.save(dataDir + "SaveDocToOneNoteFormatUsingSaveformat_out.one", SaveFor
 - [Java で OneNote ファイルをロード: Aspose.Note を使用した OneNote ドキュメントのロード](/note/java/onenote-document-loading/load-onenote-document/)
 - [save onenote java: OneSaveOptions を使用した OneNote ドキュメントの保存 - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [Java で OneNote ドキュメントを作成 – Aspose Note Java チュートリアル](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

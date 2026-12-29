@@ -7,10 +7,6 @@ weight: 22
 url: /vi/net/text-manipulation/replace-text-particular-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay thế văn bản trên một trang cụ thể trong Aspose.Note
 
 ## Giới thiệu
@@ -88,9 +84,3 @@ Tuyệt đối. Hướng dẫn này tập trung vào các nút RichText, nhưng 
 Bạn có thể triển khai xử lý lỗi bằng cách sử dụng các khối thử bắt để quản lý các ngoại lệ có thể xảy ra trong quá trình này.
 ### Câu hỏi: Có diễn đàn cộng đồng nào hỗ trợ Aspose.Note không?
  Có, bạn có thể tìm kiếm sự trợ giúp và chia sẻ kinh nghiệm của mình trên[Diễn đàn Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

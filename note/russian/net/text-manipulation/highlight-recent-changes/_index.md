@@ -7,10 +7,6 @@ weight: 19
 url: /ru/net/text-manipulation/highlight-recent-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выделите все недавние изменения в тексте Aspose.Note
 
 ## Введение
@@ -76,9 +72,3 @@ Aspose.Note регулярно обновляет свои библиотеки,
 Абсолютно! Aspose.Note предоставляет широкий спектр функций для форматирования текста, включая стили шрифтов, размеры и многое другое.
 ### Могу ли я интегрировать это решение в веб-приложение?
 Да, вы можете интегрировать Aspose.Note for .NET в веб-приложения, чтобы расширить возможности обработки документов.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

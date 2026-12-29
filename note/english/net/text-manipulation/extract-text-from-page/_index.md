@@ -7,10 +7,6 @@ weight: 17
 url: /net/text-manipulation/extract-text-from-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from a Page in Aspose.Note
 
 ## Introduction
@@ -67,10 +63,3 @@ A: Implement error-handling mechanisms using try-catch blocks to gracefully mana
 A: Yes, Aspose.Note provides comprehensive editing capabilities, allowing you to modify and save the document after text extraction.
 ### Q: Where can I seek additional support or assistance?
 A: Visit the [Aspose.Note Forum](https://forum.aspose.com/c/note/28) for community-driven support and discussions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

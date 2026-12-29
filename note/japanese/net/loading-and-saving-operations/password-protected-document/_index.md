@@ -62,10 +62,6 @@ url: /ja/net/loading-and-saving-operations/password-protected-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Noteでパスワード保護されたドキュメントをロードする方法
 
 このチュートリアルでは、Aspose.Note for .NET を使用して **パスワード保護されたドキュメント** ファイルをロードする方法を学びます。パスワード保護は追加のセキュリティ層を提供し、Aspose.Note はコード内でパスワードを公開せずにファイルを開くシンプルな API を提供します。
@@ -165,11 +161,3 @@ Aspose.Note for .NET でパスワード保護されたドキュメントを扱�
 - [Aspose Note .NET でパスワード保護されたドキュメントを作成する](/note/net/notebook-operations/create-password-protected-documents/)
 - [Aspose Note .NET でパスワード保護されたドキュメントを書き込む](/note/net/notebook-operations/write-password-protected-documents/)
 - [Aspose Note .NET でロードオプションを使用してノートブックファイルをロードする](/note/net/notebook-operations/load-notebook-files-with-load-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

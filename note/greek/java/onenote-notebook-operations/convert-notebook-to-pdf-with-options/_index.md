@@ -7,10 +7,6 @@ weight: 17
 url: /el/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Σημειωματάριου σε PDF με Επιλογές στο OneNote - Aspose.Note
 
 ## Εισαγωγή
@@ -96,9 +92,3 @@ A2: Το Aspose.Note υποστηρίζει το Microsoft OneNote 2010 και �
 ### Ε5: Πώς μπορώ να λάβω υποστήριξη για το Aspose.Note;
 
  A5: Για οποιαδήποτε τεχνική βοήθεια ή απορίες, μπορείτε να επισκεφτείτε το φόρουμ υποστήριξης Aspose.Note[εδώ](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

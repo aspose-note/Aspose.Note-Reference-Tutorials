@@ -54,10 +54,6 @@ url: /fr/java/onenote-tag-operations/generate-template-for-meeting-notes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des cases à cocher onenote et créer un modèle de notes en Java
 
 ## Introduction
@@ -252,11 +248,3 @@ R : Vous pouvez définir l’état de la case en ajoutant une balise `NoteChec
 - [Ajouter des balises à OneNote – Créer un document OneNote balisé avec Aspose.Note](/note/java/onenote-tag-operations/)
 - [Comment personnaliser les styles OneNote avec Aspose.Note for Java](/note/java/onenote-styles/)
 - [Créer un document OneNote Java – Tutoriel Aspose Note Java](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

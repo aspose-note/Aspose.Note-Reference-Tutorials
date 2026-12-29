@@ -14,10 +14,6 @@ keywords:
 - generate one file hyperlink
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Hyperlink in Aspose.Note Documents
 
 ## Introduction
@@ -166,10 +162,3 @@ A: The library works with OneNote 2010 and later, including the Windows 10 UWP v
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.Note for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

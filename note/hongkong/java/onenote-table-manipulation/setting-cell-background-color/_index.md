@@ -9,10 +9,6 @@ url: /zh-hant/java/onenote-table-manipulation/setting-cell-background-color/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Onenote 表格格式設定：設定儲存格背景色彩
 
 ## 簡介
@@ -129,10 +125,3 @@ A: 您可於 [here](https://purchase.aspose.com/buy) 購買此程式庫。
 **最後更新：** 2026-03-05  
 **測試環境：** Aspose.Note for Java 24.11 (latest at time of writing)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

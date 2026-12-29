@@ -7,10 +7,6 @@ weight: 21
 url: /vi/net/attachments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tệp đính kèm và truy xuất trong tài liệu OneNote
 
 ## Giới thiệu
@@ -43,9 +39,3 @@ Tìm hiểu cách đính kèm tệp và đặt biểu tượng trong Aspose.Note
 Tìm hiểu cách đính kèm tệp vào tài liệu Microsoft OneNote theo chương trình bằng Aspose.Note for .NET. Đơn giản hóa quá trình phát triển của bạn với hướng dẫn toàn diện này.
 ### [Truy xuất các tệp đính kèm bằng Aspose.Note](./retrieve-attached-files/)
 Tìm hiểu cách truy xuất tệp đính kèm từ tài liệu Microsoft OneNote bằng Aspose.Note for .NET. Làm theo các bước để tải, nhận nút và lặp lại thông qua các tệp đính kèm.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /tr/java/onenote-table-manipulation/get-cell-text-from-row/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'ta Tabloyu Düz Metin Tablosuna Dönüştür (Java)
 
 ## Giriş
@@ -167,12 +163,3 @@ A: Örnek belgeler ve kod parçacıklarıyla dolu bir hazine için Aspose.Note b
 - [OneNote Belgesindeki Tablo Satır Metnini Çıkar - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [OneNote'taki Tablo Metnini Çıkar - Aspose.Note](/note/java/onenote-table-manipulation/extract-text-from-table/)
 - [OneNote'taki Tüm Metni Çıkar - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

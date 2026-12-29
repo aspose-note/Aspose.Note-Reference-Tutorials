@@ -7,10 +7,6 @@ weight: 17
 url: /vi/net/text-manipulation/extract-text-from-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ một trang trong Aspose.Note
 
 ## Giới thiệu
@@ -67,9 +63,3 @@ Trả lời: Triển khai cơ chế xử lý lỗi bằng cách sử dụng các
 Trả lời: Có, Aspose.Note cung cấp khả năng chỉnh sửa toàn diện, cho phép bạn sửa đổi và lưu tài liệu sau khi trích xuất văn bản.
 ### Hỏi: Tôi có thể tìm kiếm sự hỗ trợ hoặc trợ giúp bổ sung ở đâu?
  Đáp: Hãy ghé thăm[Diễn đàn Aspose.Note](https://forum.aspose.com/c/note/28) để hỗ trợ và thảo luận dựa vào cộng đồng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

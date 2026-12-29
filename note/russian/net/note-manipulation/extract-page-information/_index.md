@@ -7,10 +7,6 @@ weight: 13
 url: /ru/net/note-manipulation/extract-page-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлеките информацию о странице с помощью Aspose.Note для .NET
 
 ## Введение
@@ -109,9 +105,3 @@ foreach (Page page in oneFile)
 ### Вопрос 5. Где я могу найти дополнительную поддержку и ресурсы для Aspose.Note для .NET?
 
  A5: Вы можете посетить форум Aspose.Note для .NET.[здесь](https://forum.aspose.com/c/note/28) для любой помощи или вопросов, которые могут у вас возникнуть.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 20
 url: /id/net/notebook-operations/load-notebook-files-with-load-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat File Notebook dengan Opsi Muat di Aspose Note .NET
 
 ## Perkenalan
@@ -100,9 +96,3 @@ A2: Ya, Anda dapat memanfaatkan uji coba gratis Aspose.Note untuk .NET dari[Di S
 ### Q5: Di mana saya dapat mencari bantuan jika saya mengalami masalah atau memiliki pertanyaan terkait Aspose.Note untuk .NET?
 
  A5: Anda dapat mengunjungi forum Aspose.Note[Di Sini](https://forum.aspose.com/c/note/28) untuk mencari dukungan, mengajukan pertanyaan, dan berinteraksi dengan sesama pengembang dan pakar.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

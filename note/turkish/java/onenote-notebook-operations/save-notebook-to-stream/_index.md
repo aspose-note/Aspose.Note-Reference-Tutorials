@@ -14,10 +14,6 @@ url: /tr/java/onenote-notebook-operations/save-notebook-to-stream/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note ile OneNote Defterini Akışa Kaydetme
 
 Bu öğreticide Aspose.Note Java API'sını kullanarak **OneNote'u akışa kaydetmeyi** öğreneceksiniz. Kılavuzun sonunda tüm bir OneNote defterini dışa aktarabilecek, alt belgelerini işleyebilecek ve ortaya çıkan bayt akışını herhangi bir sonraki işleme—bulut depolama, bir web hizmeti veya başka bir Aspose ürünü—borulayabileceksiniz.
@@ -135,10 +131,3 @@ Oluşturduğunuz akış, doğrudan diğer Aspose ürünlerine (ör. Aspose.Words
 **Son Güncelleme:** 2026-04-24  
 **Test Edilen:** Aspose.Note for Java 24.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

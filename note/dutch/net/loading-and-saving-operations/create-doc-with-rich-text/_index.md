@@ -55,10 +55,6 @@ url: /nl/net/loading-and-saving-operations/create-doc-with-rich-text/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Rich Text-document met Aspose.Note voor .NET
 
 ## Introductie  
@@ -325,11 +321,3 @@ A: Je kunt het [Aspose.Note forum](https://forum.aspose.com/c/note/28) verkennen
 - [Document maken met paginatitel in Aspose.Note](/note/net/loading-and-saving-operations/create-doc-with-page-title/)
 - [Document opslaan in OneNote‑formaat in Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Tekstmanipulatie in OneNote met Aspose.Note voor .NET](/note/net/text-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

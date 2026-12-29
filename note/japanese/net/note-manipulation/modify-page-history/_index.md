@@ -7,10 +7,6 @@ weight: 15
 url: /ja/net/note-manipulation/modify-page-history/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note のページ履歴を変更する
 
 ## 導入
@@ -100,10 +96,3 @@ A4: はい、開発者は、Aspose.Note for .NET 専用の Aspose サポート �
 ### Q5: 購入する前に Aspose.Note for .NET を試してみることはできますか?
 
 A5: もちろん、開発者は Aspose.Note for .NET の無料試用版を利用して、その機能とプロジェクトへの適合性を評価できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

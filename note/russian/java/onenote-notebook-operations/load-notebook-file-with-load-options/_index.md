@@ -10,10 +10,6 @@ url: /ru/java/onenote-notebook-operations/load-notebook-file-with-load-options/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание объекта Notebook Java – загрузка файла OneNote с параметрами
 
 В этом руководстве вы узнаете, как **create notebook object java** с помощью Aspose.Note for Java, загрузить блокнот OneNote с пользовательскими параметрами и пройтись по его содержимому. Независимо от того, создаёте ли вы инструмент миграции, автоматизируете генерацию отчётов или извлекаете данные из OneNote, эти шаги дадут вам надёжную основу для интеграции работы с OneNote в любое Java‑приложение.
@@ -114,10 +110,3 @@ A5: Если вы оцениваете продукт, временную лиц
 **Последнее обновление:** 2025-12-31  
 **Тестировано с:** Aspose.Note 26.4 для Java  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

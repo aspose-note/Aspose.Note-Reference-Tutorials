@@ -7,10 +7,6 @@ weight: 19
 url: /id/net/text-manipulation/highlight-recent-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorot Semua Perubahan Terbaru di Teks Aspose.Note
 
 ## Perkenalan
@@ -76,9 +72,3 @@ Anda dapat menggabungkan blok coba-tangkap untuk menangani pengecualian dan memb
 Sangat! Aspose.Note menyediakan berbagai fitur untuk pemformatan teks, termasuk gaya font, ukuran, dan banyak lagi.
 ### Bisakah saya mengintegrasikan solusi ini ke dalam aplikasi web?
 Ya, Anda dapat mengintegrasikan Aspose.Note untuk .NET ke dalam aplikasi web untuk meningkatkan kemampuan pemrosesan dokumen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

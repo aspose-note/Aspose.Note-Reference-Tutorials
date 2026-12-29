@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/table-manipulation/extract-text-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من صفوف الجدول في Aspose.Note
 
 ## مقدمة
@@ -104,9 +100,3 @@ foreach (Table table in nodes)
 ### س5: هل يمكنني تجربة Aspose.Note لـ .NET قبل الشراء؟
 
  ج5: بالتأكيد، يمكنك الاستفادة من النسخة التجريبية المجانية من[صفحة الإصدار](https://releases.aspose.com/) للتعرف على مميزاته وإمكانياته.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

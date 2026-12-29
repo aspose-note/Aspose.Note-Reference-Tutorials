@@ -59,10 +59,6 @@ url: /id/net/loading-and-saving-operations/save-range-pages-as-pdf/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan halaman tertentu pdf dengan Aspose.Note
 
 ## Pendahuluan
@@ -185,11 +181,3 @@ A5: Untuk dukungan tambahan, dokumentasi, dan interaksi komunitas, Anda dapat me
 - [Konversi Notebook ke PDF di Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Konversi Notebook ke PDF dengan Opsi di Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Konversi Gambar Halaman OneNote dengan Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /zh-hant/java/onenote-page-manipulation/modify-page-history/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note 修改 OneNote 頁面歷史
 
 在本教學中，您將學習 **如何修改 OneNote 頁面歷史**，一步一步使用 Aspose.Note for Java API。無論您是需要刪除舊的修訂、重新命名歷史頁面，或是插入新條目，本指南都會帶您完成適用於任何 OneNote 筆記本的生產就緒工作流程。
@@ -215,14 +211,8 @@ A: 有，您可以前往 [Aspose.Note 論壇](https://forum.aspose.com/c/note/28
 **測試環境：** Aspose.Note for Java 24.11（撰寫時的最新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [aspose.note 頁面修訂教學 – 取得 OneNote 頁面修訂](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [如何儲存 OneNote 頁面版本 – 推送當前頁面版本於 OneNote - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [追蹤變更 OneNote – 使用 Aspose.Note 管理頁面修訂](/note/java/onenote-page-manipulation/working-with-page-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

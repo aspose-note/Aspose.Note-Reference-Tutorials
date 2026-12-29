@@ -7,10 +7,6 @@ weight: 19
 url: /zh-hant/net/note-manipulation/set-page-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在Aspose.Note中設定頁面的背景顏色
 
 ## 介紹
@@ -103,9 +99,3 @@ A3：是的，您可以從以下位置下載免費試用版：[這裡](https://r
 ### Q5：我可以在哪裡找到有關 Aspose.Note 的額外支援或提出問題？
 
  A5：您可以訪問[Aspose.Note 論壇](https://forum.aspose.com/c/note/28)以獲得支援並與其他用戶聯繫。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

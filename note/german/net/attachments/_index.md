@@ -7,10 +7,6 @@ weight: 21
 url: /de/net/attachments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dateianhänge und Abrufen in OneNote-Dokumenten
 
 ## Einführung
@@ -43,9 +39,3 @@ Erfahren Sie, wie Sie in Aspose.Note für .NET Dateien anhängen und Symbole fes
 Erfahren Sie, wie Sie mithilfe von Aspose.Note für .NET Dateien programmgesteuert an Microsoft OneNote-Dokumente anhängen. Vereinfachen Sie Ihren Entwicklungsprozess mit diesem umfassenden Tutorial.
 ### [Angehängte Dateien mit Aspose.Note abrufen](./retrieve-attached-files/)
 Erfahren Sie, wie Sie mit Aspose.Note für .NET angehängte Dateien aus Microsoft OneNote-Dokumenten abrufen. Befolgen Sie die Schritte zum Laden, Abrufen von Knoten und Durchlaufen von Anhängen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

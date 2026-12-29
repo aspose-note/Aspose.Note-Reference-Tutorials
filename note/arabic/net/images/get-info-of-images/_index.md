@@ -15,10 +15,6 @@ url: /ar/net/images/get-info-of-images/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج بيانات تعريف الصورة باستخدام Aspose.Note لـ .NET
 
 في هذا الدرس العملي ستتعلم **كيفية استخراج بيانات تعريف الصورة** — بما في ذلك العرض، الارتفاع، الحجم الأصلي، اسم الملف، ووقت التعديل — من ملفات Microsoft OneNote باستخدام مكتبة Aspose.Note للغة C#. سواء كنت بحاجة إلى عرض صور مصغرة، أو التحقق من أحجام الصور، أو بناء فهرس للأصول المدمجة، فإن استخراج هذه المعلومات برمجياً يوفر عليك خطوات يدوية لا حصر لها.
@@ -124,10 +120,3 @@ foreach (Aspose.Note.Image image in images)
 **آخر تحديث:** 2026-04-09  
 **تم الاختبار مع:** Aspose.Note 24.11 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

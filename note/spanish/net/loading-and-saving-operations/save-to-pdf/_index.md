@@ -7,10 +7,6 @@ weight: 26
 url: /es/net/loading-and-saving-operations/save-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar en PDF en Aspose.Note
 
 ## Introducción
@@ -39,7 +35,6 @@ using Aspose.Note.Saving;
 Ahora que hemos cubierto los requisitos previos y los espacios de nombres importados, procedamos a guardar documentos en PDF en diferentes diseños de página.
 
 ## Paso 1: guarde en PDF usando la configuración de página Carta
-
 
 ```csharp
 public static void SaveToPdfUsingLetterPageSettings()
@@ -116,9 +111,3 @@ R1: Sí, Aspose.Note admite varias características y funcionalidades para manej
 ### P5: ¿Necesita más ayuda?
 
  R5: No dude en hacer cualquier pregunta o buscar ayuda en el foro Aspose.Note[aquí](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

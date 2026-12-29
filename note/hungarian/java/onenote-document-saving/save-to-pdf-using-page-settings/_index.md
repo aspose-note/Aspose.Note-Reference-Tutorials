@@ -79,10 +79,6 @@ url: /hu/java/onenote-document-saving/save-to-pdf-using-page-settings/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a PDF oldal méretét OneNote PDF-re konvertálásakor Java-ban
 
 ## Bevezetés
@@ -229,11 +225,3 @@ Most már tudja, **hogyan állítsa be a PDF oldal méretét** OneNote PDF-re ko
 - [convert onenote to pdf with options - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [Export OneNote PDF with Splitting Algorithm Method – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
 - [How to Save OneNote to Stream – Aspose.Note](/note/java/onenote-document-saving/save-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

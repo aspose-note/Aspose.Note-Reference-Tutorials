@@ -37,10 +37,6 @@ url: /zh-hant/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 將 PDF 匯入 OneNote
 
 歡迎來到 Aspose.Note 教學中心，我們將向您展示 **如何將 PDF 匯入 OneNote**，並充分利用 OneNote 豐富的功能。無論您是開發 .NET 桌面應用程式或 Java 網路服務，這些一步步的指南都能協助您簡化文件處理，從授權與影像處理到列印 OneNote 文件與管理標籤。完成本教學後，您將清楚知道如何將 PDF 帶入 OneNote、建立超連結、製作表格，甚至整合 Outlook 任務——全部在開發環境中完成。
@@ -87,9 +83,8 @@ weight: 11
 - **Outlook 任務整合 OneNote：** 將已標記的項目轉換為 Outlook 任務以便後續追蹤。  
 
 ## Aspose.Note for .NET 教學
-{{% alert color="primary" %}}
-踏上使用 Aspose.Note for .NET 的變革之旅，透過完整的教學重新定義您對 OneNote 文件操作的方式。從授權細節到影像處理的精妙，探索一步步指引，賦能您的 .NET 應用程式。提升在附件、超連結與文字操作上的技巧，釋放 Aspose.Note 的全部潛能，實現無縫的文件開發。發揮精準表格製作、有效的 PDF 匯入與卓越的標籤管理能力。使用自訂選項列印 OneNote 成果，並輕鬆深入載入、儲存與筆記本操作。有了 Aspose.Note，讓您的文件操作體驗一次教學一次革新。
-{{% /alert %}}
+> [!NOTE]
+> 踏上使用 Aspose.Note for .NET 的變革之旅，透過完整的教學重新定義您對 OneNote 文件操作的方式。從授權細節到影像處理的精妙，探索一步步指引，賦能您的 .NET 應用程式。提升在附件、超連結與文字操作上的技巧，釋放 Aspose.Note 的全部潛能，實現無縫的文件開發。發揮精準表格製作、有效的 PDF 匯入與卓越的標籤管理能力。使用自訂選項列印 OneNote 成果，並輕鬆深入載入、儲存與筆記本操作。有了 Aspose.Note，讓您的文件操作體驗一次教學一次革新。
 
 These are links to some useful resources:
  
@@ -107,9 +102,8 @@ These are links to some useful resources:
 - [文字操作](./net/text-manipulation/)
 
 ## Aspose.Note for Java 教學
-{{% alert color="primary" %}}
-踏上使用 Aspose.Note for Java 教學的變革之旅，旨在提升您的 OneNote 體驗並簡化 Java 開發。深入全面指南，涵蓋 Java 整合、文件操作、超連結、影像、授權、效能最佳化、文件儲存、筆記本操作、頁面操作、列印、樣式、表格操作、標籤操作、文字操作與 Outlook 整合。釋放 Aspose.Note 的全部潛能，增強您的文件處理能力，精通高效的 Java 開發藝術。
-{{% /alert %}}
+> [!NOTE]
+> 踏上使用 Aspose.Note for Java 教學的變革之旅，旨在提升您的 OneNote 體驗並簡化 Java 開發。深入全面指南，涵蓋 Java 整合、文件操作、超連結、影像、授權、效能最佳化、文件儲存、筆記本操作、頁面操作、列印、樣式、表格操作、標籤操作、文字操作與 Outlook 整合。釋放 Aspose.Note 的全部潛能，增強您的文件處理能力，精通高效的 Java 開發藝術。
 
 These are links to some useful resources:
  
@@ -150,9 +144,3 @@ A: 將 PDF 分段處理（例如一次一頁），並釋放中間物件，以降
 **最後更新：** 2026-06-30  
 **測試環境：** Aspose.Note 26.4 for .NET & Java  
 **作者：** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

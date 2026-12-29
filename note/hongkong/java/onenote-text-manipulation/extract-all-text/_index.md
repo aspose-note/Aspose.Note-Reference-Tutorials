@@ -8,10 +8,6 @@ url: /zh-hant/java/onenote-text-manipulation/extract-all-text/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 OneNote 轉換為純文字 – 使用 Aspose.Note 提取全部文字
 
 ## 簡介
@@ -111,13 +107,6 @@ A: Aspose.Note for Java 設計能有效處理大型 OneNote 檔案，但極大�
 
 ### Q: 我可以在哪裡找到額外的支援或社群討論？
 A: 請前往 [Aspose.Note forum](https://forum.aspose.com/c/note/28) 取得支援與討論。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -65,10 +65,6 @@ url: /vi/java/onenote-page-manipulation/get-page-revisions/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Theo dõi thay đổi trong OneNote – các phiên bản trang với Aspose.Note
 
 Trong hướng dẫn này, bạn sẽ học cách **theo dõi thay đổi trong OneNote** bằng cách trích xuất toàn bộ lịch sử phiên bản của một trang bằng Aspose.Note Java API. Chúng tôi sẽ bao phủ mọi thứ từ việc thiết lập môi trường phát triển đến việc in ra tác giả, dấu thời gian và tiêu đề của mỗi phiên bản, để bạn có thể xây dựng các tính năng ghi lại thay đổi đáng tin cậy cho bất kỳ giải pháp nào dựa trên OneNote.
@@ -178,15 +174,8 @@ A5: Có, bạn có thể tải bản dùng thử miễn phí từ [website](http
 **Kiểm tra với:** Aspose.Note for Java (latest release)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [theo dõi thay đổi onenote – Quản lý các phiên bản trang với Aspose.Note](/note/java/onenote-page-manipulation/working-with-page-revisions/)
 - [Hướng dẫn Java Aspose - Lấy thông tin về các trang trong OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [Thay đổi nền trang OneNote – Aspose.Note cho Java](/note/java/onenote-page-manipulation/set-page-background-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

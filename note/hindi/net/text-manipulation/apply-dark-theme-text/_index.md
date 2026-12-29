@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/text-manipulation/apply-dark-theme-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Note के साथ डार्क थीम परिवर्तन
 
 ## परिचय
@@ -73,9 +69,3 @@ Aspose.Note विभिन्न आकारों के दस्ताव�
 हां, आप अपनी प्राथमिकताओं के आधार पर थीम के बीच स्विच करने के लिए कोड को संशोधित कर सकते हैं।
 ### मुझे Aspose.Note-संबंधित प्रश्नों के लिए सहायता कहाँ से मिल सकती है?
  किसी भी सहायता के लिए, पर जाएँ[Aspose.नोट फोरम](https://forum.aspose.com/c/note/28) या अन्वेषण करें[प्रलेखन](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

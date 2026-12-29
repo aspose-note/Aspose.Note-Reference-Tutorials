@@ -71,10 +71,6 @@ url: /ar/java/onenote-document-saving/save-using-specified-fonts-subsystem/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ OneNote كملف PDF باستخدام نظام الخطوط الافتراضي لـ PDF
 
 ## مقدمة
@@ -263,10 +259,3 @@ public static void SaveUsingDocumentFontsSubsystemWithDefaultFontFromStream() th
 - [تحويل OneNote إلى PDF باستخدام إعدادات الصفحة مع Aspose.Note لجافا](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [حفظ صفحات PDF محددة في OneNote – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [حجم الخط الافتراضي في OneNote – تعيين نمط الفقرة الافتراضي في OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

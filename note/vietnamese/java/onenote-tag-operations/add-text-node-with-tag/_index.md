@@ -51,10 +51,6 @@ url: /vi/java/onenote-tag-operations/add-text-node-with-tag/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm thẻ vào tài liệu OneNote bằng cách thêm nút văn bản sử dụng Aspose.Note
 
 ## Giới thiệu
@@ -220,11 +216,3 @@ Aspose.Note hỗ trợ **hơn 50 định dạng đầu vào và đầu ra** (bao
 - [Thêm Thẻ vào OneNote – Tạo Tài liệu OneNote có Thẻ với Aspose.Note](/note/java/onenote-tag-operations/)
 - [Tạo Mẫu Ghi chú Họp với Aspose.Note for Java – Tạo Outline trong OneNote](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
 - [Tạo Tài liệu OneNote Java – Hướng dẫn Aspose Note Java](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

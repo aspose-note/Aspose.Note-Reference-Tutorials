@@ -14,10 +14,6 @@ url: /th/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังไฮเปอร์ลิงก์ใน OneNote ด้วย Aspose.Note สำหรับ .NET
 
 ## บทนำ
@@ -146,10 +142,3 @@ weight: 10
 
 ### [การจัดการข้อความ](./text-manipulation/)
 เปลี่ยนแปลงเอกสาร OneNote ของคุณด้วย Aspose.Note สำหรับ .NET! เรียนรู้เทคนิคการจัดการข้อความ ตั้งแต่การใส่หัวข้อย่อยและการนับเลขจนถึงการเปลี่ยนสไตล์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

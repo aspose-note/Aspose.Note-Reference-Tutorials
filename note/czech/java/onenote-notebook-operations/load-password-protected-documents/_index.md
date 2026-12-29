@@ -13,10 +13,6 @@ url: /cs/java/onenote-notebook-operations/load-password-protected-documents/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení chráněných OneNote dokumentů pomocí hesla
 
 V tomto tutoriálu se dozvíte **jak programově načíst chráněné OneNote** soubory pomocí Aspose.Note pro Java. Ať už vytváříte migrační nástroj, reportingový engine nebo zabezpečený prohlížeč dokumentů, schopnost otevřít šifrované sekce OneNote vám umožní udržet data důvěrná a zároveň získat plný přístup k obsahu poznámkového bloku.
@@ -107,10 +103,3 @@ Po provedení výše uvedených kroků máte nyní pevný základ pro načítán
 **Poslední aktualizace:** 2026-04-24  
 **Testováno s:** Aspose.Note 26.4 pro Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

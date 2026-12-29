@@ -59,10 +59,6 @@ url: /th/java/onenote-printing-documents/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีพิมพ์เอกสาร OneNote ด้วย Aspose.Note สำหรับ Java
 
 ## บทนำ
@@ -169,8 +165,3 @@ Learn how to print documents in OneNote using Aspose.Note for Java. Step-by-step
 - [วิธีบันทึก OneNote เป็น PDF ด้วย Aspose.Note สำหรับ Java](/note/java/onenote-document-loading/load-save-format/)
 - [วิธีบันทึก OneNote เป็นภาพ PNG ด้วย Aspose.Note สำหรับ Java](/note/java/onenote-document-loading/convert-to-image/)
 - [Aspose Note Java: การจัดการเอกสาร OneNote](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

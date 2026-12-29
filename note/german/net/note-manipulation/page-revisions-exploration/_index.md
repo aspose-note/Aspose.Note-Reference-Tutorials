@@ -7,10 +7,6 @@ weight: 14
 url: /de/net/note-manipulation/page-revisions-exploration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entdecken Sie Seitenrevisionen in Aspose.Note-Dokumenten
 
 ## Einführung
@@ -94,9 +90,3 @@ A3: Ja, Sie können eine kostenlose Testversion von Aspose.Note für .NET herunt
 ### F5: Wo finde ich Unterstützung für Aspose.Note für .NET?
 
  A5: Unterstützung und Ressourcen finden Sie auf der[Aspose.Note-Forum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

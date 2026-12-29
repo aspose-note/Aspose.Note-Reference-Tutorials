@@ -22,10 +22,6 @@ Check for images: none.
 
 Now produce final content.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note Java – 建立 OneNote 文件（Java）
 
 Aspose.Note for Java（通常稱為 **aspose note java**）為開發人員提供功能強大、完整管理的 API，可用於建立、編輯及自動化 OneNote 檔案，且無需桌面應用程式。**在本指南中，您將學習如何使用 Aspose.Note 於 Java 建立 OneNote 文件**，無論您是需要產生會議記錄、製作培訓手冊，或批次處理現有筆記本。
@@ -78,13 +74,6 @@ Aspose.Note for Java（通常稱為 **aspose note java**）為開發人員提供
 
 ### [在 Java 中使用簡易富文字建立 OneNote 文件](./create-onenote-document-simple-rich-text/)
 了解如何使用 Aspose.Note for Java 以簡易富文字建立 OneNote 文件。將此功能無縫整合至您的 Java 應用程式，以提升文件管理效率。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 常見問題
 

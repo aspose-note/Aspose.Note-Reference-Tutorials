@@ -37,10 +37,6 @@ url: /nl/net/licensing/apply-license-from-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een licentie toepassen vanaf pad met Aspose.Note voor .NET
 
 ## Introductie
@@ -152,15 +148,8 @@ Door de bovenstaande stappen te volgen, weet je nu **hoe je een licentie toepast
 **Tested With:** Aspose.Note 24.10 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Meesterschap in Aspose.Note-licenties voor OneNote-integratie](/note/net/licensing/)
 - [Licentie van Aspose.Note toepassen vanuit ingebedde bron](/note/net/licensing/apply-license-embedded-resource/)
 - [Licentie van Aspose.Note toepassen met FileStream](/note/net/licensing/apply-license-using-filestream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -50,10 +50,6 @@ url: /ru/java/onenote-notebook-operations/write-password-protected-document/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защита OneNote паролем с Aspose.Note для Java
 
 ## Введение
@@ -176,16 +172,8 @@ A: Aspose.Note не накладывает строгих ограничений
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Загрузка защищённых паролем документов OneNote – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Создание блокнота OneNote – Операции с Aspose.Note для Java](/note/java/onenote-notebook-operations/)
 - [Как сохранять документы OneNote с Aspose.Note для Java](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

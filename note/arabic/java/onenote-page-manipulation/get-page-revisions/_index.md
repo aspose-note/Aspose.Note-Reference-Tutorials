@@ -65,10 +65,6 @@ url: /ar/java/onenote-page-manipulation/get-page-revisions/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تتبع التغييرات في OneNote – مراجعات الصفحات باستخدام Aspose.Note
 
 في هذا البرنامج التعليمي ستتعلم كيفية **تتبع التغييرات في OneNote** عن طريق استخراج السجل الكامل لمراجعات صفحة باستخدام Aspose.Note Java API. سنغطي كل شيء من إعداد بيئة التطوير الخاصة بك إلى طباعة مؤلف كل مراجعة، والطوابع الزمنية، والعنوان، حتى تتمكن من بناء ميزات مسار تدقيق موثوقة لأي حل يعتمد على OneNote.
@@ -178,14 +174,8 @@ for (Page pageRevision : document.getPageHistory(firstPage)) {
 **تم الاختبار مع:** Aspose.Note لجافا (أحدث إصدار)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تتبع التغييرات في OneNote – إدارة مراجعات الصفحات باستخدام Aspose.Note](/note/java/onenote-page-manipulation/working-with-page-revisions/)
 - [دورة Aspose Java - الحصول على معلومات حول الصفحات في OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [تغيير خلفية صفحة OneNote – Aspose.Note لجافا](/note/java/onenote-page-manipulation/set-page-background-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

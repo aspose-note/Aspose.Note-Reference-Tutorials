@@ -7,10 +7,6 @@ weight: 26
 url: /ko/net/loading-and-saving-operations/save-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note에서 PDF로 저장
 
 ## 소개
@@ -39,7 +35,6 @@ using Aspose.Note.Saving;
 이제 전제 조건을 다루고 네임스페이스를 가져왔으므로 문서를 다양한 페이지 레이아웃으로 PDF에 저장하는 작업을 진행해 보겠습니다.
 
 ## 1단계: Letter 페이지 설정을 사용하여 PDF로 저장
-
 
 ```csharp
 public static void SaveToPdfUsingLetterPageSettings()
@@ -116,9 +111,3 @@ A1: 예, Aspose.Note는 복잡한 OneNote 파일을 효과적으로 처리할 �
 ### Q5: 추가 지원이 필요합니까?
 
  A5: Aspose.Note 포럼에서 궁금한 점을 질문하거나 지원을 요청하세요.[여기](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

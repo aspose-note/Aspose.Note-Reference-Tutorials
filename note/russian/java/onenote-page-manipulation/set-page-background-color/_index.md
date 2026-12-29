@@ -58,10 +58,6 @@ url: /ru/java/onenote-page-manipulation/set-page-background-color/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменить фон страницы OneNote – Aspose.Note для Java
 
 ## Введение
@@ -187,11 +183,3 @@ document.save(dataDir.resolve("SetPageBackgroundColor.one").toString());
 - [Как экспортировать страницу OneNote в PNG‑изображение на Java с помощью Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Как отобразить изображение страницы OneNote (JPEG) с использованием формата сохранения в Aspose.Note для Java](/note/java/onenote-document-saving/save-to-jpeg-image-using-save-format/)
 - [Учебник Aspose Java — Получить информацию о страницах в OneNote — Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

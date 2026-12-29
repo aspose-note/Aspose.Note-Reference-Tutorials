@@ -12,10 +12,6 @@ url: /zh/net/attachments/retrieve-attached-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加载 OneNote 文档并检索附件 – Aspose.Note
 
 ## 介绍
@@ -131,10 +127,3 @@ foreach (AttachedFile file in nodes)
 **最后更新：** 2026-04-03  
 **测试环境：** Aspose.Note 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

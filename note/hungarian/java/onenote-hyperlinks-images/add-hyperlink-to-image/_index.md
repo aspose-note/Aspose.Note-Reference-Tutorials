@@ -66,10 +66,6 @@ url: /hu/java/onenote-hyperlinks-images/add-hyperlink-to-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiperhivatkozás hozzáadása képre a OneNote-ban Java használatával
 
 ## Bevezetés
@@ -246,10 +242,3 @@ A **hiperhivatkozás hozzáadása képre** a OneNote-ban Java használatával gy
 - [Hogyan adjunk hozzá képet a OneNote-hoz Java használatával](/note/java/onenote-hyperlinks-images/insert-image/)
 - [Hogyan adjunk hozzá képet a OneNote-hoz Java – Dokumentum felépítése és kép beszúrása](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [Hogyan adjunk alternatív szöveget egy képhez a OneNote-ban Java használatával](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

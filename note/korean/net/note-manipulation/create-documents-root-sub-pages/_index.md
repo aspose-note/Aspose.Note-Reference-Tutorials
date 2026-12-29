@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/note-manipulation/create-documents-root-sub-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note를 사용하여 루트 및 하위 페이지가 있는 문서 만들기
 
 ## 소개
@@ -136,9 +132,3 @@ A4: Aspose.Note는 주로 온프레미스 개발에 중점을 두고 있지만 �
 ### Q5: Aspose.Note에 대한 기술 지원이 가능한가요?
 
 A5: 예, Aspose는 질문을 하고 도움을 받을 수 있는 포럼을 통해 전담 기술 지원을 제공합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

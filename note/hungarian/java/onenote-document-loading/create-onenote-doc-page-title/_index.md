@@ -82,10 +82,6 @@ url: /hu/java/onenote-document-loading/create-onenote-doc-page-title/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a OneNote oldal címét Java-ban
 
 ## Bevezetés
@@ -254,9 +250,3 @@ V: Látogassa meg az [Aspose.Note fórumot](https://forum.aspose.com/c/note/28) 
 - [OneNote oldal cím beállítása Microsoft OneNote stílusban – Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
 - [Hogyan hozzunk létre OneNote oldalt címmel – Java](/note/java/onenote-document-loading/create-onenote-doc-page-title/)
 - [OneNote oldal háttér módosítása – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

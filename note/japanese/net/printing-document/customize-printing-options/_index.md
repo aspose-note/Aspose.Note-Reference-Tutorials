@@ -7,10 +7,6 @@ weight: 11
 url: /ja/net/printing-document/customize-printing-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note 印刷オプションを使用した印刷のカスタマイズ
 
 ## 導入
@@ -101,9 +97,3 @@ A4: Aspose.Note は、.NET Framework と互換性のある幅広いプリンタ�
 ### Q5: Aspose.Note を使用して印刷タスクを自動化できますか?
 
 A5: はい、Aspose.Note を使用すると、開発者は印刷オプションを .NET アプリケーションに統合することで印刷タスクを自動化できます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

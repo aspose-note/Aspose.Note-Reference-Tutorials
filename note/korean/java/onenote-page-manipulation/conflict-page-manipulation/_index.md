@@ -13,10 +13,6 @@ url: /ko/java/onenote-page-manipulation/conflict-page-manipulation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 페이지 충돌 해결 전략 – Aspose.Note
 
 ## 소개
@@ -152,10 +148,3 @@ A: 아니요. 충돌 플래그를 변경하면 저장 시 페이지 처리 방�
 **마지막 업데이트:** 2026-04-30  
 **테스트 환경:** Aspose.Note for Java 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

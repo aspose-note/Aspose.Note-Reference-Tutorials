@@ -50,10 +50,6 @@ url: /id/java/onenote-styles/set-default-paragraph-style/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Ukuran Font Default onenote – Atur Gaya Paragraf Default di OneNote
 
 ## Pendahuluan
@@ -232,11 +228,3 @@ A: Ya, Anda dapat mengakses versi percobaan gratis Aspose.Note dari [website](ht
 - [Ubah Gaya Teks di OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Atur Gaya Paragraf saat Membuat Dokumen OneNote di Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Atur Locale Default di OneNote – Aspose.Note Java](/note/java/onenote-notebook-operations/working-with-locales/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

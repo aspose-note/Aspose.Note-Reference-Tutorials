@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/tag-management/add-image-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Node Gambar dengan Tag di Aspose.Note
 
 ## Perkenalan
@@ -116,9 +112,3 @@ A4: Aspose.Note terutama mendukung penambahan gambar dari direktori lokal, tetap
 ### Q5: Apakah ada batasan ukuran atau format gambar yang dapat ditambahkan?
 
 A5: Aspose.Note mendukung berbagai format gambar dan tidak menerapkan batasan ketat pada ukuran gambar, memungkinkan Anda menggabungkan beragam visual ke dalam dokumen Anda.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

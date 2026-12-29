@@ -7,10 +7,6 @@ weight: 21
 url: /zh-hant/net/attachments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 文件中的文件附件與檢索
 
 ## 介紹
@@ -43,9 +39,3 @@ url: /zh-hant/net/attachments/
 了解如何使用 Aspose.Note for .NET 以程式設計方式將文件附加到 Microsoft OneNote 文件。透過這個綜合教程簡化您的開發流程。
 ### [使用 Aspose.Note 檢索附加文件](./retrieve-attached-files/)
 了解如何使用 Aspose.Note for .NET 從 Microsoft OneNote 文件中擷取附加文件。依照步驟載入、取得節點並迭代附件。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

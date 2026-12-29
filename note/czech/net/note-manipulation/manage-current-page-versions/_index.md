@@ -7,10 +7,6 @@ weight: 17
 url: /cs/net/note-manipulation/manage-current-page-versions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Push and Manage Current Page Versions in Aspose.Note
 
 ## Úvod
@@ -96,9 +92,3 @@ Odpověď 4: Ano, Aspose.Note pro .NET poskytuje komplexní rozhraní API pro sp
 ### Otázka 5: Mohu automatizovat proces odesílání verzí stránek pomocí Aspose.Note pro .NET?
 
 A5: Rozhodně! Aspose.Note for .NET nabízí robustní možnosti automatizace, které vám umožňují bezproblémově integrovat správu verzí do vašich aplikací.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

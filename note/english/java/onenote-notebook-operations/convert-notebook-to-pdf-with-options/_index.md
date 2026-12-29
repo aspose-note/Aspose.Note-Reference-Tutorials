@@ -8,10 +8,6 @@ url: /java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/
 date: 2026-03-29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert OneNote to PDF with Options using Aspose.Note
 
 ## Introduction
@@ -137,10 +133,3 @@ A: For very large notebooks, consider streaming the output to a `FileOutputStrea
 **Last Updated:** 2026-03-29  
 **Tested With:** Aspose.Note for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

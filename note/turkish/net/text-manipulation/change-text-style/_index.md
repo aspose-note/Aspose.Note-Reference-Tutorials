@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/text-manipulation/change-text-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta Metin Stilini Değiştirme
 
 ## giriiş
@@ -69,9 +65,3 @@ Kesinlikle! Aspose.Note for .NET, kullanıcı dostu bir arayüz sunarak her düz
  Geçici lisansınızı alın[Burada](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Note for .NET'i nereden satın alabilirim?
  Aspose.Note'u .NET için satın alabilirsiniz[Burada](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

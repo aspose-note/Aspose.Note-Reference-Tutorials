@@ -60,10 +60,6 @@ url: /it/java/onenote-document-saving/save-document-to-onenote-format-using-save
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea file onenote java con Aspose.Note
 
 ## Salva documento OneNote Java – introduzione
@@ -170,10 +166,3 @@ In questa guida abbiamo dimostrato come **create onenote file java** usando l'op
 - [Carica file OneNote con Java: usa Aspose.Note per caricare documenti OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [save onenote java: salva documento OneNote usando OneSaveOptions - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [Crea documento OneNote Java – Tutorial Aspose Note Java](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

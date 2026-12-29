@@ -12,10 +12,6 @@ url: /ja/net/attachments/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote ドキュメントの作成とパスによるファイルの添付（Aspose.Note 使用）
 
 ## はじめに
@@ -178,10 +174,3 @@ A5: Aspose.Note コミュニティフォーラム [here](https://forum.aspose.co
 **最終更新日:** 2026-04-01  
 **テスト環境:** Aspose.Note 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

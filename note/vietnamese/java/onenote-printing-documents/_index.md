@@ -59,10 +59,6 @@ url: /vi/java/onenote-printing-documents/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách In Tài Liệu OneNote bằng Aspose.Note cho Java
 
 ## Giới thiệu
@@ -182,8 +178,3 @@ Tìm hiểu cách in tài liệu trong OneNote bằng Aspose.Note cho Java. Hư�
 - [Cách Lưu OneNote dưới dạng PDF với Aspose.Note cho Java](/note/java/onenote-document-loading/load-save-format/)
 - [Cách Lưu OneNote dưới dạng Hình PNG với Aspose.Note cho Java](/note/java/onenote-document-loading/convert-to-image/)
 - [Aspose Note Java: Thao tác Tài Liệu OneNote](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

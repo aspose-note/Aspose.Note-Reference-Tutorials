@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/note-manipulation/page-revisions-exploration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استكشف مراجعات الصفحة في مستندات Aspose.Note
 
 ## مقدمة
@@ -94,9 +90,3 @@ foreach (Page pageRevision in document.GetPageHistory(firstPage))
 ### س5: أين يمكنني العثور على دعم لـ Aspose.Note لـ .NET؟
 
  ج5: يمكنك العثور على الدعم والموارد على[منتدى Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

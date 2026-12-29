@@ -54,10 +54,6 @@ url: /zh-hant/net/loading-and-saving-operations/create-doc-with-rich-text/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note for .NET 建立富文字文件
 
 ## 簡介  
@@ -324,11 +320,3 @@ A: 您可以前往 [Aspose.Note 論壇](https://forum.aspose.com/c/note/28) 取�
 - [在 Aspose.Note 中使用頁面標題建立文件](/note/net/loading-and-saving-operations/create-doc-with-page-title/)
 - [將文件儲存為 OneNote 格式於 Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [使用 Aspose.Note for .NET 於 OneNote 進行文字操作](/note/net/text-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

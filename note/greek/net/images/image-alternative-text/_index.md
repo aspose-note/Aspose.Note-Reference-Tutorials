@@ -14,10 +14,6 @@ url: /el/net/images/image-alternative-text/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Εναλλακτικό Κείμενο σε Εικόνες στο Aspose.Note
 
 ## Εισαγωγή
@@ -153,10 +149,3 @@ Console.WriteLine("\nImage alternative text setup successfully.\nFile saved at "
 **Τελευταία Ενημέρωση:** 2026-04-09  
 **Δοκιμάστηκε Με:** Aspose.Note 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

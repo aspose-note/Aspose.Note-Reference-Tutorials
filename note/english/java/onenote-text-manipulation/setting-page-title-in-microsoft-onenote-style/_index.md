@@ -53,10 +53,6 @@ url: /java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-sty
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to automate OneNote page creation with a page title
 
 ## Introduction
@@ -194,11 +190,3 @@ A: You can set the language by adjusting the `RichText` object's `LanguageId` pr
 - [Create OneNote Document Java – Aspose Note Java Tutorial](/note/java/onenote-document-manipulation/)
 - [Add Table to OneNote with Aspose.Note for Java](/note/java/onenote-table-manipulation/compose-table/)
 - [Convert OneNote to PDF Using Page Settings with Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

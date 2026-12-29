@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/printing-document/print-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طباعة المستندات باستخدام Aspose.Note لـ .NET
 
 ## مقدمة
@@ -94,9 +90,3 @@ A3: يمكّنك Aspose.Note من تحديد نطاقات الصفحات أو أ
 ### س5: هل يدعم Aspose.Note الطباعة إلى PDF أو تنسيقات الملفات الأخرى؟
 
 ج5: نعم، بالإضافة إلى الطباعة على الطابعات الفعلية، يسهل Aspose.Note الطباعة إلى تنسيقات ملفات متنوعة بما في ذلك تنسيقات PDF وXPS والصور.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

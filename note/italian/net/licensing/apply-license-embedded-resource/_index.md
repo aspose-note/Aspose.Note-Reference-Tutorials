@@ -34,10 +34,6 @@ url: /it/net/licensing/apply-license-embedded-resource/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incorporare la licenza – Applicare la licenza Aspose.Note da risorsa incorporata
 
 ## Introduzione
@@ -139,18 +135,11 @@ R: Puoi acquistare licenze Aspose.Note [qui](https://purchase.aspose.com/buy).
 **Testato con:** Aspose.Note 24.11 per .NET  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Applica licenza Aspose.Note da percorso](/note/net/licensing/apply-license-from-path/)
 - [Applica licenza Aspose.Note usando FileStream](/note/net/licensing/apply-license-using-filestream/)
 - [Padroneggiare la licenza Aspose.Note per l'integrazione OneNote](/note/net/licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 license.SetLicense("Aspose.Note.lic");

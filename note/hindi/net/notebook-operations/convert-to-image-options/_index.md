@@ -7,10 +7,6 @@ weight: 13
 url: /hi/net/notebook-operations/convert-to-image-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET में विकल्पों के साथ नोटबुक को छवि में बदलें
 
 ## परिचय
@@ -101,9 +97,3 @@ A4: हां, .NET के लिए Aspose.Note छवि आउटपुट �
 ### Q5: क्या .NET के लिए Aspose.Note PNG के अलावा अन्य छवि प्रारूपों का समर्थन करता है?
 
 A5: हां, .NET के लिए Aspose.Note JPEG, BMP, GIF और TIFF सहित कई छवि प्रारूपों का समर्थन करता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

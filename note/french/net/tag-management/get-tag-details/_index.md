@@ -7,10 +7,6 @@ weight: 14
 url: /fr/net/tag-management/get-tag-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir les détails des balises dans les documents Aspose.Note
 
 ## Introduction
@@ -109,9 +105,3 @@ A4 : Oui, Aspose.Note propose des options de personnalisation étendues pour les
 ### Q5 : Où puis-je trouver plus de ressources et d'assistance pour Aspose.Note ?
 
 A5 : Vous pouvez visiter le forum Aspose.Note ou vous référer à la documentation pour obtenir des conseils et une assistance complets.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

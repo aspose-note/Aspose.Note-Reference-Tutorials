@@ -49,10 +49,6 @@ url: /cs/java/onenote-tag-operations/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat značky do OneNote – Vytvořit označený dokument OneNote
 
 ## Úvod
@@ -160,15 +156,8 @@ A: Získejte kolekci značek uzlu, odstraňte nežádoucí značku a uložte dok
 **Testováno s:** Aspose.Note pro Java (latest)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Přidat značku v OneNote – Aspose.Note](/note/java/onenote-tag-operations/add-tag/)
 - [Přidat textový uzel se značkou v OneNote – Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Přidat značku k obrázku v OneNote s Aspose.Note – Java](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

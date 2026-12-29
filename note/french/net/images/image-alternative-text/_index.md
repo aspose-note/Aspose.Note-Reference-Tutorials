@@ -14,10 +14,6 @@ url: /fr/net/images/image-alternative-text/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter du texte alternatif aux images dans Aspose.Note
 
 ## Introduction
@@ -153,10 +149,3 @@ Ajouter du texte alternatif aux images est une petite étape qui fait une grande
 **Last Updated:** 2026-04-09  
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

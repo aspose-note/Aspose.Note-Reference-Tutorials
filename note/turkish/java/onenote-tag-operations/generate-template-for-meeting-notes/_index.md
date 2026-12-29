@@ -52,10 +52,6 @@ url: /tr/java/onenote-tag-operations/generate-template-for-meeting-notes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'ta onay kutuları ekleyin ve Java'da not şablonu oluşturun
 
 ## Giriş
@@ -248,10 +244,3 @@ C: `NoteCheckBox` etiketine `Checked` özelliğini `true` olarak ayarlayarak kut
 - [OneNote'a Etiket Ekle – Aspose.Note ile Etiketli OneNote Belgesi Oluştur](/note/java/onenote-tag-operations/)
 - [Aspose.Note for Java ile OneNote Stillerini Özelleştirme](/note/java/onenote-styles/)
 - [Java ile OneNote Belgesi Oluştur – Aspose Note Java Eğitimi](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

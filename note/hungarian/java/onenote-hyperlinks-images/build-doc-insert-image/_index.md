@@ -10,10 +10,6 @@ url: /hu/java/onenote-hyperlinks-images/build-doc-insert-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk képet a OneNote-hoz Java használatával – Dokumentum létrehozása és kép beszúrása
 
 ## Bevezetés
@@ -159,10 +155,3 @@ A7: Igen, az alfa csatornával rendelkező PNG‑fájlok teljes mértékben tám
 **Legutóbb frissítve:** 2025-12-20  
 **Tesztelve a következővel:** Aspose.Note for Java 26.4 (latest)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

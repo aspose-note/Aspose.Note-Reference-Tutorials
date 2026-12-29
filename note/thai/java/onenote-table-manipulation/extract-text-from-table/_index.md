@@ -58,10 +58,6 @@ url: /th/java/onenote-table-manipulation/extract-text-from-table/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากตาราง OneNote – ดึงข้อความจาก onenote
 
 ## บทนำ
@@ -197,11 +193,3 @@ A: คุณสามารถซื้อไลเซนส์เต็มไ�
 - [ดึงข้อความแถวจากตารางในเอกสาร OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [ดึงข้อความทั้งหมดใน OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
 - [ดึงข้อความจากหน้าใน OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

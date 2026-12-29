@@ -48,10 +48,6 @@ url: /ar/java/onenote-document-loading/convert-to-image-default-options/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل OneNote إلى PNG باستخدام الخيارات الافتراضية في Java
 
 ## مقدمة
@@ -174,11 +170,3 @@ oneFile.save(dataDir + "ConvertToImageUsingDefaultOptions_out.gif", SaveFormat.G
 - [كيفية تصدير صفحة OneNote إلى صورة PNG في Java باستخدام Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [ضبط دقة الصورة أثناء حفظ OneNote باستخدام Aspose.Note](/note/java/onenote-document-saving/)
 - [تحويل دفتر الملاحظات إلى صورة مع الخيارات في OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

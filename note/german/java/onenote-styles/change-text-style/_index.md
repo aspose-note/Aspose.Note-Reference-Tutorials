@@ -63,10 +63,6 @@ url: /de/java/onenote-styles/change-text-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftgröße in OneNote ändern - Aspose.Note
 
 ## Einführung
@@ -192,9 +188,3 @@ Durch Befolgen der obigen Schritte wissen Sie jetzt **wie man die Schriftgröße
 - [Standard-Absatzstil in OneNote festlegen - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [Rechtschreibsprache für Text in OneNote festlegen - Aspose.Note](/note/java/onenote-text-manipulation/set-proofing-language-for-text/)
 - [Seitentitel im Microsoft OneNote-Stil festlegen - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -37,10 +37,6 @@ url: /zh/net/licensing/apply-license-from-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何通过路径为 Aspose.Note for .NET 应用许可证
 
 ## 简介
@@ -154,14 +150,8 @@ A: 当然——Aspose 网站提供免费试用版，您可以在不受限制的�
 **测试环境：** Aspose.Note 24.10 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [精通 Aspose.Note 许可证在 OneNote 集成中的使用](/note/net/licensing/)
 - [从嵌入资源应用 Aspose.Note 许可证](/note/net/licensing/apply-license-embedded-resource/)
 - [使用 FileStream 应用 Aspose.Note 许可证](/note/net/licensing/apply-license-using-filestream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

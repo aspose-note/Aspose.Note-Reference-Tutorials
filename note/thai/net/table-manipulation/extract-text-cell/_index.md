@@ -7,10 +7,6 @@ weight: 13
 url: /th/net/table-manipulation/extract-text-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกข้อความจากเซลล์ตารางใน Aspose.Note
 
 ## การแนะนำ
@@ -101,9 +97,3 @@ A4: ได้ คุณสามารถปรับแต่งกระบว
 ### คำถามที่ 5: Aspose.Note เหมาะสำหรับการใช้งานส่วนตัวและเชิงพาณิชย์หรือไม่
 
 A5: ใช่ Aspose.Note เสนอตัวเลือกสิทธิ์การใช้งานที่เหมาะสมสำหรับการใช้งานส่วนบุคคลและเชิงพาณิชย์ โดยให้ความยืดหยุ่นและความสามารถในการขยายขนาด
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

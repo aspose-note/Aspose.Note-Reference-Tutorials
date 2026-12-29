@@ -75,10 +75,6 @@ url: /vi/java/onenote-document-loading/create-onenote-save-to-html/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi OneNote sang HTML và xuất phông chữ trong Java
 
 ## Giới thiệu
@@ -267,11 +263,3 @@ Bạn hiện đã biết **cách xuất phông chữ** khi **chuyển đổi One
 - [Sử dụng Aspose.Note cho Java để lưu OneNote dưới dạng PDF với hệ thống phông chữ được chỉ định](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [Chuyển đổi OneNote sang Văn bản và Trích xuất Hình ảnh bằng Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [Chuyển đổi OneNote sang PDF bằng Cài đặt Trang với Aspose.Note cho Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

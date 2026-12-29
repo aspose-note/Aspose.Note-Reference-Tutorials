@@ -62,10 +62,6 @@ url: /zh/java/onenote-document-loading/load-onenote-2007/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中加载 OneNote 2007 文档
 
 ## 介绍
@@ -198,10 +194,3 @@ A: 临时许可证可通过官方网页的 Aspose 临时许可证页面获取：
 - [使用 Document Visitor 将 OneNote 转换为文本并提取图像 - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [如何使用 Aspose.Note 在 Java 中将 OneNote 页面导出为 PNG 图像](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [创建 Notebook 对象 Java – 使用选项加载 OneNote 文件 - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

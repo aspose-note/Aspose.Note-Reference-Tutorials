@@ -7,10 +7,6 @@ weight: 24
 url: /ar/net/notebook-operations/remove-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة العقد التابعة في Aspose Note .NET
 
 ## مقدمة
@@ -98,9 +94,3 @@ A1: نعم، يمكنك تعديل التعليمات البرمجية لإزا�
 ### س5: أين يمكنني العثور على دعم إضافي لـ Aspose.Note؟
 
  ج5: لمزيد من المساعدة أو الاستفسارات، يمكنك زيارة[منتدى Aspose.Note](https://forum.aspose.com/c/note/28) حيث يتوفر الخبراء وزملاؤه المطورون للمساعدة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

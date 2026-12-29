@@ -7,10 +7,6 @@ weight: 27
 url: /el/net/loading-and-saving-operations/save-to-tiff-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση στην εικόνα TIFF στο Aspose.Note
 
 ## Εισαγωγή
@@ -137,9 +133,3 @@ A4: Ναι, μπορείτε να αυτοματοποιήσετε τη διαδ
 ### Ε5: Υπάρχει διαθέσιμη δοκιμαστική έκδοση για το Aspose.Note;
 
 A5: Ναι, μπορείτε να λάβετε μια δωρεάν δοκιμή του Aspose.Note από[εδώ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

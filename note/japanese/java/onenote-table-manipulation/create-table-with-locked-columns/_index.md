@@ -51,10 +51,6 @@ url: /ja/java/onenote-table-manipulation/create-table-with-locked-columns/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ロックされた列を持つ OneNote テーブルの追加 – Aspose.Note Java
 
 ## はじめに
@@ -194,11 +190,3 @@ A: テスト目的の一時ライセンスは、[一時ライセンスページ]
 - [Aspose.Note (Java) を使用した OneNote のテーブルをテキストに変換](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [Java でテーブル行を挿入 - タグ付きテーブルノードを OneNote に追加 - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
 - [Aspose Note Java: OneNote ドキュメント操作](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

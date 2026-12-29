@@ -80,10 +80,6 @@ url: /vi/java/onenote-text-manipulation/replace-text-on-all-pages/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu OneNote dưới dạng PDF và thay thế văn bản trên tất cả các trang – Aspose.Note
 
 ## Giới thiệu
@@ -219,11 +215,3 @@ Sổ đã chỉnh sửa bây giờ được lưu dưới dạng PDF, hoàn thàn
 - [Sử dụng Aspose.Note for Java để Lưu OneNote dưới dạng PDF với Hệ thống Phông chữ Được Chỉ định](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [Lưu PDF các Trang Cụ thể trong OneNote – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [Chuyển đổi OneNote sang PDF bằng Cài đặt Trang với Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

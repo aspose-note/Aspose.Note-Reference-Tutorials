@@ -7,10 +7,6 @@ weight: 19
 url: /cs/net/text-manipulation/highlight-recent-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvýrazněte všechny poslední změny v textu Aspose.Note
 
 ## Úvod
@@ -76,9 +72,3 @@ Můžete začlenit bloky try-catch pro zpracování výjimek a zajištění hlad
 Absolutně! Aspose.Note poskytuje širokou škálu funkcí pro formátování textu, včetně stylů písem, velikostí a dalších.
 ### Mohu toto řešení integrovat do webové aplikace?
 Ano, Aspose.Note for .NET můžete integrovat do webových aplikací a zlepšit tak možnosti zpracování dokumentů.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

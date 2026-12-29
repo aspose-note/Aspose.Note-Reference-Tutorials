@@ -69,10 +69,6 @@ schemas:
       client and the online OneNote service.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Append PDF Files – Import into OneNote with Aspose.Note
 
 ## Introduction
@@ -176,10 +172,3 @@ A: Yes, the generated .one files are fully compatible with both the desktop clie
 - [Import PDF Documents into Aspose.Note](/note/net/import/import-pdf-documents/)
 - [Convert Notebooks to PDF in Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [OneNote Document Manipulation with Aspose.Note for .NET](/note/net/loading-and-saving-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

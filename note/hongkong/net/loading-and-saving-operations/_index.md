@@ -39,10 +39,6 @@ url: /zh-hant/net/loading-and-saving-operations/
 weight: 25
 ---
 
-{{< blocks/products/products-backtop-button >}}
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note for .NET 載入 OneNote 文件
 
 ## 介紹
@@ -179,15 +175,8 @@ A: 不需要。一份 Aspose.Note for .NET 授權即可涵蓋 .NET Framework、.
 **測試版本：** Aspose.Note 24.12 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/pf/main-container >}}
-
 ## 相關教學
 
 - [在 Aspose.Note 中載入 OneNote 文件](/note/net/loading-and-saving-operations/load-onenote-document/)
 - [在 Aspose.Note 中將文件儲存為 OneNote 格式](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [在 Aspose Note .NET 中將筆記本轉換為 PDF](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

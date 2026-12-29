@@ -71,10 +71,6 @@ url: /el/net/loading-and-saving-operations/create-doc-with-page-title/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε τίτλο σελίδας σε έγγραφο OneNote χρησιμοποιώντας το Aspose.Note
 
 ## Εισαγωγή
@@ -229,11 +225,3 @@ doc.Save(dataDir);
 - [Αλλαγή στυλ τίτλου σελίδας στο Aspose.Note](/note/net/text-manipulation/change-page-title-style/)
 - [Δημιουργία τίτλου με στυλ MS στο Aspose.Note](/note/net/text-manipulation/create-title-ms-style/)
 - [Ορισμός προεπιλεγμένου στυλ παραγράφου στο Aspose.Note](/note/net/text-manipulation/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

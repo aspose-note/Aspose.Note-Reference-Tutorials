@@ -10,10 +10,6 @@ url: /vi/java/onenote-text-manipulation/create-numbered-list/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu OneNote dưới dạng PDF – Tạo Danh sách Đánh số với Aspose.Note
 
 ## Giới thiệu
@@ -156,13 +152,6 @@ Chạy đoạn mã trên sẽ tạo ra một PDF có tên `CreateNumberedList_ou
 
 ## Kết luận
 Trong hướng dẫn này, chúng tôi đã trình bày cách **lưu OneNote dưới dạng PDF** đồng thời tạo một danh sách đánh số sạch sẽ bằng Aspose.Note for Java. Bằng cách thiết lập kiểu văn bản mặc định, tùy chỉnh định dạng đánh số và làm theo các bước hướng dẫn, bạn có thể nhanh chóng và đáng tin cậy tạo ra các PDF chuyên nghiệp từ các trang OneNote.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

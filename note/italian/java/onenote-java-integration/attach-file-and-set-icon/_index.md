@@ -61,10 +61,6 @@ url: /it/java/onenote-java-integration/attach-file-and-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea documento OneNote Java: allega file e imposta icona
 
 OneNote è uno strumento popolare per prendere appunti e organizzare informazioni, e con **Aspose.Note for Java** è possibile **creare documenti OneNote Java** programmaticamente. In questo tutorial ti guideremo nell'allegare un file e impostare un'icona personalizzata, così le tue note saranno ordinate e immediatamente riconoscibili. Alla fine comprenderai perché questo approccio fa risparmiare tempo e come si integra perfettamente in qualsiasi progetto Java.
@@ -214,10 +210,3 @@ Aspose.Note supporta **oltre 50** formati di input e output, può gestire docume
 - [Imposta lo stile del paragrafo durante la creazione di un documento OneNote in Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Come salvare documenti OneNote con Aspose.Note per Java](/note/java/onenote-document-saving/)
 - [Come creare documento OneNote Java – Costruire il documento e inserire immagine con stream](/note/java/onenote-hyperlinks-images/build-doc-insert-image-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

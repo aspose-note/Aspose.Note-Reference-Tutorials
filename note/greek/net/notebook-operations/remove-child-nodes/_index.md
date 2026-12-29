@@ -7,10 +7,6 @@ weight: 24
 url: /el/net/notebook-operations/remove-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατάργηση θυγατρικών κόμβων στο Aspose Note .NET
 
 ## Εισαγωγή
@@ -98,9 +94,3 @@ A3: Ναι, το Aspose.Note είναι συμβατό με .NET Core, επιτ�
 ### Ε5: Πού μπορώ να βρω πρόσθετη υποστήριξη για το Aspose.Note;
 
  A5: Για οποιαδήποτε περαιτέρω βοήθεια ή απορίες, μπορείτε να επισκεφτείτε το[Aspose.Note φόρουμ](https://forum.aspose.com/c/note/28) όπου ειδικοί και συνάδελφοι προγραμματιστές είναι διαθέσιμοι να βοηθήσουν.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

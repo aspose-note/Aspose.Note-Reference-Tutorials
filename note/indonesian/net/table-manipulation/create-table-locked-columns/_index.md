@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/table-manipulation/create-table-locked-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Tabel dengan Kolom Terkunci menggunakan Aspose.Note
 
 ## Perkenalan
@@ -153,9 +149,3 @@ A4: Ya, Anda dapat mengakses dukungan teknis melalui[Aspose.Catatan forum](https
 ### Q5: Dapatkah saya mencoba Aspose.Note untuk .NET sebelum membeli?
 
  A5: Ya, Anda dapat mengunduh Aspose.Note versi uji coba gratis untuk .NET dari[Di Sini](https://releases.aspose.com/) untuk mengevaluasi fitur dan kompatibilitasnya dengan kebutuhan Anda.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

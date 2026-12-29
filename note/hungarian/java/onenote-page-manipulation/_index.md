@@ -51,10 +51,6 @@ url: /hu/java/onenote-page-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote oldalkezelés
 
 ## Bevezetés
@@ -153,15 +149,8 @@ Tanulja meg, hogyan kezelje az oldalrevíziókat OneNote dokumentumokban az Aspo
 **Tesztelve:** Aspose.Note for Java (legújabb)  
 **Szerző:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó bemutatók
 
 - [Conflict Resolution Strategy for OneNote Pages – Aspose.Note](/note/java/onenote-page-manipulation/conflict-page-manipulation/)
 - [Change OneNote Page Background – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Aspose Java Tutorial - Get Information about Pages in OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

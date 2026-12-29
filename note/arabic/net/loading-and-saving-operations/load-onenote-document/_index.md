@@ -69,10 +69,6 @@ url: /ar/net/loading-and-saving-operations/load-onenote-document/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة مستندات OneNote باستخدام Aspose.Note لـ .NET
 
 ## مقدمة
@@ -263,11 +259,3 @@ public static void Document_OneNote2007_Is_NotSupported()
 - [تحميل ملفات دفتر الملاحظات باستخدام خيارات التحميل في Aspose Note .NET](/note/net/notebook-operations/load-notebook-files-with-load-options/)
 - [تحميل المستندات المحمية بكلمة مرور في Aspose Note .NET](/note/net/notebook-operations/load-password-protected-documents/)
 - [استخراج النص من OneNote باستخدام Aspose.Note لـ .NET](/note/net/loading-and-saving-operations/extract-content/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

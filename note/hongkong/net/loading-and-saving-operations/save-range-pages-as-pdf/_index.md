@@ -56,10 +56,6 @@ url: /zh-hant/net/loading-and-saving-operations/save-range-pages-as-pdf/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 儲存特定頁面 pdf
 
 ## 簡介
@@ -187,11 +183,3 @@ A5：欲取得更多支援、文件與社群互動，請前往 [Aspose.Note 論�
 - [在 Aspose Note .NET 中將筆記本轉換為 PDF](/note/net/notebook-operations/convert-to-pdf/)
 - [在 Aspose Note .NET 中使用選項將筆記本轉換為 PDF](/note/net/notebook-operations/convert-to-pdf-options/)
 - [使用 Aspose.Note 轉換 OneNote 頁面影像](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

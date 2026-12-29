@@ -70,10 +70,6 @@ url: /zh/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 创建 OneNote – 综合教程
 
 ## 介绍
@@ -214,15 +210,8 @@ Aspose.Note 自动嵌入图像数据并在 OneNote XML 中存储 alt 文本，�
 **测试环境：** Aspose.Note for Java 最新版本  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [How to Save OneNote Documents with Aspose.Note for Java](/note/java/onenote-document-saving/)
 - [Create OneNote Notebook – Operations with Aspose.Note for Java](/note/java/onenote-notebook-operations/)
 - [How to Add Alt Text to Image in OneNote using Java](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

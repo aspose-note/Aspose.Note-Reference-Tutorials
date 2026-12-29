@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/table-manipulation/extract-text-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Baris Tabel di Aspose.Note
 
 ## Perkenalan
@@ -104,9 +100,3 @@ A2: Tentu saja, Aspose.Note untuk .NET menyediakan opsi pemformatan ekstensif un
 ### Q5: Dapatkah saya mencoba Aspose.Note untuk .NET sebelum membeli?
 
  A5: Tentu saja, Anda dapat memanfaatkan uji coba gratis dari[halaman rilis](https://releases.aspose.com/) untuk mengeksplorasi fitur dan kemampuannya.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /it/java/licensing-java/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Monitoraggio dei crediti in tempo reale con Aspose.Note per Java
 
 ## Introduzione
@@ -181,11 +177,3 @@ A: No. La convalida dei crediti richiede una chiamata online al server di licenz
 - [Converti OneNote in PDF e gestisci la licenza a consumo in Java](/note/java/licensing-java/manage-metered-license/)
 - [Carica file OneNote con Java: usa Aspose.Note per caricare documenti OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [Converti OneNote in PDF usando le impostazioni di pagina con Aspose.Note per Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

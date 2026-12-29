@@ -64,10 +64,6 @@ url: /ar/net/loading-and-saving-operations/password-protected-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل مستند محمي بكلمة مرور في Aspose.Note
 
 في هذا البرنامج التعليمي ستتعلم **كيفية تحميل مستند محمي بكلمة مرور** باستخدام Aspose.Note لـ .NET. تضيف الحماية بكلمة المرور طبقة أمان إضافية، وتوفر Aspose.Note واجهة برمجة تطبيقات بسيطة لفتح تلك الملفات دون كشف كلمة المرور في الكود الخاص بك.
@@ -167,11 +163,3 @@ Console.WriteLine("\nPassword protected document loaded successfully.");
 - [إنشاء مستندات محمية بكلمة مرور في Aspose Note .NET](/note/net/notebook-operations/create-password-protected-documents/)
 - [كتابة مستندات محمية بكلمة مرور في Aspose Note .NET](/note/net/notebook-operations/write-password-protected-documents/)
 - [تحميل ملفات دفتر الملاحظات باستخدام خيارات التحميل في Aspose Note .NET](/note/net/notebook-operations/load-notebook-files-with-load-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

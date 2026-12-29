@@ -7,10 +7,6 @@ weight: 31
 url: /vi/net/loading-and-saving-operations/user-saving-callbacks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lệnh gọi lại tiết kiệm người dùng trong Aspose.Note
 
 ## Giới thiệu
@@ -124,9 +120,3 @@ Câu trả lời 4: Mặc dù các lệnh gọi lại này mang lại sự linh 
 ### Câu hỏi 5: Tôi có thể tự động thay đổi hành vi lưu dựa trên thông tin đầu vào của người dùng hoặc các điều kiện khác không?
 
 Câu trả lời 5: Có, bạn có thể kết hợp logic có điều kiện trong các phương thức gọi lại để điều chỉnh hành vi lưu một cách linh hoạt dựa trên nhiều yếu tố khác nhau.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

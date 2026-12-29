@@ -7,10 +7,6 @@ weight: 12
 url: /el/net/note-manipulation/retrieve-number-of-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση αριθμού σελίδων στο έγγραφο Aspose.Note
 
 ## Εισαγωγή
@@ -106,9 +102,3 @@ A2: Απολύτως, το Aspose.Note υποστηρίζει τη μετατρ�
 ### Ε5: Πώς μπορώ να λάβω τεχνική υποστήριξη για το Aspose.Note;
 
  A5: Μπορείτε να αναζητήσετε βοήθεια και να συνεργαστείτε με την κοινότητα στο[Φόρουμ υποστήριξης Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

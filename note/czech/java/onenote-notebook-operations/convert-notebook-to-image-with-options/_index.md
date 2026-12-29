@@ -11,10 +11,6 @@ url: /cs/java/onenote-notebook-operations/convert-notebook-to-image-with-options
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte OneNote jako PNG s možnostmi – Převod poznámkového sešitu na obrázek
 
 ## Úvod
@@ -110,13 +106,6 @@ Nyní víte, jak **uložit OneNote jako PNG** s vlastními možnostmi, efektivn�
 
 ### Q5: Je k dispozici bezplatná zkušební verze Aspose.Note pro Java?
 **A5:** Ano, můžete získat bezplatnou zkušební verzi Aspose.Note pro Java z [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

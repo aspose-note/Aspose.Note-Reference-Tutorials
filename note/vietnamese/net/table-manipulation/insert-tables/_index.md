@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/table-manipulation/insert-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn bảng vào tài liệu Aspose.Note
 
 ## Giới thiệu
@@ -137,9 +133,3 @@ A4: Việc tích hợp rất đơn giản; chỉ cần thêm tham chiếu Aspose
 ### Câu hỏi 5: Aspose.Note có cung cấp hỗ trợ cho các định dạng tệp khác nhau không?
 
 Câu trả lời 5: Có, Aspose.Note hỗ trợ nhiều định dạng tệp khác nhau bao gồm OneNote (ONE), PDF, HTML và định dạng hình ảnh để xuất và nhập tài liệu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

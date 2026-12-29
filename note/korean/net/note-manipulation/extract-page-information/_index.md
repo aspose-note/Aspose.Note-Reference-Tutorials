@@ -7,10 +7,6 @@ weight: 13
 url: /ko/net/note-manipulation/extract-page-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Note를 사용하여 페이지 정보 추출
 
 ## 소개
@@ -109,9 +105,3 @@ A4: 예, Aspose.Note for .NET을 사용하여 첨부 파일을 추출, 수정 �
 ### Q5: .NET용 Aspose.Note에 대한 추가 지원과 리소스는 어디서 찾을 수 있나요?
 
  A5: Aspose.Note for .NET 포럼을 방문할 수 있습니다.[여기](https://forum.aspose.com/c/note/28) 도움이 필요하거나 문의사항이 있을 경우.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

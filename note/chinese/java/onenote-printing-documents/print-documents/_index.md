@@ -49,10 +49,6 @@ url: /zh/java/onenote-printing-documents/print-documents/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note for Java 打印 OneNote 文档
 
 直接从 Java 应用程序打印 OneNote 页面是许多生成报告、讲义或存档副本的企业的常见需求。利用 Aspose.Note for Java，**How to print onenote** 文档变得简单，它抽象了底层的打印机通信，让您专注于业务逻辑。在下面的章节中，我们将逐步讲解您需要的所有内容——从环境设置到使用自定义选项或虚拟 PDF 打印机进行打印。
@@ -190,14 +186,8 @@ A5: 您可以在 [Aspose.Note for Java support page](https://forum.aspose.com/c/
 **测试环境:** Aspose.Note 24.12 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何使用 Aspose.Note for Java 将 OneNote 保存为 PDF](/note/java/onenote-document-loading/load-save-format/)
 - [使用 Aspose.Note 在 Java 中将 OneNote 页面导出为 PNG 图像](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [使用 Aspose.Note for Java 创建 OneNote 文档 – 综合教程](/note/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

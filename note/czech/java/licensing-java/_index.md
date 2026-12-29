@@ -60,10 +60,6 @@ url: /cs/java/licensing-java/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak získat kredity s Aspose.Note pro Java
 
 ## Úvod
@@ -178,11 +174,3 @@ A: Ne. Ověření kreditů vyžaduje online volání na licenční server Aspose
 - [Převod OneNote do PDF a správa měřené licence v Javě](/note/java/licensing-java/manage-metered-license/)
 - [Načtení souboru OneNote v Javě: Použijte Aspose.Note k načtení dokumentů OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [Převod OneNote do PDF pomocí nastavení stránky s Aspose.Note pro Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

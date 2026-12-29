@@ -10,10 +10,6 @@ url: /hu/java/onenote-notebook-operations/load-notebook-file-with-load-options/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Notebook objektum létrehozása Java‑ban – OneNote fájl betöltése beállításokkal
 
 Ebben az útmutatóban megismerheti, hogyan **create notebook object java** használva az Aspose.Note for Java‑t, hogyan töltsön be egy OneNote jegyzetfüzetet egyedi beállításokkal, és hogyan iteráljon annak tartalmán. Akár migrációs eszközt épít, akár jelentéskészítést automatizál, vagy adatokat nyer ki a OneNote‑ból, ezek a lépések szilárd alapot biztosítanak a OneNote kezelés integrálásához bármely Java‑alkalmazásba.
@@ -114,10 +110,3 @@ A5: Ha a terméket értékeli, ideiglenes licencet szerezhet [itt](https://purch
 **Legutóbb frissítve:** 2025-12-31  
 **Tesztelve a következővel:** Aspose.Note 26.4 for Java  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

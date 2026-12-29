@@ -7,10 +7,6 @@ weight: 16
 url: /th/net/note-manipulation/efficient-page-cloning/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โคลนเพจอย่างมีประสิทธิภาพด้วย Aspose.Note
 
 ## การแนะนำ
@@ -96,9 +92,3 @@ A4: ได้ คุณสามารถจัดการเพจที่ล
 ### คำถามที่ 5: ฉันจะรับการสนับสนุนได้ที่ไหนหากฉันประสบปัญหาใดๆ ในขณะที่ใช้ Aspose.Note
 
  A5: คุณสามารถรับการสนับสนุนจากฟอรัม Aspose.Note[ที่นี่](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

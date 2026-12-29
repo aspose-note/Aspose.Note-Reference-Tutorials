@@ -51,10 +51,6 @@ url: /hu/java/onenote-hyperlinks-images/add-hyperlink/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote mentése PDF-ként és hiperhivatkozás hozzáadása OneNote-ban Java-val
 
 ## Bevezetés
@@ -243,11 +239,3 @@ import com.aspose.note.Title;
 - [Hogyan mentse a OneNote‑t PDF‑ként az Aspose.Note for Java használatával](/note/java/onenote-document-loading/load-save-format/)
 - [OneNote konvertálása PDF‑vé az Aspose.Note PdfSaveOptions használatával](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Hiperhivatkozás hozzáadása képekhez a OneNote-ban Java-val](/note/java/onenote-hyperlinks-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

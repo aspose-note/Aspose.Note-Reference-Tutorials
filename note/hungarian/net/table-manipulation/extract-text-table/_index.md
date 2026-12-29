@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/table-manipulation/extract-text-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kibontása az Aspose.Note táblázataiból
 
 ## Bevezetés
@@ -105,9 +101,3 @@ Ebben az oktatóanyagban megtanultuk, hogyan lehet szöveget kivonni az Aspose.N
 ### 5. kérdés: Hol találok további forrásokat és támogatást az Aspose.Note számára?
 
  5. válasz: A webhelyen kiterjedt dokumentációt, oktatóanyagokat és támogatási fórumokat találhat[Aspose.Note fórum](https://forum.aspose.com/c/note/28), amely lehetővé teszi a fejlesztés során felmerülő kérdések vagy problémák feltárását és megoldását.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

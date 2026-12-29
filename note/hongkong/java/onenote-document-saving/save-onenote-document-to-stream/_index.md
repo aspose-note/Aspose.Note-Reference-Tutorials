@@ -42,10 +42,6 @@ url: /zh-hant/java/onenote-document-saving/save-onenote-document-to-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 .one 檔案轉換為 pdf 並使用 Aspose.Note 儲存至串流
 
 ## 簡介
@@ -153,10 +149,3 @@ A：可以——使用接受密碼參數的 `Document` 建構子，在匯出前�
 - [使用 Java 載入 OneNote 檔案：使用 Aspose.Note 載入 OneNote 文件](/note/java/onenote-document-loading/load-onenote-document/)
 - [學習使用 Aspose.Note 及 PdfSaveOptions 將 OneNote 轉換為 PDF](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [使用 Aspose.Note for Java 的頁面設定將 OneNote 轉換為 PDF](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

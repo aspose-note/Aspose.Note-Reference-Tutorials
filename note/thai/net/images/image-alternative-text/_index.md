@@ -13,10 +13,6 @@ url: /th/net/images/image-alternative-text/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มข้อความ Alt ให้กับรูปภาพใน Aspose.Note
 
 ## บทนำ
@@ -152,10 +148,3 @@ A5: มี, คุณสามารถทดลองใช้ Aspose.Note ฟ�
 **อัปเดตล่าสุด:** 2026-04-09  
 **ทดสอบกับ:** Aspose.Note 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ url: /ko/java/onenote-page-manipulation/working-with-page-revisions/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 페이지 개정 작업 - Aspose.Note
 
 ## 소개
@@ -145,8 +141,6 @@ Aspose.Note for Java를 활용하면 **track changes onenote**를 완전히 수�
 **테스트 대상:** Aspose.Note for Java 24.12  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 pageRevisionInfo.setAuthorMostRecent("New Author");
 Calendar modifiedDate = Calendar.getInstance();
@@ -159,10 +153,6 @@ document.save(dataDir + "WorkingWithPageRevisions_out.one");
 - [aspose.note 페이지 개정 튜토리얼 – OneNote에서 페이지 개정 가져오기](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [Aspose.Note로 onenote 페이지 기록 수정하는 방법](/note/java/onenote-page-manipulation/modify-page-history/)
 - [Aspose.Note for Java로 OneNote 페이지 수 가져오기](/note/java/onenote-page-manipulation/get-page-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.note.Document;

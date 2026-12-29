@@ -7,10 +7,6 @@ weight: 12
 url: /de/net/tag-management/add-text-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie einen Textknoten mit Tag in Aspose.Note hinzu
 
 ## Einführung
@@ -113,9 +109,3 @@ A4: Ja, Aspose.Note für .NET unterstützt die Dokumentenverschlüsselung, um di
 ### F5: Wo finde ich weitere Ressourcen und Unterstützung für Aspose.Note für .NET?
 
  A5: Sie können das erkunden[Aspose.Note für .NET-Dokumentation](https://reference.aspose.com/note/net/)und suchen Sie Hilfe bei der[Aspose.Note-Forum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

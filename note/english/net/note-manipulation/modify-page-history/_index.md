@@ -7,10 +7,6 @@ weight: 15
 url: /net/note-manipulation/modify-page-history/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modify Page History in Aspose.Note
 
 ## Introduction
@@ -100,11 +96,3 @@ A4: Yes, developers can seek assistance and guidance from the Aspose support for
 ### Q5: Can I try Aspose.Note for .NET before making a purchase?
 
 A5: Absolutely, developers can avail themselves of a free trial version of Aspose.Note for .NET to evaluate its features and suitability for their projects.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

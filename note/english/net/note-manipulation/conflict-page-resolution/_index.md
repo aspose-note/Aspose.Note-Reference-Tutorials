@@ -7,10 +7,6 @@ weight: 10
 url: /net/note-manipulation/conflict-page-resolution/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resolve Conflicts in Aspose.Note Documents
 
 ## Introduction
@@ -106,10 +102,3 @@ A4: Yes, you can automate conflict resolution by implementing custom logic withi
 ### Q5: Does Aspose.Note support real-time collaboration features?
 
 A5: Aspose.Note primarily focuses on document manipulation and does not offer real-time collaboration features out of the box.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

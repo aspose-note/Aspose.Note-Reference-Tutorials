@@ -51,10 +51,6 @@ url: /nl/java/onenote-styles/set-default-paragraph-style/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Standaardlettergrootte instellen in OneNote – Standaard alinea‑stijl instellen in OneNote
 
 ## Inleiding
@@ -235,10 +231,3 @@ A: Ja, je kunt een gratis proefversie van Aspose.Note verkrijgen via de [website
 - [Tekststijl wijzigen in OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Alinea‑stijl instellen bij het maken van een OneNote‑document in Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Standaard‑locale instellen in OneNote – Aspose.Note Java](/note/java/onenote-notebook-operations/working-with-locales/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

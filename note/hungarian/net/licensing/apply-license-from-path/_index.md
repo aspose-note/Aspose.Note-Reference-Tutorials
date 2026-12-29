@@ -38,10 +38,6 @@ url: /hu/net/licensing/apply-license-from-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan alkalmazz licencet útvonalról az Aspose.Note for .NET használatával
 
 ## Bevezetés
@@ -151,15 +147,8 @@ A fenti lépések követésével most már tudja, **hogyan kell licencet alkalma
 **Tesztelve ezzel:** Aspose.Note 24.10 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Az Aspose.Note licencelésének elsajátítása a OneNote integrációhoz](/note/net/licensing/)
 - [Aspose.Note licenc alkalmazása beágyazott erőforrásból](/note/net/licensing/apply-license-embedded-resource/)
 - [Aspose.Note licenc alkalmazása FileStream használatával](/note/net/licensing/apply-license-using-filestream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

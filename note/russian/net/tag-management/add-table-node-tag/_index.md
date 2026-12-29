@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/tag-management/add-table-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавьте узел таблицы с тегом в Aspose.Note
 
 ## Введение
@@ -143,9 +139,3 @@ A1: Aspose.Note для .NET поддерживает .NET Framework версии
 ### В5: Доступна ли техническая поддержка для пользователей Aspose.Note?
 
  О5: Да, техническая поддержка предоставляется через форумы Aspose.[здесь](https://forum.aspose.com/c/note/28), где вы можете обратиться за помощью к специалистам.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

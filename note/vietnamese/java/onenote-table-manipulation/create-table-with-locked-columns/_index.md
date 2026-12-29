@@ -52,10 +52,6 @@ url: /vi/java/onenote-table-manipulation/create-table-with-locked-columns/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm bảng vào OneNote với các cột bị khóa – Aspose.Note Java
 
 ## Giới thiệu
@@ -195,11 +191,3 @@ A: Truy cập [trang giấy phép tạm thời](https://purchase.aspose.com/temp
 - [Chuyển đổi Bảng thành Văn bản trong OneNote với Aspose.Note (Java)](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [Chèn Hàng Bảng Java - Thêm Nút Bảng với Thẻ trong OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
 - [Aspose Note Java: Thao tác Tài liệu OneNote](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

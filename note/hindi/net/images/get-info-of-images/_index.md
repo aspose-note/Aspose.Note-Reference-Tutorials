@@ -15,10 +15,6 @@ url: /hi/net/images/get-info-of-images/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET के साथ इमेज मेटाडाटा निकालें
 
 इस व्यावहारिक ट्यूटोरियल में आप **इमेज मेटाडाटा कैसे निकालें** सीखेंगे—जिसमें चौड़ाई, ऊँचाई, मूल आकार, फ़ाइल नाम, और संशोधन समय शामिल हैं—Microsoft OneNote फ़ाइलों से Aspose.Note लाइब्रेरी का उपयोग करके C# में। चाहे आपको इमेज थंबनेल दिखाने हों, इमेज आकार की वैधता जाँचनी हो, या एम्बेडेड एसेट्स का कैटलॉग बनाना हो, इस जानकारी को प्रोग्रामेटिकली निकालने से अनगिनत मैन्युअल कदम बचते हैं।
@@ -124,10 +120,3 @@ foreach (Aspose.Note.Image image in images)
 **अंतिम अपडेट:** 2026-04-09  
 **परीक्षित संस्करण:** Aspose.Note 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

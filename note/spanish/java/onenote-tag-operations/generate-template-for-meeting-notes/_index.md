@@ -56,10 +56,6 @@ url: /es/java/onenote-tag-operations/generate-template-for-meeting-notes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar casillas de verificación onenote y crear plantilla de notas en Java
 
 ## Introducción
@@ -254,11 +250,3 @@ A: Puedes establecer el estado de la casilla añadiendo una etiqueta `NoteCheckB
 - [Agregar etiquetas a OneNote – Crear documento OneNote etiquetado con Aspose.Note](/note/java/onenote-tag-operations/)
 - [Cómo personalizar estilos de OneNote con Aspose.Note para Java](/note/java/onenote-styles/)
 - [Crear documento OneNote Java – Tutorial de Aspose Note Java](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

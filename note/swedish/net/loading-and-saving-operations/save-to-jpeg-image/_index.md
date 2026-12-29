@@ -48,10 +48,6 @@ url: /sv/net/loading-and-saving-operations/save-to-jpeg-image/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder Aspose.Note för att spara OneNote som JPEG‑bild
 
 I den här handledningen kommer du att lära dig **hur du använder Aspose.Note** för att exportera en OneNote‑anteckningsboksida som en JPEG‑bild med .NET. Biblioteket hanterar komplexa sidelement—text, bläck, tabeller och inbäddade media—så att du kan generera högkvalitativa bilder utan att installera Microsoft OneNote. Följ steg‑för‑steg‑guiden nedan för att få en fungerande lösning på några minuter.
@@ -145,11 +141,3 @@ A: Du kan söka hjälp i **Aspose community forum**([here](https://forum.aspose.
 - [Konvertera OneNote‑sidans bild med Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Spara som TIFF‑bild i Aspose.Note](/note/net/loading-and-saving-operations/save-to-tiff-image/)
 - [Konvertera anteckningsböcker till bild i Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

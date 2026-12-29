@@ -12,10 +12,6 @@ url: /zh-hant/java/task-and-outlook-integration/get-outlook-task/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 OneNote 中取得 Outlook 任務 - Aspose.Note
 
 ## 簡介
@@ -130,10 +126,3 @@ A: 您可在 Aspose.Note 文件[此處](https://reference.aspose.com/note/java/)
 **最後更新：** 2026-04-01  
 **測試環境：** Aspose.Note for Java 24.12 (latest at time of writing)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

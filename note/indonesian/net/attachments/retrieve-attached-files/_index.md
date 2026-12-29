@@ -14,10 +14,6 @@ url: /id/net/attachments/retrieve-attached-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat Dokumen OneNote & Ambil Lampiran – Aspose.Note
 
 ## Pendahuluan
@@ -133,10 +129,3 @@ A: Anda dapat meminta lisensi sementara dari Aspose untuk mengevaluasi kemampuan
 **Terakhir Diperbarui:** 2026-04-03  
 **Diuji Dengan:** Aspose.Note 24.11 for .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

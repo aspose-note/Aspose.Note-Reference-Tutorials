@@ -7,10 +7,6 @@ weight: 21
 url: /fr/net/attachments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pièces jointes et récupération dans les documents OneNote
 
 ## Introduction
@@ -43,9 +39,3 @@ Découvrez comment joindre des fichiers et définir des icônes dans Aspose.Note
 Découvrez comment joindre des fichiers à des documents Microsoft OneNote par programmation à l'aide d'Aspose.Note pour .NET. Simplifiez votre processus de développement avec ce didacticiel complet.
 ### [Récupérer les fichiers joints avec Aspose.Note](./retrieve-attached-files/)
 Découvrez comment récupérer des fichiers joints à partir de documents Microsoft OneNote à l'aide d'Aspose.Note pour .NET. Suivez les étapes pour charger, obtenir des nœuds et parcourir les pièces jointes.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /java/onenote-document-loading/create-password-protected-onenote/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to password protect OneNote documents using Java
 
 In this tutorial you’ll learn how to **password protect OneNote** files with Java and the Aspose.Note library. Whether you store confidential meeting minutes, financial plans, or personal research, adding a password gives you an extra layer of encryption that stops unauthorized eyes from opening the notebook. We’ll walk through every step—from installing the SDK to saving a locked notebook—so you can secure your OneNote notebooks in under ten minutes.
@@ -152,11 +148,3 @@ You now know **how to password protect OneNote** by creating a password‑protec
 - [Load Password Protected OneNote Documents – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Create Notebook Object Java – Load OneNote File with Options - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Create OneNote Notebook – Operations with Aspose.Note for Java](/note/java/onenote-notebook-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

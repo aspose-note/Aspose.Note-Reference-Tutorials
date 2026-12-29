@@ -47,10 +47,6 @@ url: /cs/java/onenote-tag-operations/get-node-tags/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat značky z OneNote pomocí Aspose.Note
 
 ## Úvod
@@ -195,11 +191,3 @@ Navštivte fórum podpory [Fórum podpory Aspose.Note](https://forum.aspose.com/
 - [Vytvořit objekt Notebook v Javě – Načíst soubor OneNote s možnostmi - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Převést OneNote na prostý text – Extrahovat celý text pomocí Aspose.Note pro Java](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Získat přílohy OneNote pomocí Aspose.Note pro Java](/note/java/onenote-java-integration/retrieve-attachment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /ru/net/loading-and-saving-operations/
 weight: 25
 ---
 
-{{< blocks/products/products-backtop-button >}}
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить документы OneNote с помощью Aspose.Note для .NET
 
 ## Введение
@@ -180,15 +176,8 @@ A: Нет. Одна лицензия Aspose.Note для .NET покрывает 
 **Тестировано с:** Aspose.Note 24.12 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/pf/main-container >}}
-
 ## Связанные учебники
 
 - [Загрузить документ OneNote в Aspose.Note](/note/net/loading-and-saving-operations/load-onenote-document/)
 - [Сохранить документ в формате OneNote в Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Преобразовать блокноты в PDF в Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

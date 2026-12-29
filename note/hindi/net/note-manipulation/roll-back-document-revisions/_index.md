@@ -7,10 +7,6 @@ weight: 18
 url: /hi/net/note-manipulation/roll-back-document-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note दस्तावेज़ों में संशोधन वापस लें
 
 ## परिचय
@@ -105,9 +101,3 @@ A2: बिल्कुल, Aspose.Note जटिल संरचनाओं व
 ### Q5: यदि रोलबैक प्रक्रिया के दौरान मुझे कोई समस्या आती है तो क्या Aspose.Note सहायता प्रदान करता है?
 
  A5: हाँ, Aspose अपने मंचों के माध्यम से समर्पित सहायता प्रदान करता है। आप विजिट कर सकते हैं[Aspose.नोट फोरम](https://forum.aspose.com/c/note/28) सहायता के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

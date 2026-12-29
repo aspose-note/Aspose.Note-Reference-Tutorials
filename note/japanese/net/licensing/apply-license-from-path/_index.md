@@ -37,10 +37,6 @@ url: /ja/net/licensing/apply-license-from-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET でパスからライセンスを適用する方法
 
 ## はじめに
@@ -154,15 +150,8 @@ A: もちろんです。Aspose のウェブサイトで無料トライアル版�
 **Tested With:** Aspose.Note 24.10 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [OneNote 統合のための Aspose.Note ライセンスマスター](/note/net/licensing/)
 - [埋め込みリソースから Aspose.Note ライセンスを適用](/note/net/licensing/apply-license-embedded-resource/)
 - [FileStream を使用して Aspose.Note ライセンスを適用](/note/net/licensing/apply-license-using-filestream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

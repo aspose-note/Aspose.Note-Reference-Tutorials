@@ -63,10 +63,6 @@ url: /tr/java/onenote-table-manipulation/change-table-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote tablolarında satır arka plan rengini ayarlama – Aspose.Note
 
 ## Giriş
@@ -195,11 +191,3 @@ Aspose.Note for Java simplifies the process of manipulating OneNote files. By le
 - [OneNote'ta Hücre Arka Plan Rengini Ayarlama - Aspose.Note](/note/java/onenote-table-manipulation/setting-cell-background-color/)
 - [OneNote Belgesindeki Tablo Satır Metnini Çıkarma - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Java'da Tablo Satırı Ekleme - OneNote'ta Etiketli Tablo Düğümü Ekleme - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

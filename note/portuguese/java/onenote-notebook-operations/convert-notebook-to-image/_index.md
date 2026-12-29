@@ -9,10 +9,6 @@ url: /pt/java/onenote-notebook-operations/convert-notebook-to-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar OneNote como Imagem – Converter Notebook em Imagem com Aspose.Note
 
 ## Introdução
@@ -127,10 +123,3 @@ R5: Para documentação adicional, exemplos e suporte da comunidade, visite o [f
 **Última atualização:** 2026-03-24  
 **Testado com:** Aspose.Note para Java 24.8  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

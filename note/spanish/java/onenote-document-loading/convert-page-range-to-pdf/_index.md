@@ -71,10 +71,6 @@ url: /es/java/onenote-document-loading/convert-page-range-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar rango de páginas de onenote a PDF con Java
 
 ## Introducción
@@ -187,10 +183,3 @@ A: Absolutamente. Recorra una colección de archivos `.one`, aplique las mismas 
 - [Convertir OneNote a PDF con Aspose.Note usando PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Guardar PDF de páginas específicas en OneNote - Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [convertir onenote a pdf – Convertir cuaderno a PDF con Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

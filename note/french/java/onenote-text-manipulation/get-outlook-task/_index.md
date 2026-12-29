@@ -9,10 +9,6 @@ url: /fr/java/onenote-text-manipulation/get-outlook-task/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment extraire une tâche depuis les tâches Outlook de OneNote
 
 ## Introduction
@@ -130,10 +126,3 @@ Vous avez maintenant maîtrisé **comment extraire une tâche** depuis OneNote �
 **Dernière mise à jour :** 2026-03-27  
 **Testé avec :** Aspose.Note for Java 24.11 (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

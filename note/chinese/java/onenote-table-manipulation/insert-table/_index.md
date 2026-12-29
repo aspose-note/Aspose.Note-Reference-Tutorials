@@ -37,10 +37,6 @@ url: /zh/java/onenote-table-manipulation/insert-table/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note 向 OneNote 添加表格
 
 ## 介绍
@@ -125,8 +121,6 @@ Aspose.Note 支持超过 30 种输出格式——包括 OneNote 2016、2013 �
 **测试环境：** Aspose.Note for Java 24.12  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 import com.aspose.note.*;
 import java.awt.*;
@@ -205,7 +199,3 @@ public static OutlineElement GetOutlineElementWithText(String text)
 - [在 OneNote 中创建带锁定列的表格 - Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
 - [使用 Aspose.Note (Java) 将 OneNote 表格转换为文本](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [在 OneNote 中添加带标签的新表格节点 - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 21
 url: /net/text-manipulation/replace-text-all-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Replace Text on All Pages in Aspose.Note
 
 In the dynamic landscape of .NET development, Aspose.Note stands out as a powerful tool for manipulating and managing documents effortlessly. In this comprehensive guide, we'll explore the intricacies of replacing text on all pages using Aspose.Note for .NET. Whether you are a seasoned developer or just starting your journey, follow along as we break down each step to harness the full potential of this versatile library.
@@ -86,9 +82,3 @@ A: Join the Aspose.Note community [forum](https://forum.aspose.com/c/note/28) fo
 A: Visit the [documentation](https://reference.aspose.com/note/net/) for in-depth resources and tutorials.
 ### Q: Can I use Aspose.Note for commercial projects?
 A: Yes, explore licensing options and make purchases [here](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /zh-hant/net/text-manipulation/extract-text-from-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Note 中從頁面中提取文本
 
 ## 介紹
@@ -67,9 +63,3 @@ if (page != null)
 答：是的，Aspose.Note 提供了全面的編輯功能，讓您在文字擷取後修改並儲存文件。
 ### Q：我可以在哪裡尋求額外的支持或協助？
 答：訪問[Aspose.Note 論壇](https://forum.aspose.com/c/note/28)以獲得社區驅動的支持和討論。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

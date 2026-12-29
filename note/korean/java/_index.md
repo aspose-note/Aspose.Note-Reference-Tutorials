@@ -70,10 +70,6 @@ url: /ko/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 OneNote 만들기 – 종합 튜토리얼
 
 ## 소개
@@ -214,15 +210,8 @@ A: 메터링 라이선스를 활성화하고, 가능한 경우 `Document` 인스
 **Tested With:** Aspose.Note for Java latest release  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Note for Java로 OneNote 문서 저장하는 방법](/note/java/onenote-document-saving/)
 - [Aspose.Note for Java로 OneNote 노트북 만들기 – 작업](/note/java/onenote-notebook-operations/)
 - [Java를 사용해 OneNote 이미지에 대체 텍스트 추가하는 방법](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -61,10 +61,6 @@ url: /ar/java/onenote-table-manipulation/change-table-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين لون خلفية الصف في جداول OneNote – Aspose.Note
 
 ## مقدمة
@@ -193,11 +189,3 @@ Aspose.Note for Java simplifies the process of manipulating OneNote files. By le
 - [تعيين لون خلفية الخلية في OneNote - Aspose.Note](/note/java/onenote-table-manipulation/setting-cell-background-color/)
 - [استخراج نص الصف من جدول في مستند OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [إدراج صف جدول Java - إضافة عقدة جدول مع علامة في OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

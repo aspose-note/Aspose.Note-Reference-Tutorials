@@ -49,10 +49,6 @@ url: /ko/java/onenote-styles/set-default-paragraph-style/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 기본 글꼴 크기 설정 – 기본 단락 스타일 설정
 
 ## 소개
@@ -233,11 +229,3 @@ A: 예, [웹사이트](https://releases.aspose.com/)에서 Aspose.Note의 무료
 - [OneNote에서 텍스트 스타일 변경 - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Java에서 OneNote 문서 생성 시 단락 스타일 설정](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [OneNote에서 기본 로케일 설정 – Aspose.Note Java](/note/java/onenote-notebook-operations/working-with-locales/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

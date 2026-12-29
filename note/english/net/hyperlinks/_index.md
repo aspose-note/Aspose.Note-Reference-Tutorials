@@ -51,10 +51,6 @@ schemas:
       the visual appearance follows the style settings.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Hyperlink in Aspose.Note for .NET
 
 In this tutorial you’ll discover **how to add hyperlink** to Aspose.Note documents using the .NET API, enabling you to **create interactive note** experiences that guide readers to external resources, related pages, or OneNote sections. We’ll walk through the concept, the practical steps, and the best practices so you can boost document interactivity in minutes.
@@ -151,11 +147,3 @@ By following these steps you now know **how to add hyperlink** to Aspose.Note fo
 - [Add Hyperlinks in Aspose.Note Documents](/note/net/hyperlinks/add-hyperlinks/)
 - [Insert Images with Hyperlinks in Aspose.Note](/note/net/images/insert-image-hyperlink/)
 - [Create Document with Rich Text in Aspose.Note](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

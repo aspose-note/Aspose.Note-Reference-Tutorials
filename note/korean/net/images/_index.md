@@ -14,10 +14,6 @@ url: /ko/net/images/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote에 이미지 삽입 – OneNote 이미지 조작 마스터하기
 
 ## 소개
@@ -96,10 +92,3 @@ Aspose.Note for .NET에서 하이퍼링크가 포함된 이미지를 손쉽게 �
 **마지막 업데이트:** 2026-04-06  
 **테스트 대상:** Aspose.Note for .NET (latest release)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /sv/java/onenote-page-manipulation/working-with-page-revisions/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeta med sidrevisioner i OneNote - Aspose.Note
 
 ## Introduktion
@@ -145,8 +141,6 @@ Genom att utnyttja Aspose.Note för Java kan du fullt ut **track changes onenote
 **Testat med:** Aspose.Note för Java 24.12  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 pageRevisionInfo.setAuthorMostRecent("New Author");
 Calendar modifiedDate = Calendar.getInstance();
@@ -159,11 +153,6 @@ document.save(dataDir + "WorkingWithPageRevisions_out.one");
 - [aspose.note sidrevisionshandledning – Hämta sidrevisioner i OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [Hur man ändrar onenote sidhistorik med Aspose.Note](/note/java/onenote-page-manipulation/modify-page-history/)
 - [Hämta antal OneNote‑sidor med Aspose.Note för Java](/note/java/onenote-page-manipulation/get-page-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.note.Document;

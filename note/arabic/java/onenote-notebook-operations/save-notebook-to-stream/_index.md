@@ -13,10 +13,6 @@ url: /ar/java/onenote-notebook-operations/save-notebook-to-stream/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ دفتر ملاحظات OneNote إلى تدفق باستخدام Aspose.Note
 
 في هذا البرنامج التعليمي ستتعلم **كيفية حفظ OneNote إلى تدفق** باستخدام Aspose.Note Java API. بنهاية الدليل ستكون قادرًا على تصدير دفتر ملاحظات OneNote كامل، معالجة المستندات الفرعية، وتوجيه تدفق البايت الناتج إلى أي عملية لاحقة — سواء كان ذلك تخزينًا سحابيًا، خدمة ويب، أو منتج Aspose آخر.
@@ -134,10 +130,3 @@ if (notebook.getCount() > 0) {
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Note for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

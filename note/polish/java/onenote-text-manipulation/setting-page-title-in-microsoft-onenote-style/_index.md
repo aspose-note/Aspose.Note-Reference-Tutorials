@@ -53,10 +53,6 @@ url: /pl/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zautomatyzować tworzenie stron OneNote z tytułem strony
 
 ## Wprowadzenie
@@ -194,11 +190,3 @@ O: Możesz ustawić język, modyfikując właściwość `LanguageId` obiektu `Ri
 - [Utwórz dokument OneNote w Javie – Samouczek Aspose Note Java](/note/java/onenote-document-manipulation/)
 - [Dodaj tabelę do OneNote przy użyciu Aspose.Note dla Java](/note/java/onenote-table-manipulation/compose-table/)
 - [Konwertuj OneNote do PDF przy użyciu ustawień strony z Aspose.Note dla Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /it/java/onenote-notebook-operations/convert-notebook-to-flattened-pdf/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come appiattire PDF da un taccuino OneNote – Aspose.Note
 
 ## Introduzione
@@ -134,10 +130,3 @@ A5: Puoi trovare supporto e assistenza per Aspose.Note per Java sul [Aspose.Note
 **Ultimo aggiornamento:** 2026-03-24  
 **Testato con:** Aspose.Note for Java 24.12  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

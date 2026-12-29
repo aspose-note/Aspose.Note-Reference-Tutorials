@@ -41,10 +41,6 @@ url: /ja/java/onenote-hyperlinks-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote ハイパーリンクと画像
 
 ## はじめに
@@ -144,15 +140,8 @@ A: 1 つの画像には 1 つのハイパーリンクしか保持できません
 **テスト環境:** Aspose.Note for Java 26.4  
 **作者:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [OneNote を PDF として保存し、Java で OneNote にハイパーリンクを追加する](/note/java/onenote-hyperlinks-images/add-hyperlink/)
 - [Java を使用して OneNote に画像を追加する – ドキュメント作成と画像挿入](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [Document Visitor を使用して OneNote から画像を抽出する – Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

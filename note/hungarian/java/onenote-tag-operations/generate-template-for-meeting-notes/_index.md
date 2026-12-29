@@ -54,10 +54,6 @@ url: /hu/java/onenote-tag-operations/generate-template-for-meeting-notes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelölőnégyzetek hozzáadása OneNote-hoz és jegyzet sablon létrehozása Java-ban
 
 ## Bevezetés
@@ -252,10 +248,3 @@ A: Beállíthatja a jelölőnégyzet állapotát egy `NoteCheckBox` címke hozz�
 - [Címkék hozzáadása OneNote-hoz – Címkézett OneNote dokumentum létrehozása Aspose.Note segítségével](/note/java/onenote-tag-operations/)
 - [Hogyan testreszabjuk a OneNote stílusokat Aspose.Note for Java segítségével](/note/java/onenote-styles/)
 - [OneNote dokumentum létrehozása Java-ban – Aspose Note Java oktatóanyag](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

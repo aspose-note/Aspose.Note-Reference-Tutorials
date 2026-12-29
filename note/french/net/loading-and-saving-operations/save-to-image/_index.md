@@ -68,10 +68,6 @@ url: /fr/net/loading-and-saving-operations/save-to-image/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir OneNote en BMP avec Aspose.Note
 
 ## Introduction
@@ -184,11 +180,3 @@ La conversion de OneNote en BMP avec Aspose.Note pour .NET est simple, rapide et
 - [Convertir l'image d'une page OneNote avec Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Convertir des carnets en image avec Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
 - [Enregistrer en image binaire avec Aspose.Note](/note/net/loading-and-saving-operations/save-to-binary-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

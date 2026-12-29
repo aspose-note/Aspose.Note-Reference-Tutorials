@@ -50,10 +50,6 @@ schemas:
       or `PageSize` before saving.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save to Grayscale Image in OneNote - Aspose.Note
 
 ## Introduction
@@ -157,15 +153,8 @@ You've now learned **how to export onenote** by loading a OneNote file, configur
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Export OneNote Page to PNG Image in Java using Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [aspnote set jpeg resolution – Set Output Image Resolution in OneNote - Aspose.Note](/note/java/onenote-document-saving/set-output-image-resolution/)
 - [How to Save OneNote as PDF with Aspose.Note for Java](/note/java/onenote-document-loading/load-save-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

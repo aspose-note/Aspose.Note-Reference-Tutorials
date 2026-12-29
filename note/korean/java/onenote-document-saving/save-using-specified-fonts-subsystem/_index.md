@@ -69,10 +69,6 @@ url: /ko/java/onenote-document-saving/save-using-specified-fonts-subsystem/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 기본 글꼴 서브시스템을 사용하여 OneNote 저장하기
 
 ## 소개
@@ -262,11 +258,3 @@ A: 예, Aspose 웹사이트에서 무료 체험판을 다운로드할 수 있습
 - [Aspose.Note for Java를 사용한 페이지 설정으로 OneNote를 PDF로 변환](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [OneNote에서 특정 페이지를 PDF로 저장 – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [default font size onenote – OneNote에서 기본 단락 스타일 설정 - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

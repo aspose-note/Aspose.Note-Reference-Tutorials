@@ -14,10 +14,6 @@ url: /zh/net/images/insert-image-hyperlink/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何向 Aspose.Note 中的图像添加超链接
 
 ## 介绍
@@ -133,10 +129,3 @@ document.Save("path_to_output_file.one");
 **最后更新：** 2026-04-09  
 **测试环境：** Aspose.Note 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

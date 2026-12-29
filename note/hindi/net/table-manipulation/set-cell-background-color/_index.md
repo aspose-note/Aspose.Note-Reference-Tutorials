@@ -7,10 +7,6 @@ weight: 17
 url: /hi/net/table-manipulation/set-cell-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note तालिकाओं में सेल पृष्ठभूमि रंग सेट करें
 
 ## परिचय
@@ -128,9 +124,3 @@ A4: .NET के लिए Aspose.Note विशेष रूप से OneNote �
 ### Q5: मुझे .NET के लिए Aspose.Note के लिए अधिक संसाधन और समर्थन कहां मिल सकता है?
 
  A5: आप इसका पता लगा सकते हैं[Aspose.नोट दस्तावेज़ीकरण](https://reference.aspose.com/note/net/) विस्तृत एपीआई संदर्भों और उदाहरणों के लिए। इसके अतिरिक्त, आप Aspose समुदाय से सहायता ले सकते हैं[Aspose.नोट फोरम](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

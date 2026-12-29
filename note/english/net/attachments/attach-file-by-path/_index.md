@@ -12,10 +12,6 @@ keywords:
 - how to attach file
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create OneNote Document & Attach File by Path using Aspose.Note API
 
 ## Introduction
@@ -180,10 +176,3 @@ A5: You can seek support from the Aspose.Note community forums at the [Aspose.No
 **Last Updated:** 2026-04-01  
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

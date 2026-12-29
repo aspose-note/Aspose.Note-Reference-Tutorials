@@ -47,10 +47,6 @@ url: /pl/java/onenote-document-manipulation/using-document-visitor/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować OneNote na txt przy użyciu wzorca odwiedzającego w Javie
 
 W tym samouczku dowiesz się **jak przekonwertować OneNote na txt** stosując **wzorzec odwiedzającego** z biblioteką Aspose.Note dla Javy. Wzorzec odwiedzającego pozwala przechodzić przez dokument OneNote węzeł po węźle, zbierać treść w formie czystego tekstu i zapisywać ją do pliku `.txt` — wszystko bez modyfikowania pierwotnej struktury dokumentu. Niezależnie od tego, czy tworzysz indeks wyszukiwania, migrujesz notatki, czy automatyzujesz ekstrakcję treści, ten przewodnik dostarcza czyste, wielokrotnego użytku rozwiązanie, które możesz wstawić do dowolnego projektu w Javie.
@@ -192,11 +188,3 @@ Stosując **wzorzec odwiedzający w Javie** z Aspose.Note, masz teraz czyste, ro
 - [Konwertuj OneNote na tekst i wyodrębnij obrazy przy użyciu Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [Wyodrębnij cały tekst w OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Wzorzec odwiedzający Java dla przeglądania dokumentu OneNote](/note/java/onenote-document-manipulation/using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

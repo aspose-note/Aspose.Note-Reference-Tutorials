@@ -7,10 +7,6 @@ weight: 14
 url: /pt/net/table-manipulation/extract-text-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraia texto das linhas da tabela em Aspose.Note
 
 ## Introdução
@@ -104,9 +100,3 @@ A2: Com certeza, Aspose.Note for .NET oferece amplas opções de formatação pa
 ### Q5: Posso experimentar o Aspose.Note para .NET antes de comprar?
 
  A5: Certamente, você pode aproveitar uma avaliação gratuita do[página de lançamento](https://releases.aspose.com/) para explorar seus recursos e capacidades.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

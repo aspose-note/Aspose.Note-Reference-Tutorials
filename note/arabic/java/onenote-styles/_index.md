@@ -40,10 +40,6 @@ url: /ar/java/onenote-styles/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تخصيص أنماط OneNote باستخدام Aspose.Note للـ Java
 
 في هذا البرنامج التعليمي ستكتشف **كيفية تخصيص OneNote** ملاحظات برمجيًا باستخدام Aspose.Note للـ Java. سنستعرض تغيير لون الخط، تعديل حجم الخط، تطبيق التظليل، وتعيين نمط الفقرة الافتراضي بحيث تبدو دفاتر ملاحظاتك بالضبط كما تريد. سواء كنت تبني تطبيقًا لتدوين الملاحظات أو تقوم بأتمتة إنشاء التقارير، فإن هذه التقنيات تمنحك تحكمًا دقيقًا في محتوى OneNote.
@@ -161,8 +157,3 @@ note.save("output.one", com.aspose.note.SaveFormat.One);
 - [تعيين نمط الفقرة الافتراضي في OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [تغيير نمط النص في OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [تعيين نمط الفقرة أثناء إنشاء مستند OneNote في Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

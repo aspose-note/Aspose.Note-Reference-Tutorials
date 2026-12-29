@@ -48,10 +48,6 @@ url: /tr/java/onenote-document-loading/load-onenote-document/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak Aspose.Note ile OneNote dosyalarını nasıl yüklenir
 
 Bu öğreticide, Aspose.Note kullanarak bir Java uygulamasında **OneNote** belgelerinin nasıl yükleneceğini öğreneceksiniz. İster bir taşıma aracı, bir analiz hattı ya da bir içerik‑ithalat hizmeti oluşturuyor olun, aşağıdaki adımlar `.one` dosyalarını hızlıca okumanızı sağlar ve sunucuda Microsoft Office yüklü olmasına gerek kalmaz.
@@ -155,11 +151,3 @@ C: Evet, `Document` yapıcıya şifreyi sağlayabilir veya şifre dizesi kabul e
 - [Java – Seçeneklerle OneNote Dosyası Yükle – Notebook Nesnesi Oluştur - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Şifre Koruması Olan OneNote Belgelerini Yükle – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [OneNote'u Akışa Kaydet Aspose.Note – Java Kılavuzu](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

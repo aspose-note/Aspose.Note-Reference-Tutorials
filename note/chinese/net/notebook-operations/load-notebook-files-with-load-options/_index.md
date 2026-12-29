@@ -7,10 +7,6 @@ weight: 20
 url: /zh/net/notebook-operations/load-notebook-files-with-load-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose Note .NET 中的加载选项加载笔记本文件
 
 ## 介绍
@@ -100,9 +96,3 @@ A2：是的，您可以从以下位置免费试用 Aspose.Note for .NET：[这�
 ### Q5：如果我遇到任何问题或有与 Aspose.Note for .NET 相关的疑问，我可以在哪里寻求帮助？
 
  A5：您可以访问Aspose.Note论坛[这里](https://forum.aspose.com/c/note/28)寻求支持、提出问题并与其他开发人员和专家交流。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

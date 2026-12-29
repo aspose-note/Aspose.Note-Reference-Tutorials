@@ -7,10 +7,6 @@ weight: 13
 url: /zh/net/tag-management/generate-template-meeting-notes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 生成会议记录模板
 
 ## 介绍
@@ -131,10 +127,3 @@ A4：是的，Aspose.Note for .NET 支持多种文档格式，包括 OneNote (*.
 ### Q5：Aspose.Note for .NET 有免费试用版吗？
 
  A5：是的，您可以从以下位置下载免费试用版：[这个链接](https://releases.aspose.com/).
-   
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

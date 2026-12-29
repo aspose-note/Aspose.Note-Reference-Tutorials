@@ -14,10 +14,6 @@ keywords:
 - image stream .net
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Image to OneNote via Image Stream using Aspose.Note
 
 ## Introduction
@@ -168,10 +164,3 @@ A: You can find comprehensive documentation, forums, and support on the [Aspose 
 **Last Updated:** 2026-04-13  
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

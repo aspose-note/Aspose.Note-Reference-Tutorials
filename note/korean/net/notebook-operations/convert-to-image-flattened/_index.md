@@ -7,10 +7,6 @@ weight: 12
 url: /ko/net/notebook-operations/convert-to-image-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET에서 노트북을 이미지(평면화)로 변환
 
 ## 소개
@@ -99,9 +95,3 @@ A1: 예, .NET용 Aspose.Note는 복잡한 노트북을 효율적으로 처리할
 ### Q5: .NET용 Aspose.Note에 대한 설명서는 어디에서 찾을 수 있습니까?
 
  A5: 문서를 찾을 수 있습니다.[여기](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

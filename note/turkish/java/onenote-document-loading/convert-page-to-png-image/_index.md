@@ -66,10 +66,6 @@ url: /tr/java/onenote-document-loading/convert-page-to-png-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.Note ile OneNote sayfasını PNG olarak dışa aktarma
 
 Bu öğreticide Aspose.Note for Java kütüphanesini kullanarak **OneNote sayfasını PNG görüntüsü olarak dışa aktarmayı** öğreneceksiniz. OneNote sayfalarını dışa aktarmak, notları OneNote ekosisteminin dışına paylaşmanız, raporlara gömmeniz veya görüntü işleme algoritmaları çalıştırmanız gerektiğinde sıkça ihtiyaç duyulan bir gereksinimdir. Ortam kurulumunu, .one dosyasını yüklemeyi, belirli bir sayfayı seçmeyi, görüntü seçeneklerini yapılandırmayı ve sonunda yüksek çözünürlüklü bir PNG dosyası kaydetmeyi ele alacağız.
@@ -190,11 +186,3 @@ A7: Evet, çıktı kalitesini kontrol etmek için `save` çağırmadan önce `op
 - [Aspose.Note for Java Görüntü Kaydet Seçenekleri ile OneNote'u BMP Görüntüsü Olarak Dışa Aktarma](/note/java/onenote-document-saving/save-to-bmp-image-using-image-save-options/)
 - [OneNote Sayfalarını Dışa Aktar – Belirli Sayfa Aralığını Java ile PDF'ye Dönüştür](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [JPEG DPI'yi artırmayı öğrenin – OneNote'ta Aspose.Note ile Çıktı Görüntü Çözünürlüğünü Ayarlama](/note/java/onenote-document-saving/set-output-image-resolution/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

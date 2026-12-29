@@ -70,10 +70,6 @@ url: /th/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง OneNote ด้วย Java – บทเรียนเชิงลึก
 
 ## บทนำ
@@ -211,14 +207,8 @@ A: เปิดใช้งานใบอนุญาตแบบมีกา�
 **ทดสอบด้วย:** Aspose.Note for Java latest release  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีบันทึกเอกสาร OneNote ด้วย Aspose.Note for Java](/note/java/onenote-document-saving/)
 - [สร้างสมุดโน้ต OneNote – การดำเนินการด้วย Aspose.Note for Java](/note/java/onenote-notebook-operations/)
 - [วิธีเพิ่มข้อความแทนรูปภาพใน OneNote ด้วย Java](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -8,10 +8,6 @@ url: /zh-hant/java/onenote-image-alternative-text/add-alternative-text-to-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中建立 OneNote 文件並為圖像添加替代文字
 
 ## Introduction
@@ -170,10 +166,3 @@ A: 可以。使用 `new Document(<filePath>)` 載入現有文件，然後依照�
 **最後更新：** 2025-12-23  
 **測試環境：** Aspose.Note for Java 26.4  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

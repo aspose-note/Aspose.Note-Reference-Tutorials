@@ -15,10 +15,6 @@ url: /cs/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit hypertextový odkaz do OneNote pomocí Aspose.Note pro .NET
 
 ## Úvod
@@ -136,10 +132,3 @@ Vytvářejte vizuálně atraktivní dokumenty s Aspose.Note pro .NET! Prozkoumej
 Ovládněte Aspose.Note pomocí správy značek. Přidávejte obrázky, tabulky, textové uzly a generujte zápisy ze schůzek. Načtěte podrobnosti o značkách a zlepšete manipulaci s dokumenty.
 ### [Manipulace s textem](./text-manipulation/)
 Transformujte své OneNote dokumenty pomocí Aspose.Note pro .NET! Naučte se techniky manipulace s textem, od aplikace odrážek a číslování po změnu stylů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

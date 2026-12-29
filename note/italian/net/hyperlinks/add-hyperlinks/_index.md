@@ -16,10 +16,6 @@ url: /it/net/hyperlinks/add-hyperlinks/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere un collegamento ipertestuale nei documenti Aspose.Note
 
 ## Introduzione
@@ -168,10 +164,3 @@ R: La libreria funziona con OneNote 2010 e successive, inclusa la versione UWP d
 **Ultimo aggiornamento:** 2026-04-03  
 **Testato con:** Aspose.Note for .NET 24.11  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

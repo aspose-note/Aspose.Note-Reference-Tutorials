@@ -7,10 +7,6 @@ weight: 14
 url: /ru/net/note-manipulation/page-revisions-exploration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изучите версии страниц в документах Aspose.Note
 
 ## Введение
@@ -94,9 +90,3 @@ A2: Aspose.Note поддерживает историю загрузки для 
 ### Вопрос 5: Где я могу найти поддержку Aspose.Note для .NET?
 
  О5: Вы можете найти поддержку и ресурсы на[Форум Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /th/java/onenote-text-manipulation/extract-text-from-a-page/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงข้อความจาก OneNote บนหน้า – Aspose.Note Java
 
 ## บทนำ
@@ -122,13 +118,6 @@ Aspose.Note รองรับหลัก ๆ คือ Java แต่ก็ม
 
 ### จำเป็นต้องมีลิขสิทธิ์ชั่วคราวสำหรับ Aspose.Note สำหรับ Java หรือไม่?
 หากต้องการลิขสิทธิ์ชั่วคราว คุณสามารถขอได้ [ที่นี่](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

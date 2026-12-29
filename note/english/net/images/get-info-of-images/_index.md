@@ -14,10 +14,6 @@ keywords:
   - c# get image properties
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Image Metadata with Aspose.Note for .NET
 
 In this hands‑on tutorial you’ll learn **how to extract image metadata**—including width, height, original size, file name, and modification time—from Microsoft OneNote files using the Aspose.Note library for C#. Whether you need to display image thumbnails, validate image sizes, or build a catalog of embedded assets, extracting this information programmatically saves you countless manual steps.
@@ -123,10 +119,3 @@ A: Visit the Aspose.Note forum [Aspose.Note community forum](https://forum.aspos
 **Last Updated:** 2026-04-09  
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

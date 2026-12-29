@@ -7,10 +7,6 @@ weight: 28
 url: /ko/net/loading-and-saving-operations/save-using-specified-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note에서 지정된 글꼴을 사용하여 저장
 
 ## 소개
@@ -137,9 +133,3 @@ A4: 예, Aspose.Note에서는 문서 이식성과 다양한 플랫폼 간의 일
 ### Q5: Aspose.Note에 대한 추가 지원은 어디서 받을 수 있나요?
 
  A5: 추가 지원이나 기술 지원을 받으려면[Aspose.Note 포럼](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

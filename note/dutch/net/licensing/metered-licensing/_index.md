@@ -50,10 +50,6 @@ url: /nl/net/licensing/metered-licensing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document opslaan als PDF met Metered Licensing in Aspose.Note
 
 ## Introductie
@@ -168,11 +164,3 @@ Console.WriteLine($"Consumption quantity before operation: {Metered.GetConsumpti
 - [Metered Licensing met Aspose.Note](/note/net/licensing/metered-licensing/)
 - [Opslaan als PDF in Aspose.Note](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [Notitieboeken converteren naar PDF in Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

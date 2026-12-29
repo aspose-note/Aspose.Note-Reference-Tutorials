@@ -16,10 +16,6 @@ Check for code block placeholders: keep.
 
 Now produce translation.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat text z OneNote stránky – Aspose.Note Java
 
 ## Úvod
@@ -128,13 +124,6 @@ Produkt můžete zakoupit [zde](https://purchase.aspose.com/buy).
 
 ### Potřebuji dočasnou licenci pro Aspose.Note pro Java?
 Pokud potřebujete dočasnou licenci, můžete ji získat [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

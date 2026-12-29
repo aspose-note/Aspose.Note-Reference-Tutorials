@@ -10,10 +10,6 @@ url: /hu/java/onenote-text-manipulation/get-list-properties/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vonjunk ki lista tulajdonságokat a OneNote-ból – Aspose.Note
 
 ## Bevezetés
@@ -142,10 +138,3 @@ A: A terméket **[itt](https://purchase.aspose.com/buy)** vásárolhatja meg, ho
 **Utolsó frissítés:** 2026-03-08  
 **Tesztelve a következővel:** Aspose.Note for Java (legújabb kiadás)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /cs/java/onenote-page-manipulation/working-with-page-revisions/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s revizemi stránek v OneNote – Aspose.Note
 
 ## Úvod
@@ -145,8 +141,6 @@ Využitím Aspose.Note pro Java můžete plně **track changes onenote**, extrah
 **Testováno s:** Aspose.Note for Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 pageRevisionInfo.setAuthorMostRecent("New Author");
 Calendar modifiedDate = Calendar.getInstance();
@@ -159,11 +153,6 @@ document.save(dataDir + "WorkingWithPageRevisions_out.one");
 - [aspose.note tutorial revizí stránek – Získání revizí stránek v OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [Jak upravit historii stránek onenote pomocí Aspose.Note](/note/java/onenote-page-manipulation/modify-page-history/)
 - [Získání počtu stránek OneNote pomocí Aspose.Note pro Java](/note/java/onenote-page-manipulation/get-page-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.note.Document;

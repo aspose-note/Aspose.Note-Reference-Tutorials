@@ -62,10 +62,6 @@ url: /tr/java/onenote-notebook-operations/create-notebook/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote Defteri Nasıl Oluşturulur – onenote nasıl oluşturulur
 
 ## Giriş
@@ -176,16 +172,8 @@ A: Kütüphane Java 8 ve sonraki sürümlerle, Java 11, Java 17 ve daha ye
 **Test Edildi:** Aspose.Note for Java 26.4  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Notebook Nesnesi Oluştur ve OneNote Dosyasını Seçeneklerle Yükle - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [OneNote Defterine Çocuk Düğüm Nasıl Eklenir - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
 - [onenote'u pdf'ye dönüştür – Notebook'u PDF'ye Dönüştür - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

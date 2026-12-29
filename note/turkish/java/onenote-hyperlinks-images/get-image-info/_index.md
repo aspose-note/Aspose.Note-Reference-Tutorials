@@ -78,10 +78,6 @@ url: /tr/java/onenote-hyperlinks-images/get-image-info/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'tan Java ile Görüntü Boyutlarını Nasıl Alabilirsiniz
 
 ## Giriş
@@ -247,9 +243,3 @@ Yukarıdaki adımları izleyerek, Aspose.Note for Java kullanarak OneNote belgel
 - [Java Kullanarak OneNote Belgesinden Görüntüleri Nasıl Çıkarılır](/note/java/onenote-hyperlinks-images/extract-images/)
 - [Aspose.Note Kullanarak Java'da OneNote Sayfasını PNG Görüntüsü Olarak Dışa Aktarma](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [OneNote Defterini Görüntüye Dönüştürme - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

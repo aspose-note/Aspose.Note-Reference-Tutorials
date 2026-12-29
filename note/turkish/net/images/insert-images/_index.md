@@ -14,10 +14,6 @@ url: /tr/net/images/insert-images/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET ile Aspose.Note Belgelerine Görüntü Ekleme
 
 ## Giriş
@@ -149,9 +145,3 @@ C: Kaynak görüntünün yeterli çözünürlüğe sahip olduğundan emin olun v
 **Last Updated:** 2026-05-05  
 **Tested With:** Aspose.Note 23.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

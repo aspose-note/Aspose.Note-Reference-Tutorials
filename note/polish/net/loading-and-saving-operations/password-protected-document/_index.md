@@ -65,10 +65,6 @@ url: /pl/net/loading-and-saving-operations/password-protected-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak załadować dokument zabezpieczony hasłem w Aspose.Note
 
 W tym samouczku dowiesz się **jak załadować pliki dokumentów zabezpieczonych hasłem** przy użyciu Aspose.Note dla .NET. Zabezpieczenie hasłem dodaje dodatkową warstwę bezpieczeństwa, a Aspose.Note udostępnia prosty interfejs API do otwierania tych plików bez ujawniania hasła w kodzie.
@@ -168,11 +164,3 @@ Obsługa dokumentów zabezpieczonych hasłem w Aspose.Note dla .NET jest prosta 
 - [Utwórz dokumenty zabezpieczone hasłem w Aspose Note .NET](/note/net/notebook-operations/create-password-protected-documents/)
 - [Zapisz dokumenty zabezpieczone hasłem w Aspose Note .NET](/note/net/notebook-operations/write-password-protected-documents/)
 - [Załaduj pliki notatnika z opcjami ładowania w Aspose Note .NET](/note/net/notebook-operations/load-notebook-files-with-load-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

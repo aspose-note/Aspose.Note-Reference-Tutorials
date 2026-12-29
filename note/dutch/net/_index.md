@@ -15,10 +15,6 @@ url: /nl/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Hyperlink Inbedden in OneNote met Aspose.Note voor .NET
 
 ## Introductie
@@ -136,10 +132,3 @@ Maak visueel aantrekkelijke documenten met Aspose.Note voor .NET! Verken tutoria
 Beheers Aspose.Note met tag‑beheer. Voeg afbeeldingen, tabellen, tekst‑nodes toe en genereer notulen. Haal tag‑details op en verbeter documentmanipulatie.
 ### [Tekst Manipulatie](./text-manipulation/)
 Transformeer uw OneNote‑documenten met Aspose.Note voor .NET! Leer tekstmanipulatietechnieken, van het toepassen van opsommingstekens en nummering tot het wijzigen van stijlen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

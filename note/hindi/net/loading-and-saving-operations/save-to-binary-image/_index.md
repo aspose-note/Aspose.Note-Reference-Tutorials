@@ -71,10 +71,6 @@ url: /hi/net/loading-and-saving-operations/save-to-binary-image/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note का उपयोग करके नोट को PNG में कैसे बदलें
 
 ## परिचय
@@ -203,10 +199,3 @@ A: [Aspose.Note दस्तावेज़ीकरण](https://reference.aspos
 - [Aspose.Note के साथ OneNote पेज इमेज कनवर्ट करें](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Aspose Note .NET में नोटबुक को इमेज में बदलें](/note/net/notebook-operations/convert-to-image/)
 - [Aspose Note .NET में विकल्पों के साथ नोटबुक को इमेज में बदलें](/note/net/notebook-operations/convert-to-image-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

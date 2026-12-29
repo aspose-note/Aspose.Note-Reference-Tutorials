@@ -47,10 +47,6 @@ url: /hu/java/onenote-document-loading/convert-page-to-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk OneNote oldalakat képekké hatékonyan Java-val
 
 ## Bevezetés
@@ -190,10 +186,3 @@ A: A könyvtár akár 10 000 × 10 000 pixel méretű képeket is render
 - [OneNote oldalak exportálása – Specifikus oldaltartomány PDF-re konvertálása Java-val](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [Jegyzetfüzet konvertálása képpé OneNote-ban - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image/)
 - [Aspose Java útmutató – Információk lekérése az OneNote oldalakról – Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

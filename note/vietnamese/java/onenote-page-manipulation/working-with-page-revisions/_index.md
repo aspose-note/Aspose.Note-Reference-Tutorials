@@ -38,10 +38,6 @@ url: /vi/java/onenote-page-manipulation/working-with-page-revisions/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với các phiên bản trang trong OneNote - Aspose.Note
 
 ## Giới thiệu
@@ -146,8 +142,6 @@ Bằng cách tận dụng Aspose.Note cho Java, bạn có thể hoàn toàn **tr
 **Kiểm thử với:** Aspose.Note for Java 24.12  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 pageRevisionInfo.setAuthorMostRecent("New Author");
 Calendar modifiedDate = Calendar.getInstance();
@@ -160,11 +154,6 @@ document.save(dataDir + "WorkingWithPageRevisions_out.one");
 - [hướng dẫn phiên bản trang aspose.note – Lấy phiên bản trang trong OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [Cách sửa đổi lịch sử trang onenote với Aspose.Note](/note/java/onenote-page-manipulation/modify-page-history/)
 - [Lấy số lượng trang OneNote với Aspose.Note cho Java](/note/java/onenote-page-manipulation/get-page-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.note.Document;

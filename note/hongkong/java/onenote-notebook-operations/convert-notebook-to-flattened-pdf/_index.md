@@ -8,10 +8,6 @@ url: /zh-hant/java/onenote-notebook-operations/convert-notebook-to-flattened-pdf
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 OneNote 筆記本的 PDF 進行平面化 – Aspose.Note
 
 ## 介紹
@@ -132,10 +128,3 @@ A: 通常會減少檔案大小，因為互動物件被移除；但若內嵌大�
 **最後更新：** 2026-03-24  
 **測試環境：** Aspose.Note for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

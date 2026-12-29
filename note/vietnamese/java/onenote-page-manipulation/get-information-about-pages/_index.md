@@ -67,10 +67,6 @@ url: /vi/java/onenote-page-manipulation/get-information-about-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chi Tiết Trang Ghi Chú Aspose – Hướng Dẫn Java cho OneNote
 
 ## Giới thiệu
@@ -192,11 +188,3 @@ Bạn đã hoàn thành một **aspose java tutorial** để trích xuất chi t
 - [Cách lấy thời gian sửa đổi lần cuối của các trang OneNote – Aspose.Note](/note/java/onenote-page-manipulation/get-revisions-of-pages/)
 - [Lấy số lượng trang OneNote với Aspose.Note cho Java](/note/java/onenote-page-manipulation/get-page-count/)
 - [Trích xuất văn bản từ một trang trong OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

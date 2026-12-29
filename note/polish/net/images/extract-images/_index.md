@@ -13,10 +13,6 @@ url: /pl/net/images/extract-images/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić obrazy z dokumentów Aspose.Note
 
 ## Wprowadzenie
@@ -140,10 +136,3 @@ Postępując zgodnie z powyższymi krokami, teraz wiesz **jak wyodrębnić obraz
 **Ostatnia aktualizacja:** 2026-04-06  
 **Testowano z:** Aspose.Note 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

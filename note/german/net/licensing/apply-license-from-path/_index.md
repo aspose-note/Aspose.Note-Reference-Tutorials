@@ -38,10 +38,6 @@ url: /de/net/licensing/apply-license-from-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lizenz aus Pfad mit Aspose.Note für .NET anwenden
 
 ## Einführung
@@ -153,15 +149,8 @@ Durch die oben beschriebenen Schritte wissen Sie jetzt **wie man eine Lizenz** a
 **Getestet mit:** Aspose.Note 24.10 für .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Meistern der Aspose.Note‑Lizenzierung für OneNote‑Integration](/note/net/licensing/)
 - [Aspose.Note‑Lizenz aus eingebetteter Ressource anwenden](/note/net/licensing/apply-license-embedded-resource/)
 - [Aspose.Note‑Lizenz mit FileStream anwenden](/note/net/licensing/apply-license-using-filestream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

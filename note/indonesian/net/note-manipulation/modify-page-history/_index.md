@@ -7,10 +7,6 @@ weight: 15
 url: /id/net/note-manipulation/modify-page-history/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Riwayat Halaman di Aspose.Note
 
 ## Perkenalan
@@ -100,10 +96,3 @@ A4: Ya, pengembang dapat mencari bantuan dan panduan dari forum dukungan Aspose 
 ### Q5: Bisakah saya mencoba Aspose.Note untuk .NET sebelum melakukan pembelian?
 
 A5: Tentu saja, pengembang dapat memanfaatkan versi uji coba gratis Aspose.Note untuk .NET untuk mengevaluasi fitur dan kesesuaiannya dengan proyek mereka.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

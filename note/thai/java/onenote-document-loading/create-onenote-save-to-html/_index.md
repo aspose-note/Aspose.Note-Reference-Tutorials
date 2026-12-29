@@ -73,10 +73,6 @@ url: /th/java/onenote-document-loading/create-onenote-save-to-html/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง OneNote เป็น HTML และส่งออกฟอนต์ใน Java
 
 ## บทนำ
@@ -269,11 +265,3 @@ A: ไลเซนส์พร้อมจำหน่ายที่ **Aspose p
 - [ใช้ Aspose.Note for Java เพื่อบันทึก OneNote เป็น PDF ด้วยระบบฟอนต์ที่ระบุ](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [แปลง OneNote เป็นข้อความและดึงรูปภาพโดยใช้ Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [แปลง OneNote เป็น PDF โดยใช้การตั้งค่าหน้า กับ Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

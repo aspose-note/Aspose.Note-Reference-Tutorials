@@ -7,10 +7,6 @@ weight: 20
 url: /nl/net/note-manipulation/working-with-page-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paginarevisies beheersen in OneNote-documenten
 
 ## Invoering
@@ -118,9 +114,3 @@ A4: Aspose.Note is ontworpen om een aanzienlijk aantal revisies efficiënt te ve
 ### V5: Kan ik het proces van het beheren van paginarevisies automatiseren met Aspose.Note?
 
 A5: Ja, Aspose.Note biedt uitgebreide API's waarmee ontwikkelaars taken met betrekking tot paginarevisies kunnen automatiseren, waardoor de workflowprocessen worden gestroomlijnd.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

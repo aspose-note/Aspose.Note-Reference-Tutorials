@@ -7,10 +7,6 @@ weight: 16
 url: /fr/net/text-manipulation/extract-all-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guide d'extraction de texte pour OneNote à l'aide d'Aspose.Note
 
 ## Introduction
@@ -61,9 +57,3 @@ R : Absolument, vous avez un contrôle total sur le formatage du texte extrait 
 R : Non, Aspose.Note pour .NET peut gérer des documents de différentes tailles sans limitations.
 ### Q : Y a-t-il des considérations en matière de performances lors de l'extraction de texte à partir de documents volumineux ?
 R : Aspose.Note pour .NET est optimisé pour les performances, garantissant une extraction de texte efficace même à partir de documents volumineux.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

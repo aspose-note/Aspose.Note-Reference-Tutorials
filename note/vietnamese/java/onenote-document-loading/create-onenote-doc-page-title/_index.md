@@ -81,10 +81,6 @@ url: /vi/java/onenote-document-loading/create-onenote-doc-page-title/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Tiêu Đề Trang OneNote trong Java
 
 ## Giới thiệu
@@ -253,8 +249,3 @@ A: Truy cập [Aspose.Note forum](https://forum.aspose.com/c/note/28) để nh�
 - [Đặt Tiêu đề Trang theo Kiểu Microsoft OneNote - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
 - [Cách Tạo Trang OneNote với Tiêu đề - Java](/note/java/onenote-document-loading/create-onenote-doc-page-title/)
 - [Thay đổi Nền Trang OneNote – Aspose.Note cho Java](/note/java/onenote-page-manipulation/set-page-background-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

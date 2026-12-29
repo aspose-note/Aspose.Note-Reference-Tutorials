@@ -51,10 +51,6 @@ url: /ar/java/onenote-printing-documents/print-documents/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية طباعة مستندات OneNote باستخدام Aspose.Note للغة Java
 
 إن طباعة صفحات OneNote مباشرةً من تطبيق Java هي حاجة روتينية للعديد من المؤسسات التي تُنشئ تقارير أو منشورات أو نسخ أرشيفية. **كيفية طباعة onenote** تصبح بسيطة عندما تستخدم Aspose.Note للغة Java، الذي يُجرد التواصل مع الطابعة الأساسية ويسمح لك بالتركيز على منطق الأعمال. في الأقسام أدناه سنستعرض كل ما تحتاجه — من إعداد البيئة إلى الطباعة باستخدام خيارات مخصصة أو طابعة PDF افتراضية.
@@ -186,14 +182,8 @@ A5: يمكنك العثور على الوثائق والمنتديات والم�
 **تم الاختبار مع:** Aspose.Note 24.12 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية حفظ OneNote كملف PDF باستخدام Aspose.Note للغة Java](/note/java/onenote-document-loading/load-save-format/)
 - [تصدير صفحة OneNote إلى صورة PNG في Java باستخدام Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [إنشاء مستند OneNote باستخدام Aspose.Note للغة Java – دروس شاملة](/note/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

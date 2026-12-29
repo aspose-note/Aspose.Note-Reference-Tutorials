@@ -37,10 +37,6 @@ schemas:
       documents and code snippets.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Table to Plain Text Table in OneNote (Java)
 
 ## Introduction
@@ -166,12 +162,3 @@ A: Dive into the Aspose.Note documentation for a treasure trove of sample docume
 - [Extract Row Text from Table in OneNote Document - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Extract Text From Table in OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-text-from-table/)
 - [Extract All Text in OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -85,10 +85,6 @@ url: /ja/java/onenote-document-manipulation/create-onenote-document-simple-rich-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでOneNoteドキュメントを作成する際の段落スタイルの設定
 
 ## はじめに
@@ -299,10 +295,3 @@ A: 公式の Aspose.Note ドキュメントと [support forum](https://forum.asp
 - [Aspose.Note for Java を使用して OneNote を PDF として保存する方法](/note/java/onenote-document-loading/load-save-format/)
 - [PdfSaveOptions を使用して Aspose.Note で OneNote を PDF に変換する方法](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [OneNote のデフォルト段落スタイルを設定する - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

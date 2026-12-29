@@ -7,10 +7,6 @@ weight: 20
 url: /ru/net/note-manipulation/working-with-page-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление изменениями страниц в документах OneNote
 
 ## Введение
@@ -118,9 +114,3 @@ A4: Aspose.Note предназначен для эффективной обра�
 ### Вопрос 5: Могу ли я автоматизировать процесс управления версиями страниц с помощью Aspose.Note?
 
 О5: Да, Aspose.Note предлагает комплексные API-интерфейсы, которые позволяют разработчикам автоматизировать задачи, связанные с редактированием страниц, оптимизируя рабочие процессы.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

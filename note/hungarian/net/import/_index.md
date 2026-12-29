@@ -71,10 +71,6 @@ url: /hu/net/import/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-fájlok hozzáfűzése – Importálás OneNote-ba az Aspose.Note segítségével
 
 ## Bevezetés
@@ -161,9 +157,3 @@ Ismerd meg, hogyan importálhatsz PDF-dokumentumokat az Aspose.Note for .NET-be 
 - [PDF-dokumentumok importálása az Aspose.Note-ba](/note/net/import/import-pdf-documents/)
 - [Jegyzetfüzetek konvertálása PDF-be az Aspose Note .NET-ben](/note/net/notebook-operations/convert-to-pdf/)
 - [OneNote dokumentumkezelés az Aspose.Note for .NET segítségével](/note/net/loading-and-saving-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

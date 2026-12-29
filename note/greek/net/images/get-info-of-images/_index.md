@@ -16,10 +16,6 @@ url: /el/net/images/get-info-of-images/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση Μεταδεδομένων Εικόνας με Aspose.Note για .NET
 
 Σε αυτό το πρακτικό tutorial θα μάθετε **πώς να εξάγετε μεταδεδομένα εικόνας**—συμπεριλαμβανομένου του πλάτους, του ύψους, του αρχικού μεγέθους, του ονόματος αρχείου και του χρόνου τροποποίησης—από αρχεία Microsoft OneNote χρησιμοποιώντας τη βιβλιοθήκη Aspose.Note για C#. Είτε χρειάζεστε να εμφανίσετε μικρογραφίες εικόνων, να επικυρώσετε τα μεγέθη των εικόνων, είτε να δημιουργήσετε έναν κατάλογο ενσωματωμένων πόρων, η εξαγωγή αυτών των πληροφοριών προγραμματιστικά σας εξοικονομεί αμέτρητα χειροκίνητα βήματα.
@@ -125,10 +121,3 @@ A: Επισκεφθείτε το φόρουμ Aspose.Note [εδώ](https://forum
 **Τελευταία Ενημέρωση:** 2026-04-09  
 **Δοκιμάστηκε Με:** Aspose.Note 24.11 για .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

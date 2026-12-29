@@ -7,10 +7,6 @@ weight: 16
 url: /cs/net/table-manipulation/insert-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit tabulky do dokumentů Aspose.Note
 
 ## Úvod
@@ -137,9 +133,3 @@ A4: Integrace je přímočará; jednoduše přidejte odkaz Aspose.Note DLL do sv
 ### Q5: Nabízí Aspose.Note podporu pro různé formáty souborů?
 
 Odpověď 5: Ano, Aspose.Note podporuje různé formáty souborů včetně OneNote (ONE), PDF, HTML a obrazových formátů pro export a import dokumentů.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

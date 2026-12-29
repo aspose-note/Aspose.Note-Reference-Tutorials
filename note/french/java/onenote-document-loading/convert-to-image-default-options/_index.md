@@ -50,10 +50,6 @@ url: /fr/java/onenote-document-loading/convert-to-image-default-options/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir OneNote en PNG en utilisant les options par défaut en Java
 
 ## Introduction
@@ -176,11 +172,3 @@ En suivant ces étapes concises, vous savez maintenant **comment convertir OneNo
 - [Comment exporter une page OneNote en image PNG en Java avec Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Définir la résolution d'image lors de l'enregistrement de OneNote avec Aspose.Note](/note/java/onenote-document-saving/)
 - [Convertir un bloc‑note en image avec options dans OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

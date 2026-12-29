@@ -51,10 +51,6 @@ url: /zh/java/onenote-tag-operations/generate-template-for-meeting-notes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中添加复选框 OneNote 并创建笔记模板
 
 ## 介绍
@@ -248,10 +244,3 @@ A: 您可以通过添加 `Checked` 属性设为 `true` 的 `NoteCheckBox` 标签
 - [向 OneNote 添加标签 – 使用 Aspose.Note 创建带标签的 OneNote 文档](/note/java/onenote-tag-operations/)
 - [如何使用 Aspose.Note for Java 自定义 OneNote 样式](/note/java/onenote-styles/)
 - [创建 OneNote 文档 Java – Aspose Note Java 教程](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

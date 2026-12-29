@@ -10,10 +10,6 @@ url: /nl/java/onenote-text-manipulation/extract-all-text/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote converteren naar platte tekst – Alle tekst extraheren met Aspose.Note
 
 ## Introduction
@@ -113,13 +109,6 @@ A: Aspose.Note for Java is designed to handle large OneNote files efficiently, b
 
 ### Q: Where can I find additional support or community discussions?
 A: Visit the [Aspose.Note forum](https://forum.aspose.com/c/note/28) for support and discussions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

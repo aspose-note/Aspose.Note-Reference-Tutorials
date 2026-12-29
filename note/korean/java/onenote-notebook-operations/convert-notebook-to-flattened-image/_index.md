@@ -9,10 +9,6 @@ url: /ko/java/onenote-notebook-operations/convert-notebook-to-flattened-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 노트북 플래튼 방법 – OneNote를 PNG로 변환
 
 ## 소개
@@ -145,10 +141,3 @@ A5: Aspose.Note 포럼 [here](https://forum.aspose.com/c/note/28)에서 지원 �
 **마지막 업데이트:** 2025-12-25  
 **테스트 환경:** Aspose.Note for Java 26.4  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ url: /ko/net/loading-and-saving-operations/save-to-jpeg-image/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note를 사용하여 OneNote를 JPEG 이미지로 저장하는 방법
 
 이 튜토리얼에서는 **Aspose.Note를 사용하는 방법**을 배우게 됩니다. .NET을 사용하여 OneNote 노트북 페이지를 JPEG 이미지로 내보냅니다. 이 라이브러리는 텍스트, 잉크, 표, 임베디드 미디어와 같은 복잡한 페이지 요소를 처리하므로 Microsoft OneNote를 설치하지 않고도 고품질 이미지를 생성할 수 있습니다. 아래 단계별 가이드를 따라 몇 분 안에 작동하는 솔루션을 얻으세요.
@@ -144,11 +140,3 @@ A: **Aspose 커뮤니티 포럼**([here](https://forum.aspose.com/c/note/28))에
 - [Aspose.Note로 OneNote 페이지 이미지 변환](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Aspose.Note에서 TIFF 이미지로 저장](/note/net/loading-and-saving-operations/save-to-tiff-image/)
 - [Aspose Note .NET에서 노트북을 이미지로 변환](/note/net/notebook-operations/convert-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

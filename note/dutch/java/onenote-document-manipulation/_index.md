@@ -10,10 +10,6 @@ url: /nl/java/onenote-document-manipulation/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note Java – maak onenote-document java
 
 Aspose.Note for Java (vaak aangeduid als **aspose note java**) biedt ontwikkelaars een krachtige, volledig beheerde API voor het maken, bewerken en automatiseren van OneNote‑bestanden zonder ooit de desktop‑applicatie nodig te hebben. **In deze gids leer je hoe je onenote-document java maakt** met Aspose.Note, of je nu notulen wilt genereren, trainingshandleidingen wilt samenstellen of bestaande notitieblokken batch‑verwerkt.
@@ -66,13 +62,6 @@ Leer hoe je programmatically rijk opgemaakte OneNote‑documenten kunt maken in 
 
 ### [Create OneNote Document with Simple Rich Text in Java](./create-onenote-document-simple-rich-text/)
 Leer hoe je OneNote‑documenten met eenvoudige rich text kunt maken met Aspose.Note for Java. Integreer deze functionaliteit naadloos in je Java‑applicaties voor efficiënt documentbeheer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Veelgestelde vragen
 

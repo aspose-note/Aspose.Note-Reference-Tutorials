@@ -69,10 +69,6 @@ url: /hu/net/loading-and-saving-operations/save-to-image/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote konvertálása BMP-re az Aspose.Note segítségével
 
 ## Bevezetés
@@ -185,11 +181,3 @@ A OneNote BMP-re konvertálása az Aspose.Note for .NET segítségével egyszer�
 - [OneNote oldal kép konvertálása Aspose.Note segítségével](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Jegyzetfüzetek konvertálása képpé az Aspose Note .NET-ben](/note/net/notebook-operations/convert-to-image/)
 - [Mentés bináris képként az Aspose.Note-ban](/note/net/loading-and-saving-operations/save-to-binary-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

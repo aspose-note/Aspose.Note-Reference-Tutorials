@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/tag-management/reporting-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Báo cáo bằng thẻ trong Aspose.Note
 
 ## Giới thiệu
@@ -139,9 +135,3 @@ Câu trả lời 2: Có, bạn có thể truy cập bản dùng thử miễn ph�
 ## Câu hỏi 5: Tôi có thể tùy chỉnh tiêu chí báo cáo trong Aspose.Note cho .NET không?
 
 Câu trả lời 5: Có, bạn có thể điều chỉnh tiêu chí báo cáo theo yêu cầu cụ thể của mình bằng cách sử dụng các API và ví dụ được cung cấp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

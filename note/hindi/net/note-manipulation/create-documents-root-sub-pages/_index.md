@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/note-manipulation/create-documents-root-sub-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note का उपयोग करके रूट और उप-पृष्ठों के साथ दस्तावेज़ बनाएं
 
 ## परिचय
@@ -136,9 +132,3 @@ A4: Aspose.Note मुख्य रूप से ऑन-प्रिमाइस
 ### Q5: क्या Aspose.Note के लिए तकनीकी सहायता उपलब्ध है?
 
 A5: हाँ, Aspose अपने फ़ोरम के माध्यम से समर्पित तकनीकी सहायता प्रदान करता है जहाँ आप प्रश्न पूछ सकते हैं और सहायता प्राप्त कर सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

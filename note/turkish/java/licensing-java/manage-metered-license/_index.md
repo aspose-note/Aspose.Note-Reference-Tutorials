@@ -108,10 +108,6 @@ url: /tr/java/licensing-java/manage-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da ölçülen lisansla OneNote'u PDF olarak kaydetme
 
 ## Giriş
@@ -214,8 +210,6 @@ System.out.println(String.format("Consumption quantity before operation: %.02f",
 
 `save` işleminden sonra aynı çağrıları çalıştırmak güncellenmiş değerleri gösterir ve ölçülen lisansın kullanımı doğru şekilde izlediğini doğrulamanızı sağlar.
 
-
-
 ## Yaygın sorunlar ve çözümler
 
 | Sorun | Neden olur | Çözüm |
@@ -256,10 +250,3 @@ Artık Java'da ölçülen bir lisansı yönetirken **OneNote'u PDF olarak kaydet
 - [Aspose.Note Lisanslama Java ile – Kredi İzleme Nasıl Yapılır](/note/java/licensing-java/)
 - [OneNote'u PDF'ye dönüştür – Aspose.Note ile Defteri PDF'ye Dönüştür](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 - [OneNote'da Seçeneklerle Defteri PDF'ye Dönüştür – Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

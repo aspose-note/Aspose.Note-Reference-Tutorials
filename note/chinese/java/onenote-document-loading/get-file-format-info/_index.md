@@ -44,10 +44,6 @@ url: /zh/java/onenote-document-loading/get-file-format-info/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note for Java 检测 OneNote 格式
 
 ## 介绍
@@ -165,11 +161,3 @@ A：可以，在构造 `Document` 对象时提供密码即可打开受保护的�
 - [使用 Java 加载 OneNote 文件：使用 Aspose.Note 加载 OneNote 文档](/note/java/onenote-document-loading/load-onenote-document/)
 - [使用 Aspose.Note for Java 获取 OneNote 页面计数](/note/java/onenote-page-manipulation/get-page-count/)
 - [Aspose Java 教程 - 获取 OneNote 页面信息 - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

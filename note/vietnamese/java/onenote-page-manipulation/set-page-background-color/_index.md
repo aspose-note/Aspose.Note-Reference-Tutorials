@@ -58,10 +58,6 @@ url: /vi/java/onenote-page-manipulation/set-page-background-color/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi nền trang OneNote – Aspose.Note cho Java
 
 ## Giới thiệu
@@ -187,11 +183,3 @@ Bạn đã học cách **thay đổi nền trang OneNote** và **chỉnh sửa m
 - [Cách xuất trang OneNote thành ảnh PNG trong Java sử dụng Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Cách render ảnh trang OneNote (JPEG) bằng Save Format với Aspose.Note cho Java](/note/java/onenote-document-saving/save-to-jpeg-image-using-save-format/)
 - [Hướng dẫn Java Aspose - Lấy thông tin về các trang trong OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

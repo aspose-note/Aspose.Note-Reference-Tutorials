@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή κουκκίδων σε κείμενο στο Aspose.Note
 
 ## Εισαγωγή
@@ -92,9 +88,3 @@ Console.WriteLine("\nBullets applied successfully on a text.\nFile saved at " + 
  Ναι, μπορείτε να κάνετε λήψη μιας δωρεάν δοκιμής[εδώ](https://releases.aspose.com/).
 ### Πού μπορώ να βρω πρόσθετη υποστήριξη και πόρους;
  Μπορείτε να επισκεφτείτε το φόρουμ κοινότητας Aspose.Note[εδώ](https://forum.aspose.com/c/note/28) για υποστήριξη και συζητήσεις.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

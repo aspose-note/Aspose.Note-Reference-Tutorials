@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/text-manipulation/apply-numbering-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng đánh số trên văn bản trong Aspose.Note
 
 ## Giới thiệu
@@ -87,9 +83,3 @@ Tuyệt đối! Aspose.Note tích hợp liền mạch với Visual Studio để 
  Chắc chắn! Bạn có thể khám phá bản dùng thử miễn phí[đây](https://releases.aspose.com/).
 ### 5. Tôi có thể nhận hỗ trợ cho Aspose.Note ở đâu?
  Đối với bất kỳ sự trợ giúp hoặc thắc mắc nào, hãy truy cập[Diễn đàn Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

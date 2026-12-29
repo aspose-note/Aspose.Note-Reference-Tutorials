@@ -7,10 +7,6 @@ weight: 13
 url: /hi/net/note-manipulation/extract-page-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Note के साथ पृष्ठ जानकारी निकालें
 
 ## परिचय
@@ -109,9 +105,3 @@ A4: हाँ, आप .NET के लिए Aspose.Note का उपयोग �
 ### Q5: मुझे .NET के लिए Aspose.Note के लिए अधिक समर्थन और संसाधन कहां मिल सकते हैं?
 
  A5: आप .NET फोरम के लिए Aspose.Note पर जा सकते हैं[यहाँ](https://forum.aspose.com/c/note/28) आपकी किसी भी सहायता या प्रश्न के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

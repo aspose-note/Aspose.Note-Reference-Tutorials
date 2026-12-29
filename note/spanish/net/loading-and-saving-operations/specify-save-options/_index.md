@@ -7,10 +7,6 @@ weight: 30
 url: /es/net/loading-and-saving-operations/specify-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificar opciones de guardar en Aspose.Note
 
 ## Introducción
@@ -100,9 +96,3 @@ R4: Aspose.Note está diseñado para manejar documentos OneNote de varios tamañ
 ### P5: ¿Aspose.Note ofrece soporte y asistencia a los desarrolladores que tienen problemas?
 
 R5: Sí, los desarrolladores pueden buscar ayuda y asistencia del equipo de soporte de Aspose.Note a través del foro o comunicándose directamente con Aspose para resolver oportunamente cualquier problema o consulta.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

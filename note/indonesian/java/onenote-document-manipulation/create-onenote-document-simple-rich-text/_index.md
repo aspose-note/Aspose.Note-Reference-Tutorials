@@ -88,10 +88,6 @@ url: /id/java/onenote-document-manipulation/create-onenote-document-simple-rich-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur gaya paragraf saat membuat dokumen OneNote dalam Java
 
 ## Pendahuluan
@@ -289,11 +285,3 @@ Anda kini telah melihat cara **set paragraph style**, **add outline element**, d
 - [Cara Menyimpan OneNote sebagai PDF dengan Aspose.Note untuk Java](/note/java/onenote-document-loading/load-save-format/)
 - [Pelajari Cara Mengonversi OneNote ke PDF dengan Aspose.Note menggunakan PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Atur Gaya Paragraf Default di OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /es/java/onenote-java-integration/retrieve-attachment/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo extraer archivos adjuntos de onenote usando Java
 
 ## Introducción
@@ -158,10 +154,3 @@ R: Sí, los desarrolladores pueden acceder a soporte integral a través del foro
 **Última actualización:** 2025-12-31  
 **Probado con:** Aspose.Note for Java 26.4  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

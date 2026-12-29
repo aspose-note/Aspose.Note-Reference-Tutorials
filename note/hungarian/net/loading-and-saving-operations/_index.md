@@ -40,10 +40,6 @@ url: /hu/net/loading-and-saving-operations/
 weight: 25
 ---
 
-{{< blocks/products/products-backtop-button >}}
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be OneNote dokumentumokat az Aspose.Note for .NET segítségével
 
 ## Bevezetés
@@ -182,15 +178,8 @@ Testreszabhatja a betűtípusok, CSS és képek mentését. Részletes útmutat�
 **Tesztelve:** Aspose.Note 24.12 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/pf/main-container >}}
-
 ## Kapcsolódó tutorialok
 
 - [OneNote dokumentum betöltése az Aspose.Note-ban](/note/net/loading-and-saving-operations/load-onenote-document/)
 - [Dokumentum mentése OneNote formátumba az Aspose.Note-ban](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Jegyzetfüzetek konvertálása PDF‑be az Aspose Note .NET-ben](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

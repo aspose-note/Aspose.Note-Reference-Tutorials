@@ -70,10 +70,6 @@ url: /pl/net/loading-and-saving-operations/consequent-export-operations/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać OneNote jako PDF przy użyciu Aspose.Note
 
 ## Wprowadzenie
@@ -205,11 +201,3 @@ A: Odwiedź [dokumentację](https://docs.aspose.com/note/net/) Aspose.Note oraz 
 - [Zapisz jako PDF w Aspose.Note](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [Zapisz zakres stron jako PDF w Aspose.Note](/note/net/loading-and-saving-operations/save-range-pages-as-pdf/)
 - [Konwertuj notatniki na PDF w Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

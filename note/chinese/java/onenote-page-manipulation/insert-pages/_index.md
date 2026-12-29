@@ -65,10 +65,6 @@ url: /zh/java/onenote-page-manipulation/insert-pages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 向 OneNote 添加页面 - Aspose.Note
 
 ## 介绍
@@ -236,13 +232,7 @@ A: 可以。您可以设置页面边距、背景颜色、默认字体，甚至�
 **测试环境：** Aspose.Note for Java 24.11  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [在 Microsoft OneNote 样式中设置页面标题 - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
 - [Aspose Java 教程 - 获取 OneNote 页面信息 - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

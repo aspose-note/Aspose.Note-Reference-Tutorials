@@ -13,10 +13,6 @@ url: /th/net/attachments/retrieve-attached-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดเอกสาร OneNote และดึงไฟล์แนบ – Aspose.Note
 
 ## บทนำ
@@ -130,10 +126,3 @@ A: คุณสามารถขอรับลิขสิทธิ์ชั�
 **อัปเดตล่าสุด:** 2026-04-03  
 **ทดสอบกับ:** Aspose.Note 24.11 สำหรับ .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

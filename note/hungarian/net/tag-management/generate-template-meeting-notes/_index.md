@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/tag-management/generate-template-meeting-notes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az Aspose.Note segítségével készítsen sablont az értekezlet jegyzeteihez
 
 ## Bevezetés
@@ -131,10 +127,3 @@ V1: Igen, testreszabhatja a betűtípus nevét, betűméretét és egyéb stílu
 ### 5. kérdés: Elérhető ingyenes próbaverzió az Aspose.Note for .NET számára?
 
  5. válasz: Igen, letölthet egy ingyenes próbaverziót a webhelyről[ez a link](https://releases.aspose.com/).
-   
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

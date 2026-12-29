@@ -7,10 +7,6 @@ weight: 15
 url: /ko/net/text-manipulation/create-title-ms-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note에서 MS 스타일로 제목 만들기
 
 ## 소개
@@ -86,9 +82,3 @@ Console.WriteLine("\nPage title set up successfully in Microsoft OneNote style.\
 C#의 예외 처리 메커니즘을 활용하여 문서 생성 프로세스 중에 발생할 수 있는 잠재적인 오류를 포착하고 처리합니다.
 ### .NET용 Aspose.Note에 대한 추가 예제와 문서는 어디서 찾을 수 있나요?
  다음을 참조하세요.[.NET 문서용 Aspose.Note](https://reference.aspose.com/note/net/)자세한 예와 포괄적인 문서를 확인하세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

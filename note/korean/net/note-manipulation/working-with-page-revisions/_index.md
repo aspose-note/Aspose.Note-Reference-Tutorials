@@ -7,10 +7,6 @@ weight: 20
 url: /ko/net/note-manipulation/working-with-page-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 문서의 페이지 개정 마스터링
 
 ## 소개
@@ -118,9 +114,3 @@ A4: Aspose.Note는 수많은 수정 사항을 효율적으로 처리하도록 �
 ### Q5: Aspose.Note를 사용하여 페이지 개정 관리 프로세스를 자동화할 수 있나요?
 
 A5: 예, Aspose.Note는 개발자가 페이지 수정과 관련된 작업을 자동화하여 워크플로 프로세스를 간소화할 수 있는 포괄적인 API를 제공합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

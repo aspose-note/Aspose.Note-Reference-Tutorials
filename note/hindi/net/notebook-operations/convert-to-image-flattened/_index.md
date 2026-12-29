@@ -7,10 +7,6 @@ weight: 12
 url: /hi/net/notebook-operations/convert-to-image-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET में नोटबुक को छवि (चपटा) में बदलें
 
 ## परिचय
@@ -99,9 +95,3 @@ A1: हाँ, .NET के लिए Aspose.Note जटिल नोटबुक
 ### Q5: मुझे .NET के लिए Aspose.Note के लिए दस्तावेज़ कहां मिल सकते हैं?
 
  A5: आप दस्तावेज़ पा सकते हैं[यहाँ](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

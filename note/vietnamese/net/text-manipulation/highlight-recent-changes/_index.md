@@ -7,10 +7,6 @@ weight: 19
 url: /vi/net/text-manipulation/highlight-recent-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đánh dấu tất cả các thay đổi gần đây trong văn bản Aspose.Note
 
 ## Giới thiệu
@@ -76,9 +72,3 @@ Bạn có thể kết hợp các khối try-catch để xử lý các trường 
 Tuyệt đối! Aspose.Note cung cấp nhiều tính năng để định dạng văn bản, bao gồm kiểu phông chữ, kích thước, v.v.
 ### Tôi có thể tích hợp giải pháp này vào ứng dụng web không?
 Có, bạn có thể tích hợp Aspose.Note for .NET vào các ứng dụng web để nâng cao khả năng xử lý tài liệu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

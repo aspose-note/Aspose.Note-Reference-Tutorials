@@ -68,10 +68,6 @@ url: /vi/java/onenote-document-loading/load-pdf-save-options/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi OneNote sang PDF bằng Aspose.Note sử dụng PdfSaveOptions
 
 ## Giới thiệu
@@ -190,10 +186,3 @@ A: Diễn đàn cộng đồng Aspose là nơi tuyệt vời để đặt câu h
 - [Chuyển đổi OneNote sang PDF bằng Cài đặt Trang với Aspose.Note cho Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [chuyển đổi onenote sang pdf với tùy chọn - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [Sử dụng Aspose.Note cho Java để Lưu OneNote dưới dạng PNG với Tùy chọn – Chuyển đổi Sổ tay thành Hình ảnh](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

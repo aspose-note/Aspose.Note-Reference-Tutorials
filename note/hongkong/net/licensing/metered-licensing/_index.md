@@ -49,10 +49,6 @@ url: /zh-hant/net/licensing/metered-licensing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以計量授權在 Aspose.Note 中將文件另存為 PDF
 
 ## 簡介
@@ -167,11 +163,3 @@ Console.WriteLine($"Consumption quantity before operation: {Metered.GetConsumpti
 - [使用 Aspose.Note 的計量授權](/note/net/licensing/metered-licensing/)
 - [在 Aspose.Note 中另存為 PDF](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [在 Aspose Note .NET 中將筆記本轉換為 PDF](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /tr/java/onenote-document-saving/save-to-binary-image-using-otsu-method/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'un Otsu yöntemiyle ikili görüntü dönüşümü Java'da
 
 Bu öğreticide, Aspose.Note for Java ile Otsu eşikleme tekniğini uygulayarak OneNote belgelerinin **ikili görüntü dönüşümünü** öğreneceksiniz. Bir OneNote sayfasını siyah‑beyaz PNG'ye dönüştürmek, OCR ön işleme, depolama boyutunu azaltma veya görüntüleri sonraki bilgisayarlı görme boru hatlarına besleme açısından faydalıdır. Aşağıdaki adımlar, bir `.one` dosyasını yüklemenizi, ikileştirmeyi yapılandırmanızı ve sonucu hafif bir ikili görüntü olarak kaydetmenizi gösterir.
@@ -172,11 +168,3 @@ oneFile.save(dataDir, options);
 - [Aspose.Note for Java kullanarak OneNote'u PNG olarak Kaydet – Not Defterini Görüntüye Dönüştür](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
 - [Aspose.Note for Java Görüntü Kaydet Seçenekleri ile OneNote'u BMP Görüntüsü Olarak Dışa Aktar](/note/java/onenote-document-saving/save-to-bmp-image-using-image-save-options/)
 - [JPEG DPI'yi artırmayı öğren – OneNote'ta Aspose.Note ile Çıktı Görüntü Çözünürlüğünü Ayarlama](/note/java/onenote-document-saving/set-output-image-resolution/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

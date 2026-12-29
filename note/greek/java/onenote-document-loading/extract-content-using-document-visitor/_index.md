@@ -72,10 +72,6 @@ url: /el/java/onenote-document-loading/extract-content-using-document-visitor/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε το onenote σε κείμενο και να εξάγετε εικόνες σε Java
 
 ## Εισαγωγή
@@ -256,11 +252,3 @@ public static void main(String[] args) throws IOException {
 - [Εξαγωγή κειμένου onenote – Ανάγνωση πλούσιου κειμένου από OneNote Notebook χρησιμοποιώντας Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Πώς να εξάγετε κείμενο OneNote από μια σελίδα – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [Μάθετε να μετατρέπετε το OneNote σε PDF με το Aspose.Note χρησιμοποιώντας PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

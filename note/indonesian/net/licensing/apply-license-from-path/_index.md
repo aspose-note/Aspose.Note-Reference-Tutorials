@@ -38,10 +38,6 @@ url: /id/net/licensing/apply-license-from-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menerapkan Lisensi dari Path dengan Aspose.Note untuk .NET
 
 ## Pendahuluan
@@ -156,15 +152,8 @@ Dengan mengikuti langkah-langkah di atas, Anda kini tahu **cara menerapkan lisen
 **Diuji Dengan:** Aspose.Note 24.10 for .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Menguasai Lisensi Aspose.Note untuk Integrasi OneNote](/note/net/licensing/)
 - [Menerapkan Lisensi Aspose.Note dari Embedded Resource](/note/net/licensing/apply-license-embedded-resource/)
 - [Menerapkan Lisensi Aspose.Note menggunakan FileStream](/note/net/licensing/apply-license-using-filestream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

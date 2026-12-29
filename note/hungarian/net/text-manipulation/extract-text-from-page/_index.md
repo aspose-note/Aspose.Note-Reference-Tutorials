@@ -7,10 +7,6 @@ weight: 17
 url: /hu/net/text-manipulation/extract-text-from-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kibontása egy oldalról az Aspose.Note programban
 
 ## Bevezetés
@@ -67,9 +63,3 @@ V: Valósítson meg hibakezelési mechanizmusokat try-catch blokkokkal, hogy kec
 V: Igen, az Aspose.Note átfogó szerkesztési lehetőségeket biztosít, lehetővé téve a dokumentum módosítását és mentését a szöveg kibontása után.
 ### K: Hol kérhetek további támogatást vagy segítséget?
  V: Látogassa meg a[Aspose.Note fórum](https://forum.aspose.com/c/note/28) a közösség által vezérelt támogatásért és megbeszélésekért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

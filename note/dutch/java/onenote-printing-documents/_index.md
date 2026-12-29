@@ -59,10 +59,6 @@ url: /nl/java/onenote-printing-documents/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OneNote-documenten af te drukken met Aspose.Note voor Java
 
 ## Introductie
@@ -178,9 +174,3 @@ Leer hoe je documenten in OneNote afdrukt met Aspose.Note voor Java. Stapsgewijz
 - [Hoe OneNote op te slaan als PDF met Aspose.Note voor Java](/note/java/onenote-document-loading/load-save-format/)
 - [Hoe OneNote op te slaan als PNG‑afbeelding met Aspose.Note voor Java](/note/java/onenote-document-loading/convert-to-image/)
 - [Aspose Note Java: OneNote‑documentmanipulatie](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

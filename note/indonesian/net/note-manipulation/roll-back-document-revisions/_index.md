@@ -7,10 +7,6 @@ weight: 18
 url: /id/net/note-manipulation/roll-back-document-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kembalikan Revisi di Dokumen Aspose.Note
 
 ## Perkenalan
@@ -105,9 +101,3 @@ A4: Ya, Anda dapat mengintegrasikan fungsi rollback ke dalam aplikasi Anda dan m
 ### Q5: Apakah Aspose.Note memberikan dukungan jika saya mengalami masalah apa pun selama proses rollback?
 
  A5: Ya, Aspose memberikan dukungan khusus melalui forum mereka. Anda dapat mengunjungi[Aspose.Catatan forum](https://forum.aspose.com/c/note/28) untuk bantuan.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

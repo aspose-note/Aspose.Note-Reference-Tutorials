@@ -75,10 +75,6 @@ url: /pt/java/onenote-document-loading/create-onenote-save-to-html/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como converter OneNote para HTML e exportar fontes em Java
 
 ## Introdução
@@ -267,11 +263,3 @@ Agora você sabe **como exportar fontes** enquanto **converte OneNote para HTML*
 - [Usar Aspose.Note for Java para salvar OneNote como PDF com subsistema de fontes especificadas](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [Converter OneNote para Texto e extrair imagens usando Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [Converter OneNote para PDF usando configurações de página com Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 20
 url: /it/net/note-manipulation/working-with-page-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare le revisioni delle pagine nei documenti OneNote
 
 ## introduzione
@@ -118,9 +114,3 @@ A4: Aspose.Note è progettato per gestire un numero significativo di revisioni i
 ### Q5: posso automatizzare il processo di gestione delle revisioni delle pagine utilizzando Aspose.Note?
 
 A5: Sì, Aspose.Note offre API complete che consentono agli sviluppatori di automatizzare le attività relative alle revisioni delle pagine, semplificando i processi del flusso di lavoro.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 21
 url: /sv/net/attachments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filbilagor och hämtning i OneNote-dokument
 
 ## Introduktion
@@ -43,9 +39,3 @@ Lär dig hur du bifogar filer och ställer in ikoner i Aspose.Note för .NET. F�
 Lär dig hur du bifogar filer till Microsoft OneNote-dokument programmatiskt med Aspose.Note för .NET. Förenkla din utvecklingsprocess med denna omfattande handledning.
 ### [Hämta bifogade filer med Aspose.Note](./retrieve-attached-files/)
 Lär dig hur du hämtar bifogade filer från Microsoft OneNote-dokument med Aspose.Note för .NET. Följ stegen för att ladda, hämta noder och iterera igenom bilagor.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

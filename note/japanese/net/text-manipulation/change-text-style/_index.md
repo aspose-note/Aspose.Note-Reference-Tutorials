@@ -7,10 +7,6 @@ weight: 14
 url: /ja/net/text-manipulation/change-text-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note でテキスト スタイルを変更する
 
 ## 導入
@@ -69,9 +65,3 @@ Console.WriteLine("\nStyle changed successfully.");
 仮免許を取得する[ここ](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Note for .NET はどこで購入できますか?
  Aspose.Note for .NET を購入できます[ここ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

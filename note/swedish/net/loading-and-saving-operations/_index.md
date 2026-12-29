@@ -39,10 +39,6 @@ url: /sv/net/loading-and-saving-operations/
 weight: 25
 ---
 
-{{< blocks/products/products-backtop-button >}}
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så laddar du OneNote-dokument med Aspose.Note för .NET
 
 ## Introduktion
@@ -179,15 +175,8 @@ A: Nej. En enda Aspose.Note för .NET‑licens täcker .NET Framework, .NET Core
 **Testad med:** Aspose.Note 24.12 för .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/pf/main-container >}}
-
 ## Relaterade handledningar
 
 - [Ladda OneNote‑dokument i Aspose.Note](/note/net/loading-and-saving-operations/load-onenote-document/)
 - [Spara dokument till OneNote‑format i Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Konvertera anteckningsböcker till PDF i Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

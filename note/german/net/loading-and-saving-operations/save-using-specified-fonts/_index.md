@@ -7,10 +7,6 @@ weight: 28
 url: /de/net/loading-and-saving-operations/save-using-specified-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speichern Sie mit angegebenen Schriftarten in Aspose.Note
 
 ## Einführung
@@ -137,9 +133,3 @@ A4: Ja, Aspose.Note ermöglicht das Einbetten von Schriftarten, um die Portabili
 ### F5: Wo kann ich weitere Unterstützung zu Aspose.Note erhalten?
 
  A5: Für weitere Hilfe oder technischen Support können Sie die besuchen[Aspose.Note-Forum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

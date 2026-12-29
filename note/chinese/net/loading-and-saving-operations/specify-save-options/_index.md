@@ -7,10 +7,6 @@ weight: 30
 url: /zh/net/loading-and-saving-operations/specify-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Note 中指定保存选项
 
 ## 介绍
@@ -100,9 +96,3 @@ A4：Aspose.Note 旨在处理各种大小的 OneNote 文档，从小笔记到大
 ### Q5：Aspose.Note 是否为遇到问题的开发人员提供支持和帮助？
 
 A5：是的，开发者可以通过论坛或直接联系 Aspose 向 Aspose.Note 支持团队寻求帮助和帮助，以便及时解决任何问题或疑问。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

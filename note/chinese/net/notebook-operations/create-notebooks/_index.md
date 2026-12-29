@@ -7,10 +7,6 @@ weight: 17
 url: /zh/net/notebook-operations/create-notebooks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose Note .NET 中创建笔记本
 
 ## 介绍
@@ -103,12 +99,3 @@ A4：是的，您可以从 Aspose 网站获取临时许可证：[临时牌照](h
 ### 问题 5：在哪里可以找到 Aspose.Note for .NET 的综合文档？
 
  A5：您可以参考以下位置的文档：[文档](https://reference.aspose.com/note/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

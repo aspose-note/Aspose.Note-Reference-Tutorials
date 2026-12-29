@@ -13,10 +13,6 @@ url: /hi/net/images/extract-images/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note दस्तावेज़ों से छवियों को निकालने का तरीका
 
 ## परिचय
@@ -140,10 +136,3 @@ A5: Aspose.Note for .NET से संबंधित किसी भी प्
 **अंतिम अपडेट:** 2026-04-06  
 **परीक्षण किया गया:** Aspose.Note 24.12 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

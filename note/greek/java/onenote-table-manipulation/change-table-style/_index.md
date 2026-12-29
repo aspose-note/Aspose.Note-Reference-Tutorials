@@ -63,10 +63,6 @@ url: /el/java/onenote-table-manipulation/change-table-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός χρώματος φόντου γραμμής σε πίνακες OneNote – Aspose.Note
 
 ## Εισαγωγή
@@ -194,11 +190,3 @@ A: Μπορείτε να αγοράσετε τη βιβλιοθήκη από τ�
 - [Ορισμός χρώματος φόντου κελιού σε OneNote - Aspose.Note](/note/java/onenote-table-manipulation/setting-cell-background-color/)
 - [Εξαγωγή κειμένου γραμμής από πίνακα σε έγγραφο OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Εισαγωγή γραμμής πίνακα Java - Προσθήκη κόμβου πίνακα με ετικέτα σε OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

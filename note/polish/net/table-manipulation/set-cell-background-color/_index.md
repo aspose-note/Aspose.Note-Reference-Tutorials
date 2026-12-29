@@ -7,10 +7,6 @@ weight: 17
 url: /pl/net/table-manipulation/set-cell-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw kolor tła komórki w tabelach Aspose.Note
 
 ## Wstęp
@@ -128,9 +124,3 @@ O4: Aspose.Note dla .NET jest specjalnie przeznaczony dla formatów plików OneN
 ### P5: Gdzie mogę znaleźć więcej zasobów i wsparcia dla Aspose.Note dla .NET?
 
  Odpowiedź 5: Możesz eksplorować[Dokumentacja Aspose.Note](https://reference.aspose.com/note/net/) szczegółowe odniesienia do API i przykłady. Dodatkowo możesz zwrócić się o pomoc do społeczności Aspose na stronie[Forum Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

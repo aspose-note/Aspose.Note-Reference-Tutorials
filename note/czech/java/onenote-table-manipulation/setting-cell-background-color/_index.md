@@ -10,10 +10,6 @@ url: /cs/java/onenote-table-manipulation/setting-cell-background-color/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování tabulky v OneNote: Nastavení barvy pozadí buňky
 
 ## Úvod
@@ -124,10 +120,3 @@ Gratulujeme! Úspěšně jste se naučili provádět **onenote table formatting*
 **Last Updated:** 2026-03-05  
 **Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

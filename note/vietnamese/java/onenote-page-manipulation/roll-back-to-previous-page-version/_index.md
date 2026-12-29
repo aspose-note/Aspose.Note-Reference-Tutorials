@@ -54,10 +54,6 @@ url: /vi/java/onenote-page-manipulation/roll-back-to-previous-page-version/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Khôi Phục Phiên Bản OneNote Trước Đó – Aspose.Note
 
 ## Giới thiệu
@@ -178,15 +174,8 @@ A: Có, bạn có thể truy cập [diễn đàn Aspose.Note](https://forum.aspo
 **Kiểm tra với:** Aspose.Note for Java (phiên bản mới nhất)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách Lưu Phiên Bản Trang OneNote – Đẩy Phiên Bản Trang Hiện Tại trong OneNote - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [Hướng dẫn Java Aspose - Lấy Thông Tin về Các Trang trong OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [Lấy Số Trang OneNote với Aspose.Note cho Java](/note/java/onenote-page-manipulation/get-page-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

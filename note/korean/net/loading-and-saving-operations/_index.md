@@ -39,10 +39,6 @@ url: /ko/net/loading-and-saving-operations/
 weight: 25
 ---
 
-{{< blocks/products/products-backtop-button >}}
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET으로 OneNote 문서 로드하는 방법
 
 ## 소개
@@ -179,15 +175,8 @@ A: 아니요. 하나의 Aspose.Note for .NET 라이선스로 .NET Framework, .NE
 **테스트 환경:** Aspose.Note 24.12 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/pf/main-container >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Note에서 OneNote 문서 로드](/note/net/loading-and-saving-operations/load-onenote-document/)
 - [Aspose.Note에서 문서를 OneNote 형식으로 저장](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Aspose Note .NET에서 노트북을 PDF로 변환](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

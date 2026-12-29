@@ -47,10 +47,6 @@ url: /ja/java/onenote-java-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote Java 統合
 
 ## 概要
@@ -130,8 +126,3 @@ A: いいえ、Aspose.Note は OneNote アプリケーションとは独立し�
 - [OneNote ノートブックの作成 – Aspose.Note for Java の操作](/note/java/onenote-notebook-operations/)
 - [Aspose を使用して OneNote ドキュメントを取得する方法 - Aspose.Note](/note/java/onenote-notebook-operations/retrieve-documents-from-onenote-notebook/)
 - [Aspose.Note for Java で OneNote ドキュメントを保存する方法](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

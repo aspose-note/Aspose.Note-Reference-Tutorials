@@ -88,10 +88,6 @@ url: /de/java/onenote-document-manipulation/create-onenote-document-simple-rich-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Absatzstil festlegen beim Erstellen eines OneNote-Dokuments in Java
 
 ## Einführung
@@ -289,11 +285,3 @@ Sie haben nun gesehen, wie man **set paragraph style**, **add outline element** 
 - [Wie man OneNote mit Aspose.Note für Java als PDF speichert](/note/java/onenote-document-loading/load-save-format/)
 - [Erfahren Sie, wie Sie OneNote mit Aspose.Note und PdfSaveOptions in PDF konvertieren](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Standard‑Absatzstil in OneNote festlegen – Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

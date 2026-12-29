@@ -60,10 +60,6 @@ url: /pt/java/onenote-document-saving/save-to-jpeg-image-using-save-format/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como converter OneNote para JPEG com Aspose.Note para Java
 
 ## Introdução
@@ -184,11 +180,3 @@ Cobrimos tudo o que você precisa para **renderizar imagem de página OneNote** 
 - [Exportar OneNote para imagem BMP usando Aspose.Note para Java Image Save Options](/note/java/onenote-document-saving/save-to-bmp-image-using-image-save-options/)
 - [Usar Aspose.Note para Java para salvar OneNote como PNG com opções – Converter caderno em imagem](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
 - [Exportar página OneNote para imagem usando Java](/note/java/onenote-document-loading/convert-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

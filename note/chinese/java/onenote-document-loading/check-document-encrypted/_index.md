@@ -48,10 +48,6 @@ url: /zh/java/onenote-document-loading/check-document-encrypted/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检查 OneNote 文档是否加密 – Java  
 
 ## 介绍  
@@ -207,10 +203,3 @@ import java.io.FileInputStream;
 import java.io.IOException;
 import java.nio.file.Paths;
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

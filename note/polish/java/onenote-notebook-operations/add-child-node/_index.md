@@ -9,10 +9,6 @@ url: /pl/java/onenote-notebook-operations/add-child-node/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać węzeł podrzędny OneNote – Jak dodać OneNote przy użyciu Aspose.Note
 
 ## Wprowadzenie
@@ -145,10 +141,3 @@ W tym tutorialu omówiliśmy **jak dodać węzeł podrzędny OneNote** przy uży
 **Ostatnia aktualizacja:** 2025-12-25  
 **Testowane z:** Aspose.Note dla Javy 26.4  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

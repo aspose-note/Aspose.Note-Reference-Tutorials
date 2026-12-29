@@ -7,12 +7,7 @@ weight: 35
 url: /th/java/task-and-outlook-integration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรวมงานและ Outlook
-
 
 ## การแนะนำ
 
@@ -44,9 +39,3 @@ Aspose.Note สำหรับ Java ไม่ได้เป็นเพีย�
 ## บทช่วยสอนการรวมงานและ Outlook
 ### [รับงาน Outlook ใน OneNote - Aspose.Note](./get-outlook-task/)
 สำรวจพลังของ Aspose.Note สำหรับ Java ในการแยกงาน Outlook ออกจาก OneNote ได้อย่างง่ายดาย ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราและปรับปรุงความสามารถในการประมวลผลเอกสารของคุณ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

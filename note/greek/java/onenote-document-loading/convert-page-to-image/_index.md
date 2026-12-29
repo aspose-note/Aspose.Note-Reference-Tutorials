@@ -47,10 +47,6 @@ url: /el/java/onenote-document-loading/convert-page-to-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε σελίδες OneNote σε εικόνες αποδοτικά χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -190,10 +186,3 @@ A: Η βιβλιοθήκη μπορεί να αποδώσει εικόνες έ�
 - [Εξαγωγή σελίδων OneNote – Μετατροπή συγκεκριμένου εύρους σελίδων σε PDF με Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [Μετατροπή σημειωματάριου σε εικόνα στο OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image/)
 - [Aspose Java Tutorial - Λήψη πληροφοριών για σελίδες στο OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/table-manipulation/change-table-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Módosítsa a táblázatstílust az Aspose-ban.Megjegyzés
 
 ## Bevezetés
@@ -101,9 +97,3 @@ Ebben az oktatóanyagban megtanultuk, hogyan lehet módosítani a táblázatstí
 ### 5. kérdés: Hol találok további forrásokat és támogatást az Aspose.Note számára?
 
  5. válasz: Megtekintheti az Aspose.Note dokumentációját[itt](https://reference.aspose.com/note/net/) és kérjen segítséget az Aspose.Note közösségi fórumoktól[itt](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

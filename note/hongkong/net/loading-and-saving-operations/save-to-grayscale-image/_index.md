@@ -62,10 +62,6 @@ url: /zh-hant/net/loading-and-saving-operations/save-to-grayscale-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 OneNote 轉換為 PNG 並儲存為灰階圖像
 
 ## 介紹
@@ -178,11 +174,3 @@ A: 前往 Aspose 授權頁面，申請臨時授權，並依照提供的說明進
 - [Save to Image in Aspose.Note](/note/net/loading-and-saving-operations/save-to-image/)
 - [Convert OneNote Page Image with Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Convert Notebooks to Image in Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

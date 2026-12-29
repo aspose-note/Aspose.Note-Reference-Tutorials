@@ -50,10 +50,6 @@ url: /vi/net/licensing/apply-license-using-filestream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khởi tạo Đối tượng Giấy phép Aspose.Note bằng FileStream
 
 ## Giới thiệu
@@ -159,15 +155,8 @@ A: Có, giấy phép tạm thời có sẵn [tại đây](https://purchase.aspos
 **Đã kiểm tra với:** Aspose.Note 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Áp dụng giấy phép Aspose.Note từ tài nguyên nhúng](/note/net/licensing/apply-license-embedded-resource/)
 - [Thành thạo giấy phép Aspose.Note cho tích hợp OneNote](/note/net/licensing/)
 - [Giấy phép tính theo mức sử dụng với Aspose.Note](/note/net/licensing/metered-licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

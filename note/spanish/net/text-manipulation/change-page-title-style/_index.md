@@ -7,10 +7,6 @@ weight: 13
 url: /es/net/text-manipulation/change-page-title-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar el estilo del título de la página en Aspose.Note
 
 ## Introducción
@@ -76,9 +72,3 @@ Imprima un mensaje de confirmación indicando que los estilos del título se han
  Puede comprar una licencia para Aspose.Note[aquí](https://purchase.aspose.com/buy).
 ### ¿Necesito una licencia temporal para realizar pruebas?
  Sí, si estás probando Aspose.Note, puedes obtener una licencia temporal[aquí](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /vi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo OneNote với Java – Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -215,15 +211,8 @@ A: Kích hoạt giấy phép metered, tái sử dụng thể hiện `Document` k
 **Đã kiểm tra với:** Aspose.Note for Java phiên bản mới nhất  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách lưu tài liệu OneNote với Aspose.Note cho Java](/note/java/onenote-document-saving/)
 - [Tạo sổ tay OneNote – Các thao tác với Aspose.Note cho Java](/note/java/onenote-notebook-operations/)
 - [Cách thêm văn bản thay thế cho hình ảnh trong OneNote bằng Java](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

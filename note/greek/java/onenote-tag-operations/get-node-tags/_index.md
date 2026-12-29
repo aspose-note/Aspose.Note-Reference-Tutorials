@@ -47,10 +47,6 @@ url: /el/java/onenote-tag-operations/get-node-tags/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε ετικέτες από το OneNote με το Aspose.Note
 
 ## Εισαγωγή
@@ -193,11 +189,3 @@ for (ITag tag : richText.getTags()) {
 - [Δημιουργία αντικειμένου Notebook Java – Φόρτωση αρχείου OneNote με επιλογές - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Μετατροπή OneNote σε απλό κείμενο – Εξαγωγή όλου του κειμένου με Aspose.Note για Java](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Ανάκτηση συνημμένων OneNote χρησιμοποιώντας Aspose.Note για Java](/note/java/onenote-java-integration/retrieve-attachment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

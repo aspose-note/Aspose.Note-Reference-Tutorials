@@ -7,10 +7,6 @@ weight: 24
 url: /ko/net/text-manipulation/set-default-paragraph-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note에서 기본 단락 스타일 설정
 
 ## 소개
@@ -86,9 +82,3 @@ document.Save(Path.Combine("Your Document Directory", "SetDefaultParagraphStyle.
 예, Aspose.Note는 최신 .NET 프레임워크와의 호환성을 보장하기 위해 정기적으로 업데이트됩니다.
 ### Aspose.Note에 임시 라이선스를 사용할 수 있나요?
  예, Aspose.Note에 대한 임시 라이센스를 얻을 수 있습니다.[여기](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /de/java/onenote-hyperlinks-images/extract-images/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract onenote images java – Wie man Bilder aus OneNote-Dokument mit Java extrahiert
 
 ## Einleitung
@@ -122,10 +118,3 @@ A: Ja, Sie können ebenfalls Text, Tabellen, eingebettete Dateien und andere Obj
 **Letzte Aktualisierung:** 2025-12-21  
 **Getestet mit:** Aspose.Note for Java 26.4  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

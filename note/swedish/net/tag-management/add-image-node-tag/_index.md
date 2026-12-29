@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/tag-management/add-image-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till bildnod med tagg i Aspose.Note
 
 ## Introduktion
@@ -116,9 +112,3 @@ S4: Aspose.Note stöder i första hand att lägga till bilder från lokala katal
 ### F5: Finns det några begränsningar för storleken eller formatet på bilder som kan läggas till?
 
 S5: Aspose.Note stöder ett brett utbud av bildformat och ställer inga strikta begränsningar på bildstorleken, vilket gör att du kan införliva olika bilder i dina dokument.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

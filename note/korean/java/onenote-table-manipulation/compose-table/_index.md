@@ -32,10 +32,6 @@ url: /ko/java/onenote-table-manipulation/compose-table/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for Java를 사용하여 OneNote에 표 추가
 
 ## 소개
@@ -161,11 +157,3 @@ A: 임시 라이선스는 [여기](https://purchase.aspose.com/temporary-license
 - [OneNote에서 표 스타일 변경 - Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [OneNote에서 표를 텍스트로 변환 - Aspose.Note (Java)](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [OneNote에 태그가 있는 새 표 노드 추가 - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

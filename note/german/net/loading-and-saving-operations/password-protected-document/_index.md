@@ -64,10 +64,6 @@ url: /de/net/loading-and-saving-operations/password-protected-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein passwortgeschütztes Dokument in Aspose.Note lädt
 
 In diesem Tutorial lernen Sie **wie man passwortgeschützte Dokument**-Dateien mit Aspose.Note für .NET lädt. Der Passwortschutz fügt eine zusätzliche Sicherheitsebene hinzu, und Aspose.Note bietet eine unkomplizierte API, um diese Dateien zu öffnen, ohne das Passwort im Code offenzulegen.
@@ -165,11 +161,3 @@ Der Umgang mit passwortgeschützten Dokumenten in Aspose.Note für .NET ist dank
 - [Passwortgeschützte Dokumente in Aspose Note .NET erstellen](/note/net/notebook-operations/create-password-protected-documents/)
 - [Passwortgeschützte Dokumente in Aspose Note .NET schreiben](/note/net/notebook-operations/write-password-protected-documents/)
 - [Notizbuchdateien mit Load Options in Aspose Note .NET laden](/note/net/notebook-operations/load-notebook-files-with-load-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

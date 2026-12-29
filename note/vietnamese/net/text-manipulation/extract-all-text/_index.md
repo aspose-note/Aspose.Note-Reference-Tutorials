@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/text-manipulation/extract-all-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn trích xuất văn bản cho OneNote bằng Aspose.Note
 
 ## Giới thiệu
@@ -61,9 +57,3 @@ Trả lời: Hoàn toàn có thể, bạn có toàn quyền kiểm soát định
 Trả lời: Không, Aspose.Note for .NET có thể xử lý các tài liệu có kích thước khác nhau mà không bị giới hạn.
 ### Câu hỏi: Có bất kỳ cân nhắc nào về hiệu suất khi trích xuất văn bản từ các tài liệu lớn không?
 Đáp: Aspose.Note for .NET được tối ưu hóa về hiệu suất, đảm bảo trích xuất văn bản hiệu quả ngay cả từ các tài liệu lớn.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

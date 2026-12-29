@@ -63,10 +63,6 @@ url: /th/net/loading-and-saving-operations/save-to-grayscale-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง OneNote เป็น PNG และบันทึกเป็นภาพระดับสีเทา
 
 ## บทนำ
@@ -177,10 +173,3 @@ A: Visit the Aspose licensing page, request a temporary license, and follow the 
 - [บันทึกเป็นภาพใน Aspose.Note](/note/net/loading-and-saving-operations/save-to-image/)
 - [แปลงภาพหน้า OneNote ด้วย Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [แปลงโน้ตบุ๊กเป็นภาพใน Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

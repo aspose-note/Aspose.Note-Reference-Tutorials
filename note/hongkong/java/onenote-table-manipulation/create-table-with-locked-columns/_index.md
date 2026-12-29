@@ -49,10 +49,6 @@ url: /zh-hant/java/onenote-table-manipulation/create-table-with-locked-columns/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 OneNote 中新增表格並鎖定欄位 – Aspose.Note Java
 
 ## 介紹
@@ -191,12 +187,3 @@ A: 請前往 [暫時授權頁面](https://purchase.aspose.com/temporary-license/
 - [在 OneNote 中將表格轉換為文字 (Java)](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [在 OneNote 中插入表格列 (Java) - 使用標籤新增表格節點](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
 - [Aspose Note Java：OneNote 文件操作](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

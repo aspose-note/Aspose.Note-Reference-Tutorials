@@ -14,10 +14,6 @@ url: /de/net/attachments/retrieve-attached-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote-Dokument laden & Anhänge abrufen – Aspose.Note
 
 ## Einleitung
@@ -133,10 +129,3 @@ A: Sie können bei Aspose eine temporäre Lizenz anfordern, um die vollen Fähig
 **Letzte Aktualisierung:** 2026-04-03  
 **Getestet mit:** Aspose.Note 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

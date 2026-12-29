@@ -7,10 +7,6 @@ weight: 28
 url: /ru/net/loading-and-saving-operations/save-using-specified-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение с использованием указанных шрифтов в Aspose.Note
 
 ## Введение
@@ -137,9 +133,3 @@ A3: Aspose.Note предлагает возможность использова
 ### Вопрос 5: Где я могу получить дополнительную помощь по Aspose.Note?
 
  A5: Для получения дополнительной помощи или технической поддержки вы можете посетить[Форум Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

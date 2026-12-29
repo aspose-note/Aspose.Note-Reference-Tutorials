@@ -9,10 +9,6 @@ url: /ko/java/onenote-hyperlinks-images/extract-images/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract onenote images java – Java를 사용한 OneNote 문서에서 이미지 추출 방법
 
 ## Introduction
@@ -121,10 +117,3 @@ A: 예, 유사한 API를 사용해 텍스트, 표, 삽입 파일 및 기타 객�
 **마지막 업데이트:** 2025-12-21  
 **테스트 환경:** Aspose.Note for Java 26.4  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

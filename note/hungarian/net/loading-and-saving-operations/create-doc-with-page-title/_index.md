@@ -72,10 +72,6 @@ url: /hu/net/loading-and-saving-operations/create-doc-with-page-title/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be az oldal címét egy OneNote dokumentumban az Aspose.Note használatával
 
 ## Bevezetés
@@ -230,11 +226,3 @@ doc.Save(dataDir);
 - [Oldal cím stílusának módosítása az Aspose.Note-ban](/note/net/text-manipulation/change-page-title-style/)
 - [Cím létrehozása MS stílussal az Aspose.Note-ban](/note/net/text-manipulation/create-title-ms-style/)
 - [Alapértelmezett bekezdésstílus beállítása az Aspose.Note-ban](/note/net/text-manipulation/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

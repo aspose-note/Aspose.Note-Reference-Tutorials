@@ -41,10 +41,6 @@ url: /hu/java/onenote-styles/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan testreszabhatja a OneNote stílusokat az Aspose.Note for Java segítségével
 
 Ebben az útmutatóban megtudja, **hogyan testreszabhatja a OneNote** jegyzeteket programozottan az Aspose.Note for Java használatával. Áttekintjük a betűszín módosítását, a betűméret beállítását, a kiemelések alkalmazását és egy alapértelmezett bekezdésstílus beállítását, hogy a jegyzetfüzetei pontosan úgy nézzenek ki, ahogy szeretné. Akár egy jegyzetkészítő alkalmazást épít, akár jelentésgenerálást automatizál, ezek a technikák finomhangolt vezérlést biztosítanak a OneNote tartalom felett.
@@ -164,8 +160,3 @@ Most már rendelkezik egy teljes, termelés‑kész útmutatóval arról, **hogy
 - [Alapértelmezett bekezdésstílus beállítása a OneNote-ban - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [Szövegstílus módosítása a OneNote-ban - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Bekezdésstílus beállítása OneNote dokumentum létrehozásakor Java-ban](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

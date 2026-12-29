@@ -67,10 +67,6 @@ url: /vi/net/loading-and-saving-operations/page-splitting/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi OneNote sang PDF với việc chia trang trong Aspose.Note
 
 ## Giới thiệu
@@ -184,11 +180,3 @@ Trong hướng dẫn này, bạn đã học cách chuyển đổi OneNote sang P
 - [Chuyển đổi sổ ghi chép sang PDF trong Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Chuyển đổi sổ ghi chép sang PDF với tùy chọn trong Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Chuyển đổi sổ ghi chép sang PDF (đã làm phẳng) trong Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-flattened/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

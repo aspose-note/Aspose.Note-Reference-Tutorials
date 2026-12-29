@@ -49,10 +49,6 @@ url: /hu/java/onenote-text-manipulation/replace-text-on-particular-page/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote mentése PDF-ként és az oldal szövegének cseréje az Aspose.Note segítségével
 
 ## Bevezetés
@@ -170,10 +166,3 @@ A: A legújabb könyvtárat a hivatalos letöltőoldalon szerezheted meg: [Aspos
 - [OneNote mentése PDF‑ként és szöveg cseréje az összes oldalon – Aspose.Note](/note/java/onenote-text-manipulation/replace-text-on-all-pages/)
 - [OneNote konvertálása PDF‑vé oldalbeállítások használatával az Aspose.Note for Java segítségével](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Hogyan nyerjünk ki OneNote szöveget egy oldalról – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

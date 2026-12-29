@@ -7,10 +7,6 @@ weight: 17
 url: /hu/net/table-manipulation/set-cell-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Állítsa be a cella háttérszínét az Aspose.Note táblázatokban
 
 ## Bevezetés
@@ -128,9 +124,3 @@ Az alábbi lépések végrehajtásával sikeresen beállította a cellák hátt�
 ### 5. kérdés: Hol találok további forrásokat és támogatást az Aspose.Note for .NET-hez?
 
  A5: Felfedezheti a[Aspose.Note dokumentáció](https://reference.aspose.com/note/net/) részletes API-referenciákért és példákért. Ezenkívül segítséget kérhet az Aspose közösségtől a webhelyen[Aspose.Note fórum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

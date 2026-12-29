@@ -91,10 +91,6 @@ url: /fr/java/onenote-java-integration/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment attacher OneNote par chemin en Java
 
 ## Introduction
@@ -284,14 +280,8 @@ dataDir = dataDir + "AttachFileByPath_out.one";
 doc.save(dataDir);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Créer un carnet OneNote – Opérations avec Aspose.Note for Java](/note/java/onenote-notebook-operations/)
 - [Créer un document OneNote Java - Joindre un fichier et définir une icône](/note/java/onenote-java-integration/attach-file-and-set-icon/)
 - [Comment enregistrer un carnet OneNote dans un flux avec Aspose.Note](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -58,10 +58,6 @@ url: /ar/net/loading-and-saving-operations/save-range-pages-as-pdf/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ صفحات محددة بصيغة PDF باستخدام Aspose.Note
 
 ## المقدمة
@@ -184,11 +180,3 @@ oneFile.Save(dataDir, opts);
 - [تحويل دفاتر الملاحظات إلى PDF في Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [تحويل دفاتر الملاحظات إلى PDF مع خيارات في Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [تحويل صورة صفحة OneNote باستخدام Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

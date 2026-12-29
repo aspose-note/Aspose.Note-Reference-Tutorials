@@ -16,10 +16,6 @@ url: /fr/net/attachments/attach-file-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir une icône personnalisée et joindre un fichier dans Aspose.Note
 
 ## Introduction
@@ -186,10 +182,3 @@ R : Aspose.Note n’impose pas de limite stricte, mais les fichiers très volu
 **Dernière mise à jour :** 2026-04-03  
 **Testé avec :** Aspose.Note 24.11 pour .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

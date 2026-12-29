@@ -72,10 +72,6 @@ url: /id/java/onenote-document-loading/extract-content-using-document-visitor/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi onenote ke teks dan mengekstrak gambar di Java
 
 ## Pendahuluan
@@ -258,10 +254,3 @@ J: Setelah `myConverter.GetText()` mengembalikan `String`, tulis ke file menggun
 - [Ekstrak Teks onenote – Baca Teks Kaya dari Notebook OneNote menggunakan Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Cara Mengekstrak Teks OneNote dari Halaman – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [Pelajari Cara Mengonversi OneNote ke PDF dengan Aspose.Note menggunakan PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

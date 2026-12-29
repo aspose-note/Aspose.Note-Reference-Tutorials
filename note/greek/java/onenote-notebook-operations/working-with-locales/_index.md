@@ -54,10 +54,6 @@ url: /el/java/onenote-notebook-operations/working-with-locales/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε το Locale στο OneNote – Aspose.Note Java
 
 ## Εισαγωγή
@@ -171,11 +167,3 @@ A: Φυσικά, μπορείτε να εξερευνήσετε τις δυνα�
 - [Δημιουργία Notebook OneNote – Λειτουργίες με Aspose.Note για Java](/note/java/onenote-notebook-operations/)
 - [Δημιουργία Αντικειμένου Notebook και Φόρτωση Αρχείου OneNote με Επιλογές - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Μετατροπή Notebook σε Εικόνα με Επιλογές στο OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

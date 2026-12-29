@@ -52,10 +52,6 @@ url: /hu/java/onenote-document-loading/load-save-format/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote mentése PDF-ként az Aspose.Note for Java segítségével
 
 A modern Java fejlesztésben a **OneNote PDF-ként való mentése** gyorsan és megbízhatóan gyakori követelmény — legyen szó értekezleti jegyzetek archiválásáról, dokumentáció megosztásáról a nem‑OneNote felhasználókkal, vagy jelentésgenerálás automatizálásáról. Ez a bemutató pontosan megmutatja, hogyan **menthetünk OneNote‑t PDF‑ként** és **konvertálhatjuk a OneNote‑t PDF‑be** az Aspose.Note for Java használatával, világos magyarázatokkal minden lépéshez és legjobb gyakorlat tippekkel.
@@ -166,10 +162,3 @@ A: Csatlakozzon az Aspose fórumokhoz a [Aspose.Note közösségi oldalon](https
 - [Tanulja meg a OneNote PDF-re konvertálását az Aspose.Note használatával a PdfSaveOptions segítségével](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Használja az Aspose.Note for Java-t a OneNote PDF-ként való mentéséhez megadott betűkészlet alrendszerrel](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [OneNote oldalak exportálása – adott oldaltartomány PDF-re konvertálása Java-val](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

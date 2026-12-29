@@ -59,10 +59,6 @@ url: /tr/net/loading-and-saving-operations/save-range-pages-as-pdf/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note ile belirli sayfaları pdf olarak kaydet
 
 ## Giriş
@@ -185,11 +181,3 @@ A5: Ek destek, dokümantasyon ve topluluk etkileşimi için [Aspose.Note Forum](
 - [Aspose Note .NET'te Defterleri PDF'ye Dönüştür](/note/net/notebook-operations/convert-to-pdf/)
 - [Aspose Note .NET'te Seçeneklerle Defterleri PDF'ye Dönüştür](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Aspose.Note ile OneNote Sayfa Görüntüsünü Dönüştür](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ url: /tr/java/onenote-document-loading/extract-content-using-document-visitor/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da onenote'u metne dönüştürme ve görüntüleri çıkarma
 
 ## Giriş
@@ -260,11 +256,3 @@ C: `myConverter.GetText()` bir `String` döndürdükten sonra, standart Java I/O
 - [Metin Çıkarma onenote – Aspose.Note kullanarak OneNote Defterinden Zengin Metin Okuma](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Bir Sayfadan OneNote Metni Nasıl Çıkarılır – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [Aspose.Note ile PdfSaveOptions kullanarak OneNote'u PDF'e Dönüştürmeyi Öğrenin](/note/java/onenote-document-loading/load-pdf-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

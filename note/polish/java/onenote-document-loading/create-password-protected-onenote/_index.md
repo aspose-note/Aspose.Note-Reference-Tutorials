@@ -49,10 +49,6 @@ url: /pl/java/onenote-document-loading/create-password-protected-onenote/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zabezpieczyć dokumenty OneNote hasłem przy użyciu Javy
 
 W tym samouczku dowiesz się, jak **zabezpieczyć hasłem pliki OneNote** przy użyciu Javy i biblioteki Aspose.Note. Niezależnie od tego, czy przechowujesz poufne protokoły spotkań, plany finansowe czy prywatne badania, dodanie hasła zapewnia dodatkową warstwę szyfrowania, która uniemożliwia nieupoważnionym osobom otwarcie notesu. Przeprowadzimy Cię przez każdy krok — od instalacji SDK po zapisanie zablokowanego notesu — abyś mógł zabezpieczyć swoje notesy OneNote w mniej niż dziesięć minut.
@@ -151,11 +147,3 @@ Teraz wiesz, **jak zabezpieczyć OneNote hasłem**, tworząc plik chroniony przy
 - [Załaduj dokumenty OneNote chronione hasłem – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Utwórz obiekt notesu Java – Załaduj plik OneNote z opcjami - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Utwórz notes OneNote – Operacje z Aspose.Note for Java](/note/java/onenote-notebook-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

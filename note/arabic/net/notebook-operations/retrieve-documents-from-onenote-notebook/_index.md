@@ -7,10 +7,6 @@ weight: 25
 url: /ar/net/notebook-operations/retrieve-documents-from-onenote-notebook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استرداد المستندات من OneNote Notebook في Aspose Note .NET
 
 ## مقدمة
@@ -101,9 +97,3 @@ foreach (Document document in allDocuments)
 ### س5: أين يمكنني العثور على دعم أو مساعدة إضافية فيما يتعلق بـ Aspose.Note؟
 
  ج5: لأية استفسارات أو مساعدة، يمكنك زيارة منتدى Aspose.Note على[منتدى الدعم](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

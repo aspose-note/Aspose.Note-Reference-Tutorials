@@ -71,10 +71,6 @@ url: /el/net/loading-and-saving-operations/load-onenote-document/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε έγγραφα OneNote με το Aspose.Note για .NET
 
 ## Εισαγωγή
@@ -263,11 +259,3 @@ public static void Document_OneNote2007_Is_NotSupported()
 - [Φόρτωση αρχείων σημειωματάριου με επιλογές φόρτωσης στο Aspose Note .NET](/note/net/notebook-operations/load-notebook-files-with-load-options/)
 - [Φόρτωση εγγράφων προστατευμένων με κωδικό στο Aspose Note .NET](/note/net/notebook-operations/load-password-protected-documents/)
 - [Εξαγωγή κειμένου από OneNote με το Aspose.Note για .NET](/note/net/loading-and-saving-operations/extract-content/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

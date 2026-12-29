@@ -59,10 +59,6 @@ url: /pl/net/loading-and-saving-operations/save-range-pages-as-pdf/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz wybrane strony PDF przy użyciu Aspose.Note
 
 ## Wprowadzenie
@@ -190,11 +186,3 @@ A5: Aby uzyskać dodatkowe wsparcie, dokumentację i interakcję ze społecznoś
 - [Konwertuj notatniki do PDF w Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Konwertuj notatniki do PDF z opcjami w Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Konwertuj obraz strony OneNote przy użyciu Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

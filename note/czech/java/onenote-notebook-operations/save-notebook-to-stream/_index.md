@@ -14,10 +14,6 @@ url: /cs/java/onenote-notebook-operations/save-notebook-to-stream/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit sešit OneNote do streamu pomocí Aspose.Note
 
 V tomto tutoriálu se naučíte **jak uložit OneNote do streamu** pomocí Aspose.Note Java API. Na konci průvodce budete schopni exportovat celý sešit OneNote, zpracovat jeho podřízené dokumenty a přenést vzniklý bytový stream do jakéhokoli následného procesu – ať už jde o cloudové úložiště, webovou službu nebo jiný produkt Aspose.
@@ -135,10 +131,3 @@ A: Použijte `Notebook notebook = new Notebook(new FileInputStream("output.oneto
 **Poslední aktualizace:** 2026-04-24  
 **Testováno s:** Aspose.Note pro Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

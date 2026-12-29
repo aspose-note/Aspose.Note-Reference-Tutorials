@@ -52,10 +52,6 @@ url: /zh-hant/java/onenote-document-loading/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 OneNote 儲存為 HTML、建立受密碼保護的檔案，以及在 Java 中載入或轉換文件
 
 如果您是尋找 **how to save onenote** 檔案為 HTML、以密碼保護或將頁面轉換為 PDF 和影像的 Java 開發人員，本指南將提供完整的逐步說明。您將了解每個 API 呼叫的原因，看到所需的完整程式碼，並發現每個工作流程的相關子教學——從載入舊版 OneNote 2007 筆記本到匯出單一頁面為高解析度 PNG。
@@ -227,10 +223,3 @@ A: 使用 `SaveFormat.HTML` 儲存文件，並將 `HtmlSaveOptions.embedResource
 
 - [如何使用 Aspose.Note for Java 儲存 OneNote 文件](/note/java/onenote-document-saving/)
 - [如何使用 Aspose.Note for Java 將 OneNote 儲存為 PNG 影像](/note/java/onenote-document-loading/convert-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

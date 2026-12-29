@@ -7,10 +7,6 @@ weight: 12
 url: /pt/net/notebook-operations/convert-to-image-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter cadernos em imagem (achatada) no Aspose Note .NET
 
 ## Introdução
@@ -99,9 +95,3 @@ A1: Sim, o Aspose.Note for .NET é capaz de lidar com notebooks complexos com ef
 ### Q5: Onde posso encontrar documentação para Aspose.Note for .NET?
 
  A5: Você pode encontrar a documentação[aqui](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /fr/net/printing-document/customize-printing-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personnaliser l'impression avec les options d'impression Aspose.Note
 
 ## Introduction
@@ -101,9 +97,3 @@ A4 : Aspose.Note prend en charge l'impression sur une large gamme d'imprimantes 
 ### Q5 : Puis-je automatiser les tâches d'impression à l'aide d'Aspose.Note ?
 
 A5 : Oui, Aspose.Note permet aux développeurs d'automatiser les tâches d'impression en intégrant des options d'impression dans leurs applications .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

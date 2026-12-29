@@ -9,10 +9,6 @@ url: /vi/java/onenote-text-manipulation/generate-document-from-template/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài Liệu từ Mẫu trong OneNote - Aspose.Note
 
 ## Giới thiệu
@@ -137,10 +133,3 @@ Có, bạn có thể truy cập [free trial](https://releases.aspose.com/) để
 **Cập nhật lần cuối:** 2026-03-08  
 **Đã kiểm tra với:** Aspose.Note cho Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

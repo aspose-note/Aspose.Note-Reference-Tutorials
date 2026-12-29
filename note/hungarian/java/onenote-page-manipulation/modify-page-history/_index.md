@@ -65,10 +65,6 @@ url: /hu/java/onenote-page-manipulation/modify-page-history/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan módosítsuk a OneNote oldal előzményét az Aspose.Note segítségével
 
 Ebben az oktatóanyagról megtanulja, **hogyan módosítsa a OneNote oldal előzményét** step‑by‑step using the Aspose.Note for Java API. Akár régi revíziókat kell törölnie, egy történelmi oldalt átneveznie, vagy egy új bejegyzést beszúrnia, az útmutató egy termék‑kész munkafolyamaton keresztül vezet, amely bármely OneNote jegyzetfüzethez működik.
@@ -211,14 +207,8 @@ A: Igen, a [Aspose.Note forum](https://forum.aspose.com/c/note/28) felkereshető
 **Tesztelve a következővel:** Aspose.Note for Java 24.11 (legújabb a írás időpontjában)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [aspose.note oldal revíziók oktatóanyag – Oldal revíziók lekérése OneNote-ban](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [Hogyan mentse a OneNote oldal verzióját – Aktuális oldal verzió feltöltése OneNote-ban - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [változások nyomon követése OneNote – Oldal revíziók kezelése az Aspose.Note segítségével](/note/java/onenote-page-manipulation/working-with-page-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

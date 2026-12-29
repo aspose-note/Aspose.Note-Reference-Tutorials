@@ -32,10 +32,6 @@ url: /zh-hant/net/licensing/apply-license-embedded-resource/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何嵌入授權 – 從嵌入資源套用 Aspose.Note 授權
 
 ## 介紹
@@ -137,18 +133,11 @@ A: 您可於 [此處](https://purchase.aspose.com/buy) 購買 Aspose.Note 授權
 **測試環境：** Aspose.Note 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [從路徑套用 Aspose.Note 授權](/note/net/licensing/apply-license-from-path/)
 - [使用 FileStream 套用 Aspose.Note 授權](/note/net/licensing/apply-license-using-filestream/)
 - [精通 Aspose.Note 授權以整合 OneNote](/note/net/licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 license.SetLicense("Aspose.Note.lic");

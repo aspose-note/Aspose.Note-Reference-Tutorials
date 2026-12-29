@@ -60,10 +60,6 @@ url: /ru/net/loading-and-saving-operations/save-range-pages-as-pdf/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить отдельные страницы PDF с помощью Aspose.Note
 
 ## Введение
@@ -191,11 +187,3 @@ oneFile.Save(dataDir, opts);
 - [Конвертировать блокноты в PDF в Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Конвертировать блокноты в PDF с параметрами в Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Конвертировать изображение страницы OneNote с Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /de/java/onenote-document-saving/save-to-grayscale-image/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speichern als Graustufen‑Bild in OneNote – Aspose.Note
 
 ## Einführung
@@ -159,15 +155,8 @@ Sie haben nun **wie man OneNote exportiert** gelernt, indem Sie eine OneNote‑D
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [OneNote‑Seite nach PNG‑Bild in Java mit Aspose.Note exportieren](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [aspnote jpeg‑Auflösung festlegen – Bildausgabeauflösung in OneNote setzen – Aspose.Note](/note/java/onenote-document-saving/set-output-image-resolution/)
 - [OneNote als PDF mit Aspose.Note für Java speichern](/note/java/onenote-document-loading/load-save-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

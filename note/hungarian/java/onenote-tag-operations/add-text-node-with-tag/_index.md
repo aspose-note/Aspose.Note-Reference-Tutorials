@@ -53,10 +53,6 @@ url: /hu/java/onenote-tag-operations/add-text-node-with-tag/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá címkét egy OneNote dokumentumhoz szövegcsomópont hozzáadásával az Aspose.Note használatával
 
 ## Bevezetés
@@ -222,11 +218,3 @@ I: A dokumentáció elérhető az Aspose.Note Java API dokumentációban [Aspose
 - [Címkék hozzáadása a OneNote-hoz – Címkézett OneNote dokumentum létrehozása az Aspose.Note használatával](/note/java/onenote-tag-operations/)
 - [Találkozó jegyzet sablon generálása az Aspose.Note for Java-val – Vázlat létrehozása a OneNote-ban](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
 - [OneNote dokumentum létrehozása Java – Aspose Note Java útmutató](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

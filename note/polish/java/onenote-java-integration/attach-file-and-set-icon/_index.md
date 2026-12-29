@@ -61,10 +61,6 @@ url: /pl/java/onenote-java-integration/attach-file-and-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument OneNote w Javie: dołącz plik i ustaw ikonę
 
 OneNote jest popularnym narzędziem do robienia notatek i organizowania informacji, a dzięki **Aspose.Note for Java** możesz **tworzyć dokument OneNote w Javie** programowo. W tym samouczku przeprowadzimy Cię przez dołączanie pliku i ustawianie własnej ikony, aby Twoje notatki wyglądały schludnie i były od razu rozpoznawalne. Po zakończeniu zrozumiesz, dlaczego to podejście oszczędza czas i jak płynnie integruje się z każdym projektem Java.
@@ -226,11 +222,3 @@ Aspose.Note obsługuje **ponad 50** formatów wejściowych i wyjściowych, może
 - [Ustaw styl akapitu podczas tworzenia dokumentu OneNote w Javie](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Jak zapisać dokumenty OneNote przy użyciu Aspose.Note dla Javy](/note/java/onenote-document-saving/)
 - [Jak utworzyć dokument OneNote w Javie – budowanie dokumentu i wstawianie obrazu ze strumienia](/note/java/onenote-hyperlinks-images/build-doc-insert-image-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

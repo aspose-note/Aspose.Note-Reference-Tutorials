@@ -78,10 +78,6 @@ url: /vi/java/onenote-document-saving/save-document-to-onenote-format/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tài liệu sang định dạng OneNote – cách lưu onenote
 
 ## Giới thiệu
@@ -219,11 +215,3 @@ Trong hướng dẫn này, chúng tôi đã trình bày mọi thứ bạn cần 
 - [lưu onenote java: Lưu tài liệu OneNote bằng OneSaveOptions - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [Lưu tài liệu OneNote Java với SaveFormat – Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-saveformat/)
 - [Lưu OneNote PDF thành Stream - Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

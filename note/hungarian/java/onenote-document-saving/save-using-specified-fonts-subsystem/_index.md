@@ -74,10 +74,6 @@ url: /hu/java/onenote-document-saving/save-using-specified-fonts-subsystem/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote mentése PDF-be az alapértelmezett PDF betűtípus alrendszerrel
 
 ## Bevezetés
@@ -267,10 +263,3 @@ Ebben az oktatóanyagban megtanultuk, hogyan **mentsük a OneNote-ot PDF-be** mi
 - [OneNote konvertálása PDF-be oldalbeállítások használatával Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Speciális oldalak mentése PDF-be OneNote-ban – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [alapértelmezett betűméret onenote – Alapértelmezett bekezdésstílus beállítása OneNote-ban - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

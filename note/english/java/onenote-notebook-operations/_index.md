@@ -38,10 +38,6 @@ schemas:
       the specific API call.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note OneNote Notebook Tutorial
 
 ## Introduction
@@ -166,11 +162,3 @@ A: Each linked tutorial contains a complete, runnable Java example that demonstr
 - [How to Read OneNote - Read Rich Text from OneNote Notebook - Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Create Password Protected OneNote – Load & Convert (Java)](/note/java/onenote-document-loading/)
 - [How to Add Child Node in OneNote Notebook - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

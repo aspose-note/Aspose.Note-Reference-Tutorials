@@ -63,10 +63,6 @@ url: /cs/java/onenote-document-saving/save-to-stream/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit OneNote do proudu – Aspose.Note
 
 ## Úvod
@@ -186,16 +182,8 @@ A: Ano, Aspose.Note zachovává obrázky, grafy a další vložené objekty běh
 **Testováno s:** Aspose.Note for Java 26.4 (latest)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak uložit OneNote dokumenty s Aspose.Note pro Java](/note/java/onenote-document-saving/)
 - [Jak uložit OneNote dokument pomocí OneSaveOptions – Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [Jak uložit OneNote notebook do proudu s Aspose.Note](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

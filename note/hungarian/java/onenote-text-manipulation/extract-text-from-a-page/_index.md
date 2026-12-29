@@ -10,10 +10,6 @@ url: /hu/java/onenote-text-manipulation/extract-text-from-a-page/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vonjunk ki OneNote szöveget egy oldalról – Aspose.Note Java
 
 ## Bevezetés
@@ -122,13 +118,6 @@ A terméket megvásárolhatod [itt](https://purchase.aspose.com/buy).
 
 ### Szükségem van ideiglenes licencre az Aspose.Note for Java-hoz?
 Ha ideiglenes licencre van szükséged, azt [itt](https://purchase.aspose.com/temporary-license/) szerezheted be.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

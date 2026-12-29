@@ -14,10 +14,6 @@ url: /hi/net/attachments/retrieve-attached-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote दस्तावेज़ लोड करें और संलग्नक प्राप्त करें – Aspose.Note
 
 ## परिचय
@@ -133,10 +129,3 @@ A: आप Aspose से अस्थायी लाइसेंस का अ�
 **अंतिम अपडेट:** 2026-04-03  
 **परीक्षित संस्करण:** Aspose.Note 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

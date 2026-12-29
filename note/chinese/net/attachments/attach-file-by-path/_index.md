@@ -12,10 +12,6 @@ url: /zh/net/attachments/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 OneNote 文档并通过路径附加文件（使用 Aspose.Note）
 
 ## 介绍
@@ -180,10 +176,3 @@ doc.Save(dataDir);
 **最后更新：** 2026-04-01  
 **测试环境：** Aspose.Note 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

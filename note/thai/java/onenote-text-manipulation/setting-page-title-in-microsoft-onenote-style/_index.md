@@ -50,10 +50,6 @@ url: /th/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอัตโนมัติการสร้างหน้า OneNote พร้อมชื่อหน้า
 
 ## บทนำ
@@ -191,11 +187,3 @@ doc.appendChildLast(page);
 - [สร้างเอกสาร OneNote ด้วย Java – บทแนะนำ Aspose Note Java](/note/java/onenote-document-manipulation/)
 - [เพิ่มตารางใน OneNote ด้วย Aspose.Note for Java](/note/java/onenote-table-manipulation/compose-table/)
 - [แปลง OneNote เป็น PDF ด้วยการตั้งค่าหน้าโดยใช้ Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

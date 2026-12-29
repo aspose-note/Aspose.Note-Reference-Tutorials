@@ -7,12 +7,7 @@ weight: 35
 url: /ja/java/task-and-outlook-integration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # タスクと Outlook の統合
-
 
 ## 導入
 
@@ -44,9 +39,3 @@ Aspose.Note for Java を使用してこの旅に乗り出すときは、効率�
 ## タスクと Outlook の統合チュートリアル
 ### [OneNote で Outlook タスクを取得する - Aspose.Note](./get-outlook-task/)
 OneNote から Outlook タスクを簡単に抽出できる Aspose.Note for Java の機能を試してください。ステップバイステップのガイドに従って、ドキュメント処理能力を強化してください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

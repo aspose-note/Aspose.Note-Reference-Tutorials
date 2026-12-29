@@ -60,10 +60,6 @@ url: /hu/java/licensing-java/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szerezhet krediteket az Aspose.Note for Java
 
 ## Bevezetés
@@ -176,10 +172,3 @@ A: Nem. A kredit érvényesítéshez online hívás szükséges az Aspose licenc
 - [OneNote PDF-re konvertálása és metered licenc kezelése Java-ban](/note/java/licensing-java/manage-metered-license/)
 - [OneNote fájl betöltése Java-val: Aspose.Note használata OneNote dokumentumok betöltéséhez](/note/java/onenote-document-loading/load-onenote-document/)
 - [OneNote PDF-re konvertálása oldalbeállításokkal az Aspose.Note for Java segítségével](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

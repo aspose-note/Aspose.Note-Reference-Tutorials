@@ -67,10 +67,6 @@ url: /hu/java/onenote-page-manipulation/get-information-about-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose jegyzetoldal részletei – Java útmutató a OneNote-hoz
 
 ## Bevezetés
@@ -192,10 +188,3 @@ Most befejezte az **aspose java tutorial**-t, amely részletes **aspose note pag
 - [Hogyan szerezze meg a OneNote oldalak utolsó módosításának időpontját – Aspose.Note](/note/java/onenote-page-manipulation/get-revisions-of-pages/)
 - [OneNote oldal számának lekérése az Aspose.Note for Java-val](/note/java/onenote-page-manipulation/get-page-count/)
 - [Szöveg kinyerése egy OneNote oldalról – Aspose.Note](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

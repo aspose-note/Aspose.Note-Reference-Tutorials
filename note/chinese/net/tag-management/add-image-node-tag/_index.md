@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/tag-management/add-image-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在Aspose.Note中添加带标签的图像节点
 
 ## 介绍
@@ -116,9 +112,3 @@ A4：Aspose.Note 主要支持从本地目录添加图像，但您可以先将外
 ### Q5：添加的图片大小或格式有限制吗？
 
 A5：Aspose.Note支持多种图像格式，并且对图像大小没有严格限制，允许您将不同的视觉效果合并到文档中。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

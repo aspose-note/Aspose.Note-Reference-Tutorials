@@ -7,10 +7,6 @@ weight: 15
 url: /net/notebook-operations/convert-to-pdf-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Notebooks to PDF (Flattened) in Aspose Note .NET
 
 ## Introduction
@@ -97,10 +93,3 @@ A4: Yes, you can get a free trial of Aspose.Note from [here](https://releases.as
 ### Q5: Where can I get support if I encounter any issues?
 
 A5: You can seek support from the Aspose community at [Aspose.Note forums](https://forum.aspose.com/c/note/28).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /vi/java/onenote-document-loading/create-password-protected-onenote/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bảo vệ bằng mật khẩu tài liệu OneNote bằng Java
 
 ## Câu trả lời nhanh
@@ -146,11 +142,3 @@ Bạn giờ đã biết **cách bảo vệ bằng mật khẩu OneNote** bằng 
 - [Tải tài liệu OneNote được bảo vệ bằng mật khẩu – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Tạo đối tượng Notebook Java – Tải tệp OneNote với tùy chọn - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Tạo sổ OneNote – Các thao tác với Aspose.Note cho Java](/note/java/onenote-notebook-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

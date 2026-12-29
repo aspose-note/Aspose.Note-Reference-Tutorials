@@ -71,10 +71,6 @@ url: /id/net/import/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan File PDF – Impor ke OneNote dengan Aspose.Note
 
 ## Pendahuluan
@@ -160,9 +156,3 @@ A: Ya, file .one yang dihasilkan sepenuhnya kompatibel dengan klien desktop maup
 - [Impor Dokumen PDF ke Aspose.Note](/note/net/import/import-pdf-documents/)
 - [Konversi Notebook ke PDF di Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Manipulasi Dokumen OneNote dengan Aspose.Note untuk .NET](/note/net/loading-and-saving-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

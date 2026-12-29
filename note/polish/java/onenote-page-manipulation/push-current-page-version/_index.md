@@ -70,10 +70,6 @@ url: /pl/java/onenote-page-manipulation/push-current-page-version/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać wersję strony OneNote – wypchnij bieżącą wersję strony w OneNote
 
 W tym samouczku dowiesz się **jak zapisać wersję strony OneNote** poprzez wypchnięcie bieżącej wersji strony przy użyciu Aspose.Note for Java. Niezależnie od tego, czy potrzebujesz śladu audytu dla zgodności, współdzielonej historii edycji, czy niezawodnej strategii tworzenia kopii zapasowych, poniższe kroki przeprowadzą Cię przez ładowanie pliku OneNote, dodawanie wpisów historii, klonowanie strony i programowe zachowanie zaktualizowanej wersji.
@@ -192,11 +188,3 @@ A: Odwiedź [Aspose.Note forum](https://forum.aspose.com/c/note/28) w celu uzysk
 - [Jak zmodyfikować historię stron OneNote przy użyciu Aspose.Note](/note/java/onenote-page-manipulation/modify-page-history/)
 - [Zmień tło strony OneNote – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Aspose Note Java: Manipulacja dokumentem OneNote](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

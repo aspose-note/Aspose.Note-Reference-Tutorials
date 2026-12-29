@@ -62,10 +62,6 @@ url: /zh/java/licensing-java/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 实时信用监控与 Aspose.Note for Java
 
 ## 介绍
@@ -176,11 +172,3 @@ weight: 24
 - [将 OneNote 转换为 PDF 并在 Java 中管理计量授权](/note/java/licensing-java/manage-metered-license/)
 - [使用 Java 加载 OneNote 文件：使用 Aspose.Note 加载 OneNote 文档](/note/java/onenote-document-loading/load-onenote-document/)
 - [使用页面设置将 OneNote 转换为 PDF（适用于 Aspose.Note for Java）](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

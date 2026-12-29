@@ -63,10 +63,6 @@ url: /zh/java/onenote-document-saving/save-to-stream/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 OneNote 保存到流 – Aspose.Note
 
 ## 简介
@@ -188,16 +184,8 @@ A: 是的，Aspose.Note 在转换过程中会保留图像、图表和其他嵌�
 **已测试版本：** Aspose.Note for Java 26.4 (latest)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何使用 Aspose.Note for Java 保存 OneNote 文档](/note/java/onenote-document-saving/)
 - [如何使用 OneSaveOptions 保存 OneNote 文档 - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [如何使用 Aspose.Note 将 OneNote 笔记本保存到流](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

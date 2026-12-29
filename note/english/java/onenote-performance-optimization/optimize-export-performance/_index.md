@@ -78,10 +78,6 @@ schemas:
       trigger layout calculation only once after all changes.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export OneNote with Java – Optimize Export Performance
 
 ## Introduction
@@ -260,15 +256,8 @@ A5: Aspose offers dedicated technical support with a response time of under 4 
 **Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Export OneNote – Performance Optimization Guide](/note/java/onenote-performance-optimization/)
 - [Export OneNote Pages – Convert Specific Page Range to PDF with Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [How to Export OneNote Page to Image Using Java](/note/java/onenote-document-loading/convert-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

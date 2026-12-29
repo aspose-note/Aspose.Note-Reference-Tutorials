@@ -9,10 +9,6 @@ url: /vi/java/onenote-java-integration/retrieve-attachment/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách trích xuất tệp đính kèm onenote bằng Java
 
 ## Giới thiệu
@@ -162,10 +158,3 @@ A: Có, các nhà phát triển có thể truy cập hỗ trợ toàn diện qua
 **Cập nhật lần cuối:** 2025-12-31
 **Đã kiểm tra:** Aspose.Note for Java 26.4
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

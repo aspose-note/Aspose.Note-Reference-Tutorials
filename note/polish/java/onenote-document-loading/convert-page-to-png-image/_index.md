@@ -66,10 +66,6 @@ url: /pl/java/onenote-document-loading/convert-page-to-png-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować stronę OneNote do PNG w Javie z Aspose.Note
 
 W tym samouczku dowiesz się **jak wyeksportować stronę OneNote** do obrazu PNG przy użyciu biblioteki Aspose.Note dla Javy. Eksportowanie stron OneNote jest częstym wymogiem, gdy trzeba udostępnić notatki poza ekosystemem OneNote, osadzić je w raportach lub uruchomić algorytmy przetwarzania obrazów. Omówimy konfigurację środowiska, wczytywanie pliku .one, wybór konkretnej strony, konfigurowanie opcji obrazu oraz ostateczne zapisanie obrazu PNG w wysokiej rozdzielczości.
@@ -188,11 +184,3 @@ O7: Tak, użyj `opts.setResolution(int dpi)` przed wywołaniem `save`, aby kontr
 - [Eksportuj OneNote do obrazu BMP przy użyciu Aspose.Note dla Java Opcje zapisu obrazu](/note/java/onenote-document-saving/save-to-bmp-image-using-image-save-options/)
 - [Eksportuj strony OneNote – konwertuj określony zakres stron do PDF w Javie](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [Naucz się zwiększać DPI JPEG – ustaw rozdzielczość wyjściowego obrazu w OneNote z Aspose.Note](/note/java/onenote-document-saving/set-output-image-resolution/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

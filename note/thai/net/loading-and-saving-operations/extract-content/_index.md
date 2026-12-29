@@ -72,10 +72,6 @@ url: /th/net/loading-and-saving-operations/extract-content/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจาก OneNote ด้วย Aspose.Note สำหรับ .NET
 
 ## บทนำ
@@ -251,8 +247,6 @@ A5: ใช่, Aspose มีการสนับสนุนทางเทค�
 **ทดสอบกับ:** Aspose.Note 24.11 สำหรับ .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 MyOneNoteToTxtWriter myConverter = new MyOneNoteToTxtWriter();
 doc.Accept(myConverter);
@@ -265,8 +259,3 @@ Console.WriteLine(myConverter.GetText());
 - [การจัดการเอกสาร OneNote ด้วย Aspose.Note สำหรับ .NET](/note/net/loading-and-saving-operations/)
 - [การจัดการข้อความใน OneNote ด้วย Aspose.Note สำหรับ .NET](/note/net/text-manipulation/)
 - [อ่าน Rich Text ใน Aspose Note .NET](/note/net/notebook-operations/read-rich-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

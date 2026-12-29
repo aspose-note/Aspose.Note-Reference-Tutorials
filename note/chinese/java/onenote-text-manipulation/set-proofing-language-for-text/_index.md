@@ -65,10 +65,6 @@ url: /zh/java/onenote-text-manipulation/set-proofing-language-for-text/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 OneNote 文档中设置语言 – Aspose.Note
 
 ## 介绍
@@ -180,10 +176,3 @@ document.save(Paths.get(dataDir, "SetProofingLanguageForText.one").toString());
 - [使用 Java 加载 OneNote 文件：使用 Aspose.Note 加载 OneNote 文档](/note/java/onenote-document-loading/load-onenote-document/)
 - [将 OneNote 转换为纯文本 – 使用 Aspose.Note for Java 提取所有文本](/note/java/onenote-text-manipulation/extract-all-text/)
 - [使用页面设置将 OneNote 转换为 PDF – 使用 Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

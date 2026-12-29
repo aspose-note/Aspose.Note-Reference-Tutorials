@@ -71,10 +71,6 @@ url: /ja/java/onenote-document-loading/convert-to-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for Java を使用した OneNote の PNG への変換方法
 
 ## はじめに
@@ -215,10 +211,3 @@ FileNotFoundException は指定されたファイルが見つからない場合�
 - [Aspose.Note を使用した Java で OneNote ページを PNG 画像にエクスポートする方法](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Aspose.Note for Java の Image Save Options を使用して OneNote を BMP 画像にエクスポート](/note/java/onenote-document-saving/save-to-bmp-image-using-image-save-options/)
 - [JPEG の DPI を上げる方法 – Aspose.Note で OneNote の出力画像解像度を設定](/note/java/onenote-document-saving/set-output-image-resolution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

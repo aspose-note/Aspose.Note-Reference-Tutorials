@@ -48,10 +48,6 @@ url: /ja/java/onenote-tag-operations/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote にタグを追加 – タグ付き OneNote ドキュメントを作成
 
 ## はじめに
@@ -174,14 +170,8 @@ A: ノードのタグコレクションを取得し、不要なタグを削除�
 **テスト環境:** Aspose.Note for Java（最新）  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [OneNote にタグを追加 - Aspose.Note](/note/java/onenote-tag-operations/add-tag/)
 - [OneNote にタグ付きテキストノードを追加 - Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Aspose.Note – Java で OneNote の画像にタグを追加](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

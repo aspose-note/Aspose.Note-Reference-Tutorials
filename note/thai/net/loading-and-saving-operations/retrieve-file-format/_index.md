@@ -48,10 +48,6 @@ url: /th/net/loading-and-saving-operations/retrieve-file-format/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจจับรูปแบบไฟล์ OneNote ด้วย Aspose.Note
 
 ## บทนำ
@@ -161,11 +157,3 @@ A: API จะคืนค่า `FileFormat.Unknown`; คุณควรแจ�
 - [วิธีโหลดเอกสาร OneNote ด้วย Aspose.Note for .NET](/note/net/loading-and-saving-operations/)
 - [ดึงข้อความจาก OneNote ด้วย Aspose.Note for .NET](/note/net/loading-and-saving-operations/extract-content/)
 - [บันทึกเอกสารเป็นรูปแบบ OneNote ใน Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

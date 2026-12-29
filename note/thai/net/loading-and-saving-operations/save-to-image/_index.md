@@ -67,10 +67,6 @@ url: /th/net/loading-and-saving-operations/save-to-image/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง OneNote เป็น BMP ด้วย Aspose.Note
 
 ## บทนำ
@@ -183,11 +179,3 @@ Console.WriteLine("\nOneNote document converted successfully to image in BMP for
 - [Convert OneNote Page Image with Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Convert Notebooks to Image in Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
 - [Save to Binary Image in Aspose.Note](/note/net/loading-and-saving-operations/save-to-binary-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

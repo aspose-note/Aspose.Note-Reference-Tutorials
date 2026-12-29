@@ -7,10 +7,6 @@ weight: 15
 url: /id/net/table-manipulation/extract-text-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Tabel di Aspose.Note
 
 ## Perkenalan
@@ -105,9 +101,3 @@ A4: Ya, Aspose.Note tersedia untuk berbagai platform dan bahasa pemrograman, ter
 ### Q5: Di mana saya dapat menemukan lebih banyak sumber daya dan dukungan untuk Aspose.Note?
 
  A5: Anda dapat menemukan dokumentasi ekstensif, tutorial, dan forum dukungan di[Aspose.Catatan forum](https://forum.aspose.com/c/note/28), memungkinkan Anda menjelajahi dan menyelesaikan pertanyaan atau masalah apa pun yang Anda temui selama pengembangan.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 24
 url: /th/net/text-manipulation/set-default-paragraph-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าลักษณะย่อหน้าเริ่มต้นใน Aspose.Note
 
 ## การแนะนำ
@@ -86,9 +82,3 @@ document.Save(Path.Combine("Your Document Directory", "SetDefaultParagraphStyle.
 ใช่ Aspose.Note ได้รับการอัปเดตเป็นประจำเพื่อให้แน่ใจว่าเข้ากันได้กับเฟรมเวิร์ก .NET ล่าสุด
 ### มีใบอนุญาตชั่วคราวสำหรับ Aspose.Note หรือไม่
  ใช่ คุณสามารถขอรับใบอนุญาตชั่วคราวสำหรับ Aspose.Note ได้จาก[ที่นี่](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/text-manipulation/create-title-ms-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre címet az MS Style segítségével az Aspose.Note-ban
 
 ## Bevezetés
@@ -86,9 +82,3 @@ Természetesen tovább testreszabhatja az oldalt az Aspose.Note for .NET API has
 Használja a C# kivételkezelési mechanizmusait a dokumentumkészítési folyamat során esetlegesen előforduló hibák észlelésére és kezelésére.
 ### Hol találok további példákat és dokumentációt az Aspose.Note for .NET-hez?
  Utal[Aspose.Note a .NET dokumentációhoz](https://reference.aspose.com/note/net/)részletes példákért és átfogó dokumentációért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

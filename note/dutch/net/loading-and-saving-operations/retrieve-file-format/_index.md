@@ -49,10 +49,6 @@ url: /nl/net/loading-and-saving-operations/retrieve-file-format/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OneNote-bestandsformaat detecteren met Aspose.Note
 
 ## Introductie
@@ -162,11 +158,3 @@ A: De API retourneert `FileFormat.Unknown`; je moet de gebruiker vragen het bron
 - [Hoe OneNote‑documenten laden met Aspose.Note voor .NET](/note/net/loading-and-saving-operations/)
 - [Tekst extraheren uit OneNote met Aspose.Note voor .NET](/note/net/loading-and-saving-operations/extract-content/)
 - [Document opslaan in OneNote‑formaat in Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

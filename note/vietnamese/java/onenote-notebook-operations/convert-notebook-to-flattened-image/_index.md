@@ -10,10 +10,6 @@ url: /vi/java/onenote-notebook-operations/convert-notebook-to-flattened-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Làm Phẳng Sổ Tay – Chuyển OneNote sang PNG
 
 ## Giới thiệu
@@ -146,10 +142,3 @@ A5: Bạn có thể tìm hỗ trợ và tài nguyên trên diễn đàn Aspose.N
 **Cập nhật lần cuối:** 2025-12-25  
 **Đã kiểm tra với:** Aspose.Note cho Java 26.4  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

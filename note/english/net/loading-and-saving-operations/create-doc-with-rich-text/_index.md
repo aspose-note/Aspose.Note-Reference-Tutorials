@@ -54,10 +54,6 @@ schemas:
       for community help and access documentation on the [website](https://reference.aspose.com/note/net/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Rich Text Document with Aspose.Note for .NET
 
 ## Introduction  
@@ -324,11 +320,3 @@ A: You can explore the [Aspose.Note forum](https://forum.aspose.com/c/note/28) f
 - [Create Document with Page Title in Aspose.Note](/note/net/loading-and-saving-operations/create-doc-with-page-title/)
 - [Save Document to OneNote Format in Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Text Manipulation in OneNote with Aspose.Note for .NET](/note/net/text-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

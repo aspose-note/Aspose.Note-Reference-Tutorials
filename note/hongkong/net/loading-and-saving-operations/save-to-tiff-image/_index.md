@@ -7,10 +7,6 @@ weight: 27
 url: /zh-hant/net/loading-and-saving-operations/save-to-tiff-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Note 中儲存為 TIFF 影像
 
 ## 介紹
@@ -137,9 +133,3 @@ A4：是的，您可以使用 Aspose.Note API 進行批次來自動執行轉換�
 ### Q5：Aspose.Note 有試用版嗎？
 
 A5：是的，您可以免費試用 Aspose.Note[這裡](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 30
 url: /vi/net/loading-and-saving-operations/specify-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ định tùy chọn lưu trong Aspose.Note
 
 ## Giới thiệu
@@ -100,9 +96,3 @@ Câu trả lời 4: Aspose.Note được thiết kế để xử lý các tài l
 ### Câu hỏi 5: Aspose.Note có cung cấp hỗ trợ và trợ giúp cho các nhà phát triển gặp phải sự cố không?
 
 Câu trả lời 5: Có, nhà phát triển có thể tìm kiếm trợ giúp và hỗ trợ từ nhóm hỗ trợ Aspose.Note thông qua diễn đàn hoặc bằng cách liên hệ trực tiếp với Aspose để giải quyết kịp thời mọi vấn đề hoặc thắc mắc.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/table-manipulation/compose-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre táblázatokat az Aspose segítségével.Megjegyzés
 
 ## Bevezetés
@@ -176,9 +172,3 @@ V1: Igen, testreszabhatja a különféle szempontokat, például a betűméretet
 ### 5. kérdés: Rendelkezésre áll műszaki támogatás az Aspose.Note felhasználói számára?
    
 5. válasz: Igen, az Aspose átfogó technikai támogatást nyújt fórumain és dedikált támogatási csatornáin keresztül.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

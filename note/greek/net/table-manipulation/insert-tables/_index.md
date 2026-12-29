@@ -7,10 +7,6 @@ weight: 16
 url: /el/net/table-manipulation/insert-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγάγετε πίνακες στα έγγραφα Aspose.Note
 
 ## Εισαγωγή
@@ -137,9 +133,3 @@ A4: Η ενσωμάτωση είναι απλή. απλά προσθέστε τ�
 ### Ε5: Το Aspose.Note προσφέρει υποστήριξη για διαφορετικές μορφές αρχείων;
 
 A5: Ναι, το Aspose.Note υποστηρίζει διάφορες μορφές αρχείων, συμπεριλαμβανομένων των μορφών OneNote (ONE), PDF, HTML και εικόνας για εξαγωγή και εισαγωγή εγγράφων.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -17,10 +17,6 @@ url: /tr/java/onenote-notebook-operations/read-rich-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metin Çıkarma onenote – Aspose.Note kullanarak OneNote Defterinden Zengin Metin Okuma
 
 ## Giriş
@@ -136,10 +132,3 @@ A5: Destek ve yardım için [Aspose.Note forum](https://forum.aspose.com/c/note/
 **Son Güncelleme:** 2026-04-24
 **Test Edildiği Sürüm:** Aspose.Note for Java 26.4
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

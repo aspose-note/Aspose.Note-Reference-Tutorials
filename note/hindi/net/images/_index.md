@@ -15,10 +15,6 @@ url: /hi/net/images/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote में इमेज डालें – OneNote इमेज मैनिपुलेशन में निपुण बनें
 
 ## परिचय
@@ -97,10 +93,3 @@ Aspose.Note for .NET में हाइपरलिंक के साथ इ�
 **अंतिम अपडेट:** 2026-04-06  
 **परीक्षित साथ:** Aspose.Note for .NET (latest release)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

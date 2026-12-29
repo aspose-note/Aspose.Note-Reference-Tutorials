@@ -66,10 +66,6 @@ url: /ja/java/onenote-page-manipulation/push-current-page-version/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote ページ バージョンの保存方法 – 現在のページ バージョンを OneNote にプッシュする
 
 このチュートリアルでは、Aspose.Note for Java を使用して現在のページ バージョンをプッシュすることで **OneNote ページ バージョンの保存方法** を学びます。コンプライアンスのための監査証跡、共同編集履歴、または信頼できるバックアップ戦略が必要な場合でも、以下の手順で OneNote ファイルの読み込み、履歴エントリの追加、ページのクローン作成、更新されたバージョンのプログラムによる永続化を行う方法を説明します。
@@ -186,11 +182,3 @@ A: コミュニティ支援のために [Aspose.Note フォーラム](https://fo
 - [Aspose.Note を使用した OneNote ページ履歴の変更方法](/note/java/onenote-page-manipulation/modify-page-history/)
 - [OneNote ページの背景変更 – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Aspose Note Java: OneNote ドキュメント操作](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

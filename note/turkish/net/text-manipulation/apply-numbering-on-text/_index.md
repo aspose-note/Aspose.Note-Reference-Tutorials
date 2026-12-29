@@ -7,10 +7,6 @@ weight: 12
 url: /tr/net/text-manipulation/apply-numbering-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta Metne Numaralandırma Uygula
 
 ## giriiş
@@ -87,9 +83,3 @@ Kesinlikle! Aspose.Note, sorunsuz bir geliştirme deneyimi için Visual Studio i
  Kesinlikle! Ücretsiz denemeyi keşfedebilirsiniz[Burada](https://releases.aspose.com/).
 ### 5. Aspose.Note için nereden destek alabilirim?
  Herhangi bir yardım veya soru için şu adresi ziyaret edin:[Aspose.Note forumu](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

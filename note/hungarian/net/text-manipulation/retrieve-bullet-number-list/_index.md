@@ -7,10 +7,6 @@ weight: 23
 url: /hu/net/text-manipulation/retrieve-bullet-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Felsorolás vagy számlista lekérése Aspose.Note szövegben
 
 ## Bevezetés
@@ -93,9 +89,3 @@ Igen, az Aspose.Note a OneNote formátumok széles skáláját támogatja, így 
 Feltérképezheti és segítséget kérhet a[Aspose.Note fórum](https://forum.aspose.com/c/note/28) az esetlegesen felmerülő kérdésekre vagy problémákra.
 ### Létezik az Aspose.Note ingyenes próbaverziója .NET-hez?
  Igen, elérheti az Aspose.Note .NET ingyenes próbaverzióját[itt](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

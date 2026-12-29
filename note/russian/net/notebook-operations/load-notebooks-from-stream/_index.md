@@ -7,10 +7,6 @@ weight: 19
 url: /ru/net/notebook-operations/load-notebooks-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка ноутбуков из потока в Aspose Note .NET
 
 ## Введение
@@ -98,9 +94,3 @@ notebook.LoadChildDocument(dataDir + "Sample1.one");
 ### Вопрос 5. Есть ли возможность временного лицензирования?
 
  О5: Да, вы можете получить временную лицензию[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /th/java/onenote-document-saving/use-keep-solid-objects-algorithm/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง OneNote เป็น PDF ด้วย Keep Solid Objects Algorithm
 
 ## บทนำ
@@ -164,11 +160,3 @@ A: คุณสามารถซื้อใบอนุญาตสำหร�
 - [สร้างเอกสาร OneNote ด้วย Java – บทแนะนำ Aspose Note Java](/note/java/onenote-document-manipulation/)
 - [ใช้ Aspose.Note for Java เพื่อบันทึก OneNote เป็น PNG พร้อมตัวเลือก – แปลงสมุดบันทึกเป็นภาพ](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
 - [แปลง OneNote เป็นข้อความธรรมดา – ดึงข้อความทั้งหมดด้วย Aspose.Note for Java](/note/java/onenote-text-manipulation/extract-all-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

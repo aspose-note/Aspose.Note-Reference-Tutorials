@@ -18,10 +18,6 @@ url: /hi/java/onenote-notebook-operations/read-rich-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सट्रैक्ट टेक्स्ट ऑननोट – Aspose.Note का उपयोग करके OneNote नोटबुक से रिच टेक्स्ट पढ़ें
 
 ## परिचय
@@ -136,10 +132,3 @@ A5: आप सपोर्ट और सहायता [Aspose.Note forum](http
 **अंतिम अपडेट:** 2026-04-24  
 **परीक्षित संस्करण:** Aspose.Note for Java 26.4  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

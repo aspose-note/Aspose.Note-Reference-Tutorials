@@ -9,10 +9,6 @@ url: /ar/java/onenote-text-manipulation/get-list-properties/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج خصائص القوائم في OneNote - Aspose.Note
 
 ## Introduction
@@ -141,10 +137,3 @@ System.out.println("Is italic: " + list.isItalic());
 **آخر تحديث:** 2026-03-08  
 **تم الاختبار مع:** Aspose.Note للغة Java (أحدث إصدار)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

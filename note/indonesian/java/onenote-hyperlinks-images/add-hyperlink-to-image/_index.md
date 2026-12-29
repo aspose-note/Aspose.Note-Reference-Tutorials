@@ -64,10 +64,6 @@ url: /id/java/onenote-hyperlinks-images/add-hyperlink-to-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Hyperlink ke Gambar di OneNote menggunakan Java
 
 ## Pendahuluan
@@ -242,11 +238,3 @@ Menambahkan **hyperlink ke gambar** di OneNote menggunakan Java adalah kemenanga
 - [Cara menambahkan gambar ke OneNote menggunakan Java](/note/java/onenote-hyperlinks-images/insert-image/)
 - [Cara menambahkan gambar ke OneNote menggunakan Java – Bangun Dokumen dan Sisipkan Gambar](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [Cara Menambahkan Teks Alternatif ke Gambar di OneNote menggunakan Java](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

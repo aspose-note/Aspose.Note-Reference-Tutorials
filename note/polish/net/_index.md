@@ -15,10 +15,6 @@ url: /pl/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić hiperłącze w OneNote przy użyciu Aspose.Note dla .NET
 
 ## Wprowadzenie
@@ -136,10 +132,3 @@ Twórz wizualnie atrakcyjne dokumenty przy użyciu Aspose.Note dla .NET! Przegl�
 Opanuj Aspose.Note dzięki zarządzaniu tagami. Dodawaj obrazy, tabele, węzły tekstowe i generuj notatki ze spotkań. Pobieraj szczegóły tagów i podnoś manipulację dokumentami.
 ### [Manipulacja tekstem](./text-manipulation/)
 Transformuj swoje dokumenty OneNote przy użyciu Aspose.Note dla .NET! Poznaj techniki manipulacji tekstem, od stosowania wypunktowań i numeracji po zmianę stylów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

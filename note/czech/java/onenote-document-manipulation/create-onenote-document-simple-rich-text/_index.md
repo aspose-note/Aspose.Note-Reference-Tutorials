@@ -88,10 +88,6 @@ url: /cs/java/onenote-document-manipulation/create-onenote-document-simple-rich-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte styl odstavce při vytváření dokumentu OneNote v Javě
 
 ## Úvod
@@ -296,10 +292,3 @@ Nyní jste viděli, jak **nastavit styl odstavce**, **přidat prvek osnovy** a *
 - [Jak uložit OneNote jako PDF pomocí Aspose.Note pro Java](/note/java/onenote-document-loading/load-save-format/)
 - [Naučte se převést OneNote do PDF pomocí Aspose.Note s PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Nastavit výchozí styl odstavce v OneNote – Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

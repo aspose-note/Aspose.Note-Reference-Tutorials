@@ -67,10 +67,6 @@ url: /zh-hant/net/loading-and-saving-operations/consequent-export-operations/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note 將 OneNote 儲存為 PDF
 
 ## 介紹
@@ -202,11 +198,3 @@ A: 前往 Aspose.Note [文件說明](https://docs.aspose.com/note/net/) 以及 A
 - [在 Aspose.Note 中儲存為 PDF](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [在 Aspose.Note 中將頁面範圍儲存為 PDF](/note/net/loading-and-saving-operations/save-range-pages-as-pdf/)
 - [在 Aspose Note .NET 中將筆記本轉換為 PDF](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /hu/java/onenote-document-loading/load-onenote-2007/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsük be a OneNote 2007 dokumentumokat Java-ban
 
 ## Bevezetés
@@ -202,11 +198,3 @@ V: Ideiglenes licenceket az Aspose ideiglenes licenc oldalán kaphat: [temporary
 - [OneNote konvertálása szöveggé és képek kinyerése a Document Visitor használatával – Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [Hogyan exportáljunk OneNote oldalt PNG képre Java-ban az Aspose.Note használatával](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Notebook objektum létrehozása Java – OneNote fájl betöltése opciókkal – Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

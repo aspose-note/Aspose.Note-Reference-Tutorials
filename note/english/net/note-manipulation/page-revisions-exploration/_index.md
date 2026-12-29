@@ -7,10 +7,6 @@ weight: 14
 url: /net/note-manipulation/page-revisions-exploration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Explore Page Revisions in Aspose.Note Documents
 
 ## Introduction
@@ -94,10 +90,3 @@ A4: You can request a temporary license from [this link](https://purchase.aspose
 ### Q5: Where can I find support for Aspose.Note for .NET?
 
 A5: You can find support and resources on the [Aspose.Note forum](https://forum.aspose.com/c/note/28).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /de/java/onenote-notebook-operations/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note OneNote-Notizbuch-Tutorial
 
 ## Einführung
@@ -166,10 +162,3 @@ Erfahren Sie, wie Sie **passwortgeschützte** Dokumente in OneNote mit Aspose.No
 - [Wie man OneNote liest – Rich Text aus OneNote-Notizbuch lesen – Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Passwortgeschütztes OneNote erstellen – Laden & Konvertieren (Java)](/note/java/onenote-document-loading/)
 - [Wie man Kindknoten in OneNote-Notizbuch hinzufügt – Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

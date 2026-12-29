@@ -7,10 +7,6 @@ weight: 14
 url: /sv/net/table-manipulation/extract-text-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från tabellrader i Aspose.Note
 
 ## Introduktion
@@ -104,9 +100,3 @@ S2: Absolut, Aspose.Note för .NET erbjuder omfattande formateringsalternativ f�
 ### F5: Kan jag prova Aspose.Note för .NET innan jag köper?
 
  S5: Visst, du kan utnyttja en gratis provperiod från[släpp sida](https://releases.aspose.com/) att utforska dess funktioner och möjligheter.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

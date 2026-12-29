@@ -7,10 +7,6 @@ weight: 26
 url: /th/net/loading-and-saving-operations/save-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเป็น PDF ใน Aspose.Note
 
 ## การแนะนำ
@@ -39,7 +35,6 @@ using Aspose.Note.Saving;
 ตอนนี้เราได้ครอบคลุมข้อกำหนดเบื้องต้นและนำเข้าเนมสเปซแล้ว เรามาดำเนินการบันทึกเอกสารเป็น PDF ในเค้าโครงหน้าต่างๆ กัน
 
 ## ขั้นตอนที่ 1: บันทึกเป็น PDF โดยใช้การตั้งค่าหน้าจดหมาย
-
 
 ```csharp
 public static void SaveToPdfUsingLetterPageSettings()
@@ -116,9 +111,3 @@ A1: ใช่ Aspose.Note รองรับฟีเจอร์และฟั
 ### Q5: ต้องการความช่วยเหลือเพิ่มเติมหรือไม่?
 
  A5: อย่าลังเลที่จะถามคำถามหรือขอการสนับสนุนในฟอรัม Aspose.Note[ที่นี่](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

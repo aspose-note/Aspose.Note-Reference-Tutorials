@@ -49,10 +49,6 @@ url: /es/java/onenote-tag-operations/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Añadir etiquetas a OneNote – Crear documento OneNote etiquetado
 
 ## Introducción
@@ -164,15 +160,8 @@ A: Recupere la colección de etiquetas del nodo, elimine la etiqueta no deseada 
 **Probado con:** Aspose.Note for Java (latest)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Añadir etiqueta en OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-tag/)
 - [Añadir nodo de texto con etiqueta en OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Añadir etiqueta a imagen en OneNote con Aspose.Note – Java](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -60,10 +60,6 @@ url: /fr/net/loading-and-saving-operations/save-range-pages-as-pdf/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer des pages PDF spécifiques avec Aspose.Note
 
 ## Introduction
@@ -186,11 +182,3 @@ R5 : Pour un support supplémentaire, de la documentation et des interactions 
 - [Convertir des blocs‑notes en PDF avec Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Convertir des blocs‑notes en PDF avec options dans Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Convertir l’image d’une page OneNote avec Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

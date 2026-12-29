@@ -51,10 +51,6 @@ url: /cs/java/onenote-tag-operations/add-text-node-with-tag/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat značku do dokumentu OneNote přidáním textového uzlu pomocí Aspose.Note
 
 ## Úvod
@@ -219,11 +215,3 @@ A: Dokumentace je k dispozici na stránce [Aspose.Note Java API documentation](h
 - [Přidat značky do OneNote – Vytvořit označený dokument OneNote pomocí Aspose.Note](/note/java/onenote-tag-operations/)
 - [Vygenerovat šablonu zápisu schůzky s Aspose.Note pro Java – Vytvořit osnovu v OneNote](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
 - [Vytvořit dokument OneNote v Javě – Aspose Note Java tutoriál](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

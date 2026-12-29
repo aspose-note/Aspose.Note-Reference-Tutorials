@@ -15,10 +15,6 @@ url: /cs/net/images/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení obrázku do OneNote – Ovládání manipulace s obrázky v OneNote
 
 ## Úvod
@@ -97,10 +93,3 @@ Naučte se plynule vkládat obrázky do dokumentů Aspose.Note pomocí .NET pro 
 **Poslední aktualizace:** 2026-04-06  
 **Testováno s:** Aspose.Note for .NET (latest release)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

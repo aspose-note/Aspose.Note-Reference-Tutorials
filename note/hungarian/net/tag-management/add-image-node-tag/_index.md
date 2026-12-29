@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/tag-management/add-image-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képcsomópont hozzáadása címkével az Aspose.Note-ban
 
 ## Bevezetés
@@ -116,9 +112,3 @@ Az alábbi lépések követésével zökkenőmentesen hozzáadhat egy képcsomó
 ### 5. kérdés: Vannak-e korlátozások a hozzáadható képek méretére vagy formátumára vonatkozóan?
 
 5. válasz: Az Aspose.Note a képformátumok széles skáláját támogatja, és nem szab szigorú korlátozásokat a képméretre vonatkozóan, lehetővé téve, hogy változatos látványelemeket építsen be dokumentumaiba.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

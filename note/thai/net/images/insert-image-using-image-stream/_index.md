@@ -16,10 +16,6 @@ url: /th/net/images/insert-image-using-image-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มรูปภาพไปยัง OneNote ผ่าน Image Stream ด้วย Aspose.Note
 
 ## บทนำ
@@ -168,10 +164,3 @@ doc.Save(dataDir + "BuildDocAndInsertImageUsingImageStream_out.one");
 **อัปเดตล่าสุด:** 2026-04-13  
 **ทดสอบกับ:** Aspose.Note 24.11 สำหรับ .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

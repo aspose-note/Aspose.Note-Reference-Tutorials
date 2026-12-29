@@ -63,10 +63,6 @@ url: /de/java/onenote-table-manipulation/change-table-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilenhintergrundfarbe in OneNote-Tabellen festlegen – Aspose.Note
 
 ## Einleitung
@@ -192,10 +188,3 @@ A: Sie können die Bibliothek über die [Aspose.Note‑Kaufseite](https://purcha
 - [Zellenhintergrundfarbe in OneNote festlegen – Aspose.Note](/note/java/onenote-table-manipulation/setting-cell-background-color/)
 - [Zeilentext aus Tabelle im OneNote-Dokument extrahieren – Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Tabellenzeile in Java einfügen – Tabellenknoten mit Tag in OneNote hinzufügen – Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

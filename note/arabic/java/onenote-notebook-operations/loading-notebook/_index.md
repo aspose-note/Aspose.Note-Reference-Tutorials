@@ -63,10 +63,6 @@ url: /ar/java/onenote-notebook-operations/loading-notebook/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند OneNote Java – تحميل دفتر الملاحظات باستخدام Aspose.Note
 
 ## مقدمة
@@ -203,11 +199,3 @@ A5: نعم، يمكنك طلب ترخيص مؤقت **[here](https://purchase.asp
 - [كيفية إنشاء دفتر ملاحظات OneNote - Aspose.Note](/note/java/onenote-notebook-operations/create-notebook/)
 - [إنشاء كائن دفتر ملاحظات وتحميل ملف OneNote مع الخيارات - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [تحميل دفتر ملاحظات OneNote فورًا – Aspose.Note for Java](/note/java/onenote-notebook-operations/load-notebook-instantly/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 28
 url: /fr/net/loading-and-saving-operations/save-using-specified-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer en utilisant les polices spécifiées dans Aspose.Note
 
 ## Introduction
@@ -137,9 +133,3 @@ A4 : Oui, Aspose.Note permet d'intégrer des polices pour garantir la portabili
 ### Q5 : Où puis-je obtenir de l'aide supplémentaire concernant Aspose.Note ?
 
  A5 : Pour une assistance supplémentaire ou un support technique, vous pouvez visiter le[Forum Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

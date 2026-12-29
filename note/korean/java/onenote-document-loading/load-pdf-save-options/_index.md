@@ -67,10 +67,6 @@ url: /ko/java/onenote-document-loading/load-pdf-save-options/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note와 PdfSaveOptions를 사용하여 OneNote를 PDF로 변환하기
 
 ## 소개
@@ -190,10 +186,3 @@ A: Aspose 커뮤니티 포럼은 질문하기에 좋은 장소입니다: [Aspose
 - [Aspose.Note for Java를 사용하여 페이지 설정으로 OneNote를 PDF로 변환하기](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [옵션을 사용하여 OneNote를 PDF로 변환 - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [Aspose.Note for Java를 사용하여 옵션으로 OneNote를 PNG로 저장 – 노트북을 이미지로 변환](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

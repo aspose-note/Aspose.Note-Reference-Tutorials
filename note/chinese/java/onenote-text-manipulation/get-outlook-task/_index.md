@@ -8,10 +8,6 @@ url: /zh/java/onenote-text-manipulation/get-outlook-task/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 OneNote Outlook 任务中提取任务
 
 ## 介绍
@@ -129,10 +125,3 @@ A: 前往 [here](https://purchase.aspose.com/temporary-license/) 获取临时许
 **最后更新：** 2026-03-27  
 **测试环境：** Aspose.Note for Java 24.11（撰写时最新）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ url: /nl/net/loading-and-saving-operations/save-range-pages-as-pdf/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specifieke pagina's pdf opslaan met Aspose.Note
 
 ## Inleiding
@@ -190,11 +186,3 @@ A5: Voor extra ondersteuning, documentatie en community‑interactie kun je het 
 - [Notitieblokken naar PDF converteren in Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Notitieblokken naar PDF converteren met opties in Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [OneNote-pagina-afbeelding converteren met Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

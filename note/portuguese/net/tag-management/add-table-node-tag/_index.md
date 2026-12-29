@@ -7,10 +7,6 @@ weight: 11
 url: /pt/net/tag-management/add-table-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar nó de tabela com tag em Aspose.Note
 
 ## Introdução
@@ -143,9 +139,3 @@ A4: Sim, Aspose.Note oferece suporte para criptografia de documentos do OneNote 
 ### Q5: O suporte técnico está disponível para usuários do Aspose.Note?
 
  A5: Sim, o suporte técnico é fornecido através dos fóruns Aspose[aqui](https://forum.aspose.com/c/note/28), onde você pode buscar ajuda de especialistas.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /ru/net/table-manipulation/set-cell-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установите цвет фона ячейки в таблицах Aspose.Note
 
 ## Введение
@@ -128,9 +124,3 @@ A4: Aspose.Note для .NET специально предназначен для
 ### Вопрос 5. Где я могу найти дополнительные ресурсы и поддержку Aspose.Note для .NET?
 
  A5: Вы можете изучить[Документация Aspose.Note](https://reference.aspose.com/note/net/) подробные ссылки и примеры API. Кроме того, вы можете обратиться за помощью к сообществу Aspose на сайте[Форум Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /cs/java/onenote-document-loading/load-onenote-2007/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst dokumenty OneNote 2007 v Javě
 
 ## Úvod
@@ -197,10 +193,3 @@ A: Dočasné licence jsou poskytovány prostřednictvím stránky dočasné lice
 - [Převod OneNote na text a extrakce obrázků pomocí Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [Jak exportovat stránku OneNote do PNG obrázku v Javě pomocí Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Vytvoření objektu Notebook v Javě – Načtení souboru OneNote s možnostmi - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

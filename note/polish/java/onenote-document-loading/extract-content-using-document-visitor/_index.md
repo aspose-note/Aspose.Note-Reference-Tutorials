@@ -72,10 +72,6 @@ url: /pl/java/onenote-document-loading/extract-content-using-document-visitor/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować OneNote na tekst i wyodrębnić obrazy w Javie
 
 ## Wprowadzenie
@@ -261,10 +257,3 @@ O: Po tym, jak `myConverter.GetText()` zwróci `String`, zapisz go do pliku uży
 - [Wyodrębnij tekst OneNote – odczytaj sformatowany tekst z notatnika OneNote przy użyciu Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Jak wyodrębnić tekst OneNote z strony – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [Naucz się konwertować OneNote na PDF przy użyciu Aspose.Note i PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

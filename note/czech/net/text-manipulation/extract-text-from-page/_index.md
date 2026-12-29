@@ -7,10 +7,6 @@ weight: 17
 url: /cs/net/text-manipulation/extract-text-from-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahujte text ze stránky v Aspose.Note
 
 ## Úvod
@@ -67,9 +63,3 @@ Odpověď: Implementujte mechanismy zpracování chyb pomocí bloků try-catch, 
 Odpověď: Ano, Aspose.Note poskytuje komplexní možnosti úprav, které vám umožňují upravit a uložit dokument po extrakci textu.
 ### Otázka: Kde mohu hledat další podporu nebo pomoc?
  A: Navštivte[Fórum Aspose.Note](https://forum.aspose.com/c/note/28) pro komunitní podporu a diskuse.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

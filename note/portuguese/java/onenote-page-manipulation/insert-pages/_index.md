@@ -67,10 +67,6 @@ url: /pt/java/onenote-page-manipulation/insert-pages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar páginas ao OneNote - Aspose.Note
 
 ## Introdução
@@ -238,14 +234,7 @@ A: Sim. Você pode definir margens da página, cores de fundo, fontes padrão e 
 **Testado com:** Aspose.Note para Java 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais relacionados
 
 - [Definir título da página no estilo Microsoft OneNote - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
 - [Tutorial Java Aspose - Obter informações sobre páginas no OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -33,10 +33,6 @@ url: /sv/net/licensing/apply-license-embedded-resource/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in licens – Använd Aspose.Note-licens från inbäddad resurs
 
 ## Introduktion
@@ -138,17 +134,11 @@ A: Du kan köpa Aspose.Note-licenser [här](https://purchase.aspose.com/buy).
 **Testad med:** Aspose.Note 24.11 for .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Applicera Aspose.Note-licens från sökväg](/note/net/licensing/apply-license-from-path/)
 - [Applicera Aspose.Note-licens med FileStream](/note/net/licensing/apply-license-using-filestream/)
 - [Behärska Aspose.Note-licensiering för OneNote-integration](/note/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 license.SetLicense("Aspose.Note.lic");

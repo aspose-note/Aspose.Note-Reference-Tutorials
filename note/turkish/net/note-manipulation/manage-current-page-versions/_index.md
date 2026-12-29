@@ -7,10 +7,6 @@ weight: 17
 url: /tr/net/note-manipulation/manage-current-page-versions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta Mevcut Sayfa Sürümlerini Gönderin ve Yönetin
 
 ## giriiş
@@ -96,9 +92,3 @@ Cevap4: Evet, Aspose.Note for .NET, OneNote belgelerinin bölümlerini, not deft
 ### S5: Aspose.Note for .NET'i kullanarak sayfa sürümlerini aktarma işlemini otomatikleştirebilir miyim?
 
 A5: Kesinlikle! Aspose.Note for .NET, sürüm kontrolünü uygulamalarınıza sorunsuz bir şekilde entegre etmenize olanak tanıyan güçlü otomasyon özellikleri sunar.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

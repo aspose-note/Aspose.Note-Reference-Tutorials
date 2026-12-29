@@ -61,10 +61,6 @@ url: /id/java/onenote-java-integration/attach-file-and-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen OneNote Java: Lampirkan File dan Atur Ikon
 
 OneNote adalah alat populer untuk mencatat dan mengatur informasi, dan dengan **Aspose.Note for Java** Anda dapat **membuat dokumen OneNote Java** secara programatis. Dalam tutorial ini kami akan memandu Anda cara melampirkan file dan mengatur ikon khusus, sehingga catatan Anda terlihat rapi dan langsung dikenali. Pada akhir tutorial Anda akan memahami mengapa pendekatan ini menghemat waktu dan bagaimana ia terintegrasi dengan bersih ke dalam proyek Java apa pun.
@@ -226,11 +222,3 @@ Aspose.Note mendukung **lebih dari 50** format input dan output, dapat menangani
 - [Atur Gaya Paragraf saat Membuat Dokumen OneNote dalam Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Cara Menyimpan Dokumen OneNote dengan Aspose.Note untuk Java](/note/java/onenote-document-saving/)
 - [Cara membuat dokumen onenote java – Bangun Dokumen dan Sisipkan Gambar dengan Stream](/note/java/onenote-hyperlinks-images/build-doc-insert-image-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

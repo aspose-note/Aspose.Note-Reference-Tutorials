@@ -7,10 +7,6 @@ weight: 11
 url: /pt/net/table-manipulation/compose-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compor tabelas com Aspose.Note
 
 ## Introdução
@@ -176,9 +172,3 @@ A4: Sim, você pode preencher tabelas dinamicamente buscando dados de bancos de 
 ### Q5: O suporte técnico está disponível para usuários do Aspose.Note?
    
 R5: Sim, a Aspose fornece suporte técnico abrangente por meio de seus fóruns e canais de suporte dedicados.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

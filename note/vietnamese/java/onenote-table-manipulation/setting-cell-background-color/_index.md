@@ -10,10 +10,6 @@ url: /vi/java/onenote-table-manipulation/setting-cell-background-color/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng bảng OneNote: Đặt màu nền cho ô
 
 ## Giới thiệu
@@ -124,10 +120,3 @@ Chúc mừng! Bạn đã học thành công cách thực hiện **định dạng
 **Cập nhật lần cuối:** 2026-03-05  
 **Được kiểm tra với:** Aspose.Note for Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

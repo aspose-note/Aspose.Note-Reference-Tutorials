@@ -69,10 +69,6 @@ url: /zh-hant/java/onenote-document-loading/extract-content-using-document-visit
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 OneNote 轉換為文字並擷取影像
 
 ## 介紹
@@ -255,11 +251,3 @@ A: 在 `myConverter.GetText()` 回傳 `String` 後，使用標準 Java I/O（`Fi
 - [抽取 OneNote 文字 – 使用 Aspose.Note 讀取 OneNote 筆記本的富文字](/note/java/onenote-notebook-operations/read-rich-text/)
 - [如何從頁面抽取 OneNote 文字 – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [學習使用 Aspose.Note 及 PdfSaveOptions 將 OneNote 轉換為 PDF](/note/java/onenote-document-loading/load-pdf-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

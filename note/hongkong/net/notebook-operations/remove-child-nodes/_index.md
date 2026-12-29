@@ -7,10 +7,6 @@ weight: 24
 url: /zh-hant/net/notebook-operations/remove-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除 Aspose Note .NET 中的子節點
 
 ## 介紹
@@ -98,9 +94,3 @@ A4：當然！ Aspose.Note 提供了在 OneNote 檔案中建立、讀取和修�
 ### Q5：在哪裡可以找到 Aspose.Note 的額外支援？
 
  A5：如需進一步幫助或查詢，您可以訪問[Aspose.Note 論壇](https://forum.aspose.com/c/note/28)專家和其他開發人員可以提供協助。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ url: /ru/java/onenote-document-loading/extract-content-using-document-visitor/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать OneNote в текст и извлекать изображения в Java
 
 ## Введение
@@ -258,11 +254,3 @@ A: После того как `myConverter.GetText()` вернёт `String`, з�
 - [Извлечение текста OneNote – Чтение форматированного текста из блокнота OneNote с помощью Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Как извлечь текст OneNote со страницы – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [Изучите, как конвертировать OneNote в PDF с помощью Aspose.Note и PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

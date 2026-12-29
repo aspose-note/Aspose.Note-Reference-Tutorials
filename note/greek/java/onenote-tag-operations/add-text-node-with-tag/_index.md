@@ -52,10 +52,6 @@ url: /el/java/onenote-tag-operations/add-text-node-with-tag/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε ετικέτα σε ένα έγγραφο OneNote προσθέτοντας έναν κόμβο κειμένου χρησιμοποιώντας το Aspose.Note
 
 ## Εισαγωγή
@@ -220,11 +216,3 @@ doc.save(dataDir + "AddTextNodeWithTag_out.one");
 - [Προσθήκη ετικετών στο OneNote – Δημιουργία Εγγράφου OneNote με Ετικέτες με το Aspose.Note](/note/java/onenote-tag-operations/)
 - [Δημιουργία προτύπου σημειώσεων συνάντησης με Aspose.Note for Java – Δημιουργία Outline στο OneNote](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
 - [Δημιουργία εγγράφου OneNote Java – Εκπαίδευση Aspose Note Java](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

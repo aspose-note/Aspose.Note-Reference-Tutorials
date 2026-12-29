@@ -49,10 +49,6 @@ url: /ja/net/licensing/apply-license-using-filestream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # FileStream を使用した Aspose.Note ライセンス オブジェクトの初期化
 
 ## はじめに
@@ -158,15 +154,8 @@ A: はい、一時ライセンスは [こちら](https://purchase.aspose.com/tem
 **テスト環境:** Aspose.Note 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [埋め込みリソースから Aspose.Note ライセンスを適用する](/note/net/licensing/apply-license-embedded-resource/)
 - [OneNote 統合のための Aspose.Note ライセンスのマスター](/note/net/licensing/)
 - [Aspose.Note の従量課金ライセンス](/note/net/licensing/metered-licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

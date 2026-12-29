@@ -60,10 +60,6 @@ url: /ar/java/onenote-document-saving/save-document-to-onenote-format-using-save
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف OneNote بجافا باستخدام Aspose.Note
 
 ## حفظ مستند OneNote بجافا – مقدمة
@@ -175,10 +171,3 @@ A5: نعم، يمكنك الحصول على ترخيص مؤقت لـ Aspose.Note
 - [تحميل ملف OneNote باستخدام جافا: استخدم Aspose.Note لتحميل مستندات OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [save onenote java: حفظ مستند OneNote باستخدام OneSaveOptions - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [إنشاء مستند OneNote بجافا – درس Aspose Note لجافا](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

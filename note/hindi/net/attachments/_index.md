@@ -7,10 +7,6 @@ weight: 21
 url: /hi/net/attachments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote दस्तावेज़ों में फ़ाइल अनुलग्नक और पुनर्प्राप्ति
 
 ## परिचय
@@ -43,9 +39,3 @@ url: /hi/net/attachments/
 जानें कि .NET के लिए Aspose.Note का उपयोग करके प्रोग्रामेटिक रूप से Microsoft OneNote दस्तावेज़ों में फ़ाइलें कैसे संलग्न करें। इस व्यापक ट्यूटोरियल के साथ अपनी विकास प्रक्रिया को सरल बनाएं।
 ### [Aspose.Note के साथ संलग्न फ़ाइलें पुनर्प्राप्त करें](./retrieve-attached-files/)
 .NET के लिए Aspose.Note का उपयोग करके Microsoft OneNote दस्तावेज़ों से संलग्न फ़ाइलों को पुनर्प्राप्त करने का तरीका जानें। लोड करने, नोड्स प्राप्त करने और अनुलग्नकों के माध्यम से पुनरावृत्त करने के लिए चरणों का पालन करें।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

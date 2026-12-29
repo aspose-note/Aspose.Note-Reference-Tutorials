@@ -14,10 +14,6 @@ url: /ja/net/images/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote に画像を挿入 – OneNote 画像操作のマスター
 
 ## はじめに
@@ -96,10 +92,3 @@ Aspose.Note for .NET でハイパーリンク付き画像を簡単に挿入す�
 **最終更新日:** 2026-04-06  
 **テスト環境:** Aspose.Note for .NET (latest release)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

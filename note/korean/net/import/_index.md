@@ -70,10 +70,6 @@ url: /ko/net/import/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일 추가 – Aspose.Note를 사용한 OneNote 가져오기
 
 ## 소개
@@ -157,8 +153,3 @@ A: 예, 생성된 .one 파일은 데스크톱 클라이언트와 온라인 OneNo
 - [Aspose.Note에 PDF 문서 가져오기](/note/net/import/import-pdf-documents/)
 - [Aspose Note .NET에서 노트북을 PDF로 변환](/note/net/notebook-operations/convert-to-pdf/)
 - [Aspose.Note for .NET을 사용한 OneNote 문서 조작](/note/net/loading-and-saving-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

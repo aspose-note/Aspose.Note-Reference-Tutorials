@@ -7,10 +7,6 @@ weight: 16
 url: /ru/net/note-manipulation/efficient-page-cloning/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Эффективное клонирование страниц с помощью Aspose.Note
 
 ## Введение
@@ -96,9 +92,3 @@ A2: Aspose.Note в первую очередь ориентирован на р�
 ### В5: Где я могу получить поддержку, если у меня возникнут какие-либо проблемы при использовании Aspose.Note?
 
  A5: Вы можете получить поддержку на форуме Aspose.Note.[здесь](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

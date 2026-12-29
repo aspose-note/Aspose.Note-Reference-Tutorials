@@ -7,10 +7,6 @@ weight: 17
 url: /id/net/notebook-operations/create-notebooks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Notebook di Aspose Note .NET
 
 ## Perkenalan
@@ -103,12 +99,3 @@ A4: Ya, Anda dapat memperoleh lisensi sementara dari situs web Aspose:[Lisensi S
 ### Q5: Di mana saya dapat menemukan dokumentasi komprehensif untuk Aspose.Note untuk .NET?
 
  A5: Anda dapat merujuk ke dokumentasi yang tersedia di:[Dokumentasi](https://reference.aspose.com/note/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

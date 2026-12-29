@@ -40,10 +40,6 @@ url: /el/java/onenote-image-alternative-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κάντε το OneNote Προσβάσιμο με Java – Εναλλακτικό Κείμενο Εικόνας
 
 ## Εισαγωγή
@@ -133,15 +129,8 @@ A: Οποιαδήποτε πρόσφατη έκδοση που υποστηρί�
 **Δοκιμή Με:** Aspose.Note Java API (latest stable release)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Σεμινάρια
 
 - [Δημιουργία Εγγράφου OneNote με Aspose.Note για Java – Εκτενείς Οδηγοί](/note/java/)
 - [Πώς να Αποθηκεύσετε Έγγραφα OneNote με Aspose.Note για Java](/note/java/onenote-document-saving/)
 - [Πώς να Αποθηκεύσετε OneNote ως PDF με Aspose.Note για Java](/note/java/onenote-document-loading/load-save-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

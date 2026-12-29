@@ -71,10 +71,6 @@ url: /tr/net/import/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyalarını Ekleyin – Aspose.Note ile OneNote'a İçe Aktarın
 
 ## Giriş
@@ -161,8 +157,3 @@ C: Evet, oluşturulan .one dosyaları hem masaüstü istemcisi hem de çevrimiç
 - [PDF Belgelerini Aspose.Note'a İçe Aktarın](/note/net/import/import-pdf-documents/)
 - [Aspose Note .NET'te Defterleri PDF'e Dönüştür](/note/net/notebook-operations/convert-to-pdf/)
 - [Aspose.Note for .NET ile OneNote Belge Manipülasyonu](/note/net/loading-and-saving-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

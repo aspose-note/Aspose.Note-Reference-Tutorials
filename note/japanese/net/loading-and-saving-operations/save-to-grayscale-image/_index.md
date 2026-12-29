@@ -63,10 +63,6 @@ url: /ja/net/loading-and-saving-operations/save-to-grayscale-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote を PNG に変換し、グレースケール画像として保存する方法
 
 ## はじめに
@@ -179,11 +175,3 @@ A: Aspose ライセンシングページにアクセスし、一時ライセン�
 - [Aspose.Note で画像として保存](/note/net/loading-and-saving-operations/save-to-image/)
 - [Aspose.Note で OneNote ページ画像を変換](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Aspose Note .NET でノートブックを画像に変換](/note/net/notebook-operations/convert-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

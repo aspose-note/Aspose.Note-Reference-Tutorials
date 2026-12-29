@@ -7,10 +7,6 @@ weight: 18
 url: /hu/net/note-manipulation/roll-back-document-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Változatok visszaállítása az Aspose.Note dokumentumokban
 
 ## Bevezetés
@@ -105,9 +101,3 @@ Ebben az oktatóanyagban megvizsgáltuk, hogyan lehet visszaállítani az Aspose
 ### 5. kérdés: Az Aspose.Note támogatást nyújt, ha bármilyen problémába ütközöm a visszaállítási folyamat során?
 
  5. válasz: Igen, az Aspose dedikált támogatást nyújt fórumaikon keresztül. Meglátogathatja a[Aspose.Note fórum](https://forum.aspose.com/c/note/28) segítségért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

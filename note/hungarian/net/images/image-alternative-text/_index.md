@@ -14,10 +14,6 @@ url: /hu/net/images/image-alternative-text/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá alternatív szöveget a képekhez az Aspose.Note-ban
 
 ## Bevezetés
@@ -153,10 +149,3 @@ Az alternatív szöveg hozzáadása a képekhez egy kis lépés, amely nagy kül
 **Last Updated:** 2026-04-09  
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

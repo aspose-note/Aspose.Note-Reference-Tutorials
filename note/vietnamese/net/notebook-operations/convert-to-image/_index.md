@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/notebook-operations/convert-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi sổ ghi chép thành hình ảnh trong Aspose Note .NET
 
 ## Giới thiệu
@@ -87,9 +83,3 @@ Câu trả lời 2: Có, ngoài hình ảnh, Aspose.Note for .NET còn hỗ tr�
 ### Câu hỏi 5: Tôi có thể sử dụng Aspose.Note cho .NET trong các dự án thương mại không?
 
  Câu trả lời 5: Có, bạn có thể mua giấy phép từ[đây](https://purchase.aspose.com/buy) sử dụng Aspose.Note for .NET trong các dự án thương mại.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

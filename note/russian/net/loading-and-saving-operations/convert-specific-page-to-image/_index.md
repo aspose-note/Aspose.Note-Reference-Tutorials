@@ -54,10 +54,6 @@ url: /ru/net/loading-and-saving-operations/convert-specific-page-to-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование изображения страницы OneNote с помощью Aspose.Note
 
 ## Введение
@@ -199,14 +195,7 @@ A: Да — укажите `SaveFormat.Png` в `ImageSaveOptions` и вызов�
 **Tested With:** Aspose.Note 23.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебники
 
 - [Преобразовать блокноты в изображение в Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
 - [Извлечь информацию о странице с помощью Aspose.Note для .NET](/note/net/note-manipulation/extract-page-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

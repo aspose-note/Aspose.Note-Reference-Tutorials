@@ -87,10 +87,6 @@ url: /ko/java/onenote-document-manipulation/create-onenote-document-simple-rich-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 OneNote 문서를 만들 때 단락 스타일 설정
 
 ## 소개
@@ -293,11 +289,3 @@ A: 공식 Aspose.Note 문서와 [지원 포럼](https://forum.aspose.com/c/note/
 - [Aspose.Note for Java를 사용하여 OneNote를 PDF로 저장하는 방법](/note/java/onenote-document-loading/load-save-format/)
 - [PdfSaveOptions를 사용하여 Aspose.Note로 OneNote를 PDF로 변환하는 방법](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [OneNote에서 기본 단락 스타일 설정 - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

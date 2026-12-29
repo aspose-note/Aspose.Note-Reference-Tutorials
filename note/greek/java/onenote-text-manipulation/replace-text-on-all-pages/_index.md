@@ -84,10 +84,6 @@ url: /el/java/onenote-text-manipulation/replace-text-on-all-pages/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση OneNote ως PDF και αντικατάσταση κειμένου σε όλες τις σελίδες – Aspose.Note
 
 ## Εισαγωγή
@@ -222,11 +218,3 @@ A: Ναι, μπορείτε να αγοράσετε το Aspose.Note for Java α
 - [Χρήση Aspose.Note for Java για αποθήκευση OneNote ως PDF με καθορισμένο σύστημα γραμματοσειρών](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [Αποθήκευση PDF συγκεκριμένων σελίδων στο OneNote – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [Μετατροπή OneNote σε PDF χρησιμοποιώντας ρυθμίσεις σελίδας με Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

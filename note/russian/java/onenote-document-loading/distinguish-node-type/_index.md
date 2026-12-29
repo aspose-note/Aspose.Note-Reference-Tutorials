@@ -72,10 +72,6 @@ url: /ru/java/onenote-document-loading/distinguish-node-type/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить файлы OneNote и получить тип узла в Java
 
 ## Введение
@@ -194,10 +190,3 @@ A: Yes, you can explore the features of Aspose.Note for Java with a free trial a
 - [Конвертировать OneNote в обычный текст – извлечь весь текст с помощью Aspose.Note for Java](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Конвертировать OneNote в PDF с использованием настроек страницы с Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Конвертировать OneNote в текст и извлекать изображения с помощью Document Visitor – Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

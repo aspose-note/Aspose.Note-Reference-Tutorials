@@ -7,10 +7,6 @@ weight: 26
 url: /hu/net/notebook-operations/write-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Írjon jelszóval védett dokumentumokat az Aspose Note .NET-ben
 
 ## Bevezetés
@@ -96,9 +92,3 @@ Ebben az oktatóanyagban megvizsgáltuk a jelszóval védett dokumentumok létre
 ### 5. kérdés: Rendelkezésre áll műszaki támogatás az Aspose.Note for .NET számára?
 
  V5: Igen, a technikai támogatás a következőn keresztül érhető el[Aspose.Note fórum](https://forum.aspose.com/c/note/28), ahol szakértőktől kérhet segítséget és útmutatást.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

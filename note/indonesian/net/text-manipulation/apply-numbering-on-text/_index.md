@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/text-manipulation/apply-numbering-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Penomoran pada Teks di Aspose.Note
 
 ## Perkenalan
@@ -87,9 +83,3 @@ Sangat! Aspose.Note terintegrasi secara mulus dengan Visual Studio untuk pengala
  Tentu! Anda dapat menjelajahi uji coba gratis[Di Sini](https://releases.aspose.com/).
 ### 5. Di mana saya bisa mendapatkan dukungan untuk Aspose.Note?
  Untuk bantuan atau pertanyaan apa pun, kunjungi[Aspose.Catatan forum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

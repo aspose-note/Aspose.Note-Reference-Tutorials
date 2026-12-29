@@ -64,10 +64,6 @@ url: /th/net/loading-and-saving-operations/create-onenote-doc-save-to-html/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก OneNote เป็น HTML ด้วย Aspose.Note
 
 ## บทนำ
@@ -311,11 +307,3 @@ public static void SaveAsHTMLToMemoryStreamWithCallBacksToSaveResources()
 - [โหลดเอกสาร OneNote ใน Aspose.Note](/note/net/loading-and-saving-operations/load-onenote-document/)
 - [แปลงสมุดบันทึกเป็น PDF ใน Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Aspose.Note สำหรับ .NET การเชื่อมโยงและการบูรณาการ OneNote](/note/net/hyperlinks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

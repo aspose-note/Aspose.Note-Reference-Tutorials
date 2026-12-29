@@ -10,10 +10,6 @@ url: /vi/java/onenote-text-manipulation/get-outlook-task/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Trích Xuất Nhiệm Vụ từ OneNote Outlook Tasks
 
 ## Introduction
@@ -131,10 +127,3 @@ Bạn đã nắm vững **cách trích xuất nhiệm vụ** từ OneNote bằng
 **Last Updated:** 2026-03-27  
 **Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ko/java/onenote-table-manipulation/setting-cell-background-color/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 테이블 서식 지정: 셀 배경색 설정
 
 ## 소개
@@ -123,10 +119,3 @@ A: 라이브러리를 [여기](https://purchase.aspose.com/buy)에서 구매할 
 **마지막 업데이트:** 2026-03-05  
 **테스트 환경:** Aspose.Note for Java 24.11 (작성 시 최신 버전)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

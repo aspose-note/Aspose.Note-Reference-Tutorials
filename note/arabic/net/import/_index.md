@@ -70,10 +70,6 @@ url: /ar/net/import/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إلحاق ملفات PDF – الاستيراد إلى OneNote باستخدام Aspose.Note
 
 ## مقدمة
@@ -160,8 +156,3 @@ A: نعم، ملفات .one المُولدة متوافقة تمامًا مع ك
 - [استيراد مستندات PDF إلى Aspose.Note](/note/net/import/import-pdf-documents/)
 - [تحويل الدفاتر إلى PDF في Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [معالجة مستندات OneNote باستخدام Aspose.Note لـ .NET](/note/net/loading-and-saving-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

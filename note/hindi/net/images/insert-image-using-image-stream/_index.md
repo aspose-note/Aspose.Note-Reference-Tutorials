@@ -16,10 +16,6 @@ url: /hi/net/images/insert-image-using-image-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote में छवि जोड़ें इमेज स्ट्रीम के माध्यम से Aspose.Note का उपयोग करके
 
 ## परिचय
@@ -166,10 +162,3 @@ doc.Save(dataDir + "BuildDocAndInsertImageUsingImageStream_out.one");
 **अंतिम अपडेट:** 2026-04-13  
 **परीक्षित संस्करण:** Aspose.Note 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

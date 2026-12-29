@@ -73,10 +73,6 @@ url: /ar/java/onenote-document-loading/create-onenote-save-to-html/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل OneNote إلى HTML وتصدير الخطوط في Java
 
 ## مقدمة
@@ -265,11 +261,3 @@ document.save(Paths.get(savingCallbacks.getRootFolder(), "document.html").toStri
 - [استخدام Aspose.Note for Java لحفظ OneNote كملف PDF مع نظام الخطوط المحدد](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [تحويل OneNote إلى نص واستخراج الصور باستخدام Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [تحويل OneNote إلى PDF باستخدام إعدادات الصفحة مع Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

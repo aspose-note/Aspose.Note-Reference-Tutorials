@@ -9,10 +9,6 @@ url: /tr/java/onenote-hyperlinks-images/insert-image/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile OneNote Belgesine Görsel Ekleme
 
 ## Giriş
@@ -155,10 +151,3 @@ Artık **OneNote'a görsel ekleme** yöntemini Java ile gösteren, görünümün
 **Son Güncelleme:** 2025-12-21  
 **Test Edilen Versiyon:** Aspose.Note for Java 26.4  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

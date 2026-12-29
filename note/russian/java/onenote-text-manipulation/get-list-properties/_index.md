@@ -10,10 +10,6 @@ url: /ru/java/onenote-text-manipulation/get-list-properties/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь свойства списка в OneNote — Aspose.Note
 
 ## Введение
@@ -142,10 +138,3 @@ System.out.println("Is italic: " + list.isItalic());
 **Последнее обновление:** 2026-03-08  
 **Тестировано с:** Aspose.Note для Java (последний релиз)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

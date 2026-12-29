@@ -7,10 +7,6 @@ weight: 21
 url: /pl/net/attachments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Załączniki i pobieranie plików w dokumentach programu OneNote
 
 ## Wstęp
@@ -43,9 +39,3 @@ Dowiedz się, jak dołączać pliki i ustawiać ikony w Aspose.Note dla .NET. Ul
 Dowiedz się, jak programowo dołączać pliki do dokumentów Microsoft OneNote przy użyciu Aspose.Note dla .NET. Uprość proces programowania dzięki temu wszechstronnemu samouczkowi.
 ### [Odzyskaj załączone pliki za pomocą Aspose.Note](./retrieve-attached-files/)
 Dowiedz się, jak odzyskać załączone pliki z dokumentów Microsoft OneNote przy użyciu Aspose.Note dla .NET. Postępuj zgodnie z instrukcjami, aby załadować, pobrać węzły i przeglądać załączniki.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

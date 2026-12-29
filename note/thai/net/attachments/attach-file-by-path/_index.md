@@ -13,10 +13,6 @@ url: /th/net/attachments/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร OneNote และแนบไฟล์โดยใช้เส้นทางกับ Aspose.Note
 
 ## บทนำ
@@ -172,10 +168,3 @@ A5: คุณสามารถขอรับการสนับสนุน�
 **อัปเดตล่าสุด:** 2026-04-01  
 **ทดสอบด้วย:** Aspose.Note 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

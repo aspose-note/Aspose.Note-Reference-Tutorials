@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/table-manipulation/change-table-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนสไตล์ตารางใน Aspose.Note
 
 ## การแนะนำ
@@ -101,9 +97,3 @@ A4: แน่นอน คุณสามารถสร้างตาราง
 ### คำถามที่ 5: ฉันจะหาแหล่งข้อมูลเพิ่มเติมและการสนับสนุนสำหรับ Aspose.Note ได้ที่ไหน
 
  A5: คุณสามารถสำรวจเอกสารประกอบของ Aspose.Note ได้[ที่นี่](https://reference.aspose.com/note/net/) และขอความช่วยเหลือจากฟอรั่มชุมชน Aspose.Note[ที่นี่](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

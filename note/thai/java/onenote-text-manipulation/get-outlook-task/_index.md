@@ -9,10 +9,6 @@ url: /th/java/onenote-text-manipulation/get-outlook-task/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการดึงข้อมูลงานจาก OneNote Outlook Tasks
 
 ## บทนำ
@@ -130,10 +126,3 @@ A: รับไลเซนส์ชั่วคราวของคุณ [ท
 **อัปเดตล่าสุด:** 2026-03-27  
 **ทดสอบด้วย:** Aspose.Note for Java 24.11 (รุ่นล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

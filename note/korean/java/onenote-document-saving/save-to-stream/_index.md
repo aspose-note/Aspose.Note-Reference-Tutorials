@@ -63,10 +63,6 @@ url: /ko/java/onenote-document-saving/save-to-stream/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote를 스트림에 저장하는 방법 – Aspose.Note
 
 ## 소개
@@ -187,16 +183,8 @@ A: 네. Aspose.Note는 변환 과정에서 이미지, 차트 및 기타 임베�
 **테스트 환경:** Aspose.Note for Java 26.4 (최신)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [How to Save OneNote Documents with Aspose.Note for Java](/note/java/onenote-document-saving/)
 - [How to Save OneNote Document Using OneSaveOptions - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [How to Save OneNote Notebook to Stream with Aspose.Note](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

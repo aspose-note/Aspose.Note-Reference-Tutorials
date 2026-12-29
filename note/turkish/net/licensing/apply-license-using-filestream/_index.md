@@ -50,10 +50,6 @@ url: /tr/net/licensing/apply-license-using-filestream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # FileStream Kullanarak Aspose.Note Lisans Nesnesi Başlatma
 
 ## Giriş
@@ -159,14 +155,8 @@ A: Evet, geçici lisanslar [here](https://purchase.aspose.com/temporary-license/
 **Test Edilen:** Aspose.Note 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Gömülü Kaynak'tan Aspose.Note Lisansı Uygulama](/note/net/licensing/apply-license-embedded-resource/)
 - [OneNote Entegrasyonu için Aspose.Note Lisanslamasını Ustalıkla Kullanma](/note/net/licensing/)
 - [Aspose.Note ile Ölçümlü Lisanslama](/note/net/licensing/metered-licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

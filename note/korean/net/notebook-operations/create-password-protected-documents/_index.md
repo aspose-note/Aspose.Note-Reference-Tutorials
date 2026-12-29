@@ -7,10 +7,6 @@ weight: 18
 url: /ko/net/notebook-operations/create-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET에서 비밀번호로 보호된 문서 만들기
 
 ## 소개
@@ -82,9 +78,3 @@ A4: 예, .NET용 Aspose.Note는 강력한 문서 보안을 보장하기 위해 �
 ### 질문 5: 암호로 보호된 문서 생성을 내 .NET 응용 프로그램에 쉽게 통합할 수 있습니까?
 
 A5: 물론이죠! Aspose.Note for .NET은 간단하고 직관적인 API를 제공하여 비밀번호로 보호된 문서 생성을 .NET 애플리케이션에 완벽하게 통합할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

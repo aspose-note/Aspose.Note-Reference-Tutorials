@@ -40,10 +40,6 @@ url: /fr/net/loading-and-saving-operations/
 weight: 25
 ---
 
-{{< blocks/products/products-backtop-button >}}
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment charger des documents OneNote avec Aspose.Note pour .NET
 
 ## Introduction
@@ -180,15 +176,8 @@ R : Non. Une seule licence Aspose.Note pour .NET couvre .NET Framework, .NET C
 **Testé avec :** Aspose.Note 24.12 pour .NET  
 **Auteur :** Aspose  
 
-{{< blocks/products/pf/main-container >}}
-
 ## Tutoriels associés
 
 - [Charger un document OneNote dans Aspose.Note](/note/net/loading-and-saving-operations/load-onenote-document/)
 - [Enregistrer le document au format OneNote dans Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Convertir des blocs‑notes en PDF dans Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

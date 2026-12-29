@@ -67,10 +67,6 @@ url: /tr/net/loading-and-saving-operations/page-splitting/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'u PDF'ye Sayfa Bölme ile Aspose.Note'da Dönüştür
 
 ## Giriş
@@ -184,11 +180,3 @@ Bu öğreticide, Aspose.Note for .NET kullanarak OneNote'u PDF'ye sayfa bölme i
 - [Aspose Note .NET'te Defterleri PDF'ye Dönüştür](/note/net/notebook-operations/convert-to-pdf/)
 - [Aspose Note .NET'te Seçeneklerle Defterleri PDF'ye Dönüştür](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Aspose Note .NET'te Defterleri PDF'ye (Düzleştirilmiş) Dönüştür](/note/net/notebook-operations/convert-to-pdf-flattened/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

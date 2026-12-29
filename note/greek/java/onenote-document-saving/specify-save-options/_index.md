@@ -79,10 +79,6 @@ url: /el/java/onenote-document-saving/specify-save-options/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση συγκεκριμένων σελίδων pdf στο OneNote – Aspose.Note
 
 ## Εισαγωγή
@@ -228,11 +224,3 @@ A7: Ναι, το `PdfSaveOptions` υποστηρίζει πρόσθετες ρυ
 - [Μετατροπή OneNote σε PDF χρησιμοποιώντας ρυθμίσεις σελίδας με Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Μετατροπή onenote σε pdf με επιλογές - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [Εξαγωγή OneNote PDF με μέθοδο αλγορίθμου διαίρεσης – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

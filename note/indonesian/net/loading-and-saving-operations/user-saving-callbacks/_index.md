@@ -7,10 +7,6 @@ weight: 31
 url: /id/net/loading-and-saving-operations/user-saving-callbacks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Callback Penghematan Pengguna di Aspose.Note
 
 ## Perkenalan
@@ -124,9 +120,3 @@ A4: Meskipun callback ini menawarkan fleksibilitas, pastikan callback ini ditera
 ### Q5: Bisakah saya mengubah perilaku penyimpanan secara dinamis berdasarkan masukan pengguna atau kondisi lainnya?
 
 A5: Ya, Anda dapat memasukkan logika kondisional dalam metode panggilan balik untuk menyesuaikan perilaku penyimpanan secara dinamis berdasarkan berbagai faktor.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

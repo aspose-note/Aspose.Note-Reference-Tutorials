@@ -7,10 +7,6 @@ weight: 18
 url: /fr/net/note-manipulation/roll-back-document-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Annuler les révisions dans les documents Aspose.Note
 
 ## Introduction
@@ -105,9 +101,3 @@ A4 : Oui, vous pouvez intégrer la fonctionnalité de restauration dans vos appl
 ### Q5 : Aspose.Note fournit-il une assistance si je rencontre des problèmes pendant le processus de restauration ?
 
  A5 : Oui, Aspose fournit une assistance dédiée via ses forums. Vous pouvez visiter le[Forum Aspose.Note](https://forum.aspose.com/c/note/28) à l'aide.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

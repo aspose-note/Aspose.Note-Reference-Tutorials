@@ -66,10 +66,6 @@ url: /it/java/onenote-page-manipulation/modify-page-history/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come modificare la cronologia delle pagine OneNote con Aspose.Note
 
 In questo tutorial imparerai **come modificare la cronologia delle pagine OneNote** passo‑by‑step usando l'Aspose.Note per Java API. Che tu debba eliminare revisioni vecchie, rinominare una pagina storica, o inserire una nuova voce, la guida ti accompagna attraverso un flusso di lavoro pronto per la produzione che funziona con qualsiasi blocco appunti OneNote.
@@ -214,14 +210,8 @@ document.save(dataDir + "ModifyPageHistory_out.one");
 **Testato con:** Aspose.Note per Java 24.11 (ultima versione al momento della stesura)  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [tutorial revisioni pagine aspose.note – Ottieni revisioni pagina in OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [Come salvare la versione di una pagina OneNote – Inserisci la versione corrente della pagina in OneNote - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [traccia modifiche onenote – Gestisci revisioni pagina con Aspose.Note](/note/java/onenote-page-manipulation/working-with-page-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

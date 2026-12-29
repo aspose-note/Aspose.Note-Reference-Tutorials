@@ -7,10 +7,6 @@ weight: 10
 url: /fr/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer des puces sur le texte dans Aspose.Note
 
 ## Introduction
@@ -92,9 +88,3 @@ Aspose.Note prend en charge différentes versions de Microsoft OneNote, garantis
  Oui, vous pouvez télécharger un essai gratuit[ici](https://releases.aspose.com/).
 ### Où puis-je trouver une assistance et des ressources supplémentaires ?
  Vous pouvez visiter le forum de la communauté Aspose.Note[ici](https://forum.aspose.com/c/note/28) pour du soutien et des discussions.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

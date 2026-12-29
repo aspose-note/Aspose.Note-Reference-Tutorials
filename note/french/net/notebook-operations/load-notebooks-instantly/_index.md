@@ -7,10 +7,6 @@ weight: 21
 url: /fr/net/notebook-operations/load-notebooks-instantly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger instantanément des blocs-notes dans Aspose Note .NET
 
 ## Introduction
@@ -90,9 +86,3 @@ A1 : Oui, Aspose.Note pour .NET est compatible avec plusieurs versions du .NET F
 ### Q5 : Où puis-je acheter une licence complète pour Aspose.Note pour .NET ?
 
  A5 : Vous pouvez acheter une licence complète pour Aspose.Note pour .NET auprès de[ici](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

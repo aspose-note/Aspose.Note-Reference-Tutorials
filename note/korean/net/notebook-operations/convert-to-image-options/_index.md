@@ -7,10 +7,6 @@ weight: 13
 url: /ko/net/notebook-operations/convert-to-image-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET의 옵션을 사용하여 노트북을 이미지로 변환
 
 ## 소개
@@ -101,9 +97,3 @@ A4: 예, .NET용 Aspose.Note는 여백, 색상 및 압축 수준 조정과 같�
 ### Q5: .NET용 Aspose.Note는 PNG 외에 다른 이미지 형식을 지원합니까?
 
 A5: 예, .NET용 Aspose.Note는 JPEG, BMP, GIF 및 TIFF를 포함한 여러 이미지 형식을 지원합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

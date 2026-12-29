@@ -46,10 +46,6 @@ url: /th/java/onenote-document-loading/convert-page-to-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออกหน้า OneNote เป็นภาพอย่างมีประสิทธิภาพด้วย Java
 
 ## บทนำ
@@ -192,10 +188,3 @@ A: ไลบรารีสามารถเรนเดอร์ภาพไ�
 - [ส่งออกหน้า OneNote – แปลงช่วงหน้าที่ระบุเป็น PDF ด้วย Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [แปลงโน้ตบุ๊กเป็นภาพใน OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image/)
 - [บทแนะนำ Aspose Java - รับข้อมูลเกี่ยวกับหน้าต่างใน OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

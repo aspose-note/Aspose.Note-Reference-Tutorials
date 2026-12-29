@@ -52,10 +52,6 @@ url: /th/net/hyperlinks/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มไฮเปอร์ลิงก์ใน Aspose.Note สำหรับ .NET
 
 ในบทเรียนนี้คุณจะได้ค้นพบ **วิธีเพิ่มไฮเปอร์ลิงก์** ไปยังเอกสาร Aspose.Note ด้วย .NET API, ทำให้คุณสามารถ **สร้างโน้ตแบบโต้ตอบ** ที่นำผู้อ่านไปยังแหล่งข้อมูลภายนอก, หน้าเกี่ยวข้อง, หรือส่วนของ OneNote เราจะอธิบายแนวคิด, ขั้นตอนปฏิบัติ, และแนวปฏิบัติที่ดีที่สุดเพื่อให้คุณเพิ่มความโต้ตอบของเอกสารได้ในไม่กี่นาที
@@ -136,11 +132,3 @@ weight: 22
 - [เพิ่มไฮเปอร์ลิงก์ในเอกสาร Aspose.Note](/note/net/hyperlinks/add-hyperlinks/)
 - [แทรกรูปภาพพร้อมไฮเปอร์ลิงก์ใน Aspose.Note](/note/net/images/insert-image-hyperlink/)
 - [สร้างเอกสารพร้อม Rich Text ใน Aspose.Note](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

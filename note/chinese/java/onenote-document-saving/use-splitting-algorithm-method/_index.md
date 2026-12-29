@@ -48,10 +48,6 @@ url: /zh/java/onenote-document-saving/use-splitting-algorithm-method/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用拆分算法导出 OneNote 为 PDF Aspose.Note
 
 ## 介绍
@@ -183,10 +179,3 @@ try {
 - [使用页面设置将 OneNote 转换为 PDF（Aspose.Note for Java）](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [如何使用 Aspose.Note 将 OneNote 导出为 PDF – 性能优化指南](/note/java/onenote-performance-optimization/)
 - [使用选项将 OneNote 导出为 PDF - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

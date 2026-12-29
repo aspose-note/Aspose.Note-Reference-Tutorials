@@ -14,10 +14,6 @@ url: /id/net/images/image-alternative-text/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Teks Alt ke Gambar di Aspose.Note
 
 ## Pendahuluan
@@ -153,10 +149,3 @@ Menambahkan teks alt ke gambar adalah langkah kecil yang memberikan dampak besar
 **Terakhir Diperbarui:** 2026-04-09  
 **Diuji Dengan:** Aspose.Note 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

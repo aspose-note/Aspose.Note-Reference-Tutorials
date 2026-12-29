@@ -13,10 +13,6 @@ url: /ko/net/images/insert-images/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note 문서에 .NET으로 이미지 삽입하는 방법
 
 ## 소개
@@ -143,9 +139,3 @@ A: 원본 이미지의 해상도가 충분한지 확인하고 원본 크기보�
 **마지막 업데이트:** 2026-05-05  
 **테스트 환경:** Aspose.Note 23.12 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

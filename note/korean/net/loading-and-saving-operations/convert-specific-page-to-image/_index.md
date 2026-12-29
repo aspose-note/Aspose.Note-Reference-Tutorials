@@ -53,10 +53,6 @@ url: /ko/net/loading-and-saving-operations/convert-specific-page-to-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 페이지 이미지를 Aspose.Note으로 변환
 
 ## 소개
@@ -198,13 +194,7 @@ A: 예 – `ImageSaveOptions`에 `SaveFormat.Png`를 지정하고 `Save`를 호�
 **테스트 환경:** Aspose.Note 23.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose Note .NET에서 노트북을 이미지로 변환](/note/net/notebook-operations/convert-to-image/)
 - [Aspose.Note for .NET으로 페이지 정보 추출](/note/net/note-manipulation/extract-page-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

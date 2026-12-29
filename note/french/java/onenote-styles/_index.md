@@ -41,10 +41,6 @@ url: /fr/java/onenote-styles/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment personnaliser les styles OneNote avec Aspose.Note pour Java
 
 Dans ce tutoriel, vous découvrirez **comment personnaliser OneNote** de manière programmatique en utilisant Aspose.Note pour Java. Nous parcourrons la modification de la couleur de police, l’ajustement de la taille de police, l’application de surlignages et la définition d’un style de paragraphe par défaut afin que vos carnets ressemblent exactement à ce que vous souhaitez. Que vous construisiez une application de prise de notes ou automatisiez la génération de rapports, ces techniques vous offrent un contrôle granulaire sur le contenu OneNote.
@@ -163,8 +159,3 @@ Vous disposez maintenant d’un guide complet et prêt pour la production sur **
 - [Définir le style de paragraphe par défaut dans OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [Modifier le style de texte dans OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Définir le style de paragraphe lors de la création d’un document OneNote en Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

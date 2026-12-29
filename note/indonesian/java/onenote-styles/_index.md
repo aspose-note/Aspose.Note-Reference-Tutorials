@@ -40,10 +40,6 @@ url: /id/java/onenote-styles/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyesuaikan Gaya OneNote dengan Aspose.Note untuk Java
 
 Dalam tutorial ini Anda akan menemukan **cara menyesuaikan OneNote** secara programatis menggunakan Aspose.Note untuk Java. Kami akan membahas cara mengubah warna font, menyesuaikan ukuran font, menerapkan sorotan, dan mengatur gaya paragraf default sehingga notebook Anda terlihat persis seperti yang Anda inginkan. Baik Anda sedang membangun aplikasi pencatatan atau mengotomatisasi pembuatan laporan, teknik ini memberi Anda kontrol detail atas konten OneNote.
@@ -162,8 +158,3 @@ Anda kini memiliki panduan lengkap yang siap produksi tentang **cara menyesuaika
 - [Atur Gaya Paragraf Default di OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [Ubah Gaya Teks di OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Atur Gaya Paragraf saat Membuat Dokumen OneNote di Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -71,10 +71,6 @@ url: /id/net/loading-and-saving-operations/consequent-export-operations/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan OneNote sebagai PDF dengan Aspose.Note
 
 ## Pendahuluan
@@ -206,11 +202,3 @@ J: Kunjungi [dokumentasi](https://docs.aspose.com/note/net/) Aspose.Note dan for
 - [Simpan ke PDF di Aspose.Note](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [Simpan Rentang Halaman sebagai PDF di Aspose.Note](/note/net/loading-and-saving-operations/save-range-pages-as-pdf/)
 - [Konversi Notebook ke PDF di Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /cs/java/onenote-document-loading/load-password-protected-onenote/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otevření chráněných heslem dokumentů OneNote v Javě
 
 V tomto tutoriálu se naučíte **jak otevřít chráněné heslem soubory OneNote** pomocí Aspose.Note pro Java. Ať už vytváříte desktopový nástroj, mikro‑službu nebo web‑založený zpracovatelský řetězec, schopnost odemknout šifrované sešity OneNote je nezbytná pro zabezpečené pracovní postupy s dokumenty. Také se podíváme na to, **jak získat formát souboru OneNote** a **jak extrahovat obrázky z OneNote** po odemčení sešitu.
@@ -189,11 +185,3 @@ A: Jakmile je dokument úspěšně načten, můžete procházet jeho stránky a 
 - [Zabezpečení OneNote heslem pomocí Aspose.Note pro Java](/note/java/onenote-notebook-operations/write-password-protected-document/)
 - [Jak detekovat formát souboru OneNote pomocí Aspose.Note – Java](/note/java/onenote-document-loading/get-file-format-info/)
 - [Převod OneNote na text a extrakce obrázků pomocí Document Visitor – Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

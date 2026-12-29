@@ -58,10 +58,6 @@ url: /zh-hant/java/onenote-printing-documents/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note for Java 列印 OneNote 文件
 
 ## 介紹
@@ -181,9 +177,3 @@ A: 不需要。Aspose.Note 可獨立於 OneNote 客戶端運作，非常適合�
 - [如何使用 Aspose.Note for Java 將 OneNote 儲存為 PDF](/note/java/onenote-document-loading/load-save-format/)
 - [如何使用 Aspose.Note for Java 將 OneNote 儲存為 PNG 圖像](/note/java/onenote-document-loading/convert-to-image/)
 - [Aspose Note Java：OneNote 文件操作](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/tag-management/open-close-projects-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta Projeleri Etiketlerle Açma ve Kapatma
 
 ## giriiş
@@ -118,9 +114,3 @@ Cevap1: Aspose.Note, Microsoft OneNote 2010 ve daha yeni sürümleri destekler.
 ### S5: Aspose.Note için nereden destek alabilirim?
 
  Cevap5: Destek için Aspose.Note'u ziyaret edebilirsiniz.[forum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

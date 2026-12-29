@@ -7,10 +7,6 @@ weight: 16
 url: /el/net/text-manipulation/extract-all-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οδηγός εξαγωγής κειμένου για το OneNote με χρήση του Aspose.Note
 
 ## Εισαγωγή
@@ -61,9 +57,3 @@ Console.WriteLine(text);
 Α: Όχι, το Aspose.Note για .NET μπορεί να χειριστεί έγγραφα διαφορετικών μεγεθών χωρίς περιορισμούς.
 ### Ε: Υπάρχουν ζητήματα απόδοσης κατά την εξαγωγή κειμένου από μεγάλα έγγραφα;
 Α: Το Aspose.Note για .NET είναι βελτιστοποιημένο για απόδοση, διασφαλίζοντας αποτελεσματική εξαγωγή κειμένου ακόμη και από μεγάλα έγγραφα.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

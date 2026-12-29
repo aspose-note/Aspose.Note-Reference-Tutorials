@@ -7,10 +7,6 @@ weight: 15
 url: /cs/net/text-manipulation/create-title-ms-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte nadpis pomocí stylu MS v Aspose.Note
 
 ## Úvod
@@ -86,9 +82,3 @@ Rozhodně si můžete stránku dále přizpůsobit přidáním různých prvků 
 Využijte mechanismy zpracování výjimek v C# k zachycení a ošetření všech potenciálních chyb, které mohou nastat během procesu vytváření dokumentu.
 ### Kde najdu další příklady a dokumentaci pro Aspose.Note pro .NET?
  Odkazovat na[Aspose.Note pro dokumentaci .NET](https://reference.aspose.com/note/net/)pro podrobné příklady a komplexní dokumentaci.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

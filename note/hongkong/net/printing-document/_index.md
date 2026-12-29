@@ -7,10 +7,6 @@ weight: 28
 url: /zh-hant/net/printing-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note for .NET 掌握 OneNote 列印
 
 ## 介紹
@@ -55,9 +51,3 @@ url: /zh-hant/net/printing-document/
 了解如何使用 Aspose.Note for .NET 列印 OneNote 文件。無縫整合到 .NET 應用程式中的逐步指南。
 ### [使用 Aspose.Note 列印選項自訂列印](./customize-printing-options/)
 了解如何使用 Aspose.Note for .NET 自訂文件列印。微調設定以獲得最佳列印輸出。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /zh/net/licensing/apply-license-using-filestream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 初始化 Aspose.Note 许可证对象 使用 FileStream
 
 ## 介绍
@@ -156,15 +152,8 @@ license.SetLicense(myStream);
 **测试环境：** Aspose.Note 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [从嵌入资源应用 Aspose.Note 许可证](/note/net/licensing/apply-license-embedded-resource/)
 - [精通 Aspose.Note 许可证用于 OneNote 集成](/note/net/licensing/)
 - [使用 Aspose.Note 的计量授权](/note/net/licensing/metered-licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

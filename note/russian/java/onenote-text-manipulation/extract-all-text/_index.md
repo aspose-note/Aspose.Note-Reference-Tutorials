@@ -10,10 +10,6 @@ url: /ru/java/onenote-text-manipulation/extract-all-text/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать OneNote в обычный текст – извлечь весь текст с помощью Aspose.Note
 
 ## Введение
@@ -113,13 +109,6 @@ System.out.println(text)
 
 ### В: Где я могу найти дополнительную поддержку или обсуждения в сообществе?
 О: Посетите [форум Aspose.Note](https://forum.aspose.com/c/note/28) для поддержки и обсуждений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

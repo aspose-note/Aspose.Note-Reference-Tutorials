@@ -9,10 +9,6 @@ url: /pl/java/onenote-java-integration/retrieve-attachment/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak wyodrębnić załączniki OneNote przy użyciu Javy
 
 ## Introduction
@@ -161,10 +157,3 @@ A: Tak, deweloperzy mogą uzyskać kompleksowe wsparcie poprzez forum Aspose.Not
 **Ostatnia aktualizacja:** 2025-12-31  
 **Testowano z:** Aspose.Note for Java 26.4  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ url: /tr/java/onenote-styles/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote Stillerini Aspose.Note for Java ile Nasıl Özelleştirirsiniz
 
 Bu öğreticide, Aspose.Note for Java kullanarak **OneNote'ı nasıl özelleştirirsiniz** notlarını programlı olarak keşfedeceksiniz. Yazı tipi rengini değiştirme, yazı tipi boyutunu ayarlama, vurgulama uygulama ve varsayılan paragraf stilini ayarlama adımlarını göstereceğiz, böylece defterleriniz tam istediğiniz gibi görünür. İster bir not‑alma uygulaması geliştiriyor olun ister rapor oluşturmayı otomatikleştiriyor olun, bu teknikler OneNote içeriği üzerinde ince ayar kontrolü sağlar.
@@ -163,8 +159,3 @@ Artık Aspose.Note for Java kullanarak **OneNote'u nasıl özelleştirirsiniz** 
 - [OneNote'ta Varsayılan Paragraf Stilini Ayarla - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [OneNote'ta Metin Stilini Değiştir - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Java'da OneNote Belgesi Oluştururken Paragraf Stilini Ayarla](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

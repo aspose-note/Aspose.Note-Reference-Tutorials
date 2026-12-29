@@ -18,10 +18,6 @@ url: /cs/java/onenote-notebook-operations/read-rich-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat text onenote – Číst formátovaný text z poznámkového bloku OneNote pomocí Aspose.Note
 
 ## Úvod
@@ -137,10 +133,3 @@ A5: Podporu a pomoc najdete na [Aspose.Note forum](https://forum.aspose.com/c/no
 **Poslední aktualizace:** 2026-04-24  
 **Testováno s:** Aspose.Note for Java 26.4  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

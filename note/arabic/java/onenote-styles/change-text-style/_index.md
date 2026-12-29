@@ -62,10 +62,6 @@ url: /ar/java/onenote-styles/change-text-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير حجم الخط في OneNote - Aspose.Note
 
 ## المقدمة
@@ -191,9 +187,3 @@ System.out.printf("File saved: %s\n", "Your Document Directory/ChangeTextStyle_o
 - [تعيين نمط الفقرة الافتراضي في OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [تعيين لغة التدقيق للنص في OneNote - Aspose.Note](/note/java/onenote-text-manipulation/set-proofing-language-for-text/)
 - [تعيين عنوان الصفحة في نمط Microsoft OneNote - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -69,10 +69,6 @@ url: /hu/java/onenote-text-manipulation/set-proofing-language-for-text/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a nyelvet a OneNote dokumentumban – Aspose.Note
 
 ## Bevezetés
@@ -184,11 +180,3 @@ document.save(Paths.get(dataDir, "SetProofingLanguageForText.one").toString());
 - [OneNote fájl betöltése Java-val: Aspose.Note használata OneNote dokumentumok betöltéséhez](/note/java/onenote-document-loading/load-onenote-document/)
 - [OneNote konvertálása egyszerű szöveggé – Minden szöveg kinyerése az Aspose.Note for Java-val](/note/java/onenote-text-manipulation/extract-all-text/)
 - [OneNote konvertálása PDF-be oldalbeállítások használatával az Aspose.Note for Java-val](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

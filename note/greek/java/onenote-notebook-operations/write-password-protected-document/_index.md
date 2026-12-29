@@ -51,10 +51,6 @@ url: /el/java/onenote-notebook-operations/write-password-protected-document/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προστασία κωδικού πρόσβασης onenote με Aspose.Note για Java
 
 ## Εισαγωγή
@@ -175,16 +171,8 @@ childDocument2.save(dataDir + "Locked Pass2.one", documentSaveOptions2);
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Φόρτωση Εγγράφων OneNote Προστατευμένων με Κωδικό – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Δημιουργία Σημειωματάριου OneNote – Λειτουργίες με Aspose.Note για Java](/note/java/onenote-notebook-operations/)
 - [Πώς να Αποθηκεύσετε Έγγραφα OneNote με Aspose.Note για Java](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

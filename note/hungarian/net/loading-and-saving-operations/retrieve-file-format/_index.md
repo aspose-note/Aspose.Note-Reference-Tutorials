@@ -50,10 +50,6 @@ url: /hu/net/loading-and-saving-operations/retrieve-file-format/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet észlelni a OneNote fájlformátumot az Aspose.Note segítségével
 
 ## Bevezetés
@@ -163,11 +159,3 @@ A: Az API `FileFormat.Unknown` értéket ad vissza; fel kell kérni a felhaszná
 - [Hogyan töltsünk be OneNote dokumentumokat az Aspose.Note for .NET segítségével](/note/net/loading-and-saving-operations/)
 - [Szöveg kinyerése a OneNote-ból az Aspose.Note for .NET segítségével](/note/net/loading-and-saving-operations/extract-content/)
 - [Dokumentum mentése OneNote formátumba az Aspose.Note-ban](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

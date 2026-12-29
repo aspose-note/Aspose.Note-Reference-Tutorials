@@ -7,10 +7,6 @@ weight: 21
 url: /tr/net/attachments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote belgelerinde Dosya Ekleri ve Alma
 
 ## giriiş
@@ -43,9 +39,3 @@ Aspose.Note for .NET'te nasıl dosya ekleyeceğinizi ve simgeleri nasıl ayarlay
 Aspose.Note for .NET'i kullanarak Microsoft OneNote belgelerine programlı olarak nasıl dosya ekleyeceğinizi öğrenin. Bu kapsamlı eğitimle geliştirme sürecinizi basitleştirin.
 ### [Aspose.Note ile Ekli Dosyaları Alın](./retrieve-attached-files/)
 Aspose.Note for .NET'i kullanarak Microsoft OneNote belgelerinden ekli dosyaları nasıl alacağınızı öğrenin. Yükleme, düğüm alma ve ekleri yineleme adımlarını izleyin.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

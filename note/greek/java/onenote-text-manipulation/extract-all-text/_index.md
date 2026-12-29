@@ -10,10 +10,6 @@ url: /el/java/onenote-text-manipulation/extract-all-text/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή OneNote σε Απλό Κείμενο – Εξαγωγή Όλου του Κειμένου με Aspose.Note
 
 ## Εισαγωγή
@@ -113,13 +109,6 @@ A: Το Aspose.Note for Java έχει σχεδιαστεί για να διαχ�
 
 ### Ε: Πού μπορώ να βρω επιπλέον υποστήριξη ή συζητήσεις κοινότητας;
 A: Επισκεφθείτε το [Aspose.Note forum](https://forum.aspose.com/c/note/28) για υποστήριξη και συζητήσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

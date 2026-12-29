@@ -40,10 +40,6 @@ url: /hu/java/onenote-notebook-operations/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note OneNote jegyzetfüzet oktató
 
 ## Bevezetés
@@ -133,10 +129,3 @@ A: Minden hivatkozott oktatóanyag tartalmaz egy teljes, futtatható Java péld�
 - [Hogyan olvassuk a OneNote-ot – Gazdag szöveg olvasása OneNote jegyzetfüzetből – Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Jelszóval védett OneNote létrehozása – Betöltés és konvertálás (Java)](/note/java/onenote-document-loading/)
 - [Hogyan adjunk hozzá gyermekcsomópontot OneNote jegyzetfüzethez – Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

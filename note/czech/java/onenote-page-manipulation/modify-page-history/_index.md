@@ -65,10 +65,6 @@ url: /cs/java/onenote-page-manipulation/modify-page-history/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak upravit historii stránky OneNote pomocí Aspose.Note
 
 V tomto tutoriálu se naučíte **jak upravit historii stránky OneNote** krok za krokem pomocí API Aspose.Note pro Java. Ať už potřebujete smazat staré revize, přejmenovat historickou stránku nebo vložit nový záznam, průvodce vás provede připraveným pracovním postupem, který funguje s jakýmkoli sešitem OneNote.
@@ -212,15 +208,8 @@ A: Ano, můžete navštívit [forum Aspose.Note](https://forum.aspose.com/c/note
 **Testováno s:** Aspose.Note for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [aspose.note tutoriál revizí stránek – Získání revizí stránek v OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [Jak uložit verzi stránky OneNote – Odeslat aktuální verzi stránky v OneNote - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [sledování změn onenote – Správa revizí stránek pomocí Aspose.Note](/note/java/onenote-page-manipulation/working-with-page-revisions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

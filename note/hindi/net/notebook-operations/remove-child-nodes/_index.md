@@ -7,10 +7,6 @@ weight: 24
 url: /hi/net/notebook-operations/remove-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET में चाइल्ड नोड्स हटाएँ
 
 ## परिचय
@@ -98,9 +94,3 @@ A3: हाँ, Aspose.Note .NET कोर के साथ संगत है, 
 ### Q5: मुझे Aspose.Note के लिए अतिरिक्त सहायता कहां मिल सकती है?
 
  A5: किसी भी अतिरिक्त सहायता या पूछताछ के लिए, आप यहां जा सकते हैं[Aspose.नोट फोरम](https://forum.aspose.com/c/note/28) जहां विशेषज्ञ और साथी डेवलपर मदद के लिए उपलब्ध हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

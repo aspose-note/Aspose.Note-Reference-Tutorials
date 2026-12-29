@@ -37,10 +37,6 @@ url: /ko/net/licensing/apply-license-from-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 경로에서 Aspose.Note for .NET 라이선스 적용 방법
 
 ## 소개
@@ -154,14 +150,8 @@ A: 물론입니다 – Aspose 웹사이트에서 무료 체험 버전을 제공�
 **테스트 환경:** Aspose.Note 24.10 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [OneNote 통합을 위한 Aspose.Note 라이선스 마스터링](/note/net/licensing/)
 - [임베디드 리소스에서 Aspose.Note 라이선스 적용](/note/net/licensing/apply-license-embedded-resource/)
 - [FileStream을 사용하여 Aspose.Note 라이선스 적용](/note/net/licensing/apply-license-using-filestream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

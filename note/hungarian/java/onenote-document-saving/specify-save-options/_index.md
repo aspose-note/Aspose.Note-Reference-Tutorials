@@ -79,10 +79,6 @@ url: /hu/java/onenote-document-saving/specify-save-options/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specifikus oldalak PDF mentése OneNote-ban – Aspose.Note
 
 ## Bevezetés
@@ -228,11 +224,3 @@ Igen, a `PdfSaveOptions` támogatja a további beállításokat, mint a vízjele
 - [OneNote PDF-be konvertálása oldalbeállítások használatával az Aspose.Note for Java-val](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [OneNote PDF-be konvertálása opciókkal – Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [OneNote PDF exportálása felosztási algoritmus módszerrel – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

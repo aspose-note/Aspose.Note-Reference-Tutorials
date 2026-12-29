@@ -62,10 +62,6 @@ url: /cs/java/onenote-styles/change-text-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna velikosti písma v OneNote - Aspose.Note
 
 ## Úvod
@@ -191,9 +187,3 @@ Postupem podle výše uvedených kroků nyní umíte **jak změnit velikost pís
 - [Nastavit výchozí styl odstavce v OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [Nastavit jazyk kontroly pravopisu pro text v OneNote - Aspose.Note](/note/java/onenote-text-manipulation/set-proofing-language-for-text/)
 - [Nastavení názvu stránky ve stylu Microsoft OneNote - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

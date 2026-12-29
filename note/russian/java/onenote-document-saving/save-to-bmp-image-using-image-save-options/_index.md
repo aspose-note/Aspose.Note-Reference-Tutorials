@@ -11,10 +11,6 @@ url: /ru/java/onenote-document-saving/save-to-bmp-image-using-image-save-options
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать OneNote в BMP‑изображение с помощью Image Save Options
 
 ## Как экспортировать OneNote в BMP‑изображение
@@ -107,10 +103,3 @@ A: Да, Aspose предлагает техническую поддержку �
 **Последнее обновление:** 2026-03-05  
 **Тестировано с:** Aspose.Note for Java 26.4  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

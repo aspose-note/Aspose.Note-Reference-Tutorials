@@ -73,10 +73,6 @@ url: /id/java/onenote-document-loading/convert-to-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi OneNote ke PNG dengan Aspose.Note untuk Java
 
 ## Pendahuluan
@@ -214,11 +210,3 @@ A: Berikan password ke konstruktor `Document`: `new Document(path, password)`.
 - [Cara Mengekspor Halaman OneNote ke Gambar PNG di Java menggunakan Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Ekspor OneNote ke Gambar BMP Menggunakan Aspose.Note untuk Java Image Save Options](/note/java/onenote-document-saving/save-to-bmp-image-using-image-save-options/)
 - [Pelajari cara meningkatkan DPI JPEG – Atur Resolusi Gambar Output di OneNote dengan Aspose.Note](/note/java/onenote-document-saving/set-output-image-resolution/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

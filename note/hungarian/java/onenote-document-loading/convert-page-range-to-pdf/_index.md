@@ -71,10 +71,6 @@ url: /hu/java/onenote-document-loading/convert-page-range-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote oldal tartomány exportálása PDF-be Java-val
 
 ## Bevezetés
@@ -187,10 +183,3 @@ A: Természetesen. Iteráljon egy `.one` fájlok gyűjteményén, alkalmazza ugy
 - [OneNote konvertálása PDF-be Aspose.Note használatával PdfSaveOptions segítségével](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Speciális oldalak mentése PDF-be OneNote-ban – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [onenote konvertálása pdf-re – Jegyzetfüzet konvertálása PDF-be Aspose.Note használatával](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

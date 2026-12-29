@@ -54,10 +54,6 @@ url: /el/java/onenote-tag-operations/generate-template-for-meeting-notes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη πλαισίων ελέγχου onenote και δημιουργία προτύπου σημειώσεων σε Java
 
 ## Εισαγωγή
@@ -252,10 +248,3 @@ A: Μπορείτε να ορίσετε την κατάσταση του πλα�
 - [Προσθήκη ετικετών στο OneNote – Δημιουργία Ετικετοποιημένου Εγγράφου OneNote με Aspose.Note](/note/java/onenote-tag-operations/)
 - [Πώς να προσαρμόσετε τα στυλ OneNote με Aspose.Note for Java](/note/java/onenote-styles/)
 - [Δημιουργία εγγράφου OneNote Java – Εκπαιδευτικό σεμινάριο Aspose Note Java](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

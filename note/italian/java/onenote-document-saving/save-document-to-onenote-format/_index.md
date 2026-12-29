@@ -78,10 +78,6 @@ url: /it/java/onenote-document-saving/save-document-to-onenote-format/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva documento in formato OneNote – come salvare onenote
 
 ## Introduzione
@@ -219,11 +215,3 @@ In questa guida abbiamo coperto tutto ciò che devi sapere per **export document
 - [salva onenote java: Salva documento OneNote usando OneSaveOptions - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [Salva documento OneNote Java con SaveFormat – Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-saveformat/)
 - [Salva OneNote PDF su Stream - Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

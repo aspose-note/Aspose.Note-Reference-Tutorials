@@ -14,10 +14,6 @@ url: /nl/net/images/image-alternative-text/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe alt‑tekst toe te voegen aan afbeeldingen in Aspose.Note
 
 ## Inleiding
@@ -153,10 +149,3 @@ Het toevoegen van alt‑tekst aan afbeeldingen is een kleine stap die een groot 
 **Laatst bijgewerkt:** 2026-04-09  
 **Getest met:** Aspose.Note 24.11 voor .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

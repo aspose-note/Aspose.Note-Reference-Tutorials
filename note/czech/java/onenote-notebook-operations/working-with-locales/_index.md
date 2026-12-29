@@ -53,10 +53,6 @@ url: /cs/java/onenote-notebook-operations/working-with-locales/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit locale v OneNote – Aspose.Note Java
 
 ## Úvod
@@ -170,11 +166,3 @@ Podle těchto kroků jste se naučili **nastavit locale**, **načíst dokument O
 - [Vytvořit OneNote notebook – Operace s Aspose.Note pro Java](/note/java/onenote-notebook-operations/)
 - [Vytvořit objekt notebooku a načíst soubor OneNote s možnostmi – Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Převést notebook na obrázek s možnostmi v OneNote – Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

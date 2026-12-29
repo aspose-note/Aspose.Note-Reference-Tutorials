@@ -51,10 +51,6 @@ url: /ar/java/onenote-document-saving/save-to-grayscale-image/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ كصورة رمادية في OneNote - Aspose.Note
 
 ## مقدمة
@@ -154,15 +150,8 @@ A5: يمكنك العثور على الدعم في منتدى Aspose.Note [here]
 **تم الاختبار مع:** Aspose.Note 27.0 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تصدير صفحة OneNote إلى صورة PNG في Java باستخدام Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [aspnote ضبط دقة jpeg – ضبط دقة صورة الإخراج في OneNote - Aspose.Note](/note/java/onenote-document-saving/set-output-image-resolution/)
 - [كيفية حفظ OneNote كملف PDF باستخدام Aspose.Note للـ Java](/note/java/onenote-document-loading/load-save-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

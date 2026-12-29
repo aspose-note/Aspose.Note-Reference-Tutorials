@@ -7,10 +7,6 @@ weight: 10
 url: /es/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar viñetas en texto en Aspose.Note
 
 ## Introducción
@@ -92,9 +88,3 @@ Aspose.Note admite varias versiones de Microsoft OneNote, lo que garantiza la co
  Sí, puedes descargar una prueba gratuita.[aquí](https://releases.aspose.com/).
 ### ¿Dónde puedo encontrar apoyo y recursos adicionales?
  Puedes visitar el foro de la comunidad Aspose.Note[aquí](https://forum.aspose.com/c/note/28) para apoyo y discusiones.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

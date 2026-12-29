@@ -15,10 +15,6 @@ url: /hu/java/onenote-notebook-operations/save-notebook-to-stream/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote jegyzetfüzet mentése streambe az Aspose.Note segítségével
 
 ## Gyors válaszok
@@ -132,10 +128,3 @@ Az előállított stream közvetlenül betáplálható más Aspose termékekbe (
 **Utolsó frissítés:** 2026-04-24  
 **Tesztelve:** Aspose.Note for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

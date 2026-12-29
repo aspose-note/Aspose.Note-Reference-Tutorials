@@ -7,10 +7,6 @@ weight: 11
 url: /ja/net/table-manipulation/compose-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note を使用してテーブルを作成する
 
 ## 導入
@@ -176,9 +172,3 @@ A4: はい、データベース、API、またはユーザー入力からデー�
 ### Q5: Aspose.Note ユーザーはテクニカル サポートを利用できますか?
    
 A5: はい、Aspose はフォーラムと専用サポート チャネルを通じて包括的な技術サポートを提供します。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

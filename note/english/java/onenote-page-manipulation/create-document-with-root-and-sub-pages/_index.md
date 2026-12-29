@@ -12,10 +12,6 @@ keywords:
 - Aspose.Note Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save OneNote as PDF and Add Sub Pages
 
 ## Introduction
@@ -212,10 +208,3 @@ Organizing your OneNote notebooks with a clear hierarchical structure and export
 **Last Updated:** 2026-04-30  
 **Tested With:** Aspose.Note for Java 24.11 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

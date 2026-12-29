@@ -61,10 +61,6 @@ url: /ru/java/onenote-document-saving/save-document-to-onenote-format-using-save
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать файл OneNote на Java с Aspose.Note
 
 ## Сохранение документа OneNote на Java – введение
@@ -171,11 +167,3 @@ A5: Yes, you can obtain a temporary license for Aspose.Note for Java from the [t
 - [Загрузить файл OneNote с Java: использовать Aspose.Note для загрузки документов OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [save onenote java: Сохранить документ OneNote с помощью OneSaveOptions - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [Создать документ OneNote Java – учебник Aspose Note Java](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

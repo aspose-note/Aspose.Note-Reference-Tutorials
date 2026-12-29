@@ -63,10 +63,6 @@ url: /tr/java/onenote-document-saving/save-document-to-onenote-format-using-ones
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote nasıl kaydedilir
 
 ## Giriş
@@ -168,11 +164,3 @@ C: Kapsamlı belgeler, öğreticiler ve topluluk forumları [Aspose web sitesind
 - [Java ile OneNote Dosyası Yükleme: Aspose.Note ile OneNote Belgelerini Yükleyin](/note/java/onenote-document-loading/load-onenote-document/)
 - [Aspose.Note – Java ile OneNote Dosya Formatını Algıla](/note/java/onenote-document-loading/get-file-format-info/)
 - [onenote’u pdf’ye dönüştür – Aspose.Note ile Defteri PDF’ye Dönüştür](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /ar/java/onenote-notebook-operations/create-notebook/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء دفتر ملاحظات OneNote – كيفية إنشاء onenote
 
 ## مقدمة
@@ -176,15 +172,8 @@ notebook.save(dataDir + "CreatandSaveANotebook.onetoc2");
 **تم الاختبار مع:** Aspose.Note for Java 26.4  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء كائن دفتر ملاحظات وتحميل ملف OneNote مع الخيارات - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [كيفية إضافة عقدة فرعية في دفتر ملاحظات OneNote - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
 - [تحويل onenote إلى pdf – تحويل دفتر الملاحظات إلى PDF باستخدام Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

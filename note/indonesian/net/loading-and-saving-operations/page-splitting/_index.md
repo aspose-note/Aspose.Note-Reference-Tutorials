@@ -67,10 +67,6 @@ url: /id/net/loading-and-saving-operations/page-splitting/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi OneNote ke PDF dengan pemisahan halaman di Aspose.Note
 
 ## Pendahuluan
@@ -184,11 +180,3 @@ In this tutorial you learned how to convert OneNote to PDF with page splitting u
 - [Konversi Notebook ke PDF di Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Konversi Notebook ke PDF dengan Opsi di Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Konversi Notebook ke PDF (Datar) di Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-flattened/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

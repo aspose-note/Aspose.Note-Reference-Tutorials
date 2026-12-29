@@ -11,10 +11,6 @@ url: /pl/java/onenote-hyperlinks-images/build-doc-insert-image-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć dokument onenote w Javie – Tworzenie dokumentu i wstawianie obrazu przy użyciu strumienia
 
 ## Wprowadzenie
@@ -221,10 +217,3 @@ Masz teraz kompletny, kompleksowy przykład, jak **utworzyć dokument onenote w 
 **Ostatnia aktualizacja:** 2025-12-21  
 **Testowano z:** Aspose.Note for Java 26.4 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

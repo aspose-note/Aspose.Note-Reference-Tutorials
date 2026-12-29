@@ -52,10 +52,6 @@ url: /it/net/hyperlinks/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere un collegamento ipertestuale in Aspose.Note per .NET
 
 In questo tutorial scoprirai **come aggiungere un collegamento ipertestuale** ai documenti Aspose.Note usando l'API .NET, consentendoti di **creare esperienze di nota interattiva** che guidano i lettori verso risorse esterne, pagine correlate o sezioni OneNote. Esamineremo il concetto, i passaggi pratici e le migliori pratiche così potrai aumentare l'interattività dei documenti in pochi minuti.
@@ -136,11 +132,3 @@ Seguendo questi passaggi ora sai **come aggiungere un collegamento ipertestuale*
 - [Aggiungi collegamenti ipertestuali nei documenti Aspose.Note](/note/net/hyperlinks/add-hyperlinks/)
 - [Inserisci immagini con collegamenti ipertestuali in Aspose.Note](/note/net/images/insert-image-hyperlink/)
 - [Crea documento con testo formattato in Aspose.Note](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

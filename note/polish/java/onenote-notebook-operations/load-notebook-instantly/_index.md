@@ -10,10 +10,6 @@ url: /pl/java/onenote-notebook-operations/load-notebook-instantly/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Popraw wydajność OneNote – Natychmiastowe ładowanie notatnika z Aspose.Note dla Javy
 
 ## Wprowadzenie
@@ -124,10 +120,3 @@ A5: Możesz poprosić o tymczasową licencję na [stronie tymczasowej licencji](
 **Ostatnia aktualizacja:** 2025-12-31  
 **Testowano z:** Aspose.Note for Java 26.4 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

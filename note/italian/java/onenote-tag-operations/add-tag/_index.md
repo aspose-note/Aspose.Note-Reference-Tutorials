@@ -48,10 +48,6 @@ url: /it/java/onenote-tag-operations/add-tag/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere tag onenote e creare una struttura outline in OneNote
 
 ## Introduzione
@@ -202,11 +198,3 @@ A: Assolutamente. Chiama `richText.getTags().add()` più volte con diverse istan
 - [Aggiungere tag a OneNote – Creare documento OneNote con tag usando Aspose.Note](/note/java/onenote-tag-operations/)
 - [Come creare un documento OneNote - Aggiungere nodo di testo con tag usando Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Generare modello di appunti per riunioni con Aspose.Note per Java – Creare outline in OneNote](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

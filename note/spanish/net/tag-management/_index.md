@@ -7,12 +7,7 @@ weight: 30
 url: /es/net/tag-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note para tutoriales de administración de etiquetas .NET
-
 
 ## Introducción
 
@@ -55,9 +50,3 @@ Aprenda cómo recuperar detalles de etiquetas de documentos Aspose.Note usando .
 Aprenda a manipular archivos de Microsoft OneNote mediante programación utilizando Aspose.Note para .NET. Abra y cierre proyectos con etiquetas de manera eficiente.
 ### [Informes con etiquetas en Aspose.Note](./reporting-tags/)
 Aprenda a generar informes detallados a partir de documentos digitales utilizando Aspose.Note para .NET. Se proporciona una guía paso a paso.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

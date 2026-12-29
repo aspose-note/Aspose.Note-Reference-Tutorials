@@ -63,10 +63,6 @@ url: /it/java/onenote-document-saving/save-to-stream/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare OneNote su stream – Aspose.Note
 
 ## Introduzione
@@ -188,16 +184,8 @@ Infine, stampiamo la dimensione dello stream, indicando la quantità di dati mem
 **Testato con:** Aspose.Note per Java 26.4 (latest)  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come salvare documenti OneNote con Aspose.Note per Java](/note/java/onenote-document-saving/)
 - [Come salvare un documento OneNote usando OneSaveOptions - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [Come salvare un notebook OneNote su stream con Aspose.Note](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

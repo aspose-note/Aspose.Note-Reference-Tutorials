@@ -13,10 +13,6 @@ url: /ru/java/onenote-page-manipulation/conflict-page-manipulation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Стратегия разрешения конфликтов для страниц OneNote – Aspose.Note
 
 ## Введение
@@ -156,10 +152,3 @@ doc.save(dataDir + "ConflictPageManipulation_out.one", SaveFormat.One);
 **Последнее обновление:** 2026-04-30  
 **Тестировано с:** Aspose.Note for Java 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

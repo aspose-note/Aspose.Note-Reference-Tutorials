@@ -13,10 +13,6 @@ url: /ja/java/onenote-notebook-operations/save-notebook-to-stream/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note を使用して OneNote ノートブックをストリームに保存する方法
 
 このチュートリアルでは、Aspose.Note Java API を使用して **OneNote をストリームに保存する方法** を学びます。ガイドの最後までに、OneNote ノートブック全体をエクスポートし、子ドキュメントを処理し、生成されたバイトストリームをクラウドストレージ、Web サービス、または他の Aspose 製品など、任意の下流プロセスにパイプできるようになります。
@@ -134,10 +130,3 @@ if (notebook.getCount() > 0) {
 **最終更新日:** 2026-04-24  
 **テスト環境:** Aspose.Note for Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

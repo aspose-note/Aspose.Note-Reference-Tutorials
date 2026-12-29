@@ -66,10 +66,6 @@ url: /zh-hant/java/onenote-document-loading/load-pdf-save-options/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 及 PdfSaveOptions 轉換 OneNote 為 PDF
 
 ## 簡介
@@ -194,11 +190,3 @@ A: Aspose 社群論壇是提問的好地方： [Aspose community support forum](
 - [使用頁面設定將 OneNote 轉換為 PDF（Aspose.Note for Java）](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [使用選項將 OneNote 轉換為 PDF - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [使用 Aspose.Note for Java 以選項將 OneNote 儲存為 PNG – 轉換筆記本為影像](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

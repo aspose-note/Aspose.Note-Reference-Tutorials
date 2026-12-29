@@ -11,10 +11,6 @@ url: /de/java/onenote-notebook-operations/load-notebook-instantly/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote-Leistung verbessern – Sofort ladendes Notizbuch mit Aspose.Note für Java
 
 ## Einführung
@@ -137,10 +133,3 @@ Sie haben nun gelernt, wie Sie die **OneNote‑Leistung** verbessern können, in
 **Zuletzt aktualisiert:** 2025-12-31  
 **Getestet mit:** Aspose.Note für Java 26.4 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

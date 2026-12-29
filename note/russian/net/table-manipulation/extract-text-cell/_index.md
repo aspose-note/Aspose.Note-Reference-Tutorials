@@ -7,10 +7,6 @@ weight: 13
 url: /ru/net/table-manipulation/extract-text-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из ячеек таблицы в Aspose.Note
 
 ## Введение
@@ -101,9 +97,3 @@ foreach (Table table in nodes)
 ### В5: Подходит ли Aspose.Note как для личного, так и для коммерческого использования?
 
 О5: Да, Aspose.Note предлагает варианты лицензирования, подходящие как для личного, так и для коммерческого использования, обеспечивая гибкость и масштабируемость.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

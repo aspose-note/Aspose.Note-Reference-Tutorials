@@ -7,10 +7,6 @@ weight: 16
 url: /tr/net/table-manipulation/insert-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note Belgelerine Tablo Ekleme
 
 ## giriiş
@@ -137,9 +133,3 @@ Cevap4: Entegrasyon basittir; Aspose.Note DLL referansını projenize ekleyin ve
 ### S5: Aspose.Note farklı dosya formatları için destek sunuyor mu?
 
 Cevap5: Evet, Aspose.Note, belgeleri dışa ve içe aktarmak için OneNote (ONE), PDF, HTML ve görüntü formatları dahil olmak üzere çeşitli dosya formatlarını destekler.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

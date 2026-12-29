@@ -48,10 +48,6 @@ url: /hu/java/onenote-document-loading/get-file-format-info/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet felismerni a OneNote formátumot az Aspose.Note for Java segítségével
 
 ## Bevezetés
@@ -166,11 +162,3 @@ A: Igen, egy védett fájlt megnyithat a jelszó megadásával a `Document` obje
 - [OneNote fájl betöltése Java-val: Aspose.Note használata OneNote dokumentumok betöltéséhez](/note/java/onenote-document-loading/load-onenote-document/)
 - [OneNote oldalszám lekérése Aspose.Note for Java segítségével](/note/java/onenote-page-manipulation/get-page-count/)
 - [Aspose Java oktatóanyag – Információk lekérése az OneNote oldalakról – Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

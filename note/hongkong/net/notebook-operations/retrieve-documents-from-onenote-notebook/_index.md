@@ -7,10 +7,6 @@ weight: 25
 url: /zh-hant/net/notebook-operations/retrieve-documents-from-onenote-notebook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose Note .NET 中從 OneNote 筆記本檢索文檔
 
 ## 介紹
@@ -101,9 +97,3 @@ A4：是的，Aspose 提供靈活的許可選項，包括免費試用、臨時�
 ### 問題 5：我可以在哪裡找到有關 Aspose.Note 的其他支援或協助？
 
  A5：如有任何疑問或協助，您可以造訪 Aspose.Note 論壇：[支援論壇](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /hu/java/onenote-java-integration/retrieve-attachment/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan lehet kinyerni a OneNote mellékleteket Java-val
 
 ## Bevezetés
@@ -161,10 +157,3 @@ A: Igen, a fejlesztők átfogó támogatást kaphatnak az Aspose.Note fórumon a
 **Legutóbb frissítve:** 2025-12-31  
 **Tesztelve ezzel:** Aspose.Note for Java 26.4  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /ja/net/notebook-operations/create-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET でパスワードで保護されたドキュメントを作成する
 
 ## 導入
@@ -82,9 +78,3 @@ A4: はい、Aspose.Note for .NET は強力な暗号化アルゴリズムをサ�
 ### Q5: パスワードで保護されたドキュメントの作成を .NET アプリケーションに簡単に統合できますか?
 
 A5：もちろんです！ Aspose.Note for .NET はシンプルで直感的な API を提供し、パスワードで保護されたドキュメント作成を .NET アプリケーションにシームレスに統合できます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

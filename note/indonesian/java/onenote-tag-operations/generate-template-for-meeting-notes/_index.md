@@ -54,10 +54,6 @@ url: /id/java/onenote-tag-operations/generate-template-for-meeting-notes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambah kotak centang onenote dan buat templat catatan dalam Java
 
 ## Pendahuluan
@@ -250,10 +246,3 @@ A: Anda dapat mengatur status kotak centang dengan menambahkan tag `NoteCheckBox
 - [Tambah Tag ke OneNote – Buat Dokumen OneNote Ber-tag dengan Aspose.Note](/note/java/onenote-tag-operations/)
 - [Cara Menyesuaikan Gaya OneNote dengan Aspose.Note untuk Java](/note/java/onenote-styles/)
 - [Buat Dokumen OneNote Java – Tutorial Aspose Note Java](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

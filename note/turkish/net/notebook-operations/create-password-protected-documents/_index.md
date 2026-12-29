@@ -7,10 +7,6 @@ weight: 18
 url: /tr/net/notebook-operations/create-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET'te Parola Korumalı Belgeler Oluşturun
 
 ## giriiş
@@ -82,9 +78,3 @@ Cevap4: Evet, Aspose.Note for .NET, sağlam belge güvenliği sağlamak için g�
 ### S5: Parola korumalı belge oluşturma işlemini .NET uygulamama kolayca entegre edebilir miyim?
 
 A5: Kesinlikle! Aspose.Note for .NET, basit ve sezgisel bir API sunarak parola korumalı belge oluşturma işleminin .NET uygulamalarınıza kusursuz entegrasyonunu sağlar.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

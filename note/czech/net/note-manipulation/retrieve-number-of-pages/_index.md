@@ -7,10 +7,6 @@ weight: 12
 url: /cs/net/note-manipulation/retrieve-number-of-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst počet stránek v dokumentu Aspose.Note
 
 ## Úvod
@@ -106,9 +102,3 @@ A2: Absolutně, Aspose.Note podporuje převod do různých formátů včetně PD
 ### Q5: Jak mohu získat technickou podporu pro Aspose.Note?
 
  A5: Můžete vyhledat pomoc a zapojit se do komunity na[Fórum podpory Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

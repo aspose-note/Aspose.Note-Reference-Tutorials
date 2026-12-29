@@ -7,12 +7,7 @@ weight: 30
 url: /th/net/tag-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note สำหรับบทช่วยสอนการจัดการแท็ก .NET
-
 
 ## การแนะนำ
 
@@ -55,9 +50,3 @@ url: /th/net/tag-management/
 เรียนรู้วิธีจัดการไฟล์ Microsoft OneNote โดยทางโปรแกรมโดยใช้ Aspose.Note สำหรับ .NET เปิดและปิดโครงการด้วยแท็กได้อย่างมีประสิทธิภาพ
 ### [การรายงานด้วยแท็กใน Aspose.Note](./reporting-tags/)
 เรียนรู้วิธีสร้างรายงานเชิงลึกจากเอกสารดิจิทัลโดยใช้ Aspose.Note สำหรับ .NET มีคำแนะนำทีละขั้นตอน
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

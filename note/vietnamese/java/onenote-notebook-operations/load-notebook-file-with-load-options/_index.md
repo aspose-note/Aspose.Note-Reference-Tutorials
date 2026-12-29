@@ -10,10 +10,6 @@ url: /vi/java/onenote-notebook-operations/load-notebook-file-with-load-options/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Notebook Object Java – Tải Tệp OneNote với Các Tùy Chọn
 
 Trong hướng dẫn này, bạn sẽ khám phá cách **create notebook object java** bằng Aspose.Note cho Java, tải một sổ tay OneNote với các tùy chọn tùy chỉnh và duyệt qua nội dung của nó. Cho dù bạn đang xây dựng công cụ di chuyển, tự động tạo báo cáo, hay trích xuất dữ liệu từ OneNote, các bước này cung cấp nền tảng vững chắc để tích hợp việc xử lý OneNote vào bất kỳ ứng dụng Java nào.
@@ -112,10 +108,3 @@ A5: Nếu bạn đang đánh giá sản phẩm, bạn có thể nhận giấy ph
 **Cập nhật lần cuối:** 2025-12-31  
 **Kiểm tra với:** Aspose.Note 26.4 cho Java  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ url: /vi/java/onenote-document-loading/extract-content-using-document-visitor/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi onenote sang văn bản và trích xuất hình ảnh trong Java
 
 ## Giới thiệu
@@ -258,11 +254,3 @@ A: After `myConverter.GetText()` returns a `String`, write it to a file using st
 - [Trích xuất văn bản onenote – Đọc Rich Text từ OneNote Notebook bằng Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Cách trích xuất văn bản OneNote từ một trang – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [Học cách chuyển đổi OneNote sang PDF với Aspose.Note sử dụng PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

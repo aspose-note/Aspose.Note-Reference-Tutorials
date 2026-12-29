@@ -71,10 +71,6 @@ url: /id/java/onenote-document-loading/convert-page-range-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor rentang halaman onenote ke PDF dengan Java
 
 ## Pendahuluan
@@ -187,10 +183,3 @@ A: Tentu saja. Loop melalui koleksi file `.one`, terapkan `PdfSaveOptions` yang 
 - [Konversi OneNote ke PDF dengan Aspose.Note menggunakan PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Simpan PDF Halaman Spesifik di OneNote - Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [konversi onenote ke pdf – Konversi Notebook ke PDF dengan Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

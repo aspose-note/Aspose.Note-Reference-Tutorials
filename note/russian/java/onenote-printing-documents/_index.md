@@ -59,10 +59,6 @@ url: /ru/java/onenote-printing-documents/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как печатать документы OneNote с помощью Aspose.Note для Java
 
 ## Введение
@@ -179,9 +175,3 @@ A: Нет. Aspose.Note работает независимо от клиента
 - [Как сохранить OneNote в PDF с помощью Aspose.Note для Java](/note/java/onenote-document-loading/load-save-format/)
 - [Как сохранить OneNote как PNG‑изображение с помощью Aspose.Note для Java](/note/java/onenote-document-loading/convert-to-image/)
 - [Aspose Note Java: Манипулирование документом OneNote](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

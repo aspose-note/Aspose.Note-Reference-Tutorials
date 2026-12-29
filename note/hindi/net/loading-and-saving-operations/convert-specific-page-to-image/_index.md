@@ -53,10 +53,6 @@ url: /hi/net/loading-and-saving-operations/convert-specific-page-to-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note के साथ OneNote पेज इमेज को कनवर्ट करें
 
 ## परिचय
@@ -198,14 +194,7 @@ doc.Save(dataDir, new ImageSaveOptions(SaveFormat.Jpeg) { Resolution = 220 });
 **परीक्षित संस्करण:** Aspose.Note 23.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose Note .NET में नोटबुक को इमेज में कनवर्ट करें](/note/net/notebook-operations/convert-to-image/)
 - [Aspose.Note for .NET के साथ पेज जानकारी निकालें](/note/net/note-manipulation/extract-page-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

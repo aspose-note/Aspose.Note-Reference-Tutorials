@@ -59,10 +59,6 @@ url: /el/net/loading-and-saving-operations/save-range-pages-as-pdf/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση συγκεκριμένων σελίδων pdf με Aspose.Note
 
 ## Εισαγωγή
@@ -185,11 +181,3 @@ oneFile.Save(dataDir, opts);
 - [Μετατροπή σημειωματάριων σε PDF στο Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Μετατροπή σημειωματάριων σε PDF με επιλογές στο Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Μετατροπή εικόνας σελίδας OneNote με Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

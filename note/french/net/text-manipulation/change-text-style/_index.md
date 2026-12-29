@@ -7,10 +7,6 @@ weight: 14
 url: /fr/net/text-manipulation/change-text-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Changer le style de texte dans Aspose.Note
 
 ## Introduction
@@ -69,9 +65,3 @@ Absolument! Aspose.Note pour .NET fournit une interface conviviale, la rendant a
  Obtenez votre permis temporaire[ici](https://purchase.aspose.com/temporary-license/).
 ### Où puis-je acheter Aspose.Note pour .NET ?
  Vous pouvez acheter Aspose.Note pour .NET[ici](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

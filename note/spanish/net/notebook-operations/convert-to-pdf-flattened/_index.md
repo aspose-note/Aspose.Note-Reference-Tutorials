@@ -7,10 +7,6 @@ weight: 15
 url: /es/net/notebook-operations/convert-to-pdf-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convierta cuadernos a PDF (aplanados) en Aspose Note .NET
 
 ## Introducción
@@ -97,9 +93,3 @@ R3: ¡Absolutamente! Aspose.Note ofrece amplias opciones de personalización dur
 ### P5: ¿Dónde puedo obtener asistencia si tengo algún problema?
 
  R5: Puede buscar apoyo de la comunidad Aspose en[Foros de Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

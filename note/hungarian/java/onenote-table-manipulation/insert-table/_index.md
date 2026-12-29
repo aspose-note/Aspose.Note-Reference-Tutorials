@@ -39,10 +39,6 @@ url: /hu/java/onenote-table-manipulation/insert-table/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá táblázatot a OneNote-hoz az Aspose.Note segítségével
 
 ## Bevezetés
@@ -127,8 +123,6 @@ Most már tudod, hogyan **add table to OneNote** és **customize OneNote table c
 **Tesztelve a következővel:** Aspose.Note for Java 24.12  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 import com.aspose.note.*;
 import java.awt.*;
@@ -207,7 +201,3 @@ public static OutlineElement GetOutlineElementWithText(String text)
 - [Táblázat létrehozása zárolt oszlopokkal a OneNote-ban – Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
 - [Táblázat konvertálása szöveggé a OneNote-ban az Aspose.Note (Java) segítségével](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [Új táblázatcsomópont hozzáadása címkével a OneNote-ban – Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

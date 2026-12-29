@@ -9,10 +9,6 @@ url: /ar/java/onenote-notebook-operations/load-notebook-file-with-load-options/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء كائن دفتر ملاحظات Java – تحميل ملف OneNote مع الخيارات
 
 في هذا الدليل ستكتشف كيفية **إنشاء كائن دفتر ملاحظات Java** باستخدام Aspose.Note for Java، تحميل دفتر OneNote مع خيارات مخصصة، وتكرار محتوياته. سواءً كنت تبني أداة ترحيل، أو تُ automatis توليد تقارير، أو تستخرج بيانات من OneNote، فإن هذه الخطوات توفر لك أساسًا قويًا لدمج معالجة OneNote في أي تطبيق Java.
@@ -113,10 +109,3 @@ for (INotebookChildNode notebookChildNode : notebook) {
 **آخر تحديث:** 2025-12-31  
 **تم الاختبار مع:** Aspose.Note 26.4 for Java  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

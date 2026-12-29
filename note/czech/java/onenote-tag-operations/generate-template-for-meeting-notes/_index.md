@@ -52,10 +52,6 @@ url: /cs/java/onenote-tag-operations/generate-template-for-meeting-notes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání zaškrtávacích políček onenote a vytvoření šablony poznámek v Javě
 
 ## Úvod
@@ -248,11 +244,3 @@ A: Můžete nastavit stav zaškrtávacího políčka přidáním značky `NoteCh
 - [Přidat značky do OneNote – Vytvořit označený dokument OneNote s Aspose.Note](/note/java/onenote-tag-operations/)
 - [Jak přizpůsobit styly OneNote s Aspose.Note pro Javu](/note/java/onenote-styles/)
 - [Vytvořit dokument OneNote v Javě – Aspose Note Java tutoriál](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

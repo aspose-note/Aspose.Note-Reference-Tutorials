@@ -15,10 +15,6 @@ url: /el/net/images/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή Εικόνας στο OneNote – Κατορθώνοντας τη Διαχείριση Εικόνων στο OneNote
 
 ## Εισαγωγή
@@ -97,10 +93,3 @@ weight: 23
 **Τελευταία Ενημέρωση:** 2026-04-06  
 **Δοκιμή Με:** Aspose.Note for .NET (latest release)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

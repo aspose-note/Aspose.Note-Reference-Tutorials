@@ -10,10 +10,6 @@ url: /cs/java/onenote-notebook-operations/convert-notebook-to-flattened-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zploštit poznámkový blok – převést OneNote na PNG
 
 ## Úvod
@@ -146,10 +142,3 @@ A5: Podporu a zdroje najdete na fóru Aspose.Note [zde](https://forum.aspose.com
 **Poslední aktualizace:** 2025-12-25  
 **Testováno s:** Aspose.Note pro Java 26.4  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

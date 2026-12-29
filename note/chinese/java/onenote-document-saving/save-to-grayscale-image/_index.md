@@ -50,10 +50,6 @@ url: /zh/java/onenote-document-saving/save-to-grayscale-image/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 OneNote 中保存为灰度图像 - Aspose.Note
 
 ## 介绍
@@ -153,14 +149,8 @@ A5: 您可以在 Aspose.Note 论坛 [here](https://forum.aspose.com/c/note/28) �
 **测试环境:** Aspose.Note 27.0 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Note 将 OneNote 页面导出为 PNG 图像（Java）](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [aspnote 设置 jpeg 分辨率 – 在 OneNote 中设置输出图像分辨率 - Aspose.Note](/note/java/onenote-document-saving/set-output-image-resolution/)
 - [如何使用 Aspose.Note for Java 将 OneNote 保存为 PDF](/note/java/onenote-document-loading/load-save-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 23
 url: /ko/net/notebook-operations/read-rich-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET에서 서식 있는 텍스트 읽기
 
 ## 소개
@@ -103,9 +99,3 @@ A1: 예, .NET용 Aspose.Note를 사용하면 OneNote 파일을 프로그래밍 �
 ### Q5: .NET용 Aspose.Note에 대한 자세한 문서는 어디서 찾을 수 있나요?
 
  A5: .NET용 Aspose.Note에 대한 포괄적인 문서는 다음에서 찾을 수 있습니다.[참조 페이지](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

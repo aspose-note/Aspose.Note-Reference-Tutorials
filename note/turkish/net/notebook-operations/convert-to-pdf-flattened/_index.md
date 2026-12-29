@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/notebook-operations/convert-to-pdf-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET'te Defterleri PDF'ye (Düzleştirilmiş) Dönüştürme
 
 ## giriiş
@@ -97,9 +93,3 @@ A3: Kesinlikle! Aspose.Note, dönüştürme işlemi sırasında kapsamlı özell
 ### S5: Herhangi bir sorunla karşılaşırsam nereden destek alabilirim?
 
  Cevap5: Aspose topluluğundan şu adresten destek alabilirsiniz:[Aspose.Note forumları](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

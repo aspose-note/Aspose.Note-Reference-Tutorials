@@ -13,10 +13,6 @@ url: /id/net/attachments/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen OneNote & Lampirkan File dengan Path menggunakan Aspose.Note
 
 ## Pendahuluan
@@ -179,10 +175,3 @@ A5: Anda dapat mencari dukungan di forum komunitas Aspose.Note [di sini](https:/
 **Terakhir Diperbarui:** 2026-04-01  
 **Diuji Dengan:** Aspose.Note 24.11 for .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

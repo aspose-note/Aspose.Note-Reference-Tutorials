@@ -15,10 +15,6 @@ url: /ru/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вставить гиперссылку в OneNote с помощью Aspose.Note для .NET
 
 ## Введение
@@ -136,10 +132,3 @@ weight: 10
 Освойте Aspose.Note с управлением тегами. Добавляйте изображения, таблицы, текстовые узлы и генерируйте протоколы встреч. Получайте детали тегов и улучшайте манипуляцию документами.
 ### [Работа с текстом](./text-manipulation/)
 Трансформируйте ваши OneNote‑документы с Aspose.Note для .NET! Учитесь техникам работы с текстом: от применения маркеров и нумерации до изменения стилей.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

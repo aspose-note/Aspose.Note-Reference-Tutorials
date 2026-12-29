@@ -75,10 +75,6 @@ url: /tr/java/onenote-document-loading/create-onenote-save-to-html/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'u HTML'ye dönüştürme ve Java'da yazı tiplerini dışa aktarma
 
 ## Giriş
@@ -267,11 +263,3 @@ Artık Aspose.Note for Java kullanarak **OneNote'u HTML'ye dönüştürürken** 
 - [Aspose.Note for Java kullanarak OneNote'u Belirtilen Yazı Tipleri Alt Sistemiyle PDF olarak Kaydetme](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [OneNote'u Metne Dönüştürme ve Belge Ziyaretçisi ile Görselleri Çıkarma - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [Aspose.Note for Java ile Sayfa Ayarlarını Kullanarak OneNote'u PDF'ye Dönüştürme](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

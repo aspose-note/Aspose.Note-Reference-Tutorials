@@ -79,10 +79,6 @@ url: /zh-hant/java/onenote-performance-optimization/optimize-export-performance/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 匯出 OneNote – 優化匯出效能
 
 ## 介紹
@@ -261,15 +257,8 @@ A5：Aspose 為授權客戶提供專屬技術支援，回應時間低於 4 小�
 **測試環境：** Aspose.Note for Java 24.11（撰寫時最新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [How to Export OneNote – Performance Optimization Guide](/note/java/onenote-performance-optimization/)
 - [Export OneNote Pages – Convert Specific Page Range to PDF with Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [How to Export OneNote Page to Image Using Java](/note/java/onenote-document-loading/convert-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -39,10 +39,6 @@ url: /el/java/onenote-page-manipulation/working-with-page-revisions/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εργασία με Αναθεωρήσεις Σελίδων στο OneNote - Aspose.Note
 
 ## Εισαγωγή
@@ -146,8 +142,6 @@ oneNoteDoc.save("updated.one");
 **Δοκιμή Με:** Aspose.Note for Java 24.12  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 pageRevisionInfo.setAuthorMostRecent("New Author");
 Calendar modifiedDate = Calendar.getInstance();
@@ -160,10 +154,6 @@ document.save(dataDir + "WorkingWithPageRevisions_out.one");
 - [aspose.note σεμινάριο αναθεωρήσεων σελίδας – Λήψη Αναθεωρήσεων Σελίδας στο OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [Πώς να τροποποιήσετε το ιστορικό σελίδας onenote με το Aspose.Note](/note/java/onenote-page-manipulation/modify-page-history/)
 - [Λήψη Αριθμού Σελίδων OneNote με Aspose.Note for Java](/note/java/onenote-page-manipulation/get-page-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.note.Document;

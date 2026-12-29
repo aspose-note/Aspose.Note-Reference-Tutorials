@@ -48,10 +48,6 @@ url: /th/java/onenote-document-saving/use-splitting-algorithm-method/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก onenote เป็น pdf ด้วยอัลกอริธึมการแยกหน้า Aspose.Note
 
 ## บทนำ
@@ -182,11 +178,3 @@ try {
 - [แปลง OneNote เป็น PDF ด้วยการตั้งค่าหน้ากับ Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [วิธีส่งออก OneNote เป็น PDF ด้วย Aspose.Note – คู่มือการเพิ่มประสิทธิภาพ](/note/java/onenote-performance-optimization/)
 - [แปลง onenote เป็น pdf ด้วยตัวเลือก - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

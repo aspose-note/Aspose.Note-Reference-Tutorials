@@ -7,10 +7,6 @@ weight: 19
 url: /de/net/text-manipulation/highlight-recent-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markieren Sie alle letzten Änderungen im Aspose.Note-Text
 
 ## Einführung
@@ -76,9 +72,3 @@ Sie können Try-Catch-Blöcke integrieren, um Ausnahmen zu behandeln und ein rei
 Absolut! Aspose.Note bietet eine breite Palette von Funktionen zur Textformatierung, einschließlich Schriftarten, -größen und mehr.
 ### Kann ich diese Lösung in eine Webanwendung integrieren?
 Ja, Sie können Aspose.Note für .NET in Webanwendungen integrieren, um die Dokumentverarbeitungsfunktionen zu verbessern.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

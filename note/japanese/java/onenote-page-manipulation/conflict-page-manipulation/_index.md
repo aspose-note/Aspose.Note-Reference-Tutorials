@@ -12,10 +12,6 @@ url: /ja/java/onenote-page-manipulation/conflict-page-manipulation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote ページの競合解決戦略 – Aspose.Note
 
 ## はじめに
@@ -157,10 +153,3 @@ A: いいえ。競合フラグの変更は保存時のページ扱いにのみ�
 **最終更新日:** 2026-04-30  
 **テスト環境:** Aspose.Note for Java 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

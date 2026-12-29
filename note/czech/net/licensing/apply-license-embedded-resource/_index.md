@@ -33,10 +33,6 @@ url: /cs/net/licensing/apply-license-embedded-resource/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit licenci – použít licenci Aspose.Note z vloženého zdroje
 
 ## Úvod
@@ -140,17 +136,11 @@ A: Licence Aspose.Note můžete zakoupit [zde](https://purchase.aspose.com/buy).
 **Testováno s:** Aspose.Note 24.11 pro .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Aplikovat licenci Aspose.Note z cesty](/note/net/licensing/apply-license-from-path/)
 - [Aplikovat licenci Aspose.Note pomocí FileStream](/note/net/licensing/apply-license-using-filestream/)
 - [Mistrovství licencování Aspose.Note pro integraci OneNote](/note/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 license.SetLicense("Aspose.Note.lic");

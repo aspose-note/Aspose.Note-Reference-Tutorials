@@ -18,10 +18,6 @@ url: /hu/net/images/insert-image-using-image-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép hozzáadása a OneNote-hoz képesorozaton keresztül az Aspose.Note használatával
 
 ## Bevezetés
@@ -172,10 +168,3 @@ V: Átfogó dokumentációt, fórumokat és támogatást a [Aspose Forum](https:
 **Utoljára frissítve:** 2026-04-13  
 **Tesztelve:** Aspose.Note 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

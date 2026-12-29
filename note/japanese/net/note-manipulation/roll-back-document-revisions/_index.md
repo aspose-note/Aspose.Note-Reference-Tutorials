@@ -7,10 +7,6 @@ weight: 18
 url: /ja/net/note-manipulation/roll-back-document-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note ドキュメントのリビジョンのロールバック
 
 ## 導入
@@ -105,9 +101,3 @@ A4: はい、ロールバック機能をアプリケーションに統合し、�
 ### Q5: ロールバック プロセス中に問題が発生した場合、Aspose.Note はサポートを提供しますか?
 
  A5: はい、Aspose はフォーラムを通じて専用のサポートを提供しています。訪問できます。[Aspose.Note フォーラム](https://forum.aspose.com/c/note/28)援助のために。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

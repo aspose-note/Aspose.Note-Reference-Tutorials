@@ -70,10 +70,6 @@ url: /cs/java/onenote-document-manipulation/create-onenote-document-formatted-ri
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit OneNote jako PDF v Javě s Aspose.Note
 
 ## Úvod
@@ -245,11 +241,3 @@ V tomto průvodci jsme ukázali, jak **vytvořit dokument OneNote**, aplikovat *
 - [Naučte se převádět OneNote do PDF pomocí Aspose.Note s PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Uložit OneNote PDF do streamu – Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
 - [Uložit konkrétní stránky PDF v OneNote – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

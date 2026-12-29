@@ -7,10 +7,6 @@ weight: 14
 url: /cs/net/note-manipulation/page-revisions-exploration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prozkoumejte revize stránek v dokumentech Aspose.Note
 
 ## Úvod
@@ -94,9 +90,3 @@ A3: Ano, můžete si stáhnout bezplatnou zkušební verzi Aspose.Note pro .NET 
 ### Q5: Kde najdu podporu pro Aspose.Note pro .NET?
 
  A5: Podporu a zdroje najdete na[Aspose.Note fórum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

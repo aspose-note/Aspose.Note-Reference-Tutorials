@@ -40,10 +40,6 @@ url: /zh-hant/java/onenote-notebook-operations/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note OneNote 筆記本教學
 
 ## 介紹
@@ -164,11 +160,3 @@ A: 每個連結的教學都包含完整、可執行的 Java 範例，示範特�
 - [如何閱讀 OneNote - 從 OneNote 筆記本讀取富文本 - Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [建立受密碼保護的 OneNote – 載入與轉換（Java）](/note/java/onenote-document-loading/)
 - [如何在 OneNote 筆記本中新增子節點 - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

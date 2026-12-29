@@ -72,10 +72,6 @@ url: /pt/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar OneNote com Java – Tutorial Abrangente
 
 ## Introdução
@@ -233,14 +229,8 @@ A: Ative o licenciamento métrico, reutilize a instância `Document` sempre que 
 **Testado Com:** Aspose.Note for Java última versão  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Como Salvar Documentos OneNote com Aspose.Note for Java](/note/java/onenote-document-saving/)
 - [Criar Caderno OneNote – Operações com Aspose.Note for Java](/note/java/onenote-notebook-operations/)
 - [Como Adicionar Texto Alternativo a Imagem no OneNote usando Java](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

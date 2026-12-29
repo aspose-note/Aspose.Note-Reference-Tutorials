@@ -60,10 +60,6 @@ url: /ko/net/loading-and-saving-operations/save-doc-to-onenote-format/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note를 사용하여 OneNote 파일을 프로그래밍 방식으로 만드는 방법
 
 ## 소개
@@ -167,11 +163,3 @@ doc.Save(dataDir + outputFile);
 - [Aspose.Note for .NET을 사용하여 풍부한 텍스트 문서 만들기](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
 - [Aspose.Note API를 사용하여 OneNote 문서 만들기 및 경로로 파일 첨부](/note/net/attachments/attach-file-by-path/)
 - [Aspose.Note를 사용하여 OneNote 문서 만들기 및 이미지 삽입](/note/net/images/build-doc-insert-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

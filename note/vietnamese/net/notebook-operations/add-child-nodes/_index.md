@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/notebook-operations/add-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm các nút con trong Aspose Note .NET
 
 ## Giới thiệu
@@ -95,9 +91,3 @@ Chúc mừng! Bạn đã học thành công cách thêm các nút con trong Aspo
 ### Câu hỏi 5: Aspose.Note dành cho .NET có đi kèm tài liệu không?
 
  A5: Có, bạn có thể tìm thấy tài liệu chi tiết[đây](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

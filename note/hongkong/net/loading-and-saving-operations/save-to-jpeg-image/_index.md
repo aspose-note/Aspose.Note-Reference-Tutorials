@@ -45,10 +45,6 @@ url: /zh-hant/net/loading-and-saving-operations/save-to-jpeg-image/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note 將 OneNote 儲存為 JPEG 圖像
 
 在本教學中，您將學會 **如何使用 Aspose.Note** 透過 .NET 將 OneNote 筆記本頁面匯出為 JPEG 圖像。此函式庫能處理複雜的頁面元素——文字、墨跡、表格與嵌入式媒體——讓您在未安裝 Microsoft OneNote 的情況下產生高保真圖像。請依照以下步驟操作，即可在數分鐘內得到可用的解決方案。
@@ -142,11 +138,3 @@ A: 您可前往 **Aspose 社群論壇**（[here](https://forum.aspose.com/c/note
 - [Convert OneNote Page Image with Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Save to TIFF Image in Aspose.Note](/note/net/loading-and-saving-operations/save-to-tiff-image/)
 - [Convert Notebooks to Image in Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

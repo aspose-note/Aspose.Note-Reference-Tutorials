@@ -66,10 +66,6 @@ url: /th/java/onenote-page-manipulation/get-information-about-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รายละเอียดหน้า Aspose Note – บทแนะนำ Java สำหรับ OneNote
 
 ## บทนำ
@@ -191,11 +187,3 @@ A: มี, คุณสามารถดาวน์โหลดเวอร์
 - [วิธีรับเวลาที่แก้ไขครั้งสุดท้ายของหน้า OneNote – Aspose.Note](/note/java/onenote-page-manipulation/get-revisions-of-pages/)
 - [รับจำนวนหน้าของ OneNote ด้วย Aspose.Note for Java](/note/java/onenote-page-manipulation/get-page-count/)
 - [สกัดข้อความจากหน้าใน OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

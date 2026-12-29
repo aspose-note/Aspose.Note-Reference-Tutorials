@@ -67,10 +67,6 @@ url: /nl/java/onenote-page-manipulation/insert-pages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina's toevoegen aan OneNote - Aspose.Note
 
 ## Introductie
@@ -238,14 +234,7 @@ A: Ja. Je kunt paginamarges, achtergrondkleuren, standaardlettertypen instellen 
 **Getest met:** Aspose.Note for Java 24.11  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Pagina-titel instellen in Microsoft OneNote-stijl - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
 - [Aspose Java Tutorial - Informatie over pagina's in OneNote ophalen - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -14,10 +14,6 @@ url: /vi/net/licensing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm Chủ Việc Cấp Phép Aspose.Note cho Tích Hợp OneNote
 
 ## Giới thiệu
@@ -96,10 +92,3 @@ A: Gọi `License.SetMeteredLicenseUsage(0)` sau khi xác nhận chu kỳ thanh 
 **Cập nhật lần cuối:** 2026-05-05  
 **Kiểm tra với:** Aspose.Note 24.11 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

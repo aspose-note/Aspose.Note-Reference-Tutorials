@@ -51,10 +51,6 @@ url: /ar/java/onenote-document-loading/load-save-format/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ OneNote كملف PDF باستخدام Aspose.Note للـ Java
 
 في تطوير Java الحديث، القدرة على **حفظ OneNote كملف PDF** بسرعة وموثوقية هي متطلب شائع — سواء كنت بحاجة إلى أرشفة ملاحظات الاجتماعات، مشاركة الوثائق مع مستخدمين لا يستخدمون OneNote، أو أتمتة إنشاء التقارير. يوضح لك هذا البرنامج التعليمي بالضبط كيفية **حفظ OneNote كملف PDF** و**تحويل OneNote إلى PDF** باستخدام Aspose.Note للـ Java، مع شروحات واضحة لكل خطوة ونصائح لأفضل الممارسات.
@@ -164,10 +160,3 @@ oneFile.save(dataDir + "LoadDocIntoAsposeNoteUsingSaveformat_out.pdf", SaveForma
 - [تعلم تحويل OneNote إلى PDF باستخدام Aspose.Note وPdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [استخدام Aspose.Note للـ Java لحفظ OneNote كملف PDF مع نظام الخطوط المحدد](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [تصدير صفحات OneNote – تحويل نطاق صفحات محدد إلى PDF باستخدام Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

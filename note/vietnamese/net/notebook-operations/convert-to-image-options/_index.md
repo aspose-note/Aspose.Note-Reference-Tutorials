@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/notebook-operations/convert-to-image-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi sổ ghi chép thành hình ảnh với các tùy chọn trong Aspose Note .NET
 
 ## Giới thiệu
@@ -101,9 +97,3 @@ Câu trả lời 4: Có, Aspose.Note for .NET cung cấp nhiều tùy chọn kh�
 ### Câu hỏi 5: Aspose.Note for .NET có hỗ trợ các định dạng hình ảnh khác ngoài PNG không?
 
 Câu trả lời 5: Có, Aspose.Note for .NET hỗ trợ một số định dạng hình ảnh, bao gồm JPEG, BMP, GIF và TIFF.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /sv/net/licensing/apply-license-from-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man tillämpar licens från sökväg med Aspose.Note för .NET
 
 ## Introduktion
@@ -153,15 +149,8 @@ Genom att följa stegen ovan vet du nu **hur man tillämpar licens** från en s�
 **Tested With:** Aspose.Note 24.10 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Mästra Aspose.Note-licensiering för OneNote-integration](/note/net/licensing/)
 - [Tillämpa Aspose.Note-licens från inbäddad resurs](/note/net/licensing/apply-license-embedded-resource/)
 - [Tillämpa Aspose.Note-licens med FileStream](/note/net/licensing/apply-license-using-filestream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

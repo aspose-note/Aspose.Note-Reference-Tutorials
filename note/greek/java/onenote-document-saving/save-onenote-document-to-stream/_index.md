@@ -45,10 +45,6 @@ url: /el/java/onenote-document-saving/save-onenote-document-to-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή αρχείου .one σε pdf και αποθήκευση σε ροή με Aspose.Note
 
 ## Εισαγωγή
@@ -163,10 +159,3 @@ doc.save(dstStream, SaveFormat.Pdf);
 - [Φόρτωση αρχείου OneNote με Java: Χρήση Aspose.Note για φόρτωση εγγράφων OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [Μάθετε να μετατρέπετε OneNote σε PDF με Aspose.Note χρησιμοποιώντας PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Μετατροπή OneNote σε PDF χρησιμοποιώντας ρυθμίσεις σελίδας με Aspose.Note για Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

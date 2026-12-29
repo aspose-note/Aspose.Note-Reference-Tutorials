@@ -70,10 +70,6 @@ url: /tr/net/loading-and-saving-operations/consequent-export-operations/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'u PDF olarak kaydetme Aspose.Note ile
 
 ## Giriş
@@ -205,10 +201,3 @@ C: Aspose.Note [belgelendirme](https://docs.aspose.com/note/net/) ve Aspose topl
 - [Aspose.Note'ta PDF olarak kaydet](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [Aspose.Note'ta Sayfa Aralığını PDF olarak kaydet](/note/net/loading-and-saving-operations/save-range-pages-as-pdf/)
 - [Aspose Note .NET'te Defterleri PDF'e dönüştür](/note/net/notebook-operations/convert-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

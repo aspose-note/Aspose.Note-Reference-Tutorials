@@ -49,10 +49,6 @@ url: /sv/java/onenote-tag-operations/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till taggar i OneNote – Skapa ett taggat OneNote-dokument
 
 ## Introduktion
@@ -161,15 +157,8 @@ Avslöja OneNotes hemligheter med Aspose.Note för Java. Denna guide ger dig mö
 **Testad med:** Aspose.Note for Java (latest)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Lägg till tagg i OneNote – Aspose.Note](/note/java/onenote-tag-operations/add-tag/)
 - [Lägg till textnod med tagg i OneNote – Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Lägg till tagg till bild i OneNote med Aspose.Note – Java](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

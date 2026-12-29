@@ -61,10 +61,6 @@ schemas:
       PDF, and explore the GitHub repository for community examples.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change Font Size in OneNote - Aspose.Note
 
 ## Introduction
@@ -190,9 +186,3 @@ By following the steps above, you now know **how to change font size onenote** f
 - [Set Default Paragraph Style in OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [Set Proofing Language for Text in OneNote - Aspose.Note](/note/java/onenote-text-manipulation/set-proofing-language-for-text/)
 - [Setting Page Title in Microsoft OneNote Style - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

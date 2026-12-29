@@ -79,10 +79,6 @@ url: /hi/java/onenote-document-saving/save-document-to-onenote-format/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ को OneNote फ़ॉर्मेट में सहेजें – onenote कैसे सहेजें
 
 ## परिचय
@@ -203,10 +199,3 @@ doc.save(dataDir + "SaveDocToOneNoteFormat_out.one");
 - [save onenote java: OneSaveOptions का उपयोग करके OneNote दस्तावेज़ सहेजें - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [SaveFormat के साथ OneNote दस्तावेज़ Java में सहेजें – Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-saveformat/)
 - [OneNote PDF को स्ट्रीम में सहेजें - Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/text-manipulation/change-page-title-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi kiểu tiêu đề trang trong Aspose.Note
 
 ## Giới thiệu
@@ -76,9 +72,3 @@ Chúc mừng! Bạn đã học thành công cách thay đổi kiểu tiêu đề
  Bạn có thể mua giấy phép cho Aspose.Note[đây](https://purchase.aspose.com/buy).
 ### Tôi có cần giấy phép tạm thời cho mục đích thử nghiệm không?
  Có, nếu bạn đang thử nghiệm Aspose.Note, bạn có thể nhận được giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

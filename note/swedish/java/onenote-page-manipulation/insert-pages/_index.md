@@ -67,10 +67,6 @@ url: /sv/java/onenote-page-manipulation/insert-pages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till sidor i OneNote - Aspose.Note
 
 ## Introduktion
@@ -238,14 +234,7 @@ A: Ja. Du kan sätta sidmarginaler, bakgrundsfärger, standardtypsnitt och till 
 **Testat med:** Aspose.Note for Java 24.11  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Ställa in sidtitel i Microsoft OneNote‑stil - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
 - [Aspose Java‑handledning - Hämta information om sidor i OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

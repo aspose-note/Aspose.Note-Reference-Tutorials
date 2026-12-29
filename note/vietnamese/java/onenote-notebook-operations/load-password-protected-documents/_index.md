@@ -13,10 +13,6 @@ url: /vi/java/onenote-notebook-operations/load-password-protected-documents/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Tài liệu OneNote được bảo vệ bằng mật khẩu
 
 Trong hướng dẫn này, bạn sẽ khám phá **cách tải OneNote được bảo vệ bằng mật khẩu** một cách lập trình với Aspose.Note cho Java. Cho dù bạn đang xây dựng công cụ di chuyển, động cơ báo cáo, hoặc trình xem tài liệu bảo mật, khả năng mở các phần OneNote đã được mã hóa cho phép bạn giữ dữ liệu bí mật trong khi vẫn có quyền truy cập đầy đủ vào nội dung của sổ ghi chú.
@@ -107,10 +103,3 @@ Bằng cách thực hiện các bước trên, bạn đã có nền tảng vữn
 **Cập nhật lần cuối:** 2026-04-24  
 **Kiểm tra với:** Aspose.Note 26.4 cho Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

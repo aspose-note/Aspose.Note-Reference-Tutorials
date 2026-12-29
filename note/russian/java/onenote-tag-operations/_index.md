@@ -50,10 +50,6 @@ url: /ru/java/onenote-tag-operations/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить теги в OneNote – Создать документ OneNote с тегами
 
 ## Введение
@@ -167,15 +163,8 @@ weight: 33
 **Тестировано с:** Aspose.Note for Java (latest)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие учебники
 
 - [Добавить тег в OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-tag/)
 - [Добавить текстовый узел с тегом в OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Добавить тег к изображению в OneNote с Aspose.Note – Java](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

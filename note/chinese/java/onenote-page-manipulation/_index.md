@@ -48,10 +48,6 @@ url: /zh/java/onenote-page-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 页面操作
 
 ## 介绍
@@ -165,15 +161,8 @@ weight: 29
 **测试环境:** Aspose.Note for Java (latest)  
 **作者:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [OneNote 页面冲突解决策略 – Aspose.Note](/note/java/onenote-page-manipulation/conflict-page-manipulation/)
 - [更改 OneNote 页面背景 – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Aspose Java 教程 - 获取 OneNote 页面信息 - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

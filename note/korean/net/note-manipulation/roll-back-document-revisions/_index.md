@@ -7,10 +7,6 @@ weight: 18
 url: /ko/net/note-manipulation/roll-back-document-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note 문서의 개정판 롤백
 
 ## 소개
@@ -105,9 +101,3 @@ A4: 예, 롤백 기능을 애플리케이션에 통합하고 필요에 따라 �
 ### Q5: Aspose.Note는 롤백 프로세스 중에 문제가 발생하면 지원을 제공합니까?
 
  A5: 네, Aspose는 포럼을 통해 전담 지원을 제공합니다. 당신은 방문 할 수 있습니다[Aspose.Note 포럼](https://forum.aspose.com/c/note/28) 도움을 위해.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

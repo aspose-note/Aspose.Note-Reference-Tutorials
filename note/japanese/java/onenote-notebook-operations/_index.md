@@ -40,10 +40,6 @@ url: /ja/java/onenote-notebook-operations/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note OneNote ノートブック チュートリアル
 
 ## はじめに
@@ -168,10 +164,3 @@ A: 各リンクされたチュートリアルには、特定の API 呼び出し
 - [OneNote の読み取り方法 - ノートブックからリッチテキストを読む - Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [パスワード保護された OneNote の作成 – 読み込みと変換 (Java)](/note/java/onenote-document-loading/)
 - [OneNote ノートブックで子ノードを追加する方法 - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /zh-hant/net/attachments/attach-file-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定自訂圖示並在 Aspose.Note 中附加檔案
 
 ## 介紹
@@ -171,10 +167,3 @@ A: Aspose.Note 本身沒有硬性限制，但極大檔案可能影響記憶體�
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

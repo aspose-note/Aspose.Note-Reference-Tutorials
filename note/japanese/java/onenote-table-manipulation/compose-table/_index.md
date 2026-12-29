@@ -32,10 +32,6 @@ url: /ja/java/onenote-table-manipulation/compose-table/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for Java を使用して OneNote に表を追加する
 
 ## はじめに
@@ -161,11 +157,3 @@ A: 一時ライセンスは [here](https://purchase.aspose.com/temporary-license
 - [OneNote の表スタイルを変更する - Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [Aspose.Note (Java) を使用して OneNote の表をテキストに変換する](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [OneNote にタグ付き新しい表ノードを追加する - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /th/net/text-manipulation/change-text-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนสไตล์ข้อความใน Aspose.Note
 
 ## การแนะนำ
@@ -69,9 +65,3 @@ Console.WriteLine("\nStyle changed successfully.");
  รับใบอนุญาตชั่วคราวของคุณ[ที่นี่](https://purchase.aspose.com/temporary-license/).
 ### ฉันจะซื้อ Aspose.Note สำหรับ .NET ได้ที่ไหน
  คุณสามารถซื้อ Aspose.Note สำหรับ .NET[ที่นี่](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

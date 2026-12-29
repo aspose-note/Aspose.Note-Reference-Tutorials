@@ -52,10 +52,6 @@ url: /fr/java/onenote-tag-operations/add-text-node-with-tag/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter une balise à un document OneNote en ajoutant un nœud de texte à l'aide d'Aspose.Note
 
 ## Introduction
@@ -221,11 +217,3 @@ R : La documentation est disponible sur la documentation de l'API Java d'Aspos
 - [Ajouter des balises à OneNote – Créer un document OneNote balisé avec Aspose.Note](/note/java/onenote-tag-operations/)
 - [Générer un modèle de notes de réunion avec Aspose.Note pour Java – Créer un plan dans OneNote](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
 - [Créer un document OneNote Java – Tutoriel Aspose Note Java](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

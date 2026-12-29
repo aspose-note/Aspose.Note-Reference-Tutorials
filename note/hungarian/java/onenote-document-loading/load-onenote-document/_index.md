@@ -48,10 +48,6 @@ url: /hu/java/onenote-document-loading/load-onenote-document/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be OneNote fájlokat Java-val az Aspose.Note segítségével
 
 Ebben az oktatóanyagban megtanulja, hogyan **töltsön be OneNote** dokumentumokat egy Java alkalmazásban az Aspose.Note segítségével. Akár migrációs segédprogramot, analitikai csővezetéket vagy tartalom‑import szolgáltatást épít, az alábbi lépések lehetővé teszik, hogy a `.one` fájlokat gyorsan olvassa, anélkül, hogy a szerveren a Microsoft Office telepítve lenne.
@@ -155,11 +151,3 @@ A: Igen, adja meg a jelszót a `Document` konstruktorban, vagy használja a `loa
 - [Notebook objektum létrehozása Java – OneNote fájl betöltése opciókkal - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Jelszóval védett OneNote dokumentumok betöltése – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [OneNote mentése stream-be az Aspose.Note segítségével – Java útmutató](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

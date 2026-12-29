@@ -70,10 +70,6 @@ url: /tr/java/onenote-document-manipulation/create-onenote-document-formatted-ri
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.Note kullanarak onenote'yi pdf olarak kaydetme
 
 ## Giriş
@@ -243,10 +239,3 @@ Bu rehberde **OneNote belgesi oluşturmayı**, **zengin metin biçimlendirmeyi**
 - [Aspose.Note kullanarak PdfSaveOptions ile OneNote'u PDF'ye Dönüştürmeyi Öğrenin](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [OneNote PDF'yi Akışa Kaydet - Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
 - [OneNote'ta Belirli Sayfaları PDF Olarak Kaydet - Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

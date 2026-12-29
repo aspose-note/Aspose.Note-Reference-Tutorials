@@ -7,10 +7,6 @@ weight: 17
 url: /zh/net/table-manipulation/set-cell-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Note 表格中设置单元格背景颜色
 
 ## 介绍
@@ -128,9 +124,3 @@ A4：Aspose.Note for .NET 专门针对 OneNote 文件格式。要处理 Word 或
 ### Q5：在哪里可以找到更多关于 Aspose.Note for .NET 的资源和支持？
 
  A5：您可以探索[Aspose.Note 文档](https://reference.aspose.com/note/net/)获取详细的 API 参考和示例。此外，您可以在 Aspose 社区寻求帮助[Aspose.Note 论坛](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

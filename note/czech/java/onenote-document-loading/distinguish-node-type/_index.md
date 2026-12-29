@@ -73,10 +73,6 @@ url: /cs/java/onenote-document-loading/distinguish-node-type/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst soubory OneNote a získat typ uzlu v Javě
 
 ## Úvod
@@ -197,11 +193,3 @@ A: Ano, můžete si vyzkoušet funkce Aspose.Note pro Java pomocí bezplatné zk
 - [Převést OneNote na prostý text – Extrahovat celý text pomocí Aspose.Note pro Java](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Převést OneNote do PDF pomocí nastavení stránky s Aspose.Note pro Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Převést OneNote na text a extrahovat obrázky pomocí Document Visitor – Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

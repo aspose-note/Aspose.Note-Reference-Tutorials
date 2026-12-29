@@ -108,10 +108,6 @@ url: /ko/java/licensing-java/manage-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 메터링 라이선스로 OneNote를 PDF로 저장하는 방법
 
 ## 소개
@@ -254,10 +250,3 @@ A: Aspose 커뮤니티 포럼 [Aspose community forums](https://forum.aspose.com
 - [Java용 Aspose.Note 라이선스 – 크레딧 모니터링 방법](/note/java/licensing-java/)
 - [OneNote를 PDF로 변환 – Aspose.Note를 사용한 노트북 PDF 변환](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 - [OneNote 옵션으로 노트북을 PDF로 변환 – Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

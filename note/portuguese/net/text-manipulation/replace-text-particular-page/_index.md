@@ -7,10 +7,6 @@ weight: 22
 url: /pt/net/text-manipulation/replace-text-particular-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Substitua o texto em uma página específica no Aspose.Note
 
 ## Introdução
@@ -88,9 +84,3 @@ Absolutamente. Este tutorial se concentrou em nós RichText, mas Aspose.Note for
 Você pode implementar o tratamento de erros usando blocos try-catch para gerenciar exceções que podem ocorrer durante o processo.
 ### P: Existe um fórum da comunidade para suporte do Aspose.Note?
  Sim, você pode procurar ajuda e compartilhar suas experiências no[Fórum Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

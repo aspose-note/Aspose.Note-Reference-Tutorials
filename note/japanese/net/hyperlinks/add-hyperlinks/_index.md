@@ -15,10 +15,6 @@ url: /ja/net/hyperlinks/add-hyperlinks/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note ドキュメントにハイパーリンクを追加する方法
 
 ## はじめに
@@ -169,10 +165,3 @@ A: このライブラリは OneNote 2010 以降、Windows 10 の UWP バージ�
 **最終更新日:** 2026-04-03  
 **テスト環境:** Aspose.Note for .NET 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

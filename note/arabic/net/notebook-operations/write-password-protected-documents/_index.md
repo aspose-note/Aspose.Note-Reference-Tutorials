@@ -7,10 +7,6 @@ weight: 26
 url: /ar/net/notebook-operations/write-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كتابة المستندات المحمية بكلمة مرور في Aspose Note .NET
 
 ## مقدمة
@@ -96,9 +92,3 @@ A1: نعم، يمكنك إزالة الحماية بكلمة المرور عن �
 ### س5: هل يتوفر الدعم الفني لـ Aspose.Note لـ .NET؟
 
  ج5: نعم، الدعم الفني متوفر من خلال[منتدى Aspose.Note](https://forum.aspose.com/c/note/28)حيث يمكنك طلب المساعدة والتوجيه من الخبراء.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

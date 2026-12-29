@@ -77,10 +77,6 @@ url: /ru/java/onenote-hyperlinks-images/get-image-info/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как получить размеры изображения Java из OneNote
 
 ## Введение
@@ -235,9 +231,3 @@ A5: Вы можете получить временную лицензию по 
 - [Как извлечь изображения из документа OneNote с помощью Java](/note/java/onenote-hyperlinks-images/extract-images/)
 - [Как экспортировать страницу OneNote в PNG‑изображение в Java с использованием Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Конвертировать блокнот в изображение в OneNote — Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

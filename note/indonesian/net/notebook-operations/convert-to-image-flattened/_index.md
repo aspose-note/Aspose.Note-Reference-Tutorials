@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/notebook-operations/convert-to-image-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Buku Catatan menjadi Gambar (Diratakan) di Aspose Note .NET
 
 ## Perkenalan
@@ -99,9 +95,3 @@ A1: Ya, Aspose.Note untuk .NET mampu menangani buku catatan kompleks secara efis
 ### Q5: Di mana saya dapat menemukan dokumentasi Aspose.Note untuk .NET?
 
  A5: Anda dapat menemukan dokumentasinya[Di Sini](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

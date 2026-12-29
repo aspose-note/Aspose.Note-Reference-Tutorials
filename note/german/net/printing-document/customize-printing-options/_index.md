@@ -7,10 +7,6 @@ weight: 11
 url: /de/net/printing-document/customize-printing-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Passen Sie das Drucken mit den Aspose.Note-Druckoptionen an
 
 ## Einführung
@@ -101,9 +97,3 @@ A4: Aspose.Note unterstützt das Drucken auf einer Vielzahl von Druckern, die mi
 ### F5: Kann ich Druckaufgaben mit Aspose.Note automatisieren?
 
 A5: Ja, Aspose.Note ermöglicht Entwicklern die Automatisierung von Druckaufgaben durch die Integration von Druckoptionen in ihre .NET-Anwendungen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

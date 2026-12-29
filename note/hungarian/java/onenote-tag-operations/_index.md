@@ -50,10 +50,6 @@ url: /hu/java/onenote-tag-operations/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Címkék hozzáadása a OneNote-hoz – Címkézett OneNote dokumentum létrehozása
 
 ## Bevezetés
@@ -172,14 +168,8 @@ V: Szerezze be a csomópont címkegyűjteményét, távolítsa el a nem kívánt
 **Tesztelve:** Aspose.Note for Java (legújabb)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó tutorialok
 
 - [Címke hozzáadása a OneNote-ban – Aspose.Note](/note/java/onenote-tag-operations/add-tag/)
 - [Szövegcsoport hozzáadása címkével a OneNote-ban – Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Címke hozzáadása képre a OneNote-ban az Aspose.Note – Java](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

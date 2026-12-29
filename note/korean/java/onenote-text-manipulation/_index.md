@@ -47,10 +47,6 @@ url: /ko/java/onenote-text-manipulation/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 텍스트를 모두 추출하고 조작하기
 
 ## 소개
@@ -204,10 +200,3 @@ A: 아니요. 호환되는 Maven/Gradle 설정만 사용하면 동일한 Aspose.
 - [페이지에서 OneNote 텍스트 추출 방법 – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [OneNote 노트북에서 풍부한 텍스트 읽기 – Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [OneNote 표에서 행 텍스트 추출 – Aspose.Note for Java](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

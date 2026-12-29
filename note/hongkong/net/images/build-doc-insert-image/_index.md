@@ -14,10 +14,6 @@ url: /zh-hant/net/images/build-doc-insert-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 建立 OneNote 文件並插入圖片
 
 ## 簡介
@@ -182,10 +178,3 @@ A5: 您可在 Aspose.Note 文件[此處](https://reference.aspose.com/note/net/)
 **最後更新：** 2026-04-06  
 **測試環境：** Aspose.Note 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

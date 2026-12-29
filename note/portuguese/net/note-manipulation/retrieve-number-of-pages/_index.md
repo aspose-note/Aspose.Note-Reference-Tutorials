@@ -7,10 +7,6 @@ weight: 12
 url: /pt/net/note-manipulation/retrieve-number-of-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar o número de páginas no documento Aspose.Note
 
 ## Introdução
@@ -106,9 +102,3 @@ A2: Com certeza, Aspose.Note suporta conversão para vários formatos, incluindo
 ### Q5: Como posso obter suporte técnico para Aspose.Note?
 
  A5: Você pode procurar assistência e interagir com a comunidade no[Fórum de suporte Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

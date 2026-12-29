@@ -73,10 +73,6 @@ url: /hu/java/onenote-document-loading/distinguish-node-type/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsük be a OneNote fájlokat és kapjuk meg a csomópont típusát Java-ban
 
 ## Bevezetés
@@ -197,11 +193,3 @@ A: Igen, felfedezheti az Aspose.Note for Java funkcióit egy ingyenes próba ker
 - [OneNote konvertálása egyszerű szöveggé – Minden szöveg kinyerése az Aspose.Note for Java-val](/note/java/onenote-text-manipulation/extract-all-text/)
 - [OneNote konvertálása PDF-be oldalbeállítások használatával az Aspose.Note for Java-val](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [OneNote konvertálása szöveggé és képek kinyerése Document Visitor használatával – Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

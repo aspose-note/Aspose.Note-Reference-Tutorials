@@ -7,10 +7,6 @@ weight: 20
 url: /vi/net/note-manipulation/working-with-page-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ các bản sửa đổi trang trong tài liệu OneNote
 
 ## Giới thiệu
@@ -118,9 +114,3 @@ Câu trả lời 4: Aspose.Note được thiết kế để xử lý một số 
 ### Câu hỏi 5: Tôi có thể tự động hóa quy trình quản lý các bản sửa đổi trang bằng Aspose.Note không?
 
 Câu trả lời 5: Có, Aspose.Note cung cấp các API toàn diện cho phép nhà phát triển tự động hóa các tác vụ liên quan đến sửa đổi trang, hợp lý hóa quy trình công việc.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

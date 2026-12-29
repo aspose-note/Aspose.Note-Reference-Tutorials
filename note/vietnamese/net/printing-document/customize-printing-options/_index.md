@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/printing-document/customize-printing-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh in bằng Aspose.Note Tùy chọn in
 
 ## Giới thiệu
@@ -101,9 +97,3 @@ Câu trả lời 4: Aspose.Note hỗ trợ in bằng nhiều loại máy in tư�
 ### Câu hỏi 5: Tôi có thể tự động hóa các tác vụ in bằng Aspose.Note không?
 
 Câu trả lời 5: Có, Aspose.Note cho phép các nhà phát triển tự động hóa tác vụ in bằng cách tích hợp các tùy chọn in vào ứng dụng .NET của họ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

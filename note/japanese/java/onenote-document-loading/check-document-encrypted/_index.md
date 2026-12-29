@@ -47,10 +47,6 @@ url: /ja/java/onenote-document-loading/check-document-encrypted/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote ドキュメントが暗号化されているかどうかの確認 – Java  
 
 ## はじめに  
@@ -185,8 +181,6 @@ A: コミュニティサポートは **Aspose.Note フォーラム** でご覧�
 **テスト環境:** Aspose.Note 26.4 for Java  
 **作者:** Aspose  
 
-
-
 ## 関連チュートリアル
 
 - [OneNote ドキュメントの作成 – Aspose.Note でノートブックをロード](/note/java/onenote-notebook-operations/loading-notebook/)
@@ -208,10 +202,3 @@ import java.io.FileInputStream;
 import java.io.IOException;
 import java.nio.file.Paths;
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

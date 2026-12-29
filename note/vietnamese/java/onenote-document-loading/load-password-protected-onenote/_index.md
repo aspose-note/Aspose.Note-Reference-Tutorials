@@ -66,10 +66,6 @@ url: /vi/java/onenote-document-loading/load-password-protected-onenote/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở tài liệu OneNote được bảo vệ bằng mật khẩu bằng Java
 
 Trong hướng dẫn này, bạn sẽ học **cách mở các tệp OneNote được bảo vệ bằng mật khẩu** bằng Aspose.Note cho Java. Cho dù bạn đang xây dựng một tiện ích máy tính để bàn, một micro‑service, hay một quy trình xử lý dựa trên web, khả năng mở khóa các sổ ghi chú OneNote đã mã hoá là điều cần thiết cho quy trình công việc tài liệu an toàn. Chúng tôi cũng sẽ đề cập đến cách **lấy định dạng tệp OneNote** và cách **trích xuất hình ảnh từ OneNote** sau khi sổ ghi chú được mở khóa.
@@ -190,11 +186,3 @@ A: Khi tài liệu được tải thành công, bạn có thể duyệt các tra
 - [Bảo vệ mật khẩu onenote với Aspose.Note cho Java](/note/java/onenote-notebook-operations/write-password-protected-document/)
 - [Cách phát hiện định dạng tệp OneNote với Aspose.Note – Java](/note/java/onenote-document-loading/get-file-format-info/)
 - [Chuyển đổi OneNote sang văn bản và trích xuất hình ảnh bằng Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

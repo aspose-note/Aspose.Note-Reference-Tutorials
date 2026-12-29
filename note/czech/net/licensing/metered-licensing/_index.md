@@ -50,10 +50,6 @@ url: /cs/net/licensing/metered-licensing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit dokument jako PDF s měřeným licencováním v Aspose.Note
 
 ## Úvod
@@ -168,11 +164,3 @@ Console.WriteLine($"Consumption quantity before operation: {Metered.GetConsumpti
 - [Měřené licencování s Aspose.Note](/note/net/licensing/metered-licensing/)
 - [Uložit do PDF v Aspose.Note](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [Převést sešity do PDF v Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

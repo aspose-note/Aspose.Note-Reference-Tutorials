@@ -70,10 +70,6 @@ url: /el/java/onenote-page-manipulation/push-current-page-version/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε την έκδοση σελίδας OneNote – προώθηση τρέχουσας έκδοσης σελίδας στο OneNote
 
 Σε αυτό το tutorial θα μάθετε **πώς να αποθηκεύσετε την έκδοση σελίδας OneNote** προωθώντας την τρέχουσα έκδοση σελίδας χρησιμοποιώντας το Aspose.Note for Java. Είτε χρειάζεστε ένα ίχνος ελέγχου για συμμόρφωση, ένα συνεργατικό ιστορικό επεξεργασιών, ή μια αξιόπιστη στρατηγική αντιγράφων ασφαλείας, τα παρακάτω βήματα σας καθοδηγούν στη φόρτωση ενός αρχείου OneNote, την προσθήκη καταχωρήσεων ιστορικού, την κλωνοποίηση της σελίδας και την αποθήκευση της ενημερωμένης έκδοσης προγραμματιστικά.
@@ -192,10 +188,3 @@ A: Επισκεφθείτε το [Aspose.Note forum](https://forum.aspose.com/c/
 - [How to modify onenote page history with Aspose.Note](/note/java/onenote-page-manipulation/modify-page-history/)
 - [Change OneNote Page Background – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Aspose Note Java: OneNote Document Manipulation](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

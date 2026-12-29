@@ -7,10 +7,6 @@ weight: 31
 url: /cs/net/loading-and-saving-operations/user-saving-callbacks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uživatelská zpětná volání v Aspose.Note
 
 ## Úvod
@@ -124,9 +120,3 @@ A4: I když tato zpětná volání nabízejí flexibilitu, zajistěte jejich efe
 ### Q5: Mohu dynamicky změnit chování při ukládání na základě vstupu uživatele nebo jiných podmínek?
 
 Odpověď 5: Ano, do metod zpětného volání můžete začlenit podmíněnou logiku a dynamicky upravit chování při ukládání na základě různých faktorů.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

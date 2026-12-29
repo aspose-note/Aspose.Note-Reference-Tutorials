@@ -7,10 +7,6 @@ weight: 16
 url: /id/net/table-manipulation/insert-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Tabel ke dalam Dokumen Aspose.Note
 
 ## Perkenalan
@@ -137,9 +133,3 @@ A4: Integrasinya mudah; cukup tambahkan referensi Aspose.Note DLL ke proyek Anda
 ### Q5: Apakah Aspose.Note menawarkan dukungan untuk format file yang berbeda?
 
 A5: Ya, Aspose.Note mendukung berbagai format file termasuk OneNote (ONE), PDF, HTML, dan format gambar untuk mengekspor dan mengimpor dokumen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

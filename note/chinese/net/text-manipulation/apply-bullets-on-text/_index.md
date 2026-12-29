@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Note 中的文本上应用项目符号
 
 ## 介绍
@@ -92,9 +88,3 @@ Aspose.Note支持各种版本的Microsoft OneNote，确保与旧版本和新版�
 是的，您可以下载免费试用版[这里](https://releases.aspose.com/).
 ### 我在哪里可以找到额外的支持和资源？
 您可以访问 Aspose.Note 社区论坛[这里](https://forum.aspose.com/c/note/28)以寻求支持和讨论。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

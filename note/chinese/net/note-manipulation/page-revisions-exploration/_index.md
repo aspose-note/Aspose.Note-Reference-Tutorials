@@ -7,10 +7,6 @@ weight: 14
 url: /zh/net/note-manipulation/page-revisions-exploration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 探索 Aspose.Note 文档中的页面修订
 
 ## 介绍
@@ -94,9 +90,3 @@ A3：是的，您可以从以下位置下载 Aspose.Note for .NET 的免费试�
 ### Q5：在哪里可以找到 Aspose.Note for .NET 支持？
 
  A5：您可以在以下位置找到支持和资源：[Aspose.Note 论坛](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

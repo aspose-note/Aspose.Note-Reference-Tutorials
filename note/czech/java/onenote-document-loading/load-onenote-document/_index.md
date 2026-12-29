@@ -46,10 +46,6 @@ url: /cs/java/onenote-document-loading/load-onenote-document/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst soubory OneNote pomocí Javy a Aspose.Note
 
 V tomto tutoriálu se naučíte **jak načíst OneNote** dokumenty v Java aplikaci pomocí Aspose.Note. Ať už vytváříte migrační nástroj, analytický pipeline nebo službu pro import obsahu, níže uvedené kroky vám umožní rychle číst soubory `.one` bez nutnosti mít nainstalovaný Microsoft Office na serveru.
@@ -142,10 +138,3 @@ A: Ano, zadejte heslo do konstruktoru `Document` nebo použijte přetíženou me
 - [Vytvořit objekt Notebook v Javě – Načíst soubor OneNote s možnostmi - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Načíst chráněné OneNote dokumenty heslem – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Uložit OneNote do streamu s Aspose.Note – Java průvodce](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

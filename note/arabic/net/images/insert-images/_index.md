@@ -14,10 +14,6 @@ url: /ar/net/images/insert-images/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدراج صورة في مستندات Aspose.Note باستخدام .NET
 
 ## مقدمة
@@ -149,9 +145,3 @@ A: تأكد من أن الصورة الأصلية ذات دقة كافية وت�
 **آخر تحديث:** 2026-05-05  
 **تم الاختبار مع:** Aspose.Note 23.12 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

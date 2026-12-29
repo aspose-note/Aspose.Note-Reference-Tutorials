@@ -69,10 +69,6 @@ url: /th/java/onenote-document-loading/convert-page-range-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกช่วงหน้าของ OneNote เป็น PDF ด้วย Java
 
 ## บทนำ
@@ -185,10 +181,3 @@ A: แน่นอน ลูปผ่านคอลเลกชันของ�
 - [แปลง OneNote เป็น PDF ด้วย Aspose.Note โดยใช้ PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [บันทึก PDF ของหน้าที่ระบุใน OneNote - Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [แปลง onenote เป็น pdf – แปลงสมุดบันทึกเป็น PDF ด้วย Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /ru/java/onenote-table-manipulation/extract-text-from-table/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из таблицы OneNote – извлечение текста из onenote
 
 ## Введение
@@ -197,10 +193,3 @@ A: Вы можете приобрести полную лицензию напр
 - [Извлечение текста строки из таблицы в документе OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Извлечение всего текста в OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Извлечение текста со страницы в OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

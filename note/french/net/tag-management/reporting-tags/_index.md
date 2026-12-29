@@ -7,10 +7,6 @@ weight: 16
 url: /fr/net/tag-management/reporting-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Création de rapports avec des balises dans Aspose.Note
 
 ## Introduction
@@ -139,9 +135,3 @@ A2 : Oui, vous pouvez accéder à un essai gratuit d'Aspose.Note pour .NET à pa
 ## Q5 : Puis-je personnaliser les critères de reporting dans Aspose.Note pour .NET ?
 
 A5 : Oui, vous pouvez adapter les critères de reporting en fonction de vos besoins spécifiques à l'aide des API et des exemples fournis.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

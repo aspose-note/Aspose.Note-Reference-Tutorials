@@ -89,10 +89,6 @@ url: /zh/java/onenote-java-integration/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 按路径附加 OneNote
 
 ## 介绍
@@ -279,15 +275,8 @@ dataDir = dataDir + "AttachFileByPath_out.one";
 doc.save(dataDir);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [创建 OneNote 笔记本 – 使用 Aspose.Note for Java 的操作](/note/java/onenote-notebook-operations/)
 - [创建 OneNote 文档 Java - 附加文件并设置图标](/note/java/onenote-java-integration/attach-file-and-set-icon/)
 - [如何使用 Aspose.Note 将 OneNote 笔记本保存到流](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

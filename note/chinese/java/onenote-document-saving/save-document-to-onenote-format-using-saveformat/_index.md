@@ -59,10 +59,6 @@ url: /zh/java/onenote-document-saving/save-document-to-onenote-format-using-save
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 创建 Java 的 onenote 文件
 
 ## 保存 OneNote 文档 Java – 介绍
@@ -174,10 +170,3 @@ A5：是的，您可以从 [temporary license purchase page](https://purchase.as
 - [使用 Java 加载 OneNote 文件：使用 Aspose.Note 加载 OneNote 文档](/note/java/onenote-document-loading/load-onenote-document/)
 - [save onenote java：使用 OneSaveOptions 保存 OneNote 文档 - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [创建 OneNote 文档 Java – Aspose Note Java 教程](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /vi/java/onenote-document-loading/check-document-encrypted/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm tra xem tài liệu OneNote có được mã hoá không – Java  
 
 ## Giới thiệu  
@@ -189,18 +185,12 @@ Trong hướng dẫn này, chúng tôi đã trình bày **cách kiểm tra mã h
 **Kiểm tra với:** Aspose.Note 26.4 for Java  
 **Tác giả:** Aspose  
 
-
-
 ## Các hướng dẫn liên quan
 
 - [Tạo tài liệu OneNote – Tải sổ ghi chú với Aspose.Note](/note/java/onenote-notebook-operations/loading-notebook/)
 - [Bảo vệ mật khẩu onenote với Aspose.Note cho Java](/note/java/onenote-notebook-operations/write-password-protected-document/)
 - [Lấy thông tin định dạng tệp Aspose Note từ OneNote bằng Java](/note/java/onenote-document-loading/get-file-format-info/)
 
-
-
-
-
 ```java
 import com.aspose.note.Document;
 import com.aspose.note.LoadOptions;
@@ -216,10 +206,3 @@ import java.io.FileInputStream;
 import java.io.IOException;
 import java.nio.file.Paths;
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

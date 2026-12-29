@@ -16,10 +16,6 @@ url: /tr/net/hyperlinks/add-hyperlinks/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note Belgelerinde Bağlantı Ekleme
 
 ## Giriş
@@ -168,10 +164,3 @@ C: Kütüphane OneNote 2010 ve sonrası, Windows 10 UWP sürümü dahil, ile ça
 **Son Güncelleme:** 2026-04-03  
 **Test Edilen:** Aspose.Note for .NET 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

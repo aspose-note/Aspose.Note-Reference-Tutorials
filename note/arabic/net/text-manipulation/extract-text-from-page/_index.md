@@ -7,10 +7,6 @@ weight: 17
 url: /ar/net/text-manipulation/extract-text-from-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من صفحة في Aspose.Note
 
 ## مقدمة
@@ -67,9 +63,3 @@ if (page != null)
 ج: نعم، يوفر Aspose.Note إمكانات تحرير شاملة، مما يسمح لك بتعديل المستند وحفظه بعد استخراج النص.
 ### س: أين يمكنني الحصول على دعم أو مساعدة إضافية؟
  ج: قم بزيارة[منتدى Aspose.Note](https://forum.aspose.com/c/note/28) للحصول على الدعم والمناقشات المجتمعية.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

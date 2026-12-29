@@ -27,10 +27,6 @@ Make sure to keep bold formatting.
 
 Now produce final content with all shortcodes and markdown preserved.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote पृष्ठ से टेक्स्ट निकालने का तरीका – Aspose.Note Java
 
 ## परिचय
@@ -139,13 +135,6 @@ Aspose.Note मुख्यतः जावा को सपोर्ट कर�
 
 ### क्या मुझे Aspose.Note for Java के लिए अस्थायी लाइसेंस चाहिए?
 यदि आपको अस्थायी लाइसेंस चाहिए, तो आप इसे [here](https://purchase.aspose.com/temporary-license/) से प्राप्त कर सकते हैं.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

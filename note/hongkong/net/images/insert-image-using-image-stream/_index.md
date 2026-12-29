@@ -14,10 +14,6 @@ url: /zh-hant/net/images/insert-image-using-image-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 透過 Image Stream 將圖片加入 OneNote
 
 ## 簡介
@@ -166,10 +162,3 @@ A: 您可在 [Aspose 論壇](https://forum.aspose.com/c/note/28) 找到完整文
 **最後更新：** 2026-04-13  
 **測試環境：** Aspose.Note 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

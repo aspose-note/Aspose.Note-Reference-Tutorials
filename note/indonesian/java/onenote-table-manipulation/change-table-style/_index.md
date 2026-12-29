@@ -63,10 +63,6 @@ url: /id/java/onenote-table-manipulation/change-table-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur warna latar belakang baris dalam tabel OneNote – Aspose.Note
 
 ## Pendahuluan
@@ -193,10 +189,3 @@ A: Anda dapat membeli perpustakaan tersebut dari [Aspose.Note purchase page](htt
 - [Mengatur Warna Latar Belakang Sel di OneNote - Aspose.Note](/note/java/onenote-table-manipulation/setting-cell-background-color/)
 - [Ekstrak Teks Baris dari Tabel dalam Dokumen OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Sisipkan Baris Tabel Java - Tambahkan Node Tabel dengan Tag di OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /es/net/tag-management/add-table-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar nodo de tabla con etiqueta en Aspose.Note
 
 ## Introducción
@@ -143,9 +139,3 @@ R4: Sí, Aspose.Note brinda soporte para cifrar documentos de OneNote para garan
 ### P5: ¿Hay soporte técnico disponible para los usuarios de Aspose.Note?
 
  R5: Sí, el soporte técnico se proporciona a través de los foros de Aspose[aquí](https://forum.aspose.com/c/note/28), donde podrá buscar ayuda de expertos.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

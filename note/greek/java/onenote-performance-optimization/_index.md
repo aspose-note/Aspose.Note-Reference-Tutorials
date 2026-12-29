@@ -40,10 +40,6 @@ url: /el/java/onenote-performance-optimization/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε το OneNote σε PDF – Οδηγός βελτιστοποίησης απόδοσης
 
 ## Εισαγωγή
@@ -136,15 +132,8 @@ A: Η Aspose προσφέρει διαρκείς άδειες και μοντέ�
 **Δοκιμή με:** Aspose.Note for Java 24.12  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Σεμινάρια
 
 - [Μετατροπή OneNote σε PDF - Java](/note/java/onenote-document-loading/convert-to-pdf/)
 - [Μετατροπή σημειωματάριου σε PDF με επιλογές στο OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [Αποθήκευση PDF OneNote σε ροή - Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

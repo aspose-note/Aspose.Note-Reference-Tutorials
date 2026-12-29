@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/text-manipulation/change-text-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Módosítsa a szövegstílust az Aspose.Note-ban
 
 ## Bevezetés
@@ -69,9 +65,3 @@ Teljesen! Az Aspose.Note for .NET felhasználóbarát felületet biztosít, így
  Szerezze meg ideiglenes engedélyét[itt](https://purchase.aspose.com/temporary-license/).
 ### Hol vásárolhatom meg az Aspose.Note-ot .NET-hez?
  Megvásárolhatja az Aspose.Note-ot .NET-hez[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -108,10 +108,6 @@ url: /cs/java/licensing-java/manage-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit OneNote jako PDF s měřenou licencí v Javě
 
 ## Úvod
@@ -254,10 +250,3 @@ Nyní máte kompletní, připravený workflow pro **uložení OneNote jako PDF**
 - [Aspose.Note Licensing with Java – How to Monitor Credits](/note/java/licensing-java/)
 - [convert onenote to pdf – Convert Notebook to PDF with Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 - [Convert Notebook to PDF with Options in OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

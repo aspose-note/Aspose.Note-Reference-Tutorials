@@ -14,10 +14,6 @@ url: /vi/java/onenote-page-manipulation/create-document-with-root-and-sub-pages/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu OneNote dưới dạng PDF và Thêm các Trang con
 
 ## Giới thiệu
@@ -214,10 +210,3 @@ Việc tổ chức các sổ tay OneNote của bạn với một cấu trúc ph�
 **Cập nhật lần cuối:** 2026-04-30  
 **Kiểm tra với:** Aspose.Note for Java 24.11 (latest)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

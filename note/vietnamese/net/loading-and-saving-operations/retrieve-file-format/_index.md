@@ -50,10 +50,6 @@ url: /vi/net/loading-and-saving-operations/retrieve-file-format/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách phát hiện định dạng tệp OneNote bằng Aspose.Note
 
 ## Giới thiệu
@@ -163,10 +159,3 @@ A: API trả về `FileFormat.Unknown`; bạn nên yêu cầu người dùng xá
 - [Cách tải tài liệu OneNote với Aspose.Note cho .NET](/note/net/loading-and-saving-operations/)
 - [Trích xuất văn bản từ OneNote bằng Aspose.Note cho .NET](/note/net/loading-and-saving-operations/extract-content/)
 - [Lưu tài liệu dưới định dạng OneNote trong Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

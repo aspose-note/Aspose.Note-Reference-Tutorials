@@ -47,10 +47,6 @@ url: /pl/java/onenote-tag-operations/get-node-tags/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić znaczniki z OneNote przy użyciu Aspose.Note
 
 ## Wprowadzenie
@@ -195,11 +191,3 @@ Odwiedź forum wsparcia [forum wsparcia Aspose.Note](https://forum.aspose.com/c/
 - [Utwórz obiekt Notebook w Javie – Ładuj plik OneNote z opcjami - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Konwertuj OneNote na zwykły tekst – Wyodrębnij cały tekst przy użyciu Aspose.Note dla Javy](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Pobierz załączniki OneNote przy użyciu Aspose.Note dla Javy](/note/java/onenote-java-integration/retrieve-attachment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

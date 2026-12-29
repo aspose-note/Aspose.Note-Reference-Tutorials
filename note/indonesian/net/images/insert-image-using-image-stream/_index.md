@@ -16,10 +16,6 @@ url: /id/net/images/insert-image-using-image-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Gambar ke OneNote melalui Aliran Gambar menggunakan Aspose.Note
 
 ## Pendahuluan
@@ -168,10 +164,3 @@ doc.Save(dataDir + "BuildDocAndInsertImageUsingImageStream_out.one");
 **Terakhir Diperbarui:** 2026-04-13  
 **Diuji Dengan:** Aspose.Note 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

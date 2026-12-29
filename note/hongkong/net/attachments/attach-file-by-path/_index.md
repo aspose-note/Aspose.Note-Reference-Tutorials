@@ -12,10 +12,6 @@ url: /zh-hant/net/attachments/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 OneNote 文件並以路徑附加檔案（使用 Aspose.Note）
 
 ## 介紹
@@ -178,10 +174,3 @@ A5：您可在 Aspose.Note 社群論壇取得支援，請前往 [here](https://f
 **最後更新：** 2026-04-01  
 **測試版本：** Aspose.Note 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

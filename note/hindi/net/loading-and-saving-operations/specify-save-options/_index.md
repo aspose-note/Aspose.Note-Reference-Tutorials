@@ -7,10 +7,6 @@ weight: 30
 url: /hi/net/loading-and-saving-operations/specify-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note में सहेजें विकल्प निर्दिष्ट करें
 
 ## परिचय
@@ -100,9 +96,3 @@ A4: Aspose.Note को फ़ाइल आकार पर महत्वपू
 ### Q5: क्या Aspose.Note समस्याओं का सामना करने वाले डेवलपर्स के लिए समर्थन और सहायता प्रदान करता है?
 
 A5: हां, डेवलपर्स किसी भी समस्या या प्रश्न के समय पर समाधान के लिए फोरम के माध्यम से या सीधे Aspose से संपर्क करके Aspose.Note समर्थन टीम से सहायता और सहायता ले सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

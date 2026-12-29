@@ -7,10 +7,6 @@ weight: 20
 url: /zh/net/note-manipulation/working-with-page-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 OneNote 文档中的页面修订
 
 ## 介绍
@@ -118,9 +114,3 @@ A4：Aspose.Note 旨在有效地处理大量修订，但实际限制可能会根
 ### Q5：我可以使用 Aspose.Note 自动化管理页面修订的过程吗？
 
 A5：是的，Aspose.Note 提供了全面的 API，允许开发人员自动执行与页面修订相关的任务，从而简化工作流程。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

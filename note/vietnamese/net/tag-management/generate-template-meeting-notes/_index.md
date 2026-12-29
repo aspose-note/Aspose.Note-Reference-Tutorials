@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/tag-management/generate-template-meeting-notes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mẫu cho ghi chú cuộc họp với Aspose.Note
 
 ## Giới thiệu
@@ -131,10 +127,3 @@ Câu trả lời 4: Có, Aspose.Note for .NET hỗ trợ nhiều định dạng 
 ### Câu hỏi 5: Có bản dùng thử miễn phí dành cho Aspose.Note dành cho .NET không?
 
  Câu trả lời 5: Có, bạn có thể tải xuống bản dùng thử miễn phí từ[liên kết này](https://releases.aspose.com/).
-   
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

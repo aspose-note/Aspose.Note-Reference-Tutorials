@@ -66,10 +66,6 @@ url: /el/net/loading-and-saving-operations/page-splitting/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή OneNote σε PDF με διαίρεση σελίδων στο Aspose.Note
 
 ## Εισαγωγή
@@ -183,10 +179,3 @@ A: Μπορείτε να ζητήσετε βοήθεια από το [Aspose.Not
 - [Μετατροπή σημειωματάριων σε PDF στο Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Μετατροπή σημειωματάριων σε PDF με επιλογές στο Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Μετατροπή σημειωματάριων σε PDF (Εξομαλυνμένο) στο Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-flattened/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

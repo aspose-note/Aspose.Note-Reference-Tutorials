@@ -64,10 +64,6 @@ url: /ko/java/onenote-document-loading/load-onenote-2007/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 OneNote 2007 문서를 로드하는 방법
 
 ## 소개
@@ -197,10 +193,3 @@ A: 임시 라이선스는 공식 웹사이트의 Aspose 임시 라이선스 페�
 - [Document Visitor를 사용하여 OneNote를 텍스트로 변환하고 이미지 추출 - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [Aspose.Note를 사용하여 Java에서 OneNote 페이지를 PNG 이미지로 내보내는 방법](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Java에서 Notebook 객체 생성 – 옵션으로 OneNote 파일 로드 - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

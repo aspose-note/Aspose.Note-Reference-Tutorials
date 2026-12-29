@@ -91,10 +91,6 @@ url: /cs/java/onenote-java-integration/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak připojit OneNote podle cesty pomocí Javy
 
 ## Úvod
@@ -281,15 +277,8 @@ dataDir = dataDir + "AttachFileByPath_out.one";
 doc.save(dataDir);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvořit OneNote Notebook – Operace s Aspose.Note pro Java](/note/java/onenote-notebook-operations/)
 - [Vytvořit OneNote Document Java – Připojit soubor a nastavit ikonu](/note/java/onenote-java-integration/attach-file-and-set-icon/)
 - [Jak uložit OneNote Notebook do streamu s Aspose.Note](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -48,10 +48,6 @@ url: /th/java/onenote-notebook-operations/retrieve-documents-from-onenote-notebo
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงหน้าของ OneNote อย่างโปรแกรมเมติก – Aspose.Note Java
 
 ## บทนำ
@@ -170,11 +166,3 @@ for (Document document : allDocuments) {
 - [บทแนะนำ Java ของ Aspose - รับข้อมูลเกี่ยวกับหน้าของ OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [วิธีส่งออกหน้าของ OneNote เป็นภาพ PNG ใน Java ด้วย Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [บันทึก PDF ของหน้าที่ระบุใน OneNote - Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

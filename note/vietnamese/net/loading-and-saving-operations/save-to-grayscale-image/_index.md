@@ -65,10 +65,6 @@ url: /vi/net/loading-and-saving-operations/save-to-grayscale-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi OneNote sang PNG và lưu dưới dạng ảnh xám
 
 ## Giới thiệu
@@ -181,11 +177,3 @@ Trong hướng dẫn này, bạn đã học cách **chuyển đổi OneNote sang
 - [Lưu thành ảnh trong Aspose.Note](/note/net/loading-and-saving-operations/save-to-image/)
 - [Chuyển đổi ảnh trang OneNote với Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Chuyển đổi sổ tay sang ảnh trong Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

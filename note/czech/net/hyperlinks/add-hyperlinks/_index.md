@@ -16,10 +16,6 @@ url: /cs/net/hyperlinks/add-hyperlinks/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat hypertextový odkaz v dokumentech Aspose.Note
 
 ## Úvod
@@ -168,10 +164,3 @@ A: Knihovna funguje s OneNote 2010 a novějšími, včetně verze Windows 10 UWP
 **Poslední aktualizace:** 2026-04-03  
 **Testováno s:** Aspose.Note pro .NET 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

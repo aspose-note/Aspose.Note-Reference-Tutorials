@@ -7,10 +7,6 @@ weight: 21
 url: /ko/net/notebook-operations/load-notebooks-instantly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET에서 즉시 노트북 로드
 
 ## 소개
@@ -90,9 +86,3 @@ A1: 예, .NET용 Aspose.Note는 최신 버전을 포함하여 .NET Framework의 
 ### Q5: .NET용 Aspose.Note의 정식 라이선스는 어디서 구입할 수 있나요?
 
  A5: .NET용 Aspose.Note의 정식 라이센스를 다음에서 구입할 수 있습니다.[여기](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

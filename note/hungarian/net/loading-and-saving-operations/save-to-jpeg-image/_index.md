@@ -49,10 +49,6 @@ url: /hu/net/loading-and-saving-operations/save-to-jpeg-image/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose.Note-ot a OneNote JPEG képként történő mentéséhez
 
 Ebben az útmutatóban megtanulja, **hogyan használja az Aspose.Note-ot**, hogy egy OneNote jegyzetfüzet oldalt JPEG képként exportálja .NET használatával. A könyvtár kezeli a komplex oldal elemeket – szöveget, tollrajzot, táblázatokat és beágyazott médiát – így magas hűségű képeket generálhat a Microsoft OneNote telepítése nélkül. Kövesse az alábbi lépésről‑lépésre útmutatót, hogy percek alatt működő megoldást kapjon.
@@ -146,10 +142,3 @@ V: Segítséget kérhet az **Aspose közösségi fórumról**([itt](https://foru
 - [OneNote oldal kép konvertálása Aspose.Note használatával](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Mentés TIFF képként az Aspose.Note-ban](/note/net/loading-and-saving-operations/save-to-tiff-image/)
 - [Jegyzetfüzetek konvertálása képpé az Aspose Note .NET-ben](/note/net/notebook-operations/convert-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

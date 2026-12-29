@@ -7,10 +7,6 @@ weight: 28
 url: /pl/net/printing-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanuj drukowanie w OneNote za pomocą Aspose.Note dla .NET
 
 ## Wstęp
@@ -55,9 +51,3 @@ Podsumowując, opanowanie drukowania i dostosowywania dokumentów za pomocą Asp
 Dowiedz się, jak drukować dokumenty OneNote przy użyciu Aspose.Note dla .NET. Przewodnik krok po kroku dotyczący bezproblemowej integracji z aplikacjami .NET.
 ### [Dostosuj drukowanie za pomocą opcji drukowania Aspose.Note](./customize-printing-options/)
 Dowiedz się, jak dostosować drukowanie dokumentów za pomocą Aspose.Note dla .NET. Dostosuj ustawienia, aby uzyskać optymalne wydruki.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

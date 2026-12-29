@@ -73,10 +73,6 @@ url: /ru/java/onenote-document-loading/convert-to-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать OneNote в PNG с помощью Aspose.Note для Java
 
 ## Введение
@@ -218,11 +214,3 @@ A: Передайте пароль в конструктор `Document`: `new Do
 - [Как экспортировать страницу OneNote в PNG‑изображение в Java с помощью Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Экспорт OneNote в BMP‑изображение с использованием параметров сохранения изображения Aspose.Note для Java](/note/java/onenote-document-saving/save-to-bmp-image-using-image-save-options/)
 - [Как увеличить DPI JPEG — установить разрешение выходного изображения в OneNote с Aspose.Note](/note/java/onenote-document-saving/set-output-image-resolution/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

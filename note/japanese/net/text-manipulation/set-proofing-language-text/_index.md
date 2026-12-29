@@ -7,10 +7,6 @@ weight: 25
 url: /ja/net/text-manipulation/set-proofing-language-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note でテキストの校正言語を設定する
 
 ## 導入
@@ -95,9 +91,3 @@ document.Save(Path.Combine("Your Document Directory", "SetProofingLanguageForTex
 確かに！ Aspose.Note for .NET の無料トライアルにアクセスできます。[ここ](https://releases.aspose.com/).
 ### 問題に直面していますか?サポートが必要ですか?
 訪問[Aspose.Note サポート フォーラム](https://forum.aspose.com/c/note/28)コミュニティとつながり、専門家の助けを得ることができます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

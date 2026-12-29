@@ -39,10 +39,6 @@ url: /hi/java/onenote-image-alternative-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote को सुलभ बनाएं Java – इमेज वैकल्पिक टेक्स्ट
 
 ## परिचय
@@ -133,15 +129,8 @@ Java के साथ Aspose.Note का उपयोग करके OneNote �
 **Tested With:** Aspose.Note Java API (latest stable release)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [Java के लिए Aspose.Note के साथ OneNote डॉक्यूमेंट बनाएं – व्यापक ट्यूटोरियल्स](/note/java/)
 - [Java के लिए Aspose.Note के साथ OneNote डॉक्यूमेंट्स को कैसे सेव करें](/note/java/onenote-document-saving/)
 - [Java के लिए Aspose.Note के साथ OneNote को PDF के रूप में कैसे सेव करें](/note/java/onenote-document-loading/load-save-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

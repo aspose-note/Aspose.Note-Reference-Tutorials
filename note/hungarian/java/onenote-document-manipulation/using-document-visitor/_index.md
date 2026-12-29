@@ -47,10 +47,6 @@ url: /hu/java/onenote-document-manipulation/using-document-visitor/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljuk a OneNote-ot txt-be Java visitor pattern használatával
 
 Ebben az oktatóanyagban megtanulja, **hogyan konvertálja a OneNote-ot txt-be** a **visitor pattern** alkalmazásával az Aspose.Note Java könyvtár segítségével. A visitor pattern lehetővé teszi, hogy egy OneNote dokumentumot csomópont‑ról‑csomópontra bejárja, összegyűjtse a egyszerű szöveges tartalmat, és egy `.txt` fájlba írja – mindezt anélkül, hogy módosítaná az eredeti dokumentum struktúráját. Akár keresőindexet épít, jegyzeteket migrál, vagy tartalomkinyerést automatizál, ez az útmutató tiszta, újrahasználható megoldást kínál, amely bármely Java projektbe beilleszthető.
@@ -192,11 +188,3 @@ A **visitor pattern Java** alkalmazásával az Aspose.Note segítségével most 
 - [Konvertálja a OneNote-ot szöveggé és vonjon ki képeket a Document Visitor használatával - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [Minden szöveg kinyerése a OneNote-ból - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Visitor Pattern Java a OneNote dokumentum bejárásához](/note/java/onenote-document-manipulation/using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

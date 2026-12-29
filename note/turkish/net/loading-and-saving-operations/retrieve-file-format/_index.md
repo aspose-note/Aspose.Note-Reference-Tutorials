@@ -49,10 +49,6 @@ url: /tr/net/loading-and-saving-operations/retrieve-file-format/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote dosya formatını Aspose.Note kullanarak nasıl tespit edersiniz
 
 ## Giriş
@@ -162,10 +158,3 @@ switch (document.FileFormat)
 - [Aspose.Note for .NET ile OneNote Belgelerini Nasıl Yüklenir](/note/net/loading-and-saving-operations/)
 - [Aspose.Note for .NET ile OneNote'tan Metin Çıkarma](/note/net/loading-and-saving-operations/extract-content/)
 - [Aspose.Note'ta Belgeyi OneNote Formatına Kaydet](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

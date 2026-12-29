@@ -106,10 +106,6 @@ url: /ja/java/licensing-java/manage-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでメーター制ライセンスを使用してOneNoteをPDFとして保存する方法
 
 ## はじめに
@@ -253,10 +249,3 @@ Java でメーター制ライセンスを管理しながら **save OneNote as PD
 - [Aspose.Note の Java ライセンス – クレジットの監視方法](/note/java/licensing-java/)
 - [convert onenote to pdf – Aspose.Note でノートブックを PDF に変換](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 - [OneNote のオプション付きでノートブックを PDF に変換 – Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

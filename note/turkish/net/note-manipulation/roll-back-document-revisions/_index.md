@@ -7,10 +7,6 @@ weight: 18
 url: /tr/net/note-manipulation/roll-back-document-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note Belgelerindeki Düzeltmeleri Geri Alma
 
 ## giriiş
@@ -105,9 +101,3 @@ Cevap4: Evet, geri alma işlevini uygulamalarınıza entegre edebilir ve süreci
 ### S5: Geri alma işlemi sırasında herhangi bir sorunla karşılaşırsam Aspose.Note destek sağlıyor mu?
 
  C5: Evet, Aspose forumları aracılığıyla özel destek sağlıyor. Ziyaret edebilirsiniz[Aspose.Note forumu](https://forum.aspose.com/c/note/28) yardım için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

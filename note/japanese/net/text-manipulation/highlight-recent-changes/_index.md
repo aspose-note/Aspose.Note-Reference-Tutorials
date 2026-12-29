@@ -7,10 +7,6 @@ weight: 19
 url: /ja/net/text-manipulation/highlight-recent-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note テキストの最近の変更をすべて強調表示する
 
 ## 導入
@@ -76,9 +72,3 @@ try-catch ブロックを組み込んで例外を処理し、スムーズなユ�
 絶対に！ Aspose.Note は、フォント スタイル、サイズなどを含む、テキストの書式設定のための幅広い機能を提供します。
 ### このソリューションを Web アプリケーションに統合できますか?
 はい、Aspose.Note for .NET を Web アプリケーションに統合して、ドキュメント処理機能を強化できます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

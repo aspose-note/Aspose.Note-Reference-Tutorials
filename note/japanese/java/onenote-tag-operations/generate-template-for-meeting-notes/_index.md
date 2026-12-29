@@ -51,10 +51,6 @@ url: /ja/java/onenote-tag-operations/generate-template-for-meeting-notes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote にチェックボックスを追加し、Java でノートテンプレートを作成する
 
 ## はじめに
@@ -249,10 +245,3 @@ A: `Checked` プロパティを `true` に設定した `NoteCheckBox` タグを�
 - [OneNote にタグを追加 – Aspose.Note でタグ付き OneNote ドキュメントを作成](/note/java/onenote-tag-operations/)
 - [Aspose.Note for Java で OneNote スタイルをカスタマイズする方法](/note/java/onenote-styles/)
 - [Java で OneNote ドキュメントを作成 – Aspose Note Java チュートリアル](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

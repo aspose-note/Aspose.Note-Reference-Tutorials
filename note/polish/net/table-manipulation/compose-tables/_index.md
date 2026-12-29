@@ -7,10 +7,6 @@ weight: 11
 url: /pl/net/table-manipulation/compose-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Twórz tabele za pomocą Aspose.Note
 
 ## Wstęp
@@ -176,9 +172,3 @@ O4: Tak, możesz dynamicznie wypełniać tabele, pobierając dane z baz danych, 
 ### P5: Czy dostępna jest pomoc techniczna dla użytkowników Aspose.Note?
    
 Odpowiedź 5: Tak, Aspose zapewnia kompleksowe wsparcie techniczne za pośrednictwem swoich forów i dedykowanych kanałów wsparcia.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

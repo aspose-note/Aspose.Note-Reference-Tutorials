@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/note-manipulation/page-revisions-exploration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelajahi Revisi Halaman di Dokumen Aspose.Note
 
 ## Perkenalan
@@ -94,9 +90,3 @@ A3: Ya, Anda dapat mengunduh uji coba gratis Aspose.Note untuk .NET dari[Di Sini
 ### Q5: Di mana saya dapat menemukan dukungan untuk Aspose.Note untuk .NET?
 
  A5: Anda dapat menemukan dukungan dan sumber daya di[Aspose.Catatan forum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

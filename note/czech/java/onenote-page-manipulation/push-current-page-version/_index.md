@@ -69,10 +69,6 @@ url: /cs/java/onenote-page-manipulation/push-current-page-version/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit verzi stránky OneNote – odeslat aktuální verzi stránky v OneNote
 
 V tomto tutoriálu se naučíte **jak uložit verzi stránky OneNote** tím, že odešlete aktuální verzi stránky pomocí Aspose.Note for Java. Ať už potřebujete auditní stopu pro soulad, historii společných úprav nebo spolehlivou zálohovací strategii, níže uvedené kroky vás provedou načtením souboru OneNote, přidáním položek historie, klonováním stránky a programovým uložením aktualizované verze.
@@ -191,10 +187,3 @@ A: Navštivte [forum Aspose.Note](https://forum.aspose.com/c/note/28) pro komuni
 - [Jak upravit historii stránky OneNote pomocí Aspose.Note](/note/java/onenote-page-manipulation/modify-page-history/)
 - [Změnit pozadí stránky OneNote – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Aspose Note Java: Manipulace s dokumentem OneNote](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

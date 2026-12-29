@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/note-manipulation/retrieve-number-of-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ambil Jumlah Halaman di Dokumen Aspose.Note
 
 ## Perkenalan
@@ -106,9 +102,3 @@ A2: Tentu saja, Aspose.Note mendukung konversi ke berbagai format termasuk PDF, 
 ### Q5: Bagaimana saya bisa mendapatkan dukungan teknis untuk Aspose.Note?
 
  A5: Anda dapat mencari bantuan dan terlibat dengan komunitas di[Forum dukungan Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

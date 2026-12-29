@@ -10,10 +10,6 @@ url: /fr/java/onenote-notebook-operations/convert-notebook-to-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer OneNote en image – Convertir un carnet en image avec Aspose.Note
 
 ## Introduction
@@ -128,10 +124,3 @@ R5 : Pour plus de documentation, d’exemples et de support communautaire, vis
 **Dernière mise à jour :** 2026-03-24  
 **Testé avec :** Aspose.Note pour Java 24.8  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

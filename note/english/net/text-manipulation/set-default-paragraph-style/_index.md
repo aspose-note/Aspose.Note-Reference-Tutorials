@@ -7,10 +7,6 @@ weight: 24
 url: /net/text-manipulation/set-default-paragraph-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Default Paragraph Style in Aspose.Note
 
 ## Introduction
@@ -86,10 +82,3 @@ Yes, you can create multiple outlines or pages with distinct default paragraph s
 Yes, Aspose.Note is regularly updated to ensure compatibility with the latest .NET frameworks.
 ### Are temporary licenses available for Aspose.Note?
 Yes, you can obtain a temporary license for Aspose.Note from [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

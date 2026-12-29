@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/table-manipulation/create-table-locked-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo bảng có cột bị khóa bằng Aspose.Note
 
 ## Giới thiệu
@@ -153,9 +149,3 @@ Câu trả lời 3: Có, Aspose.Note for .NET tích hợp liền mạch với c�
 ### Câu hỏi 5: Tôi có thể dùng thử Aspose.Note cho .NET trước khi mua không?
 
  Câu trả lời 5: Có, bạn có thể tải xuống phiên bản dùng thử miễn phí của Aspose.Note dành cho .NET từ[đây](https://releases.aspose.com/) để đánh giá các tính năng và khả năng tương thích của nó với yêu cầu của bạn.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

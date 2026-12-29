@@ -50,10 +50,6 @@ url: /ko/net/licensing/metered-licensing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note에서 메터링 라이선스로 PDF로 문서 저장
 
 ## 소개
@@ -167,10 +163,3 @@ Console.WriteLine($"Consumption quantity before operation: {Metered.GetConsumpti
 - [Aspose.Note와 메터링 라이선스](/note/net/licensing/metered-licensing/)
 - [Aspose.Note에서 PDF로 저장](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [Aspose Note .NET에서 노트북을 PDF로 변환](/note/net/notebook-operations/convert-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

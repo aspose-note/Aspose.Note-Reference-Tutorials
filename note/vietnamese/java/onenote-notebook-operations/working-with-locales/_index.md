@@ -53,10 +53,6 @@ url: /vi/java/onenote-notebook-operations/working-with-locales/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Ngôn Ngữ Vùng trong OneNote – Aspose.Note Java
 
 ## Giới thiệu
@@ -170,10 +166,3 @@ Bằng cách thực hiện các bước này, bạn đã học được **cách 
 - [Tạo Sổ OneNote – Các thao tác với Aspose.Note cho Java](/note/java/onenote-notebook-operations/)
 - [Tạo Đối tượng Notebook và Tải Tệp OneNote với Các Tùy chọn - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Chuyển đổi Notebook sang Hình ảnh với Các Tùy chọn trong OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

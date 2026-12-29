@@ -7,10 +7,6 @@ weight: 17
 url: /ru/net/text-manipulation/extract-text-from-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечь текст со страницы в Aspose.Note
 
 ## Введение
@@ -67,9 +63,3 @@ if (page != null)
 О: Да, Aspose.Note предоставляет комплексные возможности редактирования, позволяя вам изменять и сохранять документ после извлечения текста.
 ### Вопрос: Где я могу получить дополнительную поддержку или помощь?
  А: Посетите[Форум Aspose.Note](https://forum.aspose.com/c/note/28) за поддержку и обсуждения со стороны сообщества.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

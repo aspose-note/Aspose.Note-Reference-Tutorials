@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/note-manipulation/conflict-page-resolution/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conflicten in Aspose.Note-documenten oplossen
 
 ## Invoering
@@ -106,9 +102,3 @@ A4: Ja, u kunt conflictoplossing automatiseren door aangepaste logica te impleme
 ### V5: Ondersteunt Aspose.Note realtime samenwerkingsfuncties?
 
 A5: Aspose.Note richt zich primair op documentmanipulatie en biedt geen kant-en-klare realtime samenwerkingsfuncties.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

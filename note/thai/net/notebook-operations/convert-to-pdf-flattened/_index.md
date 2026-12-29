@@ -7,10 +7,6 @@ weight: 15
 url: /th/net/notebook-operations/convert-to-pdf-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงโน้ตบุ๊กเป็น PDF (แบน) ใน Aspose Note .NET
 
 ## การแนะนำ
@@ -97,9 +93,3 @@ A3: แน่นอน! Aspose.Note มีตัวเลือกมากม�
 ### คำถามที่ 5: ฉันจะรับความช่วยเหลือได้ที่ไหนหากฉันประสบปัญหาใดๆ
 
  A5: คุณสามารถขอการสนับสนุนจากชุมชน Aspose ได้ที่[ฟอรั่ม Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

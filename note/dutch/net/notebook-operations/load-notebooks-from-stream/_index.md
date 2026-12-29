@@ -7,10 +7,6 @@ weight: 19
 url: /nl/net/notebook-operations/load-notebooks-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Laad notitieboekjes uit Stream in Aspose Note .NET
 
 ## Invoering
@@ -98,9 +94,3 @@ A1: Ja, Aspose.Note voor .NET ondersteunt verschillende versies van OneNote-best
 ### Vraag 5: Is er een optie voor tijdelijke licenties?
 
  A5: Ja, u kunt een tijdelijke licentie verkrijgen bij[hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

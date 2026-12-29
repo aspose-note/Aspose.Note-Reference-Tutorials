@@ -7,10 +7,6 @@ weight: 17
 url: /vi/net/note-manipulation/manage-current-page-versions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đẩy và quản lý các phiên bản trang hiện tại trong Aspose.Note
 
 ## Giới thiệu
@@ -96,9 +92,3 @@ Câu trả lời 4: Có, Aspose.Note for .NET cung cấp các API toàn diện �
 ### Câu hỏi 5: Tôi có thể tự động hóa quy trình đẩy phiên bản trang bằng Aspose.Note cho .NET không?
 
 A5: Chắc chắn rồi! Aspose.Note for .NET cung cấp khả năng tự động hóa mạnh mẽ, cho phép bạn tích hợp kiểm soát phiên bản một cách liền mạch vào ứng dụng của mình.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /tr/java/onenote-hyperlinks-images/add-hyperlink/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'u PDF olarak kaydedin ve OneNote içinde Java ile Köprü ekleyin
 
 ## Giriş
@@ -241,11 +237,3 @@ import com.aspose.note.Title;
 - [Aspose.Note for Java ile OneNote'u PDF olarak Kaydetme](/note/java/onenote-document-loading/load-save-format/)
 - [Aspose.Note ile PdfSaveOptions kullanarak OneNote'u PDF'ye Dönüştürme](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Java ile OneNote'ta Görsele Köprü Ekleme](/note/java/onenote-hyperlinks-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

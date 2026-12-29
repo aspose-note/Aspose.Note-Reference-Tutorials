@@ -7,10 +7,6 @@ weight: 18
 url: /ar/net/text-manipulation/generate-document-from-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قم بإنشاء مستند من القالب في Aspose.Note
 
 ## مقدمة
@@ -86,9 +82,3 @@ templateDocument.Save(Path.Combine(dataDir, "JobOffer_out.one"));
  نعم يمكنك الحصول على ترخيص مؤقت[هنا](https://purchase.aspose.com/temporary-license/) لأغراض الاختبار والتقييم.
 ### أين يمكنني العثور على وثائق شاملة لـ Aspose.Note لـ .NET؟
  الرجوع إلى[توثيق](https://reference.aspose.com/note/net/) للحصول على معلومات تفصيلية حول استخدام Aspose.Note لـ .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /id/java/onenote-notebook-operations/load-notebook-instantly/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meningkatkan Kinerja OneNote – Memuat Notebook Secara Instan dengan Aspose.Note untuk Java
 
 ## Pendahuluan
@@ -124,10 +120,3 @@ A5: Anda dapat meminta lisensi sementara dari [temporary license page](https://p
 **Terakhir Diperbarui:** 2025-12-31  
 **Diuji Dengan:** Aspose.Note for Java 26.4 (latest)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 28
 url: /th/net/loading-and-saving-operations/save-using-specified-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกโดยใช้แบบอักษรที่ระบุใน Aspose.Note
 
 ## การแนะนำ
@@ -137,9 +133,3 @@ A3: Aspose.Note มีตัวเลือกให้ใช้แบบอั�
 ### คำถามที่ 5: ฉันจะรับความช่วยเหลือเพิ่มเติมเกี่ยวกับ Aspose.Note ได้ที่ไหน
 
  A5: สำหรับความช่วยเหลือเพิ่มเติมหรือการสนับสนุนด้านเทคนิค คุณสามารถไปที่[ฟอรั่ม Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

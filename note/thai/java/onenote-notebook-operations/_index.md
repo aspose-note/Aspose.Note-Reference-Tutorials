@@ -40,10 +40,6 @@ url: /th/java/onenote-notebook-operations/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำ Aspose.Note OneNote Notebook
 
 ## บทนำ
@@ -169,10 +165,3 @@ A: แต่ละบทแนะนำที่เชื่อมโยงม�
 - [วิธีอ่าน OneNote - อ่าน Rich Text จาก OneNote Notebook - Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [สร้าง OneNote ที่ป้องกันด้วยรหัสผ่าน – โหลด & แปลง (Java)](/note/java/onenote-document-loading/)
 - [วิธีเพิ่ม Child Node ใน OneNote Notebook - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /hu/net/images/insert-images/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szúrjunk be képet az Aspose.Note dokumentumokba .NET használatával
 
 ## Bevezetés
@@ -149,9 +145,3 @@ A5: Az Aspose.Note nem szab szigorú korlátot a kép fájlméretére, de ajánl
 **Last Updated:** 2026-05-05  
 **Tested With:** Aspose.Note 23.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

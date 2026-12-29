@@ -7,10 +7,6 @@ weight: 14
 url: /ru/net/table-manipulation/extract-text-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из строк таблицы в Aspose.Note
 
 ## Введение
@@ -104,9 +100,3 @@ foreach (Table table in nodes)
 ### Вопрос 5: Могу ли я попробовать Aspose.Note для .NET перед покупкой?
 
  О5: Конечно, вы можете воспользоваться бесплатной пробной версией на сайте[страница выпуска](https://releases.aspose.com/) изучить его особенности и возможности.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

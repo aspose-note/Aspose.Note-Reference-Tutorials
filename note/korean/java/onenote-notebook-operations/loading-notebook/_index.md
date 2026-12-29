@@ -62,10 +62,6 @@ url: /ko/java/onenote-notebook-operations/loading-notebook/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 문서 Java 만들기 – Aspose.Note로 노트북 로드
 
 ## 소개
@@ -202,11 +198,3 @@ A: 물론입니다. `Document`를 로드한 후, 그 `Page` 객체들을 반복�
 - [OneNote 노트북 만들기 방법 - Aspose.Note](/note/java/onenote-notebook-operations/create-notebook/)
 - [옵션으로 Notebook 객체 생성 및 OneNote 파일 로드 - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [OneNote 노트북 즉시 로드 – Aspose.Note for Java](/note/java/onenote-notebook-operations/load-notebook-instantly/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

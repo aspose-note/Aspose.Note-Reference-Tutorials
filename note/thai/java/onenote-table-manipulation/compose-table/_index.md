@@ -32,10 +32,6 @@ url: /th/java/onenote-table-manipulation/compose-table/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มตารางใน OneNote ด้วย Aspose.Note สำหรับ Java
 
 ## บทนำ
@@ -160,11 +156,3 @@ A: สามารถขอใบอนุญาตชั่วคราวไ�
 - [เปลี่ยนสไตล์ตารางใน OneNote - Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [แปลงตารางเป็นข้อความใน OneNote ด้วย Aspose.Note (Java)](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [เพิ่มโหนตารางใหม่พร้อมแท็กใน OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

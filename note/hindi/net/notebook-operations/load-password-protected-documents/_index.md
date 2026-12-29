@@ -7,10 +7,6 @@ weight: 22
 url: /hi/net/notebook-operations/load-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET में पासवर्ड-संरक्षित दस्तावेज़ लोड करें
 
 ## परिचय
@@ -83,9 +79,3 @@ A4: हां, आप लचीलापन और सुरक्षा प्�
 ### Q5: क्या .NET के लिए Aspose.Note का कोई परीक्षण संस्करण उपलब्ध है?
 
  A5: हां, आप .NET के लिए Aspose.Note के निःशुल्क परीक्षण संस्करण तक पहुंच सकते हैं[यहाँ](https://releases.aspose.com/), जिससे आप खरीदारी करने से पहले इसकी विशेषताओं का पता लगा सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /vi/java/onenote-document-loading/convert-page-range-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Trang OneNote – Chuyển Đổi Dải Trang Cụ Thể Sang PDF Bằng Java
 
 ## Giới thiệu
@@ -178,15 +174,8 @@ A: Chắc chắn. Lặp qua một tập hợp các tệp `.one`, áp dụng cùn
 **Đã kiểm tra với:** Aspose.Note for Java 26.4  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Chuyển đổi OneNote sang PDF với Aspose.Note sử dụng PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Lưu PDF các trang cụ thể trong OneNote - Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [convert onenote to pdf – Chuyển đổi Sổ ghi chú sang PDF với Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

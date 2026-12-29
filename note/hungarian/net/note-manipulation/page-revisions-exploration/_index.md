@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/note-manipulation/page-revisions-exploration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fedezze fel az Aspose.Note dokumentumok oldalváltozatait
 
 ## Bevezetés
@@ -94,9 +90,3 @@ Az Aspose.Note dokumentumok oldalváltozatainak feltárása .NET használatával
 ### 5. kérdés: Hol találok támogatást az Aspose.Note for .NET számára?
 
  5. válasz: Támogatást és forrásokat találhat a[Aspose.Note fórum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

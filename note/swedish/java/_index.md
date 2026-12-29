@@ -72,10 +72,6 @@ url: /sv/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar OneNote med Java – Omfattande handledning
 
 ## Introduktion
@@ -233,14 +229,8 @@ A: Aktivera mätlicensiering, återanvänd `Document`‑instansen där det är m
 **Testad med:** Aspose.Note for Java latest release  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man sparar OneNote‑dokument med Aspose.Note för Java](/note/java/onenote-document-saving/)
 - [Skapa OneNote‑anteckningsbok – operationer med Aspose.Note för Java](/note/java/onenote-notebook-operations/)
 - [Hur man lägger till alt‑text till bild i OneNote med Java](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -13,10 +13,6 @@ url: /zh-hant/java/onenote-notebook-operations/save-notebook-to-stream/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note 將 OneNote 筆記本儲存為串流
 
 在本教學中，您將學習如何使用 Aspose.Note Java API **將 OneNote 儲存為串流**。完成本指南後，您將能匯出整個 OneNote 筆記本、處理其子文件，並將產生的位元串流傳送至任何下游流程——無論是雲端儲存、Web 服務，或是其他 Aspose 產品。
@@ -134,10 +130,3 @@ A: 可以使用 `Notebook notebook = new Notebook(new FileInputStream("output.on
 **最後更新：** 2026-04-24  
 **測試環境：** Aspose.Note for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /fr/java/onenote-notebook-operations/working-with-locales/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir la locale dans OneNote – Aspose.Note Java
 
 ## Introduction
@@ -170,11 +166,3 @@ En suivant ces étapes, vous avez appris **comment définir la locale**, **charg
 - [Créer un carnet OneNote – Opérations avec Aspose.Note pour Java](/note/java/onenote-notebook-operations/)
 - [Créer un objet Notebook et charger un fichier OneNote avec options - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Convertir le Notebook en image avec options dans OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

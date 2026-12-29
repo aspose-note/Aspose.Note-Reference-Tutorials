@@ -71,10 +71,6 @@ url: /ja/net/loading-and-saving-operations/extract-content/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote からテキストを抽出する（Aspose.Note for .NET）
 
 ## はじめに
@@ -250,8 +246,6 @@ A5: はい、Aspose はフォーラムを通じて専用のテクニカルサポ
 **テスト環境:** Aspose.Note 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 MyOneNoteToTxtWriter myConverter = new MyOneNoteToTxtWriter();
 doc.Accept(myConverter);
@@ -264,8 +258,3 @@ Console.WriteLine(myConverter.GetText());
 - [Aspose.Note for .NET を使用した OneNote ドキュメント操作](/note/net/loading-and-saving-operations/)
 - [Aspose.Note for .NET を使用した OneNote のテキスト操作](/note/net/text-manipulation/)
 - [Aspose Note .NET でリッチテキストを読む](/note/net/notebook-operations/read-rich-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

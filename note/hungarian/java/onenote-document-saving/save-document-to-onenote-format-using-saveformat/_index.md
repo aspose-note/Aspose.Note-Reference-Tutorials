@@ -61,10 +61,6 @@ url: /hu/java/onenote-document-saving/save-document-to-onenote-format-using-save
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote fájl létrehozása Java-val az Aspose.Note segítségével
 
 ## OneNote dokumentum mentése Java-ban – bevezetés
@@ -175,10 +171,3 @@ Ebben az útmutatóban bemutattuk, hogyan lehet **create onenote file java** a `
 - [OneNote fájl betöltése Java-val: Az Aspose.Note használata OneNote dokumentumok betöltéséhez](/note/java/onenote-document-loading/load-onenote-document/)
 - [save onenote java: OneNote dokumentum mentése OneSaveOptions használatával - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [OneNote dokumentum létrehozása Java – Aspose Note Java oktatóanyag](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

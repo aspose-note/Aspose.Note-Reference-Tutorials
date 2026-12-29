@@ -40,10 +40,6 @@ url: /vi/java/onenote-performance-optimization/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất OneNote sang PDF – Hướng dẫn tối ưu hiệu suất
 
 ## Giới thiệu
@@ -138,14 +134,8 @@ A: Aspose cung cấp giấy phép vĩnh viễn và các mô hình thuê bao. M�
 **Kiểm tra với:** Aspose.Note for Java 24.12  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Chuyển đổi OneNote sang PDF - Java](/note/java/onenote-document-loading/convert-to-pdf/)
 - [Chuyển đổi Notebook sang PDF với các tùy chọn trong OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [Lưu PDF OneNote vào Stream - Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

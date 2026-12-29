@@ -7,10 +7,6 @@ weight: 13
 url: /cs/net/text-manipulation/change-page-title-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změňte styl nadpisu stránky v Aspose.Note
 
 ## Úvod
@@ -76,9 +72,3 @@ Gratulujeme! Úspěšně jste se naučili, jak změnit styly nadpisů stránek v
  Můžete si zakoupit licenci pro Aspose.Note[tady](https://purchase.aspose.com/buy).
 ### Potřebuji dočasnou licenci pro testovací účely?
  Ano, pokud testujete Aspose.Note, můžete získat dočasnou licenci[tady](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /el/java/onenote-notebook-operations/create-notebook/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε Σημειωματάριο OneNote – πώς να δημιουργήσετε onenote
 
 ## Εισαγωγή
@@ -178,16 +174,8 @@ A: Η βιβλιοθήκη λειτουργεί με Java 8 και μεταγ�
 **Δοκιμή με:** Aspose.Note for Java 26.4  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Create Notebook Object and Load OneNote File with Options - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [How to Add Child Node in OneNote Notebook - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
 - [convert onenote to pdf – Convert Notebook to PDF with Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

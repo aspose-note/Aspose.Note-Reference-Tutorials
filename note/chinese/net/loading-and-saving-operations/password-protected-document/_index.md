@@ -62,10 +62,6 @@ url: /zh/net/loading-and-saving-operations/password-protected-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Note 中加载受密码保护的文档
 
 在本教程中，您将学习使用 Aspose.Note for .NET **加载受密码保护的文档** 文件。密码保护增加了一层额外的安全性，Aspose.Note 提供了直接的 API 来打开这些文件，而无需在代码中暴露密码。
@@ -165,10 +161,3 @@ Aspose.Note 支持 **30 多种输入格式**（包括 OneNote *.one* 和 *.one
 - [在 Aspose Note .NET 中创建受密码保护的文档](/note/net/notebook-operations/create-password-protected-documents/)
 - [在 Aspose Note .NET 中编写受密码保护的文档](/note/net/notebook-operations/write-password-protected-documents/)
 - [在 Aspose Note .NET 中使用加载选项加载笔记本文件](/note/net/notebook-operations/load-notebook-files-with-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

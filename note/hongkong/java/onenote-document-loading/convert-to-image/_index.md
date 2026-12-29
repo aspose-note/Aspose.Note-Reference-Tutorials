@@ -71,10 +71,6 @@ url: /zh-hant/java/onenote-document-loading/convert-to-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note for Java 將 OneNote 轉換為 PNG
 
 ## 簡介
@@ -214,10 +210,3 @@ A: 在 `Document` 建構子中提供密碼：`new Document(path, password)`。
 - [如何使用 Aspose.Note 在 Java 中將 OneNote 頁面匯出為 PNG 影像](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [使用 Aspose.Note for Java 影像儲存選項將 OneNote 匯出為 BMP 影像](/note/java/onenote-document-saving/save-to-bmp-image-using-image-save-options/)
 - [學習提升 JPEG DPI – 使用 Aspose.Note 在 OneNote 中設定輸出影像解析度](/note/java/onenote-document-saving/set-output-image-resolution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

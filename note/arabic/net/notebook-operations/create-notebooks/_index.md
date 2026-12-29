@@ -7,10 +7,6 @@ weight: 17
 url: /ar/net/notebook-operations/create-notebooks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفاتر الملاحظات في Aspose Note .NET
 
 ## مقدمة
@@ -103,12 +99,3 @@ Console.WriteLine("\nNotebook created successfully.\nFile saved at " + dataDir);
 ### س5: أين يمكنني العثور على وثائق شاملة لـ Aspose.Note لـ .NET؟
 
  ج5: يمكنك الرجوع إلى الوثائق المتوفرة على:[توثيق](https://reference.aspose.com/note/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

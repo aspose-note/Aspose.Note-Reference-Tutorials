@@ -49,10 +49,6 @@ url: /el/net/loading-and-saving-operations/retrieve-file-format/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εντοπίσετε τη μορφή αρχείου OneNote χρησιμοποιώντας το Aspose.Note
 
 ## Εισαγωγή
@@ -160,11 +156,3 @@ switch (document.FileFormat)
 - [Πώς να φορτώσετε έγγραφα OneNote με το Aspose.Note για .NET](/note/net/loading-and-saving-operations/)
 - [Εξαγωγή κειμένου από OneNote με το Aspose.Note για .NET](/note/net/loading-and-saving-operations/extract-content/)
 - [Αποθήκευση εγγράφου σε μορφή OneNote στο Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /pl/java/onenote-styles/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dostosować style OneNote przy użyciu Aspose.Note dla Javy
 
 W tym samouczku odkryjesz **jak dostosować** notatki OneNote programowo przy użyciu Aspose.Note dla Javy. Przeprowadzimy Cię przez zmianę koloru czcionki, dostosowanie rozmiaru czcionki, stosowanie podświetleń oraz ustawianie domyślnego stylu akapitu, aby Twoje notatniki wyglądały dokładnie tak, jak chcesz. Niezależnie od tego, czy tworzysz aplikację do robienia notatek, czy automatyzujesz generowanie raportów, te techniki dają Ci precyzyjną kontrolę nad zawartością OneNote.
@@ -162,9 +158,3 @@ Masz teraz kompletny, gotowy do produkcji przewodnik, jak **dostosować OneNote*
 - [Ustaw domyślny styl akapitu w OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [Zmień styl tekstu w OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Ustaw styl akapitu podczas tworzenia dokumentu OneNote w Javie](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

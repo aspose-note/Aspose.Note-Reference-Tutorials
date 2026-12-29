@@ -51,10 +51,6 @@ url: /ko/java/onenote-table-manipulation/create-table-with-locked-columns/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote에 잠긴 열이 있는 표 추가 – Aspose.Note Java
 
 ## 소개
@@ -194,11 +190,3 @@ A: 테스트 목적의 임시 라이선스는 [임시 라이선스 페이지](ht
 - [Aspose.Note (Java)으로 OneNote에서 표를 텍스트로 변환](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [Insert Table Row Java - OneNote에 태그가 있는 표 노드 추가 - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
 - [Aspose Note Java: OneNote 문서 조작](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

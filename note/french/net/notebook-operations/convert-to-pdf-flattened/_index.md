@@ -7,10 +7,6 @@ weight: 15
 url: /fr/net/notebook-operations/convert-to-pdf-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir des blocs-notes en PDF (aplati) dans Aspose Note .NET
 
 ## Introduction
@@ -97,9 +93,3 @@ A3 : Absolument ! Aspose.Note fournit de nombreuses options de personnalisation 
 ### Q5 : Où puis-je obtenir de l'aide si je rencontre des problèmes ?
 
  A5 : Vous pouvez demander l’aide de la communauté Aspose à[Forums Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

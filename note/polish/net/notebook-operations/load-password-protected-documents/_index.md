@@ -7,10 +7,6 @@ weight: 22
 url: /pl/net/notebook-operations/load-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Załaduj dokumenty chronione hasłem do Aspose Note .NET
 
 ## Wstęp
@@ -83,9 +79,3 @@ O4: Tak, możesz ustawić różne hasła dla różnych dokumentów podrzędnych 
 ### P5: Czy dostępna jest wersja próbna Aspose.Note dla .NET?
 
  O5: Tak, możesz uzyskać dostęp do bezpłatnej wersji próbnej Aspose.Note dla .NET z[Tutaj](https://releases.aspose.com/), dzięki czemu możesz zapoznać się z jego funkcjami przed dokonaniem zakupu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

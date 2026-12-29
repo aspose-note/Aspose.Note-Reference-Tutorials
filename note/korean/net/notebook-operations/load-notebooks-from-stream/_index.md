@@ -7,10 +7,6 @@ weight: 19
 url: /ko/net/notebook-operations/load-notebooks-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET의 스트림에서 노트북 로드
 
 ## 소개
@@ -98,9 +94,3 @@ A1: 예, .NET용 Aspose.Note는 .one, .onetoc2 등을 포함한 다양한 버전
 ### Q5: 임시 라이센스 옵션이 있습니까?
 
  A5: 예, 다음에서 임시 라이센스를 얻을 수 있습니다.[여기](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

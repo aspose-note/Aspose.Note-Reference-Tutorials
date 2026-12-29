@@ -72,10 +72,6 @@ url: /it/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare OneNote con Java – Tutorial completo
 
 ## Introduzione
@@ -225,15 +221,8 @@ R: Abilita la licenza a consumo, riutilizza l'istanza `Document` quando possibil
 **Testato con:** Aspose.Note for Java ultima release  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come salvare documenti OneNote con Aspose.Note per Java](/note/java/onenote-document-saving/)
 - [Creare notebook OneNote – Operazioni con Aspose.Note per Java](/note/java/onenote-notebook-operations/)
 - [Come aggiungere testo alternativo a un'immagine in OneNote usando Java](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

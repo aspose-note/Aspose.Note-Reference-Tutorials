@@ -70,10 +70,6 @@ url: /zh-hant/java/onenote-document-loading/distinguish-node-type/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中載入 OneNote 檔案並取得節點類型
 
 ## 介紹
@@ -194,11 +190,3 @@ A: 有，您可以在 [Aspose 免費試用下載](https://releases.aspose.com/) 
 - [將 OneNote 轉換為純文字 – 使用 Aspose.Note for Java 抽取全部文字](/note/java/onenote-text-manipulation/extract-all-text/)
 - [使用頁面設定將 OneNote 轉換為 PDF – Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [使用 Document Visitor 將 OneNote 轉換為文字並抽取圖片 – Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

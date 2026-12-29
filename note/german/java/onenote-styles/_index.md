@@ -40,10 +40,6 @@ url: /de/java/onenote-styles/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OneNote-Stile mit Aspose.Note für Java anpasst
 
 In diesem Tutorial entdecken Sie **wie man OneNote**-Notizen programmgesteuert mit Aspose.Note für Java anpasst. Wir zeigen, wie man die Schriftfarbe ändert, die Schriftgröße anpasst, Hervorhebungen anwendet und einen Standard‑Absatzstil festlegt, sodass Ihre Notizbücher genau so aussehen, wie Sie es wünschen. Egal, ob Sie eine Notiz‑App entwickeln oder die Berichtserstellung automatisieren, diese Techniken geben Ihnen eine feinkörnige Kontrolle über OneNote‑Inhalte.
@@ -162,8 +158,3 @@ Sie haben nun einen vollständigen, produktionsbereiten Leitfaden, **wie man One
 - [Standard‑Absatzstil in OneNote festlegen - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [Textstil in OneNote ändern - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Absatzstil beim Erstellen eines OneNote‑Dokuments in Java festlegen](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

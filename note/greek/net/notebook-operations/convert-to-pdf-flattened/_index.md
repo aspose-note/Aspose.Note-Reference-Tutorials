@@ -7,10 +7,6 @@ weight: 15
 url: /el/net/notebook-operations/convert-to-pdf-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή σημειωματάριων σε PDF (Flattened) στο Aspose Note .NET
 
 ## Εισαγωγή
@@ -97,9 +93,3 @@ A2: Ναι, το Aspose.Note υποστηρίζει τη μετατροπή φο
 ### Ε5: Πού μπορώ να λάβω υποστήριξη εάν αντιμετωπίσω προβλήματα;
 
  A5: Μπορείτε να αναζητήσετε υποστήριξη από την κοινότητα Aspose στο[Φόρουμ Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

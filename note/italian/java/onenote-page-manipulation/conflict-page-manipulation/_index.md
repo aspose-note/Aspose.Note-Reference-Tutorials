@@ -14,10 +14,6 @@ url: /it/java/onenote-page-manipulation/conflict-page-manipulation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strategia di risoluzione dei conflitti per le pagine OneNote – Aspose.Note
 
 ## Introduzione
@@ -157,10 +153,3 @@ R: No. La modifica del flag di conflitto influisce solo sul modo in cui la pagin
 **Ultimo aggiornamento:** 2026-04-30  
 **Testato con:** Aspose.Note per Java 24.11  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 27
 url: /th/net/loading-and-saving-operations/save-to-tiff-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเป็นภาพ TIFF ใน Aspose.Note
 
 ## การแนะนำ
@@ -137,9 +133,3 @@ A3: Aspose.Note สามารถจัดการเอกสาร OneNote �
 ### คำถามที่ 5: Aspose.Note มีเวอร์ชันทดลองใช้งานหรือไม่
 
 A5: ได้ คุณสามารถทดลองใช้ Aspose.Note ได้ฟรีจาก[ที่นี่](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

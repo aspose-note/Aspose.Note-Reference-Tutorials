@@ -50,10 +50,6 @@ url: /zh-hant/java/onenote-notebook-operations/write-password-protected-document
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note for Java 為 OneNote 加密保護
 
 ## 介紹
@@ -176,16 +172,8 @@ A: Aspose.Note 沒有嚴格限制，但過長的密碼可能影響效能。建�
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [載入受密碼保護的 OneNote 文件 – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [建立 OneNote 筆記本 – 使用 Aspose.Note for Java 進行操作](/note/java/onenote-notebook-operations/)
 - [如何使用 Aspose.Note for Java 儲存 OneNote 文件](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

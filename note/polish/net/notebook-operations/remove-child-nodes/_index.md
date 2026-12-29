@@ -7,10 +7,6 @@ weight: 24
 url: /pl/net/notebook-operations/remove-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń węzły podrzędne w Aspose Note .NET
 
 ## Wstęp
@@ -98,9 +94,3 @@ A4: Absolutnie! Aspose.Note oferuje solidne funkcje do tworzenia, czytania i mod
 ### P5: Gdzie mogę znaleźć dodatkowe wsparcie dla Aspose.Note?
 
  Odpowiedź 5: Aby uzyskać dalszą pomoc lub zapytania, możesz odwiedzić stronę[Forum Aspose.Note](https://forum.aspose.com/c/note/28) gdzie eksperci i inni programiści są dostępni do pomocy.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

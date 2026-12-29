@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق التعداد النقطي على النص في Aspose.Note
 
 ## مقدمة
@@ -92,9 +88,3 @@ Console.WriteLine("\nBullets applied successfully on a text.\nFile saved at " + 
  نعم، يمكنك تنزيل نسخة تجريبية مجانية[هنا](https://releases.aspose.com/).
 ### أين يمكنني العثور على دعم وموارد إضافية؟
  يمكنك زيارة منتدى مجتمع Aspose.Note[هنا](https://forum.aspose.com/c/note/28) للدعم والمناقشات.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

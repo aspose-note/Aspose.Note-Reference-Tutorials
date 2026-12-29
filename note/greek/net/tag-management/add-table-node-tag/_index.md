@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/tag-management/add-table-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη κόμβου πίνακα με ετικέτα στο Aspose.Note
 
 ## Εισαγωγή
@@ -143,9 +139,3 @@ A4: Ναι, το Aspose.Note παρέχει υποστήριξη για την �
 ### Ε5: Είναι διαθέσιμη τεχνική υποστήριξη για τους χρήστες του Aspose.Note;
 
  A5: Ναι, παρέχεται τεχνική υποστήριξη μέσω των φόρουμ Aspose[εδώ](https://forum.aspose.com/c/note/28), όπου μπορείτε να ζητήσετε βοήθεια από ειδικούς.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

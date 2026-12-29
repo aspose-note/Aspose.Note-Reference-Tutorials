@@ -64,10 +64,6 @@ url: /ja/net/loading-and-saving-operations/create-onenote-doc-save-to-html/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note を使用して OneNote を HTML として保存する
 
 ## はじめに
@@ -312,11 +308,3 @@ public static void SaveAsHTMLToMemoryStreamWithCallBacksToSaveResources()
 - [Load OneNote Document in Aspose.Note](/note/net/loading-and-saving-operations/load-onenote-document/)
 - [Convert Notebooks to PDF in Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Aspose.Note for .NET Hyperlink & OneNote Integration](/note/net/hyperlinks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

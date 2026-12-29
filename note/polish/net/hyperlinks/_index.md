@@ -52,10 +52,6 @@ url: /pl/net/hyperlinks/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać hiperłącze w Aspose.Note dla .NET
 
 W tym samouczku dowiesz się **jak dodać hiperłącze** do dokumentów Aspose.Note przy użyciu API .NET, co umożliwi Ci **tworzenie interaktywnych notatek** prowadzących czytelników do zasobów zewnętrznych, powiązanych stron lub sekcji OneNote. Przejdziemy przez koncepcję, praktyczne kroki i najlepsze praktyki, abyś mógł zwiększyć interaktywność dokumentu w kilka minut.
@@ -136,11 +132,3 @@ Postępując zgodnie z tymi krokami, teraz wiesz **jak dodać hiperłącze** do 
 - [Dodaj hiperłącza w dokumentach Aspose.Note](/note/net/hyperlinks/add-hyperlinks/)
 - [Wstaw obrazy z hiperłączami w Aspose.Note](/note/net/images/insert-image-hyperlink/)
 - [Utwórz dokument z tekstem sformatowanym w Aspose.Note](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

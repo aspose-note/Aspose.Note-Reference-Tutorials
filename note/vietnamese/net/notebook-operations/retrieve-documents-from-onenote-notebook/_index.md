@@ -7,10 +7,6 @@ weight: 25
 url: /vi/net/notebook-operations/retrieve-documents-from-onenote-notebook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy xuất tài liệu từ OneNote Notebook trong Aspose Note .NET
 
 ## Giới thiệu
@@ -101,9 +97,3 @@ Câu trả lời 4: Có, Aspose cung cấp các tùy chọn cấp phép linh ho�
 ### Câu hỏi 5: Tôi có thể tìm sự hỗ trợ hoặc hỗ trợ bổ sung với Aspose.Note ở đâu?
 
  Câu trả lời 5: Nếu có bất kỳ thắc mắc hoặc hỗ trợ nào, bạn có thể truy cập diễn đàn Aspose.Note tại[Diễn đàn hỗ trợ](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

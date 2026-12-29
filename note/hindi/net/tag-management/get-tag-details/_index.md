@@ -7,10 +7,6 @@ weight: 14
 url: /hi/net/tag-management/get-tag-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note दस्तावेज़ों में टैग विवरण प्राप्त करें
 
 ## परिचय
@@ -109,9 +105,3 @@ A4: हां, Aspose.Note फ़ॉन्ट रंग, आइकन और ल
 ### Q5: Aspose.Note के लिए मुझे अधिक संसाधन और समर्थन कहां मिल सकता है?
 
 A5: व्यापक मार्गदर्शन और सहायता के लिए आप Aspose.Note फोरम पर जा सकते हैं या दस्तावेज़ देख सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

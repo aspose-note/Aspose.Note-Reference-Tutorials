@@ -49,10 +49,6 @@ url: /ja/java/onenote-tag-operations/add-text-node-with-tag/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note を使用してテキスト ノードを追加して OneNote ドキュメントにタグを追加する方法
 
 ## はじめに
@@ -219,11 +215,3 @@ A: ドキュメントは Aspose.Note Java API ドキュメントで入手でき�
 - [OneNote にタグを追加 – Aspose.Note でタグ付き OneNote ドキュメントを作成](/note/java/onenote-tag-operations/)
 - [Aspose.Note for Java でミーティングノートテンプレートを生成 – OneNote にアウトラインを作成](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
 - [OneNote ドキュメントを Java で作成 – Aspose Note Java チュートリアル](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

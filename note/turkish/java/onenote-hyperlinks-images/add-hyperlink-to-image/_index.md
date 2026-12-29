@@ -63,10 +63,6 @@ url: /tr/java/onenote-hyperlinks-images/add-hyperlink-to-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'ta Görsele Bağlantı Ekleme Java Kullanarak
 
 ## Giriş
@@ -243,11 +239,3 @@ Java kullanarak OneNote'ta **görsele bağlantı eklemek**, defterlerinizi çok 
 - [Java kullanarak OneNote'a görüntü ekleme](/note/java/onenote-hyperlinks-images/insert-image/)
 - [Java kullanarak OneNote'a resim ekleme – Belge Oluştur ve Görüntü Ekle](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [Java kullanarak OneNote'ta Görsele Alternatif Metin Ekleme](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

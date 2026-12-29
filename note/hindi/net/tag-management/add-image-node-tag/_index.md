@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/tag-management/add-image-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note में टैग के साथ छवि नोड जोड़ें
 
 ## परिचय
@@ -116,9 +112,3 @@ A4: Aspose.Note मुख्य रूप से स्थानीय निर
 ### Q5: क्या जोड़ी जा सकने वाली छवियों के आकार या प्रारूप पर कोई सीमाएँ हैं?
 
 A5: Aspose.Note छवि प्रारूपों की एक विस्तृत श्रृंखला का समर्थन करता है और छवि आकार पर कोई सख्त सीमा नहीं लगाता है, जिससे आप अपने दस्तावेज़ों में विविध दृश्यों को शामिल कर सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

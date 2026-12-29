@@ -58,10 +58,6 @@ url: /id/java/onenote-document-saving/save-to-binary-image-using-otsu-method/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi gambar biner OneNote menggunakan metode Otsu dalam Java
 
 Dalam tutorial ini Anda akan mempelajari **konversi gambar biner** dokumen OneNote dengan menerapkan teknik threshold Otsu menggunakan Aspose.Note untuk Java. Mengonversi halaman OneNote menjadi PNG hitam‑putih berguna untuk pra‑pemrosesan OCR, mengurangi ukuran penyimpanan, atau memasukkan gambar ke dalam alur kerja computer‑vision selanjutnya. Langkah‑langkah di bawah ini akan memandu Anda memuat file `.one`, mengonfigurasi binarisasi, dan menyimpan hasilnya sebagai gambar biner ringan.
@@ -179,11 +175,3 @@ oneFile.save(dataDir, options);
 - [Use Aspose.Note for Java to Save OneNote as PNG with Options – Convert Notebook to Image](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
 - [Export OneNote to BMP Image Using Aspose.Note for Java Image Save Options](/note/java/onenote-document-saving/save-to-bmp-image-using-image-save-options/)
 - [Learn to increase JPEG DPI – Set Output Image Resolution in OneNote with Aspose.Note](/note/java/onenote-document-saving/set-output-image-resolution/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

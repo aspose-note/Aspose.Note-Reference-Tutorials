@@ -7,10 +7,6 @@ weight: 24
 url: /cs/net/text-manipulation/set-default-paragraph-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte výchozí styl odstavce v Aspose.Note
 
 ## Úvod
@@ -86,9 +82,3 @@ Ano, v jednom dokumentu můžete vytvořit více obrysů nebo stránek s odlišn
 Ano, Aspose.Note je pravidelně aktualizován, aby byla zajištěna kompatibilita s nejnovějšími frameworky .NET.
 ### Jsou pro Aspose.Note dostupné dočasné licence?
  Ano, můžete získat dočasnou licenci pro Aspose.Note od[tady](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

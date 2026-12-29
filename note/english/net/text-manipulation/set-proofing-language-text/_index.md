@@ -7,10 +7,6 @@ weight: 25
 url: /net/text-manipulation/set-proofing-language-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Proofing Language for Text in Aspose.Note
 
 ## Introduction
@@ -95,10 +91,3 @@ Explore the [Aspose.Note documentation](https://reference.aspose.com/note/net/) 
 Certainly! You can access a free trial of Aspose.Note for .NET [here](https://releases.aspose.com/).
 ### Facing issues or need assistance?
 Visit the [Aspose.Note support forum](https://forum.aspose.com/c/note/28) to connect with the community and get expert help.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

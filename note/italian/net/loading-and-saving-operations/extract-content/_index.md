@@ -72,10 +72,6 @@ url: /it/net/loading-and-saving-operations/extract-content/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai testo da OneNote con Aspose.Note per .NET
 
 ## Introduzione
@@ -251,8 +247,6 @@ A5: Sì, Aspose fornisce supporto tecnico dedicato tramite il loro forum per ass
 **Testato con:** Aspose.Note 24.11 for .NET  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 MyOneNoteToTxtWriter myConverter = new MyOneNoteToTxtWriter();
 doc.Accept(myConverter);
@@ -265,8 +259,3 @@ Console.WriteLine(myConverter.GetText());
 - [OneNote Document Manipulation with Aspose.Note for .NET](/note/net/loading-and-saving-operations/)
 - [Text Manipulation in OneNote with Aspose.Note for .NET](/note/net/text-manipulation/)
 - [Read Rich Text in Aspose Note .NET](/note/net/notebook-operations/read-rich-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /vi/net/note-manipulation/set-page-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt màu nền của trang trong Aspose.Note
 
 ## Giới thiệu
@@ -103,9 +99,3 @@ Câu trả lời 2: Aspose.Note chủ yếu tập trung vào làm việc với c
 ### Câu hỏi 5: Tôi có thể tìm thêm hỗ trợ hoặc đặt câu hỏi về Aspose.Note ở đâu?
 
  A5: Bạn có thể ghé thăm[Diễn đàn Aspose.Note](https://forum.aspose.com/c/note/28) để được hỗ trợ và kết nối với những người dùng khác.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

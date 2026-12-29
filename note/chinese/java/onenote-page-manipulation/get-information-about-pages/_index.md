@@ -65,10 +65,6 @@ url: /zh/java/onenote-page-manipulation/get-information-about-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note 页面详细信息 – Java OneNote 教程
 
 ## 介绍
@@ -190,11 +186,3 @@ The loop prints each page’s **last modified time**, creation time, title, hier
 - [如何获取 OneNote 页面 的 Last Modified Time – Aspose.Note](/note/java/onenote-page-manipulation/get-revisions-of-pages/)
 - [使用 Aspose.Note for Java 获取 OneNote 页面计数](/note/java/onenote-page-manipulation/get-page-count/)
 - [从 OneNote 页面提取文本 - Aspose.Note](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

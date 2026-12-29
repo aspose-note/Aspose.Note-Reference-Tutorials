@@ -76,10 +76,6 @@ url: /zh-hant/java/onenote-tag-operations/add-new-image-node-with-tag/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 OneNote 中插入圖片並使用 Aspose.Note – Java 添加標籤
 
 ## 介紹
@@ -101,7 +97,6 @@ weight: 10
 - 在不改變圖片本身的前提下組織視覺內容。  
 - 透過 OneNote 的標籤搜尋快速定位重要圖形。  
 - 直接在頁面上提供上下文（例如「稍後檢視」、「重要參考」）。
-
 
 ## 前置條件
 在開始之前，請確保您已具備以下條件：
@@ -264,11 +259,3 @@ A: 如有需要，您可以從 **[臨時授權申請頁面](https://purchase.asp
 - [如何使用 Java 為 OneNote 添加圖片 – 建立文件並插入圖片](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [如何使用 Aspose.Note for Java 將 OneNote 儲存為 PDF](/note/java/onenote-document-loading/load-save-format/)
 - [Insert Table Row Java - 在 OneNote 中新增表格節點並加上標籤 - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

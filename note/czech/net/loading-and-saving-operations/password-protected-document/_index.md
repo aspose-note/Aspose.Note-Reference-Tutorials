@@ -64,10 +64,6 @@ url: /cs/net/loading-and-saving-operations/password-protected-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst dokument chráněný heslem v Aspose.Note
 
 V tomto tutoriálu se naučíte **jak načíst soubory dokumentů chráněných heslem** pomocí Aspose.Note pro .NET. Ochrana heslem přidává další úroveň zabezpečení a Aspose.Note poskytuje jednoduché API pro otevření těchto souborů, aniž byste museli heslo uvádět v kódu.
@@ -167,11 +163,3 @@ Práce s dokumenty chráněnými heslem v Aspose.Note pro .NET je jednoduchá d�
 - [Vytvořit dokumenty chráněné heslem v Aspose Note .NET](/note/net/notebook-operations/create-password-protected-documents/)
 - [Zapsat dokumenty chráněné heslem v Aspose Note .NET](/note/net/notebook-operations/write-password-protected-documents/)
 - [Načíst soubory notebooku s možnostmi načtení v Aspose Note .NET](/note/net/notebook-operations/load-notebook-files-with-load-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

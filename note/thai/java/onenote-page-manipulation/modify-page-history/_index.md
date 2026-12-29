@@ -65,10 +65,6 @@ url: /th/java/onenote-page-manipulation/modify-page-history/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขประวัติเพจ OneNote ด้วย Aspose.Note
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้ **วิธีแก้ไขประวัติเพจ OneNote** อย่างเป็นขั้นตอนโดยใช้ Aspose.Note for Java API ไม่ว่าคุณจะต้องการลบการแก้ไขเก่า, เปลี่ยนชื่อเพจในประวัติ, หรือแทรกรายการใหม่ คู่มือนี้จะพาคุณผ่านกระบวนการที่พร้อมใช้งานในระดับการผลิตและทำงานกับสมุดบันทึก OneNote ใดก็ได้
@@ -211,15 +207,8 @@ A: ใช่, คุณสามารถเยี่ยมชม [Aspose.Note f
 **ทดสอบกับ:** Aspose.Note for Java 24.11 (latest at time of writing)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [บทแนะนำการแก้ไขหน้า aspose.note – รับประวัติเพจใน OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [วิธีบันทึกเวอร์ชันเพจ OneNote – ผลักดันเวอร์ชันเพจปัจจุบันใน OneNote - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [ติดตามการเปลี่ยนแปลง onenote – จัดการประวัติเพจด้วย Aspose.Note](/note/java/onenote-page-manipulation/working-with-page-revisions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

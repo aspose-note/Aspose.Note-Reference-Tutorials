@@ -7,10 +7,6 @@ weight: 20
 url: /hu/net/notebook-operations/load-notebook-files-with-load-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jegyzetfüzet-fájlok betöltése az Aspose Note .NET betöltési lehetőségeivel
 
 ## Bevezetés
@@ -100,9 +96,3 @@ Ebben az oktatóanyagban megtanultuk, hogyan tölthet be notebook fájlokat bet�
 ### 5. kérdés: Hol kérhetek segítséget, ha az Aspose.Note for .NET-hez kapcsolódóan problémákat tapasztalok, vagy kérdéseim vannak?
 
  5. válasz: Látogassa meg az Aspose.Note fórumot[itt](https://forum.aspose.com/c/note/28) támogatást kérni, kérdéseket feltenni, és kapcsolatba lépni más fejlesztőkkel és szakértőkkel.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

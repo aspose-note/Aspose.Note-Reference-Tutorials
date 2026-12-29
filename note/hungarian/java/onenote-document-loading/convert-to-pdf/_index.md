@@ -74,10 +74,6 @@ url: /hu/java/onenote-document-loading/convert-to-pdf/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote átalakítása PDF‑re – Java útmutató az Aspose.Note segítségével
 
 ## Bevezetés
@@ -204,15 +200,8 @@ A: Ingyenes próbaverzió letölthető [itt](https://releases.aspose.com/).
 **Tesztelve:** Aspose.Note for Java 26.4  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [OneNote dokumentum létrehozása – Jegyzetfüzet betöltése az Aspose.Note segítségével](/note/java/onenote-notebook-operations/loading-notebook/)
 - [OneNote oldalak exportálása – Konkrét oldaltartomány PDF‑re konvertálása Java‑val](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [OneNote átalakítása PDF‑re az Aspose.Note PdfSaveOptions használatával](/note/java/onenote-document-loading/load-pdf-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

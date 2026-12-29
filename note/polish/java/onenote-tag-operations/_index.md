@@ -49,10 +49,6 @@ url: /pl/java/onenote-tag-operations/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj tagi do OneNote – Utwórz oznaczony dokument OneNote
 
 ## Wprowadzenie
@@ -160,15 +156,8 @@ A: Pobierz kolekcję tagów węzła, usuń niechciany tag i zapisz dokument.
 **Testowano z:** Aspose.Note for Java (latest)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Dodaj tag w OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-tag/)
 - [Dodaj węzeł tekstowy z tagiem w OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Dodaj tag do obrazu w OneNote z Aspose.Note – Java](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

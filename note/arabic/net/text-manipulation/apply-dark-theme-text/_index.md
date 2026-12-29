@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/text-manipulation/apply-dark-theme-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل المظهر الداكن باستخدام Aspose.Note لـ .NET
 
 ## مقدمة
@@ -73,9 +69,3 @@ doc.Save(Path.Combine(dataDir, "AsposeDarkTheme.pdf"));
 نعم، يمكنك تعديل الكود للتبديل بين السمات بناءً على تفضيلاتك.
 ### أين يمكنني الحصول على الدعم للاستفسارات المتعلقة بـ Aspose.Note؟
  للحصول على أي مساعدة، قم بزيارة[منتدى Aspose.Note](https://forum.aspose.com/c/note/28) أو استكشاف[توثيق](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

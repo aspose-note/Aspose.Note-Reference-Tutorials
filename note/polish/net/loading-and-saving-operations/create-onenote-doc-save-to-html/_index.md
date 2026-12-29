@@ -65,10 +65,6 @@ url: /pl/net/loading-and-saving-operations/create-onenote-doc-save-to-html/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz OneNote jako HTML przy użyciu Aspose.Note
 
 ## Wprowadzenie
@@ -313,11 +309,3 @@ public static void SaveAsHTMLToMemoryStreamWithCallBacksToSaveResources()
 - [Załaduj dokument OneNote w Aspose.Note](/note/net/loading-and-saving-operations/load-onenote-document/)
 - [Konwertuj notesy do PDF w Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Aspose.Note dla .NET – hiperłącza i integracja OneNote](/note/net/hyperlinks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

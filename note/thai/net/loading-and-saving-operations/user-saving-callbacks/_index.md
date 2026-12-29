@@ -7,10 +7,6 @@ weight: 31
 url: /th/net/loading-and-saving-operations/user-saving-callbacks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การโทรกลับแบบประหยัดผู้ใช้ใน Aspose.Note
 
 ## การแนะนำ
@@ -124,9 +120,3 @@ A4: แม้ว่าการเรียกกลับเหล่านี�
 ### คำถามที่ 5: ฉันสามารถเปลี่ยนพฤติกรรมการบันทึกแบบไดนามิกตามการป้อนข้อมูลของผู้ใช้หรือเงื่อนไขอื่น ๆ ได้หรือไม่
 
 A5: ได้ คุณสามารถรวมตรรกะแบบมีเงื่อนไขภายในวิธีการโทรกลับเพื่อปรับพฤติกรรมการบันทึกแบบไดนามิกตามปัจจัยต่างๆ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

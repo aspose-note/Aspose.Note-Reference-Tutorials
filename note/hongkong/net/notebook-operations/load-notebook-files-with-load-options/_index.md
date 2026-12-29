@@ -7,10 +7,6 @@ weight: 20
 url: /zh-hant/net/notebook-operations/load-notebook-files-with-load-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose Note .NET 中的載入選項載入筆記本文件
 
 ## 介紹
@@ -100,9 +96,3 @@ A2：是的，您可以從以下位置免費試用 Aspose.Note for .NET：[這�
 ### Q5：如果我遇到任何問題或有與 Aspose.Note for .NET 相關的疑問，我可以在哪裡尋求協助？
 
  A5：您可以造訪Aspose.Note論壇[這裡](https://forum.aspose.com/c/note/28)尋求支援、提出問題並與其他開發人員和專家交流。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

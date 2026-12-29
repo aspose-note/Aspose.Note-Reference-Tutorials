@@ -45,10 +45,6 @@ url: /ko/java/onenote-document-loading/convert-page-to-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 OneNote 페이지를 이미지로 효율적으로 내보내는 방법
 
 ## 소개
@@ -190,10 +186,3 @@ A: 라이브러리는 최대 10,000 × 10,000 픽셀까지 이미지를 렌�
 - [OneNote 페이지 내보내기 – 특정 페이지 범위를 PDF로 변환 (Java)](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [OneNote에서 노트북을 이미지로 변환 - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image/)
 - [Aspose Java 튜토리얼 - OneNote 페이지 정보 가져오기 - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

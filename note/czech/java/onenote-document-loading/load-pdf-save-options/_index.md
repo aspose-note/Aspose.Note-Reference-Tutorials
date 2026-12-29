@@ -67,10 +67,6 @@ url: /cs/java/onenote-document-loading/load-pdf-save-options/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod OneNote do PDF pomocí Aspose.Note a PdfSaveOptions
 
 ## Úvod
@@ -192,11 +188,3 @@ A: Fórum komunity Aspose je skvělé místo pro kladení otázek: [Fórum podpo
 - [Převod OneNote do PDF pomocí nastavení stránky s Aspose.Note pro Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [převod onenote do pdf s možnostmi - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [Použití Aspose.Note pro Java k uložení OneNote jako PNG s možnostmi – Převod sešitu na obrázek](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

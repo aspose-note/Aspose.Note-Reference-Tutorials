@@ -42,10 +42,6 @@ url: /it/java/onenote-hyperlinks-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Collegamenti ipertestuali e immagini in OneNote
 
 ## Introduzione
@@ -145,15 +141,8 @@ A: Un'immagine può contenere solo un collegamento ipertestuale. Per fornire pi�
 **Testato con:** Aspose.Note per Java 26.4  
 **Autore:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Salva OneNote come PDF e aggiungi collegamento ipertestuale in OneNote con Java](/note/java/onenote-hyperlinks-images/add-hyperlink/)
 - [Come aggiungere un'immagine a OneNote usando Java – Creare documento e inserire immagine](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [Estrarre immagini da OneNote usando Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

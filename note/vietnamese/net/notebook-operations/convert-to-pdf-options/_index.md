@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/notebook-operations/convert-to-pdf-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Notebook sang PDF bằng các tùy chọn trong Aspose Note .NET
 
 ## Giới thiệu
@@ -108,9 +104,3 @@ Câu trả lời 4: Có, bạn có thể tải xuống bản dùng thử miễn 
 ### Câu hỏi 5: Làm cách nào tôi có thể nhận được hỗ trợ kỹ thuật cho Aspose.Note dành cho .NET?
 
  Câu trả lời 5: Bạn có thể nhận hỗ trợ kỹ thuật cho Aspose.Note dành cho .NET bằng cách truy cập[Diễn đàn Aspose.Note](https://forum.aspose.com/c/note/28) hoặc liên hệ trực tiếp với nhóm hỗ trợ Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

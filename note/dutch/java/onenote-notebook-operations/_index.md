@@ -40,10 +40,6 @@ url: /nl/java/onenote-notebook-operations/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note OneNote Notebook Handleiding
 
 ## Introductie
@@ -166,10 +162,3 @@ A: Elke gekoppelde tutorial bevat een compleet, uitvoerbaar Java‑voorbeeld dat
 - [Hoe OneNote lezen - Rijke tekst lezen uit OneNote Notebook - Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Wachtwoordbeveiligde OneNote maken – Laden & Converteren (Java)](/note/java/onenote-document-loading/)
 - [Hoe kindknooppunt toevoegen in OneNote Notebook - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ url: /hu/java/onenote-document-saving/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Állítsa be a kép felbontását a OneNote mentésekor az Aspose.Note használatával
 
 ## Bevezetés
@@ -230,10 +226,3 @@ V: A könyvtár streaming API‑ja a `ImageSaveOptions`‑szel és a Splitting A
 - [Hogyan exportáljon OneNote oldalt PNG képre Java-ban az Aspose.Note használatával](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Hogyan állítsa be a küszöböt OneNote bináris képre mentésekor](/note/java/onenote-document-saving/save-to-binary-image-using-fixed-threshold/)
 - [Hogyan mentse a OneNote‑t stream‑be – Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

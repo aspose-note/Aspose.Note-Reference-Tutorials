@@ -7,10 +7,6 @@ weight: 16
 url: /ja/net/tag-management/reporting-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note でのタグを使用したレポート
 
 ## 導入
@@ -139,9 +135,3 @@ A2: はい、Aspose.Note for .NET の無料トライアルにアクセスでき�
 ## Q5: Aspose.Note for .NET のレポート基準をカスタマイズできますか?
 
 A5: はい、提供されている API と例を使用して、特定の要件に応じてレポート基準を調整できます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /hu/java/onenote-document-manipulation/create-onenote-document-formatted-ri
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a OneNote-ot PDF-ként Java-ban az Aspose.Note segítségével
 
 ## Bevezetés
@@ -243,11 +239,3 @@ Ebben az útmutatóban bemutattuk, hogyan **hozzunk létre egy OneNote dokumentu
 - [Tanulja meg a OneNote PDF‑re konvertálását az Aspose.Note PdfSaveOptions használatával](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [OneNote PDF mentése stream‑be – Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
 - [Speciális oldalak PDF‑ként mentése OneNote‑ban – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

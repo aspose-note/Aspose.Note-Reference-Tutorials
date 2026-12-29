@@ -7,10 +7,6 @@ weight: 20
 url: /nl/net/text-manipulation/insert-chinese-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg Chinese nummerlijst in Aspose.Note-tekst in
 
 ## Invoering
@@ -97,9 +93,3 @@ A: Ontdek het uitgebreide[Aspose.Note-documentatie](https://reference.aspose.com
  A: Zorg voor een tijdelijke licentie[hier](https://purchase.aspose.com/temporary-license/).
 ### Vraag: Waar kan ik hulp zoeken of Aspose.Note-gerelateerde vragen bespreken?
  A: Bezoek de[Aspose.Note-ondersteuningsforum](https://forum.aspose.com/c/note/28) voor gemeenschapssteun.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

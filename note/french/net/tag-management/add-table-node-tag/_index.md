@@ -7,10 +7,6 @@ weight: 11
 url: /fr/net/tag-management/add-table-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un nœud de table avec une balise dans Aspose.Note
 
 ## Introduction
@@ -143,9 +139,3 @@ A4 : Oui, Aspose.Note prend en charge le cryptage des documents OneNote pour gar
 ### Q5 : Le support technique est-il disponible pour les utilisateurs d'Aspose.Note ?
 
  A5 : Oui, le support technique est fourni via les forums Aspose[ici](https://forum.aspose.com/c/note/28), où vous pouvez demander l’aide d’experts.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /ar/java/onenote-tag-operations/add-text-node-with-tag/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة علامة إلى مستند OneNote عن طريق إضافة عقدة نصية باستخدام Aspose.Note
 
 ## مقدمة
@@ -218,11 +214,3 @@ doc.save(dataDir + "AddTextNodeWithTag_out.one");
 - [Add Tags to OneNote – Create Tagged OneNote Document with Aspose.Note](/note/java/onenote-tag-operations/)
 - [Generate Meeting Notes Template with Aspose.Note for Java – Create Outline in OneNote](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
 - [Create OneNote Document Java – Aspose Note Java Tutorial](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

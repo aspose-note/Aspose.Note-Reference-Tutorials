@@ -7,10 +7,6 @@ weight: 12
 url: /ar/net/note-manipulation/retrieve-number-of-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استرداد عدد الصفحات في مستند Aspose.Note
 
 ## مقدمة
@@ -106,9 +102,3 @@ Console.WriteLine(count);
 ### س5: كيف يمكنني الحصول على الدعم الفني لـ Aspose.Note؟
 
  ج5: يمكنك طلب المساعدة والتفاعل مع المجتمع على[منتدى الدعم Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

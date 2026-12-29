@@ -70,10 +70,6 @@ url: /cs/net/loading-and-saving-operations/create-doc-with-page-title/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit název stránky v dokumentu OneNote pomocí Aspose.Note
 
 ## Úvod
@@ -228,11 +224,3 @@ doc.Save(dataDir);
 - [Změna stylu názvu stránky v Aspose.Note](/note/net/text-manipulation/change-page-title-style/)
 - [Vytvoření názvu ve stylu MS v Aspose.Note](/note/net/text-manipulation/create-title-ms-style/)
 - [Nastavení výchozího stylu odstavce v Aspose.Note](/note/net/text-manipulation/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

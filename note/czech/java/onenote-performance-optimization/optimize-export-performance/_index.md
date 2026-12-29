@@ -80,10 +80,6 @@ url: /cs/java/onenote-performance-optimization/optimize-export-performance/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat OneNote pomocí Javy – optimalizace výkonu exportu
 
 ## Úvod
@@ -262,15 +258,8 @@ A5: Aspose nabízí dedikovanou technickou podporu s odezvou pod 4 hodiny pro 
 **Testováno s:** Aspose.Note pro Javu 24.11 (nejnovější v době psaní)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak exportovat OneNote – průvodce optimalizací výkonu](/note/java/onenote-performance-optimization/)
 - [Exportovat stránky OneNote – převod konkrétního rozsahu stránek do PDF pomocí Javy](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [Jak exportovat stránku OneNote do obrázku pomocí Javy](/note/java/onenote-document-loading/convert-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

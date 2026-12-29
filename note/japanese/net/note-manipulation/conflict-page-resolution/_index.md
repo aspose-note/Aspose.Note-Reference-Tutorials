@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/note-manipulation/conflict-page-resolution/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note ドキュメント内の競合を解決する
 
 ## 導入
@@ -106,9 +102,3 @@ A4: はい、Aspose.Note API を使用して .NET アプリケーション内に
 ### Q5: Aspose.Note はリアルタイム コラボレーション機能をサポートしていますか?
 
 A5: Aspose.Note は主にドキュメント操作に重点を置いており、すぐに使用できるリアルタイム コラボレーション機能は提供しません。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

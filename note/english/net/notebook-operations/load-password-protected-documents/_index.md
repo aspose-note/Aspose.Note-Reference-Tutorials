@@ -7,10 +7,6 @@ weight: 22
 url: /net/notebook-operations/load-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load Password-Protected Documents in Aspose Note .NET
 
 ## Introduction
@@ -83,10 +79,3 @@ A4: Yes, you can set different passwords for different child documents within a 
 ### Q5: Is there a trial version available for Aspose.Note for .NET?
 
 A5: Yes, you can access a free trial version of Aspose.Note for .NET from [here](https://releases.aspose.com/), allowing you to explore its features before making a purchase.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

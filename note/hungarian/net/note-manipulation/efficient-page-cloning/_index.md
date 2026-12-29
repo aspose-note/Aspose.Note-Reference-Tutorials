@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/note-manipulation/efficient-page-cloning/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalak hatékony klónozása az Aspose segítségével.Megjegyzés
 
 ## Bevezetés
@@ -96,9 +92,3 @@ cloned.AppendChildLast(document.FirstChild.Clone(true));
 ### 5. kérdés: Hol kaphatok támogatást, ha problémákat tapasztalok az Aspose.Note használata során?
 
  5. válasz: Támogatást kaphat az Aspose.Note fórumon[itt](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

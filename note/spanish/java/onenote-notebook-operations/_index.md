@@ -41,10 +41,6 @@ url: /es/java/onenote-notebook-operations/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de cuaderno OneNote de Aspose.Note
 
 ## Introducción
@@ -169,10 +165,3 @@ A: Cada tutorial enlazado contiene un ejemplo Java completo y ejecutable que dem
 - [Cómo leer OneNote - Leer texto enriquecido de cuaderno OneNote - Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Crear OneNote protegido con contraseña – Cargar y convertir (Java)](/note/java/onenote-document-loading/)
 - [Cómo añadir nodo hijo en cuaderno OneNote - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

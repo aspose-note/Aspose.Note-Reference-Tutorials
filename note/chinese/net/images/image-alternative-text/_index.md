@@ -12,10 +12,6 @@ url: /zh/net/images/image-alternative-text/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Note 中为图像添加替代文本
 
 ## 介绍
@@ -151,10 +147,3 @@ A5：是的，您可以通过访问 [here](https://releases.aspose.com/) 获取 
 **最后更新：** 2026-04-09  
 **测试版本：** Aspose.Note 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

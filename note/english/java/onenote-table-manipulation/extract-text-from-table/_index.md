@@ -57,10 +57,6 @@ schemas:
     answer: You can purchase a full license directly from the Aspose store [here](https://purchase.aspose.com/buy).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text From OneNote Table – extract text from onenote
 
 ## Introduction
@@ -196,11 +192,3 @@ By leveraging Aspose.Note for Java, you can **extract text from onenote** tables
 - [Extract Row Text from Table in OneNote Document - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Extract All Text in OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Extract Text from a Page in OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

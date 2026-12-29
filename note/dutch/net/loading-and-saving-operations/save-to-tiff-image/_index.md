@@ -7,10 +7,6 @@ weight: 27
 url: /nl/net/loading-and-saving-operations/save-to-tiff-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opslaan in TIFF-afbeelding in Aspose.Note
 
 ## Invoering
@@ -137,9 +133,3 @@ A4: Ja, u kunt het conversieproces automatiseren met behulp van batchverwerking 
 ### V5: Is er een proefversie beschikbaar voor Aspose.Note?
 
 A5: Ja, u kunt een gratis proefversie van Aspose.Note krijgen[hier](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

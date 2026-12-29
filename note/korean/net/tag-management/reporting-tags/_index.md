@@ -7,10 +7,6 @@ weight: 16
 url: /ko/net/tag-management/reporting-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note에서 태그를 사용하여 보고
 
 ## 소개
@@ -139,9 +135,3 @@ A2: 예, 다음에서 .NET용 Aspose.Note 무료 평가판에 액세스할 수 �
 ## Q5: .NET용 Aspose.Note에서 보고 기준을 사용자 정의할 수 있습니까?
 
 A5: 예, 제공된 API와 예제를 사용하여 특정 요구 사항에 따라 보고 기준을 맞춤화할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

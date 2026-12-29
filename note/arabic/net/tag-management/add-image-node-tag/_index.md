@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/tag-management/add-image-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أضف عقدة صورة مع علامة في Aspose.Note
 
 ## مقدمة
@@ -116,9 +112,3 @@ doc.Save(outputFilePath);
 ### س5: هل هناك أي قيود على حجم أو تنسيق الصور التي يمكن إضافتها؟
 
 ج5: يدعم Aspose.Note نطاقًا واسعًا من تنسيقات الصور ولا يفرض أي قيود صارمة على حجم الصورة، مما يسمح لك بدمج عناصر مرئية متنوعة في مستنداتك.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

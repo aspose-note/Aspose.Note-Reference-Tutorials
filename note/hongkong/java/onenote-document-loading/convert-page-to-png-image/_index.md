@@ -64,10 +64,6 @@ url: /zh-hant/java/onenote-document-loading/convert-page-to-png-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Note 將 OneNote 頁面匯出為 PNG
 
 在本教學中，您將學習 **如何匯出 OneNote 頁面** 為 PNG 影像，使用 Aspose.Note for Java 函式庫。當您需要在 OneNote 生態系統之外分享筆記、嵌入報告，或執行影像處理演算法時，匯出 OneNote 頁面是常見需求。我們將說明環境設定、載入 .one 檔案、選取特定頁面、設定影像選項，最後儲存高解析度 PNG 檔案。
@@ -186,10 +182,3 @@ oneFile.save(dataDir + "ConvertSpecificPageToPngImage_out.png", opts);
 - [使用 Aspose.Note for Java 影像儲存選項匯出 OneNote 為 BMP 圖片](/note/java/onenote-document-saving/save-to-bmp-image-using-image-save-options/)
 - [匯出 OneNote 頁面 – 使用 Java 將特定頁面範圍轉換為 PDF](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [學習提升 JPEG DPI – 使用 Aspose.Note 在 OneNote 中設定輸出影像解析度](/note/java/onenote-document-saving/set-output-image-resolution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

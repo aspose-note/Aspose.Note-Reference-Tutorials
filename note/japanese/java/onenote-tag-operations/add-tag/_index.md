@@ -46,10 +46,6 @@ url: /ja/java/onenote-tag-operations/add-tag/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote にタグを追加し、アウトラインを作成する方法
 
 ## はじめに
@@ -200,11 +196,3 @@ A: もちろん可能です。異なる `NoteTag` インスタンスで `richTex
 - [OneNote にタグを追加 – Aspose.Note でタグ付き OneNote ドキュメントを作成](/note/java/onenote-tag-operations/)
 - [OneNote ドキュメントの作成方法 – Aspose.Note を使用してタグ付きテキストノードを追加](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Aspose.Note for Java で会議ノートテンプレートを生成 – OneNote にアウトラインを作成](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

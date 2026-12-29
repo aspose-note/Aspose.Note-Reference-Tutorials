@@ -12,10 +12,6 @@ keywords:
 - append image to page
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Insert Image into Aspose.Note Documents with .NET
 
 ## Introduction
@@ -147,9 +143,3 @@ A: Ensure the source image has sufficient resolution and avoid scaling it up bey
 **Last Updated:** 2026-05-05  
 **Tested With:** Aspose.Note 23.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

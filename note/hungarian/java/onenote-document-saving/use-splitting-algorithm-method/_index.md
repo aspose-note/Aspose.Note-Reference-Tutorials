@@ -53,10 +53,6 @@ url: /hu/java/onenote-document-saving/use-splitting-algorithm-method/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export onenote PDF-be a szétválasztó algoritmussal – Aspose.Note
 
 ## Bevezetés
@@ -187,11 +183,3 @@ V: Kérhet egy [ideiglenes licencet](https://purchase.aspose.com/temporary-licen
 - [OneNote PDF‑be konvertálása oldalbeállításokkal az Aspose.Note for Java segítségével](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Hogyan exportáljunk OneNote‑ot PDF‑be az Aspose.Note‑tal – Teljesítményoptimalizálási útmutató](/note/java/onenote-performance-optimization/)
 - [convert onenote to pdf with options - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

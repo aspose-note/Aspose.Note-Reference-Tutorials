@@ -7,10 +7,6 @@ weight: 20
 url: /hi/net/notebook-operations/load-notebook-files-with-load-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET में लोड विकल्पों के साथ नोटबुक फ़ाइलें लोड करें
 
 ## परिचय
@@ -100,9 +96,3 @@ A1: हाँ, .NET के लिए Aspose.Note Microsoft OneNote फ़ाइ�
 ### Q5: यदि मुझे कोई समस्या आती है या .NET के लिए Aspose.Note से संबंधित कोई प्रश्न है तो मैं कहां सहायता ले सकता हूं?
 
  A5: आप Aspose.Note फोरम पर जा सकते हैं[यहाँ](https://forum.aspose.com/c/note/28) समर्थन मांगने, प्रश्न पूछने और साथी डेवलपर्स और विशेषज्ञों के साथ जुड़ने के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

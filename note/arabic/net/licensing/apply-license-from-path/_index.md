@@ -37,10 +37,6 @@ url: /ar/net/licensing/apply-license-from-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تطبيق الترخيص من مسار باستخدام Aspose.Note لـ .NET
 
 ## مقدمة
@@ -154,14 +150,8 @@ license.SetLicense("Aspose.Note.lic");
 **تم الاختبار مع:** Aspose.Note 24.10 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إتقان ترخيص Aspose.Note لتكامل OneNote Integration](/note/net/licensing/)
 - [تطبيق ترخيص Aspose.Note من مورد مدمج](/note/net/licensing/apply-license-embedded-resource/)
 - [تطبيق ترخيص Aspose.Note باستخدام FileStream](/note/net/licensing/apply-license-using-filestream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -13,10 +13,6 @@ url: /tr/net/images/image-alternative-text/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta Görsellere Alt Metin Ekleme
 
 ## Giriş
@@ -152,10 +148,3 @@ Görsellere alt metin eklemek, erişilebilirlik, SEO ve genel kullanıcı deneyi
 **Last Updated:** 2026-04-09  
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

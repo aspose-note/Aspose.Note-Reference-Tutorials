@@ -79,10 +79,6 @@ url: /th/java/onenote-text-manipulation/replace-text-on-all-pages/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก OneNote เป็น PDF และแทนที่ข้อความในทุกหน้า – Aspose.Note
 
 ## บทนำ
@@ -218,11 +214,3 @@ A: ได้ คุณสามารถซื้อ Aspose.Note for Java ได
 - [ใช้ Aspose.Note for Java เพื่อบันทึก OneNote เป็น PDF ด้วยระบบฟอนต์ที่ระบุ](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [บันทึก PDF ของหน้าที่ระบุใน OneNote – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [แปลง OneNote เป็น PDF ด้วยการตั้งค่าหน้าโดยใช้ Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /hu/net/loading-and-saving-operations/password-protected-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be jelszóval védett dokumentumot az Aspose.Note-ban
 
 Ebben az oktatóanyagban megtanulja, **hogyan töltsön be jelszóval védett dokumentum** fájlokat az Aspose.Note for .NET használatával. A jelszóvédelem egy extra biztonsági réteget ad, és az Aspose.Note egyszerű API-t biztosít a fájlok megnyitásához anélkül, hogy a jelszót a kódban felfedné.
@@ -167,10 +163,3 @@ A jelszóval védett dokumentumok kezelése az Aspose.Note for .NET-ben egyszer�
 - [Jelszóval védett dokumentumok létrehozása az Aspose Note .NET-ben](/note/net/notebook-operations/create-password-protected-documents/)
 - [Jelszóval védett dokumentumok írása az Aspose Note .NET-ben](/note/net/notebook-operations/write-password-protected-documents/)
 - [Jegyzetfüzet fájlok betöltése betöltési beállításokkal az Aspose Note .NET-ben](/note/net/notebook-operations/load-notebook-files-with-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

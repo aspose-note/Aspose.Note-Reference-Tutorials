@@ -50,10 +50,6 @@ url: /cs/java/onenote-java-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Integrace OneNote v Javě
 
 ## Úvod
@@ -134,8 +130,3 @@ A: Ne, Aspose.Note funguje nezávisle na aplikaci OneNote; čte a zapisuje form�
 - [Vytvořit notebook OneNote – operace s Aspose.Note pro Javu](/note/java/onenote-notebook-operations/)
 - [Jak použít Aspose k získání dokumentů OneNote – Aspose.Note](/note/java/onenote-notebook-operations/retrieve-documents-from-onenote-notebook/)
 - [Jak uložit dokumenty OneNote pomocí Aspose.Note pro Javu](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/note-manipulation/extract-page-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή πληροφοριών σελίδας με το Aspose.Note για .NET
 
 ## Εισαγωγή
@@ -109,9 +105,3 @@ A4: Ναι, μπορείτε να εξαγάγετε, να τροποποιήσ�
 ### Ε5: Πού μπορώ να βρω περισσότερη υποστήριξη και πόρους για το Aspose.Note για .NET;
 
  A5: Μπορείτε να επισκεφτείτε το φόρουμ Aspose.Note για .NET[εδώ](https://forum.aspose.com/c/note/28) για οποιαδήποτε βοήθεια ή απορία έχετε.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

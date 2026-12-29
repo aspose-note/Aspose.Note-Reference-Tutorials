@@ -7,10 +7,6 @@ weight: 26
 url: /tr/net/loading-and-saving-operations/save-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta PDF'ye kaydet
 
 ## giriiş
@@ -39,7 +35,6 @@ using Aspose.Note.Saving;
 Artık önkoşulları ele aldığımıza ve ad alanlarını içe aktardığımıza göre, belgeleri farklı sayfa düzenlerinde PDF'ye kaydetmeye devam edelim.
 
 ## 1. Adım: Mektup Sayfası Ayarlarını kullanarak PDF'ye kaydedin
-
 
 ```csharp
 public static void SaveToPdfUsingLetterPageSettings()
@@ -116,9 +111,3 @@ Cevap1: Evet, Aspose.Note, karmaşık OneNote dosyalarını etkili bir şekilde 
 ### S5: Daha fazla yardıma mı ihtiyacınız var?
 
  Cevap5: Aspose.Note forumunda soru sormaktan veya destek almaktan çekinmeyin[Burada](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

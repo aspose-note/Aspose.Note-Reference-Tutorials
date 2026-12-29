@@ -50,10 +50,6 @@ url: /cs/java/onenote-document-loading/convert-to-image-default-options/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod OneNote na PNG pomocí výchozích možností v Javě
 
 ## Úvod
@@ -175,10 +171,3 @@ Po provedení těchto stručných kroků nyní víte, **jak převést OneNote na
 - [Jak exportovat stránku OneNote do PNG obrázku v Javě pomocí Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Jak nastavit rozlišení obrázku při ukládání OneNote s Aspose.Note](/note/java/onenote-document-saving/)
 - [Jak převést sešit na obrázek s možnostmi v OneNote – Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

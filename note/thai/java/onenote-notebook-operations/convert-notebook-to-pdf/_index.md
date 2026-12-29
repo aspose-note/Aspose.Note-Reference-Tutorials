@@ -70,10 +70,6 @@ url: /th/java/onenote-notebook-operations/convert-notebook-to-pdf/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java generate pdf – แปลง OneNote เป็น PDF ด้วย Aspose.Note
 
 ## บทนำ
@@ -187,15 +183,8 @@ A: ได้, Aspose.Note เป็นไลบรารี Java แท้ ๆ �
 **ทดสอบด้วย:** Aspose.Note 26.4 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [แปลงสมุดบันทึกเป็น PDF ด้วยตัวเลือกใน OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [แปลงสมุดบันทึกเป็น PDF แบนใน OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-flattened-pdf/)
 - [ส่งออกหน้า OneNote – แปลงช่วงหน้าที่กำหนดเป็น PDF ด้วย Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

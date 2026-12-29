@@ -7,10 +7,6 @@ weight: 17
 url: /cs/net/table-manipulation/set-cell-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte barvu pozadí buňky v tabulkách Aspose.Note
 
 ## Úvod
@@ -128,9 +124,3 @@ A4: Aspose.Note pro .NET se konkrétně zaměřuje na formáty souborů OneNote.
 ### Q5: Kde najdu další zdroje a podporu pro Aspose.Note pro .NET?
 
  A5: Můžete prozkoumat[Aspose.Note dokumentaci](https://reference.aspose.com/note/net/) pro podrobné odkazy a příklady API. Kromě toho můžete požádat o pomoc komunitu Aspose na webu[Aspose.Note fórum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

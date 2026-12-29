@@ -65,10 +65,6 @@ url: /tr/net/loading-and-saving-operations/save-to-grayscale-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'u PNG'ye dönüştürme ve gri tonlamalı görüntü olarak kaydetme
 
 ## Giriş
@@ -181,10 +177,3 @@ Bu öğreticide, Aspose.Note for .NET kullanarak **OneNote'u PNG'ye dönüştür
 - [Aspose.Note'ta Görüntü Olarak Kaydet](/note/net/loading-and-saving-operations/save-to-image/)
 - [Aspose.Note ile OneNote Sayfa Görüntüsünü Dönüştür](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Aspose Note .NET'te Defterleri Görüntüye Dönüştür](/note/net/notebook-operations/convert-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

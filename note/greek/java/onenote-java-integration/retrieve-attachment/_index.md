@@ -9,10 +9,6 @@ url: /el/java/onenote-java-integration/retrieve-attachment/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να εξάγετε συνημμένα OneNote χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -160,10 +156,3 @@ A: Ναι, οι προγραμματιστές μπορούν να έχουν π
 **Τελευταία ενημέρωση:** 2025-12-31  
 **Δοκιμασμένο με:** Aspose.Note for Java 26.4  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

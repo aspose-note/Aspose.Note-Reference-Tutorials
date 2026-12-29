@@ -10,10 +10,6 @@ url: /hu/java/onenote-text-manipulation/apply-dark-theme/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sötét téma alkalmazása a szövegre a OneNote-ban – Aspose.Note
 
 ## Bevezetés
@@ -132,13 +128,6 @@ V: A konvertálás megőrzi a lapok sorrendjét és az alapvető formázást, de
 
 ## Összegzés
 Ezzel a lépésről‑lépésre útmutatóval egyszerűen **konvertálhatod a OneNote‑ot PDF‑vé** egy professzionális sötét témával, módosíthatod a szövegszínt, és vezérelheted a lap háttérszínét – mindezt az Aspose.Note for Java segítségével. Ez a technika nemcsak a vizuális megjelenést javítja, hanem a jegyzeteket biztonságos, megosztható formátumba is átalakítja.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -47,10 +47,6 @@ url: /vi/java/onenote-tag-operations/get-node-tags/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất thẻ từ OneNote bằng Aspose.Note
 
 ## Giới thiệu
@@ -195,11 +191,3 @@ Truy cập diễn đàn hỗ trợ [diễn đàn hỗ trợ Aspose.Note](https:/
 - [Tạo đối tượng Notebook Java – Tải tệp OneNote với tùy chọn - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Chuyển đổi OneNote sang Văn bản thuần – Trích xuất toàn bộ văn bản với Aspose.Note cho Java](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Lấy các tệp đính kèm OneNote bằng Aspose.Note cho Java](/note/java/onenote-java-integration/retrieve-attachment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

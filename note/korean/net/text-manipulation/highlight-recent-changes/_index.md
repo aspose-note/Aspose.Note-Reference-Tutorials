@@ -7,10 +7,6 @@ weight: 19
 url: /ko/net/text-manipulation/highlight-recent-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note 텍스트의 모든 최근 변경 사항을 강조 표시합니다.
 
 ## 소개
@@ -76,9 +72,3 @@ try-catch 블록을 통합하여 예외를 처리하고 원활한 사용자 환�
 전적으로! Aspose.Note는 글꼴 스타일, 크기 등을 포함하여 텍스트 서식을 위한 광범위한 기능을 제공합니다.
 ### 이 솔루션을 웹 애플리케이션에 통합할 수 있나요?
 예, Aspose.Note for .NET을 웹 애플리케이션에 통합하여 문서 처리 기능을 향상시킬 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

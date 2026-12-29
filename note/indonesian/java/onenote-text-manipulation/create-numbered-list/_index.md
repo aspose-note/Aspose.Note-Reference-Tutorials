@@ -10,10 +10,6 @@ url: /id/java/onenote-text-manipulation/create-numbered-list/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan OneNote sebagai PDF – Buat Daftar Bernomor dengan Aspose.Note
 
 ## Pendahuluan
@@ -156,13 +152,6 @@ A: Anda dapat membeli lisensi [di sini](https://purchase.aspose.com/buy).
 
 ## Kesimpulan
 Dalam tutorial ini kami menunjukkan cara **menyimpan OneNote sebagai PDF** sambil membuat daftar bernomor yang bersih menggunakan Aspose.Note for Java. Dengan mengatur gaya teks default, menyesuaikan format penomoran, dan mengikuti panduan langkah demi langkah, Anda dapat menghasilkan PDF profesional dari halaman OneNote dengan cepat dan andal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

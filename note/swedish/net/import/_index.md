@@ -71,10 +71,6 @@ url: /sv/net/import/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till PDF-filer – Importera till OneNote med Aspose.Note
 
 ## Introduktion
@@ -160,8 +156,3 @@ A: Ja, de genererade .one‑filerna är fullt kompatibla med både skrivbordskli
 - [Importera PDF‑dokument till Aspose.Note](/note/net/import/import-pdf-documents/)
 - [Konvertera anteckningsböcker till PDF i Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [OneNote‑dokumentmanipulation med Aspose.Note för .NET](/note/net/loading-and-saving-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -64,10 +64,6 @@ url: /hi/java/onenote-notebook-operations/loading-notebook/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote दस्तावेज़ जावा बनाएं – Aspose.Note के साथ नोटबुक लोड करें
 
 ## परिचय
@@ -204,10 +200,3 @@ A: बिल्कुल। `Document` लोड करने के बाद, 
 - [OneNote नोटबुक कैसे बनाएं - Aspose.Note](/note/java/onenote-notebook-operations/create-notebook/)
 - [नोटबुक ऑब्जेक्ट बनाएं और विकल्पों के साथ OneNote फ़ाइल लोड करें - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [इंस्टेंट लोडिंग OneNote नोटबुक – Aspose.Note for Java](/note/java/onenote-notebook-operations/load-notebook-instantly/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 23
 url: /th/net/text-manipulation/retrieve-bullet-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรียกข้อมูลสัญลักษณ์แสดงหัวข้อย่อยหรือรายการตัวเลขในข้อความ Aspose.Note
 
 ## การแนะนำ
@@ -93,9 +89,3 @@ Aspose.Note รองรับ .NET เป็นหลัก แต่มีไ�
 คุณสามารถสำรวจและขอความช่วยเหลือได้ใน[ฟอรั่ม Aspose.Note](https://forum.aspose.com/c/note/28) สำหรับข้อสงสัยหรือปัญหาใด ๆ ที่คุณอาจพบ
 ### มี Aspose.Note สำหรับ .NET เวอร์ชันทดลองใช้ฟรีหรือไม่
  ใช่ คุณสามารถเข้าถึง Aspose.Note สำหรับ .NET เวอร์ชันทดลองใช้ฟรีได้[ที่นี่](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

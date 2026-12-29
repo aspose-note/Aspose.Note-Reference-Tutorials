@@ -13,10 +13,6 @@ url: /es/net/attachments/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento OneNote y adjuntar archivo por ruta con Aspose.Note
 
 ## Introducción
@@ -177,10 +173,3 @@ El documento se guarda y el archivo se adjunta correctamente.
 **Última actualización:** 2026-04-01  
 **Probado con:** Aspose.Note 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

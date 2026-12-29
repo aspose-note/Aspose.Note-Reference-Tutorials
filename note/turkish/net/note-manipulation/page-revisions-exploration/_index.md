@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/note-manipulation/page-revisions-exploration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note Belgelerindeki Sayfa Revizyonlarını Keşfedin
 
 ## giriiş
@@ -94,9 +90,3 @@ Cevap3: Evet, Aspose.Note for .NET'in ücretsiz deneme sürümünü şu adresten
 ### S5: Aspose.Note for .NET desteğini nerede bulabilirim?
 
  Cevap5: Destek ve kaynakları şurada bulabilirsiniz:[Aspose.Note forumu](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

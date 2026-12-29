@@ -71,10 +71,6 @@ url: /id/net/loading-and-saving-operations/load-onenote-document/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membaca dokumen OneNote dengan Aspose.Note untuk .NET
 
 ## Pendahuluan
@@ -265,11 +261,3 @@ A: Anda dapat meminta lisensi sementara dari [halaman pembelian Aspose](https://
 - [Muat File Notebook dengan Opsi Muat di Aspose Note .NET](/note/net/notebook-operations/load-notebook-files-with-load-options/)
 - [Muat Dokumen yang Dilindungi Kata Sandi di Aspose Note .NET](/note/net/notebook-operations/load-password-protected-documents/)
 - [Ekstrak teks dari OneNote dengan Aspose.Note untuk .NET](/note/net/loading-and-saving-operations/extract-content/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

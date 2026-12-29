@@ -37,10 +37,6 @@ url: /ko/java/onenote-table-manipulation/insert-table/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote에 표 추가하기 Aspose.Note 사용
 
 ## 소개
@@ -125,8 +121,6 @@ A: Aspose 포털의 [여기](https://purchase.aspose.com/temporary-license/)에�
 **테스트 대상:** Aspose.Note for Java 24.12  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 import com.aspose.note.*;
 import java.awt.*;
@@ -205,8 +199,3 @@ public static OutlineElement GetOutlineElementWithText(String text)
 - [OneNote에서 잠긴 열로 표 만들기 - Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
 - [Aspose.Note (Java)로 OneNote에서 표를 텍스트로 변환](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [OneNote에 태그가 있는 새 표 노드 추가 - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

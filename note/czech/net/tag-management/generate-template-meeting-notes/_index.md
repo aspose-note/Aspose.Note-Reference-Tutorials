@@ -7,10 +7,6 @@ weight: 13
 url: /cs/net/tag-management/generate-template-meeting-notes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vygenerujte šablonu pro poznámky ze schůzky s Aspose.Note
 
 ## Úvod
@@ -131,10 +127,3 @@ Odpověď 4: Ano, Aspose.Note pro .NET podporuje různé formáty dokumentů, v�
 ### Q5: Je k dispozici bezplatná zkušební verze pro Aspose.Note pro .NET?
 
  A5: Ano, můžete si stáhnout bezplatnou zkušební verzi z[tento odkaz](https://releases.aspose.com/).
-   
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

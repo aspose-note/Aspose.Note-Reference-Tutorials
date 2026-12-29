@@ -47,10 +47,6 @@ url: /es/java/onenote-tag-operations/get-node-tags/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo extraer etiquetas de OneNote con Aspose.Note
 
 ## Introducción
@@ -195,11 +191,3 @@ Dirígete al foro de soporte [foro de soporte de Aspose.Note](https://forum.aspo
 - [Crear objeto Notebook Java – Cargar archivo OneNote con opciones - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Convertir OneNote a texto plano – Extraer todo el texto con Aspose.Note para Java](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Recuperar archivos adjuntos de OneNote usando Aspose.Note para Java](/note/java/onenote-java-integration/retrieve-attachment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

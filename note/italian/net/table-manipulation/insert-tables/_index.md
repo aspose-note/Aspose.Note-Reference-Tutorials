@@ -7,10 +7,6 @@ weight: 16
 url: /it/net/table-manipulation/insert-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci tabelle nei documenti Aspose.Note
 
 ## introduzione
@@ -137,9 +133,3 @@ A4: L'integrazione è semplice; aggiungi semplicemente il riferimento DLL Aspose
 ### Q5: Aspose.Note offre supporto per diversi formati di file?
 
 A5: Sì, Aspose.Note supporta vari formati di file tra cui OneNote (ONE), PDF, HTML e formati di immagine per l'esportazione e l'importazione di documenti.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

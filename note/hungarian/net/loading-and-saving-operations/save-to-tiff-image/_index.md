@@ -7,10 +7,6 @@ weight: 27
 url: /hu/net/loading-and-saving-operations/save-to-tiff-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentse TIFF-képbe az Aspose.Note-ban
 
 ## Bevezetés
@@ -137,9 +133,3 @@ Ebben az oktatóanyagban megtanultuk, hogyan lehet OneNote-dokumentumokat TIFF-k
 ### 5. kérdés: Elérhető az Aspose.Note próbaverziója?
 
 5. válasz: Igen, ingyenes próbaverziót kaphat az Aspose.Note webhelyről[itt](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

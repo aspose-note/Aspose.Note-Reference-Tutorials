@@ -7,10 +7,6 @@ weight: 29
 url: /ko/net/loading-and-saving-operations/save-with-default-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note에 기본 설정으로 저장
 
 ## 소개
@@ -92,9 +88,3 @@ A3: 물론이죠! Aspose.Note는 강력한 기능과 성능을 제공하므로 �
 ### Q5: 구매하기 전에 Aspose.Note를 사용해 볼 수 있나요?
 
  A5: 예, 다음 사이트에서 무료 평가판을 다운로드할 수 있습니다.[웹사이트](https://releases.aspose.com/) 구매하기 전에 Aspose.Note의 기능을 살펴보세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

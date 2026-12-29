@@ -13,10 +13,6 @@ url: /el/net/attachments/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου OneNote & επισύναψη αρχείου με διαδρομή χρησιμοποιώντας το Aspose.Note
 
 ## Εισαγωγή
@@ -179,10 +175,3 @@ A5: Μπορείτε να ζητήσετε υποστήριξη από τα φό
 **Τελευταία ενημέρωση:** 2026-04-01  
 **Δοκιμή με:** Aspose.Note 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

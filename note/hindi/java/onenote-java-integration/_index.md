@@ -51,10 +51,6 @@ url: /hi/java/onenote-java-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote जावा एकीकरण
 
 ## परिचय
@@ -135,8 +131,3 @@ A: नहीं, Aspose.Note OneNote एप्लिकेशन से स्�
 - [OneNote नोटबुक बनाएं – Aspose.Note for Java के साथ ऑपरेशन्स](/note/java/onenote-notebook-operations/)
 - [Aspose का उपयोग करके OneNote दस्तावेज़ प्राप्त करने का तरीका - Aspose.Note](/note/java/onenote-notebook-operations/retrieve-documents-from-onenote-notebook/)
 - [Aspose.Note for Java के साथ OneNote दस्तावेज़ सहेजना](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

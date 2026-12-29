@@ -48,10 +48,6 @@ url: /hu/java/onenote-document-saving/use-keep-solid-objects-algorithm/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote átalakítása PDF-be a Keep Solid Objects Algorithm használatával
 
 ## Bevezetés
@@ -166,8 +162,3 @@ A: Licencet vásárolhat az Aspose.Note for Java [Aspose.Note purchase page](htt
 - [OneNote dokumentum létrehozása Java – Aspose Note Java útmutató](/note/java/onenote-document-manipulation/)
 - [Aspose.Note for Java használata OneNote PNG‑ként mentéséhez opciókkal – Jegyzetfüzet átalakítása képpé](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
 - [OneNote átalakítása egyszerű szöveggé – Minden szöveg kinyerése Aspose.Note for Java‑val](/note/java/onenote-text-manipulation/extract-all-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /zh-hant/java/onenote-hyperlinks-images/build-doc-insert-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 向 OneNote 添加圖片 – 建立文件並插入圖像
 
 ## Introduction
@@ -156,10 +152,3 @@ A7：是的，具備 alpha 通道的 PNG 檔案完全受支援，插入後仍保
 **最後更新：** 2025-12-20  
 **測試環境：** Aspose.Note for Java 26.4（最新）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /id/net/images/build-doc-insert-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen OneNote dan Sisipkan Gambar menggunakan Aspose.Note
 
 ## Pendahuluan
@@ -184,10 +180,3 @@ A5: Anda dapat menjelajahi dokumentasi Aspose.Note [di sini](https://reference.a
 **Terakhir Diperbarui:** 2026-04-06  
 **Diuji Dengan:** Aspose.Note 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

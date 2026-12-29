@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/table-manipulation/compose-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note ile Tablo Oluşturun
 
 ## giriiş
@@ -176,9 +172,3 @@ C4: Evet, veritabanlarından, API'lerden veya kullanıcı girişlerinden veri al
 ### S5: Aspose.Note kullanıcıları için teknik destek mevcut mu?
    
 C5: Evet, Aspose, forumları ve özel destek kanalları aracılığıyla kapsamlı teknik destek sağlıyor.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 21
 url: /zh/net/notebook-operations/load-notebooks-instantly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose Note .NET 中即时加载笔记本
 
 ## 介绍
@@ -90,9 +86,3 @@ A1：是的，Aspose.Note for .NET 与多个版本的 .NET Framework 兼容，�
 ### Q5：在哪里可以购买 Aspose.Note for .NET 的完整许可证？
 
  A5：您可以从以下位置购买 Aspose.Note for .NET 的完整许可证：[这里](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

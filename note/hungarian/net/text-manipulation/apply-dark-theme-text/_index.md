@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/text-manipulation/apply-dark-theme-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sötét téma átalakítása az Aspose.Note segítségével .NET-hez
 
 ## Bevezetés
@@ -73,9 +69,3 @@ Az Aspose.Note különböző méretű dokumentumokat tud kezelni, teljesítmény
 Igen, módosíthatja a kódot a témák közötti váltáshoz saját preferenciái alapján.
 ### Hol kaphatok támogatást az Aspose.Note-tal kapcsolatos lekérdezésekhez?
  Ha segítségre van szüksége, keresse fel a[Aspose.Note fórum](https://forum.aspose.com/c/note/28) vagy fedezze fel a[dokumentáció](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

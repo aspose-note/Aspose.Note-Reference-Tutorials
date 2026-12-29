@@ -63,10 +63,6 @@ url: /el/java/onenote-document-saving/save-to-stream/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε το OneNote σε ροή – Aspose.Note
 
 ## Εισαγωγή
@@ -188,16 +184,8 @@ System.out.println("Stream Size: " + stream.size() + " bytes");
 **Δοκιμάστηκε με:** Aspose.Note for Java 26.4 (latest)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Σεμινάρια
 
 - [Πώς να αποθηκεύσετε έγγραφα OneNote με Aspose.Note για Java](/note/java/onenote-document-saving/)
 - [Πώς να αποθηκεύσετε έγγραφο OneNote χρησιμοποιώντας OneSaveOptions - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [Πώς να αποθηκεύσετε το OneNote Notebook σε ροή με Aspose.Note](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

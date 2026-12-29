@@ -7,10 +7,6 @@ weight: 19
 url: /hi/net/notebook-operations/load-notebooks-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET में स्ट्रीम से नोटबुक लोड करें
 
 ## परिचय
@@ -98,9 +94,3 @@ A1: हाँ, .NET के लिए Aspose.Note .one, .onetoc2 और अन्
 ### Q5: क्या अस्थायी लाइसेंसिंग का कोई विकल्प है?
 
  A5: हां, आप यहां से अस्थायी लाइसेंस प्राप्त कर सकते हैं[यहाँ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

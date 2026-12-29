@@ -38,10 +38,6 @@ url: /th/java/onenote-table-manipulation/get-cell-text-from-row/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงตารางเป็นตารางข้อความธรรมดาใน OneNote (Java)
 
 ## บทนำ
@@ -167,12 +163,3 @@ A: ค้นหาในเอกสาร Aspose.Note เพื่อพบค�
 - [ดึงข้อความแถวจากตารางในเอกสาร OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [ดึงข้อความจากตารางใน OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-text-from-table/)
 - [ดึงข้อความทั้งหมดใน OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

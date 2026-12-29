@@ -7,10 +7,6 @@ weight: 21
 url: /tr/net/notebook-operations/load-notebooks-instantly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET'e Not Defterlerini Anında Yükleyin
 
 ## giriiş
@@ -90,9 +86,3 @@ Cevap1: Evet, Aspose.Note for .NET, en yenileri de dahil olmak üzere .NET Frame
 ### S5: Aspose.Note for .NET'in tam lisansını nereden satın alabilirim?
 
  Cevap5: Aspose.Note for .NET'in tam lisansını şu adresten satın alabilirsiniz:[Burada](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 23
 url: /it/net/notebook-operations/read-rich-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leggi il testo RTF in Aspose Note .NET
 
 ## introduzione
@@ -103,9 +99,3 @@ A1: Sì, Aspose.Note per .NET consente di creare, modificare e manipolare file O
 ### Q5: Dove posso trovare la documentazione dettagliata per Aspose.Note per .NET?
 
  A5: È possibile trovare la documentazione completa per Aspose.Note per .NET su[pagina di riferimento](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

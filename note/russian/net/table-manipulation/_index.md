@@ -7,12 +7,7 @@ weight: 29
 url: /ru/net/table-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение таблиц с помощью интеграции OneNote
-
 
 ## Введение
 
@@ -68,9 +63,3 @@ Aspose.Note для .NET дает вам возможность беспрепя�
 Научитесь вставлять таблицы в документы Note с помощью Aspose.Note для .NET. Беспрепятственно организуйте данные для улучшения их читаемости и представления.
 ### [Установите цвет фона ячейки в таблицах Aspose.Note](./set-cell-background-color/)
 Узнайте, как установить цвет фона ячейки в таблицах Aspose.Note, используя пошаговое руководство. Улучшайте визуальные эффекты документов без особых усилий.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

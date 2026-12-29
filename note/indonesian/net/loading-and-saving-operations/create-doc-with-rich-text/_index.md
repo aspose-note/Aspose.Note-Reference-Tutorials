@@ -56,10 +56,6 @@ url: /id/net/loading-and-saving-operations/create-doc-with-rich-text/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen Rich Text dengan Aspose.Note untuk .NET
 
 ## Pendahuluan  
@@ -326,11 +322,3 @@ A: Anda dapat menjelajahi [forum Aspose.Note](https://forum.aspose.com/c/note/28
 - [Buat Dokumen dengan Judul Halaman di Aspose.Note](/note/net/loading-and-saving-operations/create-doc-with-page-title/)
 - [Simpan Dokumen ke Format OneNote di Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Manipulasi Teks di OneNote dengan Aspose.Note untuk .NET](/note/net/text-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

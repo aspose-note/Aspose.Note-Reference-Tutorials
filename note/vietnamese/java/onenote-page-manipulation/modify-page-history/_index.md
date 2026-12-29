@@ -65,10 +65,6 @@ url: /vi/java/onenote-page-manipulation/modify-page-history/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chỉnh sửa lịch sử trang OneNote với Aspose.Note
 
 Trong hướng dẫn này, bạn sẽ học **cách chỉnh sửa lịch sử trang OneNote** từng bước bằng cách sử dụng API Aspose.Note cho Java. Cho dù bạn cần xóa các phiên bản cũ, đổi tên một trang lịch sử, hoặc chèn một mục mới, hướng dẫn sẽ dẫn bạn qua quy trình sẵn sàng cho sản xuất và hoạt động với bất kỳ sổ tay OneNote nào.
@@ -213,14 +209,8 @@ C: Có, bạn có thể truy cập [Aspose.Note forum](https://forum.aspose.com/
 **Đã kiểm tra với:** Aspose.Note cho Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [hướng dẫn sửa đổi phiên bản trang aspose.note – Lấy phiên bản trang trong OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [Cách lưu phiên bản trang OneNote – Đẩy phiên bản trang hiện tại trong OneNote - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [theo dõi thay đổi onenote – Quản lý phiên bản trang với Aspose.Note](/note/java/onenote-page-manipulation/working-with-page-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/note-manipulation/create-documents-root-sub-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε έγγραφα με τη ρίζα και τις δευτερεύουσες σελίδες χρησιμοποιώντας το Aspose.Note
 
 ## Εισαγωγή
@@ -136,9 +132,3 @@ A4: Το Aspose.Note εστιάζει κυρίως στην ανάπτυξη ε�
 ### Ε5: Διατίθεται τεχνική υποστήριξη για το Aspose.Note;
 
 A5: Ναι, η Aspose παρέχει ειδική τεχνική υποστήριξη μέσω του φόρουμ της, όπου μπορείτε να κάνετε ερωτήσεις και να λάβετε βοήθεια.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

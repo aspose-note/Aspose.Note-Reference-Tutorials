@@ -52,10 +52,6 @@ url: /id/net/hyperlinks/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Hyperlink di Aspose.Note untuk .NET
 
 Dalam tutorial ini Anda akan menemukan **cara menambahkan hyperlink** ke dokumen Aspose.Note menggunakan .NET API, memungkinkan Anda **membuat catatan interaktif** yang membimbing pembaca ke sumber eksternal, halaman terkait, atau bagian OneNote. Kami akan membahas konsep, langkah praktis, dan praktik terbaik sehingga Anda dapat meningkatkan interaktivitas dokumen dalam hitungan menit.
@@ -136,10 +132,3 @@ Dengan mengikuti langkah-langkah ini Anda kini tahu **cara menambahkan hyperlink
 - [Menambahkan Hyperlink di Dokumen Aspose.Note](/note/net/hyperlinks/add-hyperlinks/)
 - [Menyisipkan Gambar dengan Hyperlink di Aspose.Note](/note/net/images/insert-image-hyperlink/)
 - [Membuat Dokumen dengan Teks Kaya di Aspose.Note](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ url: /ru/java/onenote-document-saving/save-onenote-document-to-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразовать файл .one в pdf и сохранить в поток с Aspose.Note
 
 ## Введение
@@ -168,11 +164,3 @@ A: Да — используйте конструктор `Document`, прини
 - [Загрузить файл OneNote с Java: использовать Aspose.Note для загрузки документов OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [Изучить преобразование OneNote в PDF с помощью Aspose.Note, используя PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Преобразовать OneNote в PDF, используя настройки страницы, с Aspose.Note для Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

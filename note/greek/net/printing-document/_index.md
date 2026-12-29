@@ -7,10 +7,6 @@ weight: 28
 url: /el/net/printing-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατακτήστε την εκτύπωση OneNote με το Aspose.Note για .NET
 
 ## Εισαγωγή
@@ -55,9 +51,3 @@ url: /el/net/printing-document/
 Μάθετε πώς να εκτυπώνετε έγγραφα OneNote χρησιμοποιώντας το Aspose.Note για .NET. Οδηγός βήμα προς βήμα για απρόσκοπτη ενσωμάτωση στις εφαρμογές σας .NET.
 ### [Προσαρμόστε την εκτύπωση με τις επιλογές εκτύπωσης Aspose.Note](./customize-printing-options/)
 Μάθετε πώς να προσαρμόζετε την εκτύπωση εγγράφων με το Aspose.Note για .NET. Βελτιστοποιήστε τις ρυθμίσεις για βέλτιστες εκτυπώσεις.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

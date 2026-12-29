@@ -13,10 +13,6 @@ url: /it/net/images/extract-images/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come estrarre immagini dai documenti Aspose.Note
 
 ## Introduzione
@@ -140,10 +136,3 @@ Seguendo i passaggi sopra, ora sai **come estrarre immagini** dai documenti Aspo
 **Last Updated:** 2026-04-06  
 **Tested With:** Aspose.Note 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

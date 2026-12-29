@@ -61,10 +61,6 @@ url: /cs/java/onenote-document-saving/save-to-binary-image-using-fixed-threshold
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést OneNote na PNG s nastavitelným prahem
 
 ## Úvod
@@ -205,11 +201,3 @@ Ukázali jsme **jak převést OneNote na PNG** s nastavitelným, pevným prahem 
 - [Jak exportovat stránku OneNote do PNG obrázku v Javě pomocí Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Jak převést OneNote na PNG – Zploštit sešit do obrázku s Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-flattened-image/)
 - [Nastavit rozlišení obrázku při ukládání OneNote s Aspose.Note](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

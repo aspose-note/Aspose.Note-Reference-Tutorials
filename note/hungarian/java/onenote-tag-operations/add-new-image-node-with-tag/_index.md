@@ -79,10 +79,6 @@ url: /hu/java/onenote-tag-operations/add-new-image-node-with-tag/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép beszúrása a OneNote-ba és címke hozzáadása az Aspose.Note – Java
 
 ## Bevezetés
@@ -263,11 +259,3 @@ Az Aspose.Note for Java elsajátítása izgalmas lehetőségeket nyit a OneNote 
 - [Hogyan adjunk képet a OneNote-hoz Java-val – Dokumentum építése és kép beszúrása](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [Hogyan mentse a OneNote-ot PDF‑ként az Aspose.Note for Java segítségével](/note/java/onenote-document-loading/load-save-format/)
 - [Táblázatsor beszúrása Java - Táblázat csomópont hozzáadása címkével a OneNote-ban - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

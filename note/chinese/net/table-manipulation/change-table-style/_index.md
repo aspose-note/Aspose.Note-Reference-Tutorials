@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/table-manipulation/change-table-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Note 中更改表格样式
 
 ## 介绍
@@ -101,9 +97,3 @@ A4：当然，您可以使用 Aspose.Note 的 API 在 OneNote 文档中动态生
 ### Q5：在哪里可以找到更多 Aspose.Note 资源和支持？
 
  A5：您可以探索Aspose.Note文档[这里](https://reference.aspose.com/note/net/)并从 Aspose.Note 社区论坛寻求帮助[这里](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

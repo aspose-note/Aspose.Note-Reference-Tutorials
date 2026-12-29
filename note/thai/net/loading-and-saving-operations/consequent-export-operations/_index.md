@@ -69,10 +69,6 @@ url: /th/net/loading-and-saving-operations/consequent-export-operations/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก OneNote เป็น PDF ด้วย Aspose.Note
 
 ## บทนำ
@@ -204,11 +200,3 @@ doc.Save(dataDir + "ConsequentExportOperations_out.bmp");
 - [บันทึกเป็น PDF ใน Aspose.Note](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [บันทึกช่วงหน้าต่างเป็น PDF ใน Aspose.Note](/note/net/loading-and-saving-operations/save-range-pages-as-pdf/)
 - [แปลงโน้ตบุ๊กเป็น PDF ใน Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

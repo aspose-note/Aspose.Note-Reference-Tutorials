@@ -7,10 +7,6 @@ weight: 14
 url: /fr/net/notebook-operations/convert-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir des blocs-notes en PDF dans Aspose Note .NET
 
 ## Introduction
@@ -92,9 +88,3 @@ A4 : Oui, Aspose propose un support technique dédié pour aider les utilisateur
 ### Q5 : Puis-je essayer Aspose.Note pour .NET avant d’acheter ?
 
 A5 : Oui, vous pouvez explorer les capacités d'Aspose.Note pour .NET en téléchargeant un essai gratuit sur le site Web.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

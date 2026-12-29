@@ -9,10 +9,6 @@ url: /vi/java/onenote-notebook-operations/load-notebook-instantly/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cải thiện hiệu suất OneNote – Sổ ghi chú tải nhanh với Aspose.Note cho Java
 
 ## Introduction
@@ -135,10 +131,3 @@ Bạn đã học cách **cải thiện hiệu suất OneNote** bằng cách tậ
 **Last Updated:** 2025-12-31  
 **Tested With:** Aspose.Note for Java 26.4 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

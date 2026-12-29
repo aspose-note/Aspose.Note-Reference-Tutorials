@@ -51,10 +51,6 @@ url: /pl/java/onenote-java-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Integracja OneNote w Javie
 
 ## Wprowadzenie
@@ -137,9 +133,3 @@ A: Nie, Aspose.Note działa niezależnie od aplikacji OneNote; odczytuje i zapis
 - [Utwórz notatnik OneNote – Operacje z Aspose.Note for Java](/note/java/onenote-notebook-operations/)
 - [Jak używać Aspose do pobierania dokumentów OneNote – Aspose.Note](/note/java/onenote-notebook-operations/retrieve-documents-from-onenote-notebook/)
 - [Jak zapisać dokumenty OneNote przy użyciu Aspose.Note for Java](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

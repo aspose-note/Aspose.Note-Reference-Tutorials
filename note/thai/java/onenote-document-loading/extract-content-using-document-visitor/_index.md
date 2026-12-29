@@ -69,10 +69,6 @@ url: /th/java/onenote-document-loading/extract-content-using-document-visitor/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง onenote เป็นข้อความและดึงรูปภาพใน Java
 
 ## บทนำ
@@ -255,11 +251,3 @@ A: หลังจาก `myConverter.GetText()` คืนค่า `String`, �
 - [ดึงข้อความ onenote – อ่าน Rich Text จาก OneNote Notebook ด้วย Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [วิธีดึงข้อความ OneNote จากหน้า – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [เรียนรู้การแปลง OneNote เป็น PDF ด้วย Aspose.Note โดยใช้ PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

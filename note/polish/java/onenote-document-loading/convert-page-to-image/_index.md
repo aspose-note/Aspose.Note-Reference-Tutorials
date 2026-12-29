@@ -47,10 +47,6 @@ url: /pl/java/onenote-document-loading/convert-page-to-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wydajnie eksportować strony OneNote do obrazów przy użyciu Javy
 
 ## Wprowadzenie
@@ -192,10 +188,3 @@ A: Biblioteka może renderować obrazy do rozmiaru 10 000 × 10 000 piks
 - [Eksportuj strony OneNote – Konwertuj określony zakres stron do PDF przy użyciu Javy](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [Konwertuj notatnik na obraz w OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image/)
 - [Samouczek Aspose Java - Pobierz informacje o stronach w OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

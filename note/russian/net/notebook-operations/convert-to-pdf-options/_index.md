@@ -7,10 +7,6 @@ weight: 16
 url: /ru/net/notebook-operations/convert-to-pdf-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование блокнотов в PDF с помощью параметров в Aspose Note .NET
 
 ## Введение
@@ -108,9 +104,3 @@ Console.WriteLine("\nNoteBook document converted to pdf successfully with save o
 ### Вопрос 5: Как я могу получить техническую поддержку для Aspose.Note для .NET?
 
  О5: Вы можете получить техническую поддержку для Aspose.Note для .NET, посетив[Форум Aspose.Note](https://forum.aspose.com/c/note/28) или напрямую связавшись со службой поддержки Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

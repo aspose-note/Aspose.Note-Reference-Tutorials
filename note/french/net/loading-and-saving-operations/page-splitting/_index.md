@@ -67,10 +67,6 @@ url: /fr/net/loading-and-saving-operations/page-splitting/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir OneNote en PDF avec fractionnement de pages dans Aspose.Note
 
 ## Introduction
@@ -184,11 +180,3 @@ Dans ce tutoriel, vous avez appris comment convertir OneNote en PDF avec fractio
 - [Convertir les carnets en PDF dans Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Convertir les carnets en PDF avec Options dans Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Convertir les carnets en PDF (Aplati) dans Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-flattened/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

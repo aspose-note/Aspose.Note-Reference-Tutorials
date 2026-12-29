@@ -60,10 +60,6 @@ url: /vi/java/onenote-document-saving/save-document-to-onenote-format-using-save
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo onenote file java với Aspose.Note
 
 ## Lưu tài liệu OneNote Java – giới thiệu
@@ -175,11 +171,3 @@ Trong hướng dẫn này, chúng tôi đã trình bày cách **tạo onenote fi
 - [Tải tệp OneNote bằng Java: Sử dụng Aspose.Note để tải tài liệu OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [save onenote java: Lưu tài liệu OneNote bằng OneSaveOptions - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [Tạo tài liệu OneNote Java – Hướng dẫn Aspose Note Java](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

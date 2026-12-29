@@ -50,10 +50,6 @@ url: /vi/net/licensing/metered-licensing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tài liệu dưới dạng PDF với giấy phép tính theo mức trong Aspose.Note
 
 ## Giới thiệu
@@ -168,11 +164,3 @@ Console.WriteLine($"Consumption quantity before operation: {Metered.GetConsumpti
 - [Giấy phép tính theo mức với Aspose.Note](/note/net/licensing/metered-licensing/)
 - [Lưu thành PDF trong Aspose.Note](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [Chuyển đổi sổ ghi chú sang PDF trong Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

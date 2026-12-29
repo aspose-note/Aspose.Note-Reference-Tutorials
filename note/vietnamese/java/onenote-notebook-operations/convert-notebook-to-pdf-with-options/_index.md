@@ -7,10 +7,6 @@ weight: 17
 url: /vi/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Notebook sang PDF bằng các tùy chọn trong OneNote - Aspose.Note
 
 ## Giới thiệu
@@ -96,9 +92,3 @@ A2: Aspose.Note hỗ trợ Microsoft OneNote 2010 và các phiên bản mới h�
 ### Câu hỏi 5: Làm cách nào tôi có thể nhận được hỗ trợ cho Aspose.Note?
 
  Câu trả lời 5: Nếu có bất kỳ thắc mắc hoặc hỗ trợ kỹ thuật nào, bạn có thể truy cập diễn đàn hỗ trợ Aspose.Note[đây](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

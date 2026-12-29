@@ -53,10 +53,6 @@ url: /hu/java/onenote-tag-operations/add-new-table-node-with-tag/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote mentése PDF-ként és táblázatsor beszúrása Java-ban
 
 ## Bevezetés
@@ -183,13 +179,6 @@ A: Látogasd meg az [Aspose.Note Forum](https://forum.aspose.com/c/note/28) köz
 **Tesztelve:** Aspose.Note for Java 24.12  
 **Szerző:** Aspose
 
-
-
-
-
-
-
-
 ```java
 import java.io.IOException;
 import com.aspose.note.Document;
@@ -264,11 +253,3 @@ doc.save(dataDir + "AddNewTableNodeWithTag_out.pdf", SaveFormat.Pdf);
 - [Hogyan mentheted a OneNote-ot PDF-ként az Aspose.Note for Java segítségével](/note/java/onenote-document-loading/load-save-format/)
 - [Címke hozzáadása képhez a OneNote-ban az Aspose.Note – Java használatával](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
 - [OneNote mentése PDF-ként és szöveg cseréje minden oldalon – Aspose.Note](/note/java/onenote-text-manipulation/replace-text-on-all-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

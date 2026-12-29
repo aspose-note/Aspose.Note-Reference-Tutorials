@@ -47,10 +47,6 @@ url: /zh-hant/java/onenote-java-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote Java 整合
 
 ## 介紹
@@ -131,8 +127,3 @@ A: 不需要，Aspose.Note 可獨立於 OneNote 應用程式運作，直接讀�
 - [建立 OneNote 筆記本 – 使用 Aspose.Note for Java 進行操作](/note/java/onenote-notebook-operations/)
 - [如何使用 Aspose 取得 OneNote 文件 - Aspose.Note](/note/java/onenote-notebook-operations/retrieve-documents-from-onenote-notebook/)
 - [如何使用 Aspose.Note for Java 儲存 OneNote 文件](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

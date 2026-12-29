@@ -48,10 +48,6 @@ url: /th/java/onenote-tag-operations/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มแท็กใน OneNote – สร้างเอกสาร OneNote ที่มีแท็ก
 
 ## บทนำ
@@ -166,14 +162,8 @@ A: ดึงคอลเลกชันแท็กของโหนด, ลบ
 **ทดสอบด้วย:** Aspose.Note for Java (latest)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [เพิ่มแท็กใน OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-tag/)
 - [เพิ่มโหนดข้อความพร้อมแท็กใน OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [เพิ่มแท็กให้รูปภาพใน OneNote ด้วย Aspose.Note – Java](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

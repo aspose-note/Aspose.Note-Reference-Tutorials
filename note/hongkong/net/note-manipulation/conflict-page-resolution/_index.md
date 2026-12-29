@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/note-manipulation/conflict-page-resolution/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 解決 Aspose.Note 文件中的衝突
 
 ## 介紹
@@ -106,9 +102,3 @@ A4：是的，您可以透過使用 Aspose.Note API 在 .NET 應用程式中實�
 ### Q5：Aspose.Note 支援即時協作功能嗎？
 
 A5：Aspose.Note 主要專注於文件操作，不提供開箱即用的即時協作功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

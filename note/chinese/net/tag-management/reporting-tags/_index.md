@@ -7,10 +7,6 @@ weight: 16
 url: /zh/net/tag-management/reporting-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Note 中使用标签进行报告
 
 ## 介绍
@@ -139,9 +135,3 @@ A2：是的，您可以从以下地址访问 Aspose.Note for .NET 的免费试�
 ## Q5：我可以在 Aspose.Note for .NET 中自定义报告标准吗？
 
 A5：是的，您可以使用提供的 API 和示例根据您的具体要求定制报告标准。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

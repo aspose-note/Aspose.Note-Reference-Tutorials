@@ -76,10 +76,6 @@ url: /fr/java/onenote-document-loading/create-onenote-save-to-html/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir OneNote en HTML et exporter les polices en Java
 
 ## Introduction
@@ -268,11 +264,3 @@ Vous savez maintenant **comment exporter les polices** tout en **convertissant O
 - [Utiliser Aspose.Note pour Java afin d'enregistrer OneNote en PDF avec le sous‑système de polices spécifiées](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [Convertir OneNote en texte et extraire les images avec Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [Convertir OneNote en PDF en utilisant les paramètres de page avec Aspose.Note pour Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

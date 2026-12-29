@@ -63,10 +63,6 @@ url: /id/java/onenote-document-saving/save-to-stream/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan OneNote ke Stream – Aspose.Note
 
 ## Pendahuluan
@@ -188,16 +184,8 @@ J: Ya, Aspose.Note mempertahankan gambar, diagram, dan objek tersemat lainnya se
 **Diuji Dengan:** Aspose.Note untuk Java 26.4 (terbaru)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Menyimpan Dokumen OneNote dengan Aspose.Note untuk Java](/note/java/onenote-document-saving/)
 - [Cara Menyimpan Dokumen OneNote Menggunakan OneSaveOptions - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [Cara Menyimpan Notebook OneNote ke Stream dengan Aspose.Note](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

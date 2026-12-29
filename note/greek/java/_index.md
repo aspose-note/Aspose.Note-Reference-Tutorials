@@ -73,10 +73,6 @@ url: /el/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε OneNote με Java – Πλήρης οδηγός
 
 ## Εισαγωγή
@@ -215,15 +211,8 @@ A: Ενεργοποιήστε την αδειοδότηση με μετρητή,
 **Δοκιμή με:** Aspose.Note for Java latest release  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να αποθηκεύσετε έγγραφα OneNote με Aspose.Note for Java](/note/java/onenote-document-saving/)
 - [Δημιουργία Σημειωματάριου OneNote – Λειτουργίες με Aspose.Note for Java](/note/java/onenote-notebook-operations/)
 - [Πώς να προσθέσετε κείμενο alt σε εικόνα στο OneNote χρησιμοποιώντας Java](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

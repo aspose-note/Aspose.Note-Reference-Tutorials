@@ -9,10 +9,6 @@ url: /sv/java/onenote-java-integration/retrieve-attachment/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man extraherar OneNote-bilagor med Java
 
 ## Introduktion
@@ -160,10 +156,3 @@ A: Ja, utvecklare kan få omfattande support via Aspose.Note‑forumet på [http
 **Senast uppdaterad:** 2025-12-31
 **Testat med:** Aspose.Note för Java 26.4
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

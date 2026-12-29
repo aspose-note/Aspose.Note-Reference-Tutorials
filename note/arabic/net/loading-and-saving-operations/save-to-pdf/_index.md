@@ -7,10 +7,6 @@ weight: 26
 url: /ar/net/loading-and-saving-operations/save-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احفظه في ملف PDF في Aspose.Note
 
 ## مقدمة
@@ -39,7 +35,6 @@ using Aspose.Note.Saving;
 الآن بعد أن قمنا بتغطية المتطلبات الأساسية واستيراد مساحات الأسماء، فلنتابع حفظ المستندات إلى PDF في تخطيطات صفحات مختلفة.
 
 ## الخطوة 1: احفظ إلى PDF باستخدام إعدادات صفحة الرسالة
-
 
 ```csharp
 public static void SaveToPdfUsingLetterPageSettings()
@@ -116,9 +111,3 @@ public static void SaveToPdfUsingA4PageSettingsWithoutHeightLimit()
 ### س5: هل تحتاج إلى مزيد من المساعدة؟
 
  ج5: لا تتردد في طرح أية أسئلة أو طلب الدعم في منتدى Aspose.Note[هنا](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

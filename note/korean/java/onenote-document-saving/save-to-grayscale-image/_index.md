@@ -51,10 +51,6 @@ url: /ko/java/onenote-document-saving/save-to-grayscale-image/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote에서 그레이스케일 이미지 저장 - Aspose.Note
 
 ## 소개
@@ -154,15 +150,8 @@ A5: Aspose.Note 포럼에서 지원을 받을 수 있습니다 [here](https://fo
 **테스트 환경:** Aspose.Note 27.0 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Note를 사용한 Java에서 OneNote 페이지를 PNG 이미지로 내보내기](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [aspnote set jpeg resolution – OneNote에서 출력 이미지 해상도 설정 - Aspose.Note](/note/java/onenote-document-saving/set-output-image-resolution/)
 - [Aspose.Note for Java를 사용하여 OneNote를 PDF로 저장하는 방법](/note/java/onenote-document-loading/load-save-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

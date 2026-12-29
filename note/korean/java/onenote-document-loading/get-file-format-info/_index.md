@@ -46,10 +46,6 @@ url: /ko/java/onenote-document-loading/get-file-format-info/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for Java를 사용하여 OneNote 형식 감지하는 방법
 
 ## 소개
@@ -163,10 +159,3 @@ A: 예, `Document` 객체를 생성할 때 비밀번호를 제공하면 보호�
 - [Java로 OneNote 파일 로드: Aspose.Note를 사용하여 OneNote 문서 로드](/note/java/onenote-document-loading/load-onenote-document/)
 - [Aspose.Note for Java로 OneNote 페이지 수 가져오기](/note/java/onenote-page-manipulation/get-page-count/)
 - [Aspose Java 튜토리얼 - OneNote 페이지 정보 가져오기 - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

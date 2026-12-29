@@ -106,10 +106,6 @@ url: /zh/java/licensing-java/manage-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用计量许可证将 OneNote 保存为 PDF
 
 ## 介绍
@@ -252,10 +248,3 @@ A: 请在 Aspose 社区论坛提问 [Aspose community forums](https://forum.aspo
 - [Aspose.Note Licensing with Java – How to Monitor Credits](/note/java/licensing-java/)
 - [convert onenote to pdf – Convert Notebook to PDF with Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 - [Convert Notebook to PDF with Options in OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

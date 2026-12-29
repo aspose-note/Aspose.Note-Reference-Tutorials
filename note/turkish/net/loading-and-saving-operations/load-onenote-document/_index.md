@@ -71,10 +71,6 @@ url: /tr/net/loading-and-saving-operations/load-onenote-document/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote belgelerini Aspose.Note for .NET ile nasıl okuyabilirsiniz
 
 ## Giriş
@@ -262,11 +258,3 @@ C: [Aspose purchase page](https://purchase.aspose.com/temporary-license/) adresi
 - [Aspose Note .NET'te Yükleme Seçenekleriyle Not Defteri Dosyalarını Yükleme](/note/net/notebook-operations/load-notebook-files-with-load-options/)
 - [Aspose Note .NET'te Parola Koruması Olan Belgeleri Yükleme](/note/net/notebook-operations/load-password-protected-documents/)
 - [Aspose.Note for .NET ile OneNote'tan Metin Çıkarma](/note/net/loading-and-saving-operations/extract-content/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

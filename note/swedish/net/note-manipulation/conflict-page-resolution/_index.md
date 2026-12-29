@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/note-manipulation/conflict-page-resolution/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lös konflikter i Aspose.Note-dokument
 
 ## Introduktion
@@ -106,9 +102,3 @@ S4: Ja, du kan automatisera konfliktlösning genom att implementera anpassad log
 ### F5: Stöder Aspose.Note samarbetsfunktioner i realtid?
 
 S5: Aspose.Note fokuserar främst på dokumenthantering och erbjuder inte samarbetsfunktioner i realtid direkt.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

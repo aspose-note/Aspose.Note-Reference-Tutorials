@@ -7,10 +7,6 @@ weight: 20
 url: /tr/net/note-manipulation/working-with-page-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote Belgelerinde Ana Sayfa Düzeltmeleri Yapma
 
 ## giriiş
@@ -118,9 +114,3 @@ Cevap4: Aspose.Note, önemli sayıda revizyonu verimli bir şekilde yönetecek �
 ### S5: Aspose.Note'u kullanarak sayfa revizyonlarını yönetme sürecini otomatikleştirebilir miyim?
 
 Cevap5: Evet, Aspose.Note, geliştiricilerin sayfa revizyonlarıyla ilgili görevleri otomatikleştirmesine ve iş akışı süreçlerini kolaylaştırmasına olanak tanıyan kapsamlı API'ler sunar.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

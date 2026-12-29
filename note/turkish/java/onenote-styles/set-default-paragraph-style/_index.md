@@ -52,10 +52,6 @@ url: /tr/java/onenote-styles/set-default-paragraph-style/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Varsayılan Yazı Tipi Boyutunu Ayarla onenote – OneNote'ta Varsayılan Paragraf Stilini Ayarla
 
 ## Giriş
@@ -232,10 +228,3 @@ C: Evet, Aspose.Note'un ücretsiz deneme sürümüne [website](https://releases.
 - [OneNote'ta Metin Stilini Değiştir - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Java'da OneNote Belgesi Oluştururken Paragraf Stili Ayarla](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [OneNote'ta Varsayılan Yerel Ayarı Ayarla – Aspose.Note Java](/note/java/onenote-notebook-operations/working-with-locales/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

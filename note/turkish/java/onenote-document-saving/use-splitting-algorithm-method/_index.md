@@ -50,10 +50,6 @@ url: /tr/java/onenote-document-saving/use-splitting-algorithm-method/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'i PDF'ye Dönüştürme ve Bölme Algoritması Aspose.Note
 
 ## Giriş
@@ -184,11 +180,3 @@ A: Ürünü deneme süresi içinde değerlendirmek için bir [temporary license]
 - [Aspose.Note for Java ile Sayfa Ayarlarını Kullanarak OneNote'i PDF'ye Dönüştürme](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Aspose.Note ile OneNote'i PDF'ye Dışa Aktarma – Performans Optimizasyonu Rehberi](/note/java/onenote-performance-optimization/)
 - [Seçeneklerle onenote'u pdf'ye dönüştürme - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

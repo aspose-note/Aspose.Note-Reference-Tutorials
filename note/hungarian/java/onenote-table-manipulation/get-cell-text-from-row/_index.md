@@ -39,10 +39,6 @@ url: /hu/java/onenote-table-manipulation/get-cell-text-from-row/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat átalakítása egyszerű szöveges táblázattá a OneNote-ban (Java)
 
 ## Bevezetés
@@ -169,12 +165,3 @@ A: Merüljön el az Aspose.Note dokumentációban, ahol rengeteg minta dokumentu
 - [Sor szövegének kinyerése a táblázatból OneNote dokumentumban - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Szöveg kinyerése a táblázatból OneNote-ban - Aspose.Note](/note/java/onenote-table-manipulation/extract-text-from-table/)
 - [Minden szöveg kinyerése OneNote-ban - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

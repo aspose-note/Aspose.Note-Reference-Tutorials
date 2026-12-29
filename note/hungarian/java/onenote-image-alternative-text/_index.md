@@ -40,10 +40,6 @@ url: /hu/java/onenote-image-alternative-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote hozzáférhetővé tétele Java‑val – Képek alternatív szövege
 
 ## Bevezetés
@@ -125,15 +121,8 @@ Tanulja meg, hogyan adjon alternatív szöveget a OneNote dokumentumok képeihez
 **Tesztelve:** Aspose.Note Java API (latest stable release)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó tutorialok
 
 - [OneNote dokumentum létrehozása Aspose.Note for Java‑val – Átfogó tutorialok](/note/java/)
 - [Hogyan mentse a OneNote dokumentumokat Aspose.Note for Java‑val](/note/java/onenote-document-saving/)
 - [Hogyan mentse a OneNote‑t PDF‑ként Aspose.Note for Java‑val](/note/java/onenote-document-loading/load-save-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

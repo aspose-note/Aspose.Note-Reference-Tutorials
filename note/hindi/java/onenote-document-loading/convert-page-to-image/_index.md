@@ -49,10 +49,6 @@ url: /hi/java/onenote-document-loading/convert-page-to-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java का उपयोग करके OneNote पृष्ठों को प्रभावी ढंग से छवियों में निर्यात कैसे करें
 
 ## परिचय
@@ -197,10 +193,3 @@ A: लाइब्रेरी अधिकतम 10,000 × 10,000 पिक
 - [OneNote पृष्ठ निर्यात – Java के साथ विशिष्ट पृष्ठ रेंज को PDF में बदलें](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [OneNote में नोटबुक को छवि में बदलें - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image/)
 - [Aspose Java ट्यूटोरियल - OneNote में पृष्ठों की जानकारी प्राप्त करें - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

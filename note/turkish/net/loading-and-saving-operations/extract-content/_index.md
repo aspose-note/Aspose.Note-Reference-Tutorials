@@ -73,10 +73,6 @@ url: /tr/net/loading-and-saving-operations/extract-content/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET ile OneNote'tan Metin Çıkarma
 
 ## Giriş
@@ -252,8 +248,6 @@ A5: Evet, Aspose forumları aracılığıyla kullanıcıların sorunlarını ve 
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 MyOneNoteToTxtWriter myConverter = new MyOneNoteToTxtWriter();
 doc.Accept(myConverter);
@@ -266,8 +260,3 @@ Console.WriteLine(myConverter.GetText());
 - [Aspose.Note for .NET ile OneNote Belge Manipülasyonu](/note/net/loading-and-saving-operations/)
 - [Aspose.Note for .NET ile OneNote'ta Metin Manipülasyonu](/note/net/text-manipulation/)
 - [Aspose Note .NET'te Zengin Metin Okuma](/note/net/notebook-operations/read-rich-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

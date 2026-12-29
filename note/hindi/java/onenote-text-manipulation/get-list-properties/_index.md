@@ -9,12 +9,6 @@ url: /hi/java/onenote-text-manipulation/get-list-properties/
 weight: 19
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote में सूची गुण निकालने का तरीका - Aspose.Note
 
 ## परिचय
@@ -143,10 +137,3 @@ A: आप उत्पाद **[here](https://purchase.aspose.com/buy)** से 
 **अंतिम अपडेट:** 2026-03-08  
 **परीक्षित संस्करण:** Aspose.Note for Java (नवीनतम रिलीज़)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /fr/java/onenote-notebook-operations/convert-notebook-to-flattened-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment aplatir un carnet – Convertir OneNote en PNG
 
 ## Introduction
@@ -146,10 +142,3 @@ R5 : Vous pouvez trouver du support et des ressources sur le forum Aspose.Note
 **Dernière mise à jour :** 2025-12-25  
 **Testé avec :** Aspose.Note for Java 26.4  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

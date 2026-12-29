@@ -54,10 +54,6 @@ url: /de/java/onenote-table-manipulation/create-table-with-locked-columns/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelle zu OneNote hinzufügen mit gesperrten Spalten – Aspose.Note Java
 
 ## Einleitung
@@ -197,12 +193,3 @@ A: Besuchen Sie die [Seite für temporäre Lizenzen](https://purchase.aspose.com
 - [Tabelle in OneNote in Text konvertieren mit Aspose.Note (Java)](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [Tabellenzeile einfügen Java – Tabellenknoten mit Tag in OneNote hinzufügen – Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
 - [Aspose Note Java: OneNote-Dokumentmanipulation](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -14,10 +14,6 @@ url: /hu/java/onenote-page-manipulation/create-document-with-root-and-sub-pages/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a OneNote-ot PDF-ként és adjon hozzá aloldalakat
 
 ## Bevezetés
@@ -214,10 +210,3 @@ A OneNote jegyzetfüzeteinek világos hierarchikus struktúrával való szervez�
 **Utoljára frissítve:** 2026-04-30  
 **Tesztelve:** Aspose.Note for Java 24.11 (legújabb)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

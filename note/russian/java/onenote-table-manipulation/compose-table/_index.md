@@ -32,10 +32,6 @@ url: /ru/java/onenote-table-manipulation/compose-table/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить таблицу в OneNote с помощью Aspose.Note для Java
 
 ## Введение
@@ -161,10 +157,3 @@ A: Временную лицензию можно запросить [здесь
 - [Изменить стиль таблицы в OneNote — Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [Преобразовать таблицу в текст в OneNote с помощью Aspose.Note (Java)](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [Добавить новый узел таблицы с тегом в OneNote — Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

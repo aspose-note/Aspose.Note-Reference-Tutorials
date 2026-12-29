@@ -7,10 +7,6 @@ weight: 25
 url: /it/net/notebook-operations/retrieve-documents-from-onenote-notebook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recupera documenti da OneNote Notebook in Aspose Note .NET
 
 ## introduzione
@@ -101,9 +97,3 @@ R4: Sì, Aspose offre opzioni di licenza flessibili, comprese prove gratuite, li
 ### Q5: Dove posso trovare ulteriore supporto o assistenza con Aspose.Note?
 
  A5: Per qualsiasi domanda o assistenza, è possibile visitare il forum Aspose.Note all'indirizzo[Forum di assistenza](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

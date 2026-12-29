@@ -71,10 +71,6 @@ url: /nl/net/import/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-bestanden toevoegen – Importeren in OneNote met Aspose.Note
 
 ## Introductie
@@ -160,9 +156,3 @@ A: Ja, de gegenereerde .one‑bestanden zijn volledig compatibel met zowel de de
 - [PDF-documenten importeren in Aspose.Note](/note/net/import/import-pdf-documents/)
 - [Notebooks converteren naar PDF in Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [OneNote-documentmanipulatie met Aspose.Note voor .NET](/note/net/loading-and-saving-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

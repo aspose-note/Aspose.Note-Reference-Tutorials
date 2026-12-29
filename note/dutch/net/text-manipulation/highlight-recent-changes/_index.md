@@ -7,10 +7,6 @@ weight: 19
 url: /nl/net/text-manipulation/highlight-recent-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markeer alle recente wijzigingen in Aspose.Note-tekst
 
 ## Invoering
@@ -76,9 +72,3 @@ U kunt try-catch-blokken opnemen om uitzonderingen af te handelen en een soepele
 Absoluut! Aspose.Note biedt een breed scala aan functies voor tekstopmaak, inclusief lettertypestijlen, -groottes en meer.
 ### Kan ik deze oplossing integreren in een webapplicatie?
 Ja, u kunt Aspose.Note voor .NET integreren in webapplicaties om de documentverwerkingsmogelijkheden te verbeteren.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ url: /ru/java/onenote-image-alternative-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сделать OneNote доступным на Java – альтернативный текст изображений
 
 ## Введение
@@ -133,15 +129,8 @@ Aspose.Note — это Java‑библиотека, предоставляюща
 **Тестировано с:** Aspose.Note Java API (latest stable release)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создать документ OneNote с Aspose.Note для Java – Полные руководства](/note/java/)
 - [Как сохранить документы OneNote с Aspose.Note для Java](/note/java/onenote-document-saving/)
 - [Как сохранить OneNote в PDF с Aspose.Note для Java](/note/java/onenote-document-loading/load-save-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

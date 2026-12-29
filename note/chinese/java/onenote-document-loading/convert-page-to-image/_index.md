@@ -45,10 +45,6 @@ url: /zh/java/onenote-document-loading/convert-page-to-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 高效导出 OneNote 页面为图像
 
 ## 介绍
@@ -192,10 +188,3 @@ A: 该库可渲染最高达 10,000 × 10,000 像素的图像，唯一限制�
 - [导出 OneNote 页面 – 使用 Java 将特定页面范围转换为 PDF](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [将 OneNote 笔记本转换为图像 - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image/)
 - [Aspose Java 教程 - 获取 OneNote 页面信息 - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /hi/java/onenote-page-manipulation/modify-page-history/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note के साथ OneNote पेज इतिहास को संशोधित करने का तरीका
 
 इस ट्यूटोरियल में आप Aspose.Note for Java API का उपयोग करके **OneNote पेज इतिहास को कैसे संशोधित करें** चरण‑दर‑चरण सीखेंगे। चाहे आपको पुरानी संशोधन हटाने हों, किसी ऐतिहासिक पेज का नाम बदलना हो, या नया प्रविष्टि सम्मिलित करनी हो, यह गाइड आपको किसी भी OneNote नोटबुक के साथ काम करने वाले प्रोडक्शन‑रेडी वर्कफ़्लो के माध्यम से ले जाता है।
@@ -211,14 +207,8 @@ document.save(dataDir + "ModifyPageHistory_out.one");
 **परीक्षित संस्करण:** Aspose.Note for Java 24.11 (लेखन के समय नवीनतम)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [aspose.note पेज रिवीजन ट्यूटोरियल – OneNote में पेज रिवीजन प्राप्त करें](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [OneNote पेज संस्करण कैसे सहेजें – OneNote में वर्तमान पेज संस्करण पुश करें - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [track changes onenote – Aspose.Note के साथ पेज रिवीजन प्रबंधित करें](/note/java/onenote-page-manipulation/working-with-page-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

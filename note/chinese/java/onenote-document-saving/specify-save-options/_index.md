@@ -77,10 +77,6 @@ url: /zh/java/onenote-document-saving/specify-save-options/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 OneNote 中保存特定页面 PDF – Aspose.Note
 
 ## 介绍
@@ -226,11 +222,3 @@ A7: 可以，`PdfSaveOptions` 支持包括水印、加密和元数据在内的�
 - [使用页面设置将 OneNote 转换为 PDF（适用于 Aspose.Note for Java）](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [使用选项将 OneNote 转换为 PDF - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [使用拆分算法方法导出 OneNote PDF – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

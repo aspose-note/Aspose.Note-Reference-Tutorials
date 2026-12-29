@@ -69,10 +69,6 @@ url: /th/net/loading-and-saving-operations/load-onenote-document/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่านเอกสาร OneNote ด้วย Aspose.Note สำหรับ .NET
 
 ## บทนำ
@@ -263,11 +259,3 @@ A: คุณสามารถขอรับลิขสิทธิ์ชั�
 - [โหลดไฟล์โน้ตบุ๊กด้วยตัวเลือกการโหลดใน Aspose Note .NET](/note/net/notebook-operations/load-notebook-files-with-load-options/)
 - [โหลดเอกสารที่ป้องกันด้วยรหัสผ่านใน Aspose Note .NET](/note/net/notebook-operations/load-password-protected-documents/)
 - [สกัดข้อความจาก OneNote ด้วย Aspose.Note สำหรับ .NET](/note/net/loading-and-saving-operations/extract-content/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ url: /ja/java/onenote-document-loading/get-file-format-info/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for Java を使用した OneNote フォーマットの検出方法
 
 ## はじめに
@@ -168,11 +164,3 @@ A: はい、`Document` オブジェクトを構築する際にパスワードを
 - [Java で OneNote ファイルをロード: Aspose.Note を使用して OneNote ドキュメントをロード](/note/java/onenote-document-loading/load-onenote-document/)
 - [Aspose.Note for Java で OneNote ページ数を取得](/note/java/onenote-page-manipulation/get-page-count/)
 - [Aspose Java チュートリアル - OneNote のページ情報を取得 - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

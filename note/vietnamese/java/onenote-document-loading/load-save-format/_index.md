@@ -53,10 +53,6 @@ url: /vi/java/onenote-document-loading/load-save-format/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu OneNote dưới dạng PDF với Aspose.Note cho Java
 
 Trong phát triển Java hiện đại, khả năng **lưu OneNote dưới dạng PDF** nhanh chóng và đáng tin cậy là một yêu cầu phổ biến — cho dù bạn cần lưu trữ ghi chú cuộc họp, chia sẻ tài liệu với người dùng không dùng OneNote, hoặc tự động tạo báo cáo. Hướng dẫn này cho bạn thấy chính xác cách **lưu OneNote dưới dạng PDF** và **chuyển đổi OneNote sang PDF** bằng Aspose.Note cho Java, với các giải thích rõ ràng cho từng bước và các mẹo thực hành tốt nhất.
@@ -166,11 +162,3 @@ A: Tham gia diễn đàn Aspose tại [trang cộng đồng Aspose.Note](https:/
 - [Học cách chuyển đổi OneNote sang PDF với Aspose.Note sử dụng PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Sử dụng Aspose.Note cho Java để lưu OneNote dưới dạng PDF với Hệ thống Phông chữ Được chỉ định](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [Xuất các trang OneNote – Chuyển đổi phạm vi trang cụ thể sang PDF với Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

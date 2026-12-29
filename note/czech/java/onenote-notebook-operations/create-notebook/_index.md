@@ -63,10 +63,6 @@ url: /cs/java/onenote-notebook-operations/create-notebook/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit OneNote poznámkový blok – jak vytvořit onenote
 
 ## Úvod
@@ -177,16 +173,8 @@ A: Knihovna funguje s Java 8 a novějšími verzemi, včetně Java 11, Java�
 **Testováno s:** Aspose.Note for Java 26.4  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvořit objekt Notebook a načíst soubor OneNote s možnostmi - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Jak přidat podřízený uzel v OneNote Notebooku - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
 - [převést onenote na pdf – Převést poznámkový blok do PDF s Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

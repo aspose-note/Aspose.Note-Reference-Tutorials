@@ -13,10 +13,6 @@ url: /ko/net/attachments/retrieve-attached-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 문서 로드 및 첨부 파일 검색 – Aspose.Note
 
 ## 소개
@@ -128,10 +124,3 @@ A: 개발 환경에서 API 전체 기능을 평가할 수 있도록 Aspose에 �
 **마지막 업데이트:** 2026-04-03  
 **테스트 환경:** Aspose.Note 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

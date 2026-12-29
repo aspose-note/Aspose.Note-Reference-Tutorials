@@ -65,10 +65,6 @@ url: /zh/net/loading-and-saving-operations/page-splitting/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 OneNote 转换为 PDF 并在 Aspose.Note 中进行页面拆分
 
 ## 介绍
@@ -182,11 +178,3 @@ A: 您可以在 [Aspose.Note community forum](https://forum.aspose.com/c/note/28
 - [Convert Notebooks to PDF in Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Convert Notebooks to PDF with Options in Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Convert Notebooks to PDF (Flattened) in Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-flattened/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

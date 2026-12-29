@@ -55,10 +55,6 @@ url: /ko/net/loading-and-saving-operations/create-doc-with-rich-text/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET으로 풍부한 텍스트 문서 만들기
 
 ## 소개  
@@ -325,11 +321,3 @@ A: 커뮤니티 도움을 위해 [Aspose.Note 포럼](https://forum.aspose.com/c
 - [Aspose.Note에서 페이지 제목이 있는 문서 만들기](/note/net/loading-and-saving-operations/create-doc-with-page-title/)
 - [Aspose.Note에서 OneNote 형식으로 문서 저장](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Aspose.Note for .NET으로 OneNote 텍스트 조작](/note/net/text-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

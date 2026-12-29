@@ -14,10 +14,6 @@ url: /it/net/attachments/retrieve-attached-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carica documento OneNote e recupera gli allegati – Aspose.Note
 
 ## Introduzione
@@ -133,10 +129,3 @@ R: Puoi richiedere una licenza temporanea ad Aspose per valutare le capacità co
 **Ultimo aggiornamento:** 2026-04-03  
 **Testato con:** Aspose.Note 24.11 per .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

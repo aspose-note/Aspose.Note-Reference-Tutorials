@@ -64,10 +64,6 @@ url: /vi/net/loading-and-saving-operations/password-protected-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải tài liệu được bảo vệ bằng mật khẩu trong Aspose.Note
 
 Trong hướng dẫn này, bạn sẽ học **cách tải các tệp tài liệu được bảo vệ bằng mật khẩu** bằng Aspose.Note cho .NET. Bảo vệ bằng mật khẩu thêm một lớp bảo mật, và Aspose.Note cung cấp API đơn giản để mở các tệp này mà không cần lộ mật khẩu trong mã của bạn.
@@ -167,11 +163,3 @@ Xử lý các tài liệu được bảo vệ bằng mật khẩu trong Aspose.N
 - [Tạo tài liệu được bảo vệ bằng mật khẩu trong Aspose Note .NET](/note/net/notebook-operations/create-password-protected-documents/)
 - [Viết tài liệu được bảo vệ bằng mật khẩu trong Aspose Note .NET](/note/net/notebook-operations/write-password-protected-documents/)
 - [Tải tệp Notebook với tùy chọn tải trong Aspose Note .NET](/note/net/notebook-operations/load-notebook-files-with-load-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

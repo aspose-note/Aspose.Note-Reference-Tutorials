@@ -69,10 +69,6 @@ url: /th/net/loading-and-saving-operations/create-doc-with-page-title/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งชื่อหน้าในเอกสาร OneNote โดยใช้ Aspose.Note
 
 ## บทนำ
@@ -229,11 +225,3 @@ doc.Save(dataDir);
 - [เปลี่ยนสไตล์ชื่อหน้าใน Aspose.Note](/note/net/text-manipulation/change-page-title-style/)
 - [สร้างชื่อหน้าแบบ MS Style ใน Aspose.Note](/note/net/text-manipulation/create-title-ms-style/)
 - [ตั้งค่าสไตล์ย่อหน้าเริ่มต้นใน Aspose.Note](/note/net/text-manipulation/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

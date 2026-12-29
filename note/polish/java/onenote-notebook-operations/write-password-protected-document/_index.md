@@ -50,10 +50,6 @@ url: /pl/java/onenote-notebook-operations/write-password-protected-document/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zabezpiecz hasłem OneNote przy użyciu Aspose.Note dla Javy
 
 ## Wprowadzenie
@@ -175,16 +171,8 @@ Masz teraz kompletną, gotową do produkcji metodę **zabezpieczania hasłem One
 **Testowano z:** Aspose.Note 24.12 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane tutoriale
 
 - [Wczytaj dokumenty OneNote chronione hasłem – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Utwórz notatnik OneNote – Operacje z Aspose.Note dla Javy](/note/java/onenote-notebook-operations/)
 - [Jak zapisać dokumenty OneNote przy użyciu Aspose.Note dla Javy](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

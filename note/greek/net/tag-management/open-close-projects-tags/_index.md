@@ -7,10 +7,6 @@ weight: 15
 url: /el/net/tag-management/open-close-projects-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άνοιγμα και κλείσιμο έργων με ετικέτες στο Aspose.Note
 
 ## Εισαγωγή
@@ -118,9 +114,3 @@ A1: Το Aspose.Note υποστηρίζει το Microsoft OneNote 2010 και �
 ### Ε5: Πού μπορώ να λάβω υποστήριξη για το Aspose.Note;
 
  A5: Για υποστήριξη, μπορείτε να επισκεφτείτε το Aspose.Note[δικαστήριο](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /zh/java/onenote-hyperlinks-images/add-hyperlink-to-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 OneNote 中使用 Java 为图像添加超链接
 
 ## 介绍
@@ -242,11 +238,3 @@ A: 是的。它可以将 OneNote 文件转换为 PDF、HTML 和多种图像格�
 - [如何使用 Java 向 OneNote 添加图像](/note/java/onenote-hyperlinks-images/insert-image/)
 - [如何使用 Java 向 OneNote 添加图片 – 构建文档并插入图像](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [如何使用 Java 为 OneNote 中的图像添加替代文本](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

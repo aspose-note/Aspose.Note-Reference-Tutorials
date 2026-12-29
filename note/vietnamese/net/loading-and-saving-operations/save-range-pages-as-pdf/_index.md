@@ -59,10 +59,6 @@ url: /vi/net/loading-and-saving-operations/save-range-pages-as-pdf/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu các trang pdf cụ thể bằng Aspose.Note
 
 ## Giới thiệu
@@ -185,11 +181,3 @@ A5: Để nhận hỗ trợ bổ sung, tài liệu và tương tác cộng đồ
 - [Chuyển đổi sổ ghi chú sang PDF trong Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Chuyển đổi sổ ghi chú sang PDF với tùy chọn trong Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Chuyển đổi hình ảnh trang OneNote với Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

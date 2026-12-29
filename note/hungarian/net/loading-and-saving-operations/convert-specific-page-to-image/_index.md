@@ -54,10 +54,6 @@ url: /hu/net/loading-and-saving-operations/convert-specific-page-to-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote oldal képének konvertálása az Aspose.Note segítségével
 
 ## Bevezetés
@@ -199,14 +195,7 @@ A fenti lépések követésével **convert onenote page image** PNG, JPEG vagy m
 **Tested With:** Aspose.Note 23.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Jegyzetfüzetek konvertálása képpé az Aspose Note .NET-ben](/note/net/notebook-operations/convert-to-image/)
 - [Oldalinformációk kinyerése az Aspose.Note for .NET használatával](/note/net/note-manipulation/extract-page-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

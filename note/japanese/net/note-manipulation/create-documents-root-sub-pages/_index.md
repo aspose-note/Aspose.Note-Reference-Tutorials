@@ -7,10 +7,6 @@ weight: 11
 url: /ja/net/note-manipulation/create-documents-root-sub-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note を使用してルート ページとサブページを含むドキュメントを作成する
 
 ## 導入
@@ -136,9 +132,3 @@ A4: Aspose.Note は主にオンプレミス開発に重点を置いています�
 ### Q5: Aspose.Note のテクニカル サポートは利用できますか?
 
 A5: はい、Aspose はフォーラムを通じて専用のテクニカル サポートを提供しており、質問したり支援を受けたりすることができます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

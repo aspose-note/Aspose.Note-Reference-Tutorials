@@ -37,10 +37,6 @@ url: /ja/java/onenote-table-manipulation/get-cell-text-from-row/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote のテーブルをプレーンテキストテーブルに変換する (Java)
 
 ## はじめに
@@ -162,12 +158,3 @@ A: Aspose.Note のドキュメントには多数のサンプルドキュメン�
 - [OneNote ドキュメントからテーブルの行テキストを抽出 - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [OneNote のテーブルからテキストを抽出 - Aspose.Note](/note/java/onenote-table-manipulation/extract-text-from-table/)
 - [OneNote のすべてのテキストを抽出 - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

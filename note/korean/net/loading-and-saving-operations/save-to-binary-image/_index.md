@@ -68,10 +68,6 @@ url: /ko/net/loading-and-saving-operations/save-to-binary-image/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note를 사용하여 note를 png로 변환하는 방법
 
 ## 소개
@@ -200,10 +196,3 @@ A: [Aspose.Note documentation](https://reference.aspose.com/note/net/)을 살펴
 - [Aspose.Note를 사용하여 OneNote 페이지 이미지 변환](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Aspose Note .NET에서 노트북을 이미지로 변환](/note/net/notebook-operations/convert-to-image/)
 - [Aspose Note .NET에서 옵션을 사용하여 노트북을 이미지로 변환](/note/net/notebook-operations/convert-to-image-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /pt/net/loading-and-saving-operations/page-splitting/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter OneNote para PDF com divisão de página no Aspose.Note
 
 ## Introdução
@@ -183,11 +179,3 @@ Neste tutorial você aprendeu como converter OneNote para PDF com divisão de p�
 - [Converter Cadernos para PDF no Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Converter Cadernos para PDF com Opções no Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Converter Cadernos para PDF (Aplanado) no Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-flattened/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

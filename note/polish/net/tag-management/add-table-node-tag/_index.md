@@ -7,10 +7,6 @@ weight: 11
 url: /pl/net/tag-management/add-table-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj węzeł tabeli ze znacznikiem w Aspose.Note
 
 ## Wstęp
@@ -143,9 +139,3 @@ O4: Tak, Aspose.Note zapewnia obsługę szyfrowania dokumentów OneNote w celu z
 ### P5: Czy dostępna jest pomoc techniczna dla użytkowników Aspose.Note?
 
  Odpowiedź 5: Tak, wsparcie techniczne jest zapewniane za pośrednictwem forów Aspose[Tutaj](https://forum.aspose.com/c/note/28), gdzie możesz zwrócić się o pomoc do ekspertów.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

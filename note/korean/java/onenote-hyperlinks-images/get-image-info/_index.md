@@ -76,10 +76,6 @@ url: /ko/java/onenote-hyperlinks-images/get-image-info/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote에서 이미지 차원 Java 가져오기
 
 ## 소개
@@ -253,10 +249,3 @@ A5: [Temporary license/](https://purchase.aspose.com/temporary-license/)에서 �
 - [How to Extract Images from OneNote Document using Java](/note/java/onenote-hyperlinks-images/extract-images/)
 - [How to Export OneNote Page to PNG Image in Java using Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Convert Notebook to Image in OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

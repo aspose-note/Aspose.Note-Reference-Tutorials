@@ -39,10 +39,6 @@ url: /zh-hant/java/onenote-performance-optimization/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 OneNote 匯出為 PDF – 效能最佳化指南
 
 ## 簡介
@@ -134,15 +130,8 @@ A: Aspose 提供永久授權與訂閱模式。亦提供免費試用供評估使�
 **測試環境：** Aspose.Note for Java 24.12  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [將 OneNote 轉換為 PDF - Java](/note/java/onenote-document-loading/convert-to-pdf/)
 - [在 OneNote 中使用選項將筆記本轉換為 PDF - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [將 OneNote PDF 儲存至串流 - Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

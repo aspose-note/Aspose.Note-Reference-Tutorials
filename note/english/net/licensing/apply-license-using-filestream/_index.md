@@ -49,10 +49,6 @@ schemas:
     answer: Yes, temporary licenses are available [here](https://purchase.aspose.com/temporary-license/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Initialize Aspose.Note License Object Using FileStream
 
 ## Introduction
@@ -158,15 +154,8 @@ A: Yes, temporary licenses are available [here](https://purchase.aspose.com/temp
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Apply Aspose.Note License from Embedded Resource](/note/net/licensing/apply-license-embedded-resource/)
 - [Mastering Aspose.Note Licensing for OneNote Integration](/note/net/licensing/)
 - [Metered Licensing with Aspose.Note](/note/net/licensing/metered-licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

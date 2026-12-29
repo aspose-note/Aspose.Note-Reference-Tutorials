@@ -7,10 +7,6 @@ weight: 24
 url: /sv/net/notebook-operations/remove-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort underordnade noder i Aspose Note .NET
 
 ## Introduktion
@@ -98,9 +94,3 @@ A4: Absolut! Aspose.Note erbjuder robusta funktioner för att skapa, läsa och �
 ### F5: Var kan jag hitta ytterligare support för Aspose.Note?
 
  S5: För ytterligare hjälp eller förfrågningar kan du besöka[Aspose.Note forum](https://forum.aspose.com/c/note/28) där experter och andra utvecklare finns tillgängliga för att hjälpa till.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

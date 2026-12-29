@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/notebook-operations/convert-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل دفاتر الملاحظات إلى صورة في Aspose Note .NET
 
 ## مقدمة
@@ -87,9 +83,3 @@ Console.WriteLine("\nNotebook document converted to image successfully.\nFile sa
 ### س5: هل يمكنني استخدام Aspose.Note لـ .NET في المشاريع التجارية؟
 
  ج5: نعم، يمكنك شراء ترخيص من[هنا](https://purchase.aspose.com/buy) لاستخدام Aspose.Note لـ .NET في المشاريع التجارية.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

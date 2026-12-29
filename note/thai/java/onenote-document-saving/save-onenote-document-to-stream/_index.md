@@ -43,10 +43,6 @@ url: /th/java/onenote-document-saving/save-onenote-document-to-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงไฟล์ .one เป็น pdf และบันทึกลงสตรีมด้วย Aspose.Note
 
 ## บทนำ
@@ -170,11 +166,3 @@ A: ใช่—ใช้คอนสตรัคเตอร์ `Document` ท�
 - [โหลดไฟล์ OneNote ด้วย Java: ใช้ Aspose.Note เพื่อโหลดเอกสาร OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [เรียนรู้การแปลง OneNote เป็น PDF ด้วย Aspose.Note โดยใช้ PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [แปลง OneNote เป็น PDF ด้วยการตั้งค่าหน้าใน Aspose.Note สำหรับ Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

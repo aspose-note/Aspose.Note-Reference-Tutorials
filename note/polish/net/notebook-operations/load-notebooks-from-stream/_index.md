@@ -7,10 +7,6 @@ weight: 19
 url: /pl/net/notebook-operations/load-notebooks-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Załaduj notesy ze strumienia w Aspose Note .NET
 
 ## Wstęp
@@ -98,9 +94,3 @@ O1: Tak, Aspose.Note dla .NET obsługuje różne wersje plików OneNote, w tym .
 ### P5: Czy istnieje możliwość uzyskania licencji tymczasowej?
 
  Odpowiedź 5: Tak, możesz uzyskać licencję tymczasową od[Tutaj](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

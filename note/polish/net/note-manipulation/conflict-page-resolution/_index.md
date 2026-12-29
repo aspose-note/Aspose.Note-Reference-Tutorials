@@ -7,10 +7,6 @@ weight: 10
 url: /pl/net/note-manipulation/conflict-page-resolution/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozwiązuj konflikty w dokumentach Aspose.Note
 
 ## Wstęp
@@ -106,9 +102,3 @@ O4: Tak, możesz zautomatyzować rozwiązywanie konfliktów, wdrażając niestan
 ### P5: Czy Aspose.Note obsługuje funkcje współpracy w czasie rzeczywistym?
 
 Odpowiedź 5: Aspose.Note koncentruje się głównie na manipulacji dokumentami i nie oferuje gotowych funkcji współpracy w czasie rzeczywistym.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

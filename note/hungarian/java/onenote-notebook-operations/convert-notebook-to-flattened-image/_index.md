@@ -11,10 +11,6 @@ url: /hu/java/onenote-notebook-operations/convert-notebook-to-flattened-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan laposítsuk a jegyzetfüzetet – OneNote átalakítása PNG formátumba
 
 ## Bevezetés
@@ -147,10 +143,3 @@ A5: Támogatást és erőforrásokat az Aspose.Note fórumon talál [itt](https:
 **Last Updated:** 2025-12-25  
 **Tested With:** Aspose.Note for Java 26.4  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

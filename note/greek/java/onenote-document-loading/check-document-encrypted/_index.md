@@ -51,10 +51,6 @@ url: /el/java/onenote-document-loading/check-document-encrypted/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ελέγξτε εάν το έγγραφο OneNote είναι κρυπτογραφημένο – Java  
 
 ## Εισαγωγή  
@@ -189,18 +185,12 @@ public static void CheckIfDocumentFromFileIsEncrypted() throws IOException {
 **Tested With:** Aspose.Note 26.4 for Java  
 **Author:** Aspose  
 
-
-
 ## Σχετικά tutorials
 
 - [Δημιουργία εγγράφου OneNote – Φόρτωση σημειωματάριου με Aspose.Note](/note/java/onenote-notebook-operations/loading-notebook/)
 - [Προστασία κωδικού πρόσβασης onenote με Aspose.Note for Java](/note/java/onenote-notebook-operations/write-password-protected-document/)
 - [Λήψη πληροφοριών μορφής αρχείου Aspose Note από OneNote χρησιμοποιώντας Java](/note/java/onenote-document-loading/get-file-format-info/)
 
-
-
-
-
 ```java
 import com.aspose.note.Document;
 import com.aspose.note.LoadOptions;
@@ -216,10 +206,3 @@ import java.io.FileInputStream;
 import java.io.IOException;
 import java.nio.file.Paths;
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

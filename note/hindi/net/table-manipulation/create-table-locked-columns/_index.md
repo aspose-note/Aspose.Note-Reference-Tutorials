@@ -7,10 +7,6 @@ weight: 12
 url: /hi/net/table-manipulation/create-table-locked-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note का उपयोग करके लॉक किए गए कॉलम के साथ तालिका बनाएं
 
 ## परिचय
@@ -153,9 +149,3 @@ A3: हां, .NET के लिए Aspose.Note अन्य .NET फ्रे�
 ### Q5: क्या मैं खरीदने से पहले .NET के लिए Aspose.Note आज़मा सकता हूँ?
 
  A5: हाँ, आप .NET के लिए Aspose.Note का निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं[यहाँ](https://releases.aspose.com/) अपनी आवश्यकताओं के साथ इसकी विशेषताओं और अनुकूलता का मूल्यांकन करने के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

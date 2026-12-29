@@ -82,10 +82,6 @@ url: /sv/java/onenote-document-loading/create-onenote-doc-page-title/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sätter OneNote-sidtitel i Java
 
 ## Introduktion
@@ -254,9 +250,3 @@ A: Besök [Aspose.Note‑forumet](https://forum.aspose.com/c/note/28) för commu
 - [Ställa in sidtitel i Microsoft OneNote-stil - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
 - [Hur man skapar OneNote-sida med titel - Java](/note/java/onenote-document-loading/create-onenote-doc-page-title/)
 - [Ändra OneNote-sidbakgrund – Aspose.Note för Java](/note/java/onenote-page-manipulation/set-page-background-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

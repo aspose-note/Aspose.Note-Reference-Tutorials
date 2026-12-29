@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/note-manipulation/conflict-page-resolution/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note दस्तावेज़ों में विवादों का समाधान करें
 
 ## परिचय
@@ -106,9 +102,3 @@ A3: जबकि Aspose.Note मजबूत संघर्ष समाधा�
 ### Q5: क्या Aspose.Note वास्तविक समय सहयोग सुविधाओं का समर्थन करता है?
 
 A5: Aspose.Note मुख्य रूप से दस्तावेज़ हेरफेर पर केंद्रित है और बॉक्स से बाहर वास्तविक समय सहयोग सुविधाएँ प्रदान नहीं करता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

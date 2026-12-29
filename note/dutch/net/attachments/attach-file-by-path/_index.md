@@ -13,10 +13,6 @@ url: /nl/net/attachments/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak OneNote-document & voeg bestand toe via pad met Aspose.Note
 
 ## Inleiding
@@ -179,10 +175,3 @@ A5: Je kunt ondersteuning zoeken op de Aspose.Note community‑forums [hier](htt
 **Laatste update:** 2026-04-01  
 **Getest met:** Aspose.Note 24.11 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

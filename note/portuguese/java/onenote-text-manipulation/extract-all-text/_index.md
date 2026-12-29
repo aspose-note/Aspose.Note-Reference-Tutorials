@@ -10,10 +10,6 @@ url: /pt/java/onenote-text-manipulation/extract-all-text/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter OneNote para Texto Simples – Extrair Todo o Texto com Aspose.Note
 
 ## Introdução
@@ -113,13 +109,6 @@ A: Aspose.Note para Java foi projetado para lidar eficientemente com arquivos On
 
 ### Q: Onde posso encontrar suporte adicional ou discussões da comunidade?
 A: Visite o [Aspose.Note forum](https://forum.aspose.com/c/note/28) para suporte e discussões.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

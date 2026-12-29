@@ -9,10 +9,6 @@ url: /ar/java/onenote-table-manipulation/setting-cell-background-color/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق جدول OneNote: تعيين لون خلفية الخلية
 
 ## المقدمة
@@ -123,10 +119,3 @@ cell11.setBackgroundColor(Color.BLACK);
 **آخر تحديث:** 2026-03-05  
 **تم الاختبار مع:** Aspose.Note for Java 24.11 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

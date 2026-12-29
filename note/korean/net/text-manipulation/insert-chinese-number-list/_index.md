@@ -7,10 +7,6 @@ weight: 20
 url: /ko/net/text-manipulation/insert-chinese-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note 텍스트에 중국어 숫자 목록 삽입
 
 ## 소개
@@ -97,9 +93,3 @@ A: 포괄적인 탐색[Aspose.Note 문서](https://reference.aspose.com/note/net
  A: 임시 면허를 취득하세요[여기](https://purchase.aspose.com/temporary-license/).
 ### Q: Aspose.Note 관련 질문에 대해 도움을 구하거나 논의할 수 있는 곳은 어디입니까?
  답: 다음을 방문하세요.[Aspose.Note 지원 포럼](https://forum.aspose.com/c/note/28) 지역 사회 지원을 위해.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

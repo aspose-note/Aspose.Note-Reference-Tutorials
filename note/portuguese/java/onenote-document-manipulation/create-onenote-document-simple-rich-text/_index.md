@@ -87,10 +87,6 @@ url: /pt/java/onenote-document-manipulation/create-onenote-document-simple-rich-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir estilo de parágrafo ao criar documento OneNote em Java
 
 ## Introdução
@@ -295,11 +291,3 @@ Você viu como **definir estilo de parágrafo**, **adicionar elemento de outline
 - [Como salvar OneNote como PDF com Aspose.Note para Java](/note/java/onenote-document-loading/load-save-format/)
 - [Aprenda a converter OneNote para PDF com Aspose.Note usando PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Definir estilo de parágrafo padrão no OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

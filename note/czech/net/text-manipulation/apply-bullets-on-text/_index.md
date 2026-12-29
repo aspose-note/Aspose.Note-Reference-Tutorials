@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použít odrážky na text v Aspose.Note
 
 ## Úvod
@@ -92,9 +88,3 @@ Aspose.Note podporuje různé verze Microsoft OneNote a zajišťuje kompatibilit
  Ano, můžete si stáhnout bezplatnou zkušební verzi[tady](https://releases.aspose.com/).
 ### Kde najdu další podporu a zdroje?
  Můžete navštívit fórum komunity Aspose.Note[tady](https://forum.aspose.com/c/note/28) za podporu a diskuze.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

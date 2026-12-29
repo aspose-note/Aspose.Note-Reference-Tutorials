@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/notebook-operations/convert-to-image-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jegyzetfüzetek konvertálása képpé (lapított) az Aspose Note .NET-ben
 
 ## Bevezetés
@@ -99,9 +95,3 @@ Ebben az oktatóanyagban megtanultuk, hogyan lehet notebookokat laposított kép
 ### 5. kérdés: Hol találom az Aspose.Note for .NET dokumentációját?
 
  V5: Megtalálhatja a dokumentációt[itt](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /zh/net/attachments/attach-file-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Note 中设置自定义图标并附加文件
 
 ## 介绍
@@ -171,10 +167,3 @@ A: Aspose.Note 本身没有硬性限制，但非常大的文件可能会影响�
 **最后更新：** 2026-04-03  
 **测试环境：** Aspose.Note 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

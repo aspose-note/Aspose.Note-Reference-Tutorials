@@ -7,10 +7,6 @@ weight: 14
 url: /zh-hant/net/table-manipulation/extract-text-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Aspose.Note 中的表行中提取文本
 
 ## 介紹
@@ -104,9 +100,3 @@ A4：是的，技術支援透過[Aspose.Note 論壇](https://forum.aspose.com/c/
 ### Q5：我可以在購買前試用 Aspose.Note for .NET 嗎？
 
  A5：當然，您可以從[發布頁面](https://releases.aspose.com/)探索其特性和功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

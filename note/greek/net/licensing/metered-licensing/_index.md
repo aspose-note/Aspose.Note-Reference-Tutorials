@@ -50,10 +50,6 @@ url: /el/net/licensing/metered-licensing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση εγγράφου ως PDF με Μετρητική Άδεια στο Aspose.Note
 
 ## Εισαγωγή
@@ -168,11 +164,3 @@ Console.WriteLine($"Consumption quantity before operation: {Metered.GetConsumpti
 - [Μετρητική Άδεια με Aspose.Note](/note/net/licensing/metered-licensing/)
 - [Αποθήκευση σε PDF στο Aspose.Note](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [Μετατροπή Σημειωματάριων σε PDF στο Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

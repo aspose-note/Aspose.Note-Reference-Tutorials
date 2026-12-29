@@ -12,10 +12,6 @@ url: /el/java/onenote-notebook-operations/convert-notebook-to-image-with-options
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση OneNote ως PNG με Επιλογές – Μετατροπή Σημειωματάριου σε Εικόνα
 
 ## Εισαγωγή
@@ -111,13 +107,6 @@ notebook.save(dataDir, notebookSaveOptions);
 
 ### Ε5: Υπάρχει δωρεάν δοκιμαστική έκδοση του Aspose.Note for Java;
 Α5: Ναι, μπορείτε να αποκτήσετε δωρεάν δοκιμαστική έκδοση του Aspose.Note for Java από [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

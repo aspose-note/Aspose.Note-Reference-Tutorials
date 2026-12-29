@@ -7,10 +7,6 @@ weight: 21
 url: /ko/net/attachments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 문서의 파일 첨부 및 검색
 
 ## 소개
@@ -43,9 +39,3 @@ OneNote 문서의 첨부 파일을 제어할 준비가 되셨나요? 우리의 �
 .NET용 Aspose.Note를 사용하여 프로그래밍 방식으로 Microsoft OneNote 문서에 파일을 첨부하는 방법을 알아보세요. 이 포괄적인 튜토리얼을 통해 개발 프로세스를 단순화하세요.
 ### [Aspose.Note로 첨부 파일 검색](./retrieve-attached-files/)
 .NET용 Aspose.Note를 사용하여 Microsoft OneNote 문서에서 첨부 파일을 검색하는 방법을 알아보세요. 노드를 로드하고, 가져오고, 첨부 파일을 반복하는 단계를 따르세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

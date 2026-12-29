@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/text-manipulation/change-page-title-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή στυλ τίτλου σελίδας στο Aspose.Note
 
 ## Εισαγωγή
@@ -76,9 +72,3 @@ Console.WriteLine("\nTitle's styles are changed successfully.");
  Μπορείτε να αγοράσετε μια άδεια για το Aspose.Note[εδώ](https://purchase.aspose.com/buy).
 ### Χρειάζομαι μια προσωρινή άδεια για σκοπούς δοκιμής;
  Ναι, εάν δοκιμάζετε το Aspose.Note, μπορείτε να αποκτήσετε μια προσωρινή άδεια[εδώ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

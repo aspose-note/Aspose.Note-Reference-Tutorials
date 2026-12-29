@@ -7,10 +7,6 @@ weight: 13
 url: /sv/net/text-manipulation/change-page-title-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra sidrubrikstil i Aspose.Note
 
 ## Introduktion
@@ -76,9 +72,3 @@ Grattis! Du har framgångsrikt lärt dig hur du ändrar sidrubrikstilar i Aspose
  Du kan köpa en licens för Aspose.Note[här](https://purchase.aspose.com/buy).
 ### Behöver jag en tillfällig licens för teständamål?
  Ja, om du testar Aspose.Note kan du få en tillfällig licens[här](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

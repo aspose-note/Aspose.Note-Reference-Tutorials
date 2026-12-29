@@ -53,10 +53,6 @@ url: /ko/java/onenote-page-manipulation/roll-back-to-previous-page-version/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이전 OneNote 버전 복원 방법 – Aspose.Note
 
 ## 소개
@@ -177,15 +173,8 @@ A: 예, 커뮤니티 도움을 위해 [Aspose.Note forum](https://forum.aspose.c
 **테스트 대상:** Aspose.Note for Java (latest release)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [OneNote 페이지 버전 저장 방법 – 현재 페이지 버전 푸시 - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [Aspose Java 튜토리얼 - OneNote 페이지 정보 가져오기 - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [Aspose.Note for Java로 OneNote 페이지 수 가져오기](/note/java/onenote-page-manipulation/get-page-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

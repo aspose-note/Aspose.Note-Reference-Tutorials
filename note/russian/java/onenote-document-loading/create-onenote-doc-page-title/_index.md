@@ -82,10 +82,6 @@ url: /ru/java/onenote-document-loading/create-onenote-doc-page-title/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить заголовок страницы OneNote в Java
 
 ## Введение
@@ -254,9 +250,3 @@ doc.save(dataDir);
 - [Установка заголовка страницы в стиле Microsoft OneNote - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
 - [Как создать страницу OneNote с заголовком - Java](/note/java/onenote-document-loading/create-onenote-doc-page-title/)
 - [Изменить фон страницы OneNote – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

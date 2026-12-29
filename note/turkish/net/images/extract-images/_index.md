@@ -14,10 +14,6 @@ url: /tr/net/images/extract-images/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note Belgelerinden Görüntüleri Nasıl Çıkarabilirsiniz
 
 ## Giriş
@@ -141,10 +137,3 @@ Yukarıdaki adımları izleyerek, artık Aspose.Note belgelerinden **görüntül
 **Son Güncelleme:** 2026-04-06  
 **Test Edilen Versiyon:** Aspose.Note 24.12 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

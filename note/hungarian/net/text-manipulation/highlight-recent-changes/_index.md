@@ -7,10 +7,6 @@ weight: 19
 url: /hu/net/text-manipulation/highlight-recent-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelölje ki az összes legutóbbi változást az Aspose.Note szövegben
 
 ## Bevezetés
@@ -76,9 +72,3 @@ Beépíthet try-catch blokkokat a kivételek kezelésére és a zökkenőmentes 
 Teljesen! Az Aspose.Note szolgáltatások széles skáláját kínálja a szöveg formázásához, beleértve a betűstílusokat, -méreteket és egyebeket.
 ### Integrálhatom ezt a megoldást egy webalkalmazásba?
 Igen, az Aspose.Note for .NET webalkalmazásokba integrálható a dokumentumfeldolgozási képességek javítása érdekében.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

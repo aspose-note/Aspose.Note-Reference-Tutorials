@@ -7,10 +7,6 @@ weight: 24
 url: /el/net/text-manipulation/set-default-paragraph-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορίστε το προεπιλεγμένο στυλ παραγράφου στο Aspose.Note
 
 ## Εισαγωγή
@@ -86,9 +82,3 @@ document.Save(Path.Combine("Your Document Directory", "SetDefaultParagraphStyle.
 Ναι, το Aspose.Note ενημερώνεται τακτικά για να διασφαλίζεται η συμβατότητα με τα πιο πρόσφατα πλαίσια .NET.
 ### Διατίθενται προσωρινές άδειες για το Aspose.Note;
  Ναι, μπορείτε να αποκτήσετε μια προσωρινή άδεια για το Aspose.Note από[εδώ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

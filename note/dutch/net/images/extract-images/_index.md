@@ -13,10 +13,6 @@ url: /nl/net/images/extract-images/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe afbeeldingen uit Aspose.Note-documenten te extraheren
 
 ## Introductie
@@ -140,10 +136,3 @@ Door de bovenstaande stappen te volgen, weet je nu **hoe je afbeeldingen uit Asp
 **Laatst bijgewerkt:** 2026-04-06  
 **Getest met:** Aspose.Note 24.12 voor .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

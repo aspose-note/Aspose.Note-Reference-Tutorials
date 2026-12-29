@@ -65,10 +65,6 @@ url: /pl/net/loading-and-saving-operations/save-to-grayscale-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować OneNote na PNG i zapisać jako obraz w odcieniach szarości
 
 ## Wprowadzenie
@@ -181,11 +177,3 @@ W tym samouczku nauczyłeś się **konwertować OneNote na PNG** i zapisać wyni
 - [Zapisz jako obraz w Aspose.Note](/note/net/loading-and-saving-operations/save-to-image/)
 - [Konwertuj obraz strony OneNote przy użyciu Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Konwertuj notatniki na obrazy w Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

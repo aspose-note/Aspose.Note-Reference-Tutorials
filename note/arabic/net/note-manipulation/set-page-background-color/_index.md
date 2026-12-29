@@ -7,10 +7,6 @@ weight: 19
 url: /ar/net/note-manipulation/set-page-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين لون خلفية الصفحات في Aspose.Note
 
 ## مقدمة
@@ -103,9 +99,3 @@ A1: نعم، يمكنك تكرار الصفحات بشكل فردي وتعيين
 ### س5: أين يمكنني العثور على دعم إضافي أو طرح أسئلة حول Aspose.Note؟
 
  ج5: يمكنك زيارة[منتدى Aspose.Note](https://forum.aspose.com/c/note/28) للحصول على الدعم والتواصل مع المستخدمين الآخرين.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

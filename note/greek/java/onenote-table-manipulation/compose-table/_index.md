@@ -33,10 +33,6 @@ url: /el/java/onenote-table-manipulation/compose-table/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Πίνακα στο OneNote με το Aspose.Note για Java
 
 ## Εισαγωγή
@@ -160,11 +156,3 @@ A: Μπορείτε να ζητήσετε προσωρινή άδεια [εδώ]
 - [Αλλαγή Στυλ Πίνακα στο OneNote - Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [Μετατροπή Πίνακα σε Κείμενο στο OneNote με Aspose.Note (Java)](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [Προσθήκη Νέου Κόμβου Πίνακα με Ετικέτα στο OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /hi/net/loading-and-saving-operations/password-protected-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note में पासवर्ड‑सुरक्षित दस्तावेज़ कैसे लोड करें
 
 इस ट्यूटोरियल में आप Aspose.Note for .NET का उपयोग करके **पासवर्ड‑सुरक्षित दस्तावेज़** फ़ाइलें कैसे लोड करें, सीखेंगे। पासवर्ड सुरक्षा एक अतिरिक्त सुरक्षा परत जोड़ती है, और Aspose.Note एक सरल API प्रदान करता है जिससे आप कोड में पासवर्ड को उजागर किए बिना इन फ़ाइलों को खोल सकते हैं।
@@ -168,11 +164,3 @@ Aspose.Note for .NET में पासवर्ड‑सुरक्षित 
 - [Aspose Note .NET में पासवर्ड‑सुरक्षित दस्तावेज़ बनाएं](/note/net/notebook-operations/create-password-protected-documents/)
 - [Aspose Note .NET में पासवर्ड‑सुरक्षित दस्तावेज़ लिखें](/note/net/notebook-operations/write-password-protected-documents/)
 - [Aspose Note .NET में लोड विकल्पों के साथ नोटबुक फ़ाइलें लोड करें](/note/net/notebook-operations/load-notebook-files-with-load-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

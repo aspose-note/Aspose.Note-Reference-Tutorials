@@ -54,10 +54,6 @@ url: /de/java/onenote-page-manipulation/roll-back-to-previous-page-version/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man frühere OneNote-Version wiederherstellt – Aspose.Note
 
 ## Einführung
@@ -178,15 +174,8 @@ A: Ja, Sie können das [Aspose.Note‑Forum](https://forum.aspose.com/c/note/28)
 **Getestet mit:** Aspose.Note für Java (neueste Version)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man OneNote‑Seitenversion speichert – Aktuelle Seitenversion in OneNote pushen - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [Aspose Java Tutorial - Informationen zu Seiten in OneNote abrufen - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [OneNote‑Seitenanzahl mit Aspose.Note für Java ermitteln](/note/java/onenote-page-manipulation/get-page-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -62,10 +62,6 @@ url: /es/java/onenote-table-manipulation/change-table-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer color de fondo de fila en tablas de OneNote – Aspose.Note
 
 ## Introducción
@@ -193,10 +189,3 @@ A: Puede comprar la biblioteca desde la [página de compra de Aspose.Note](https
 - [Establecer color de fondo de celda en OneNote - Aspose.Note](/note/java/onenote-table-manipulation/setting-cell-background-color/)
 - [Extraer texto de fila de tabla en documento OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Insertar fila de tabla Java - Añadir nodo de tabla con etiqueta en OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

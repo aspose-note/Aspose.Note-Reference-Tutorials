@@ -67,10 +67,6 @@ url: /hu/java/onenote-page-manipulation/get-page-count/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote oldal számának lekérése az Aspose.Note for Java API-val
 
 ## Bevezetés
@@ -184,11 +180,3 @@ A: Igen, iteráljon a `doc.getChildNodes(Page.class)` elemein, és hívja meg mi
 - [Aspose Java útmutató – Információk lekérése a OneNote oldalakról – Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [aspose.note oldal revíziók útmutató – Oldal revíziók lekérése OneNote-ban](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [OneNote oldalak exportálása – Speciális oldaltartomány PDF-be konvertálása Java-val](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

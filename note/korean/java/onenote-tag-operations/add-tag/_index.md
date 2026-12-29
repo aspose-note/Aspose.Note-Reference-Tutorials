@@ -47,10 +47,6 @@ url: /ko/java/onenote-tag-operations/add-tag/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote에 태그를 추가하고 개요를 만드는 방법
 
 ## 소개
@@ -201,11 +197,3 @@ A: 물론 가능합니다. 서로 다른 `NoteTag` 인스턴스로 `richText.get
 - [OneNote에 태그 추가 – Aspose.Note로 태그가 있는 OneNote 문서 만들기](/note/java/onenote-tag-operations/)
 - [OneNote 문서 만들기 - Aspose.Note를 사용해 태그가 있는 텍스트 노드 추가](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Aspose.Note for Java로 회의 노트 템플릿 생성 – OneNote에서 개요 만들기](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

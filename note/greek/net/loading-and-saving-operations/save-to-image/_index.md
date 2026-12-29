@@ -67,10 +67,6 @@ url: /el/net/loading-and-saving-operations/save-to-image/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή OneNote σε BMP με Aspose.Note
 
 ## Εισαγωγή
@@ -183,11 +179,3 @@ A: Δημιουργήστε μια παρουσία `ImageSaveOptions`, ορίσ
 - [Μετατροπή εικόνας σελίδας OneNote με Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Μετατροπή σημειωματάριων σε εικόνα στο Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
 - [Αποθήκευση σε δυαδική εικόνα στο Aspose.Note](/note/net/loading-and-saving-operations/save-to-binary-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

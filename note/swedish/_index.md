@@ -37,10 +37,6 @@ url: /sv/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importera PDF till OneNote med Aspose.Note
 
 Välkommen till Aspose.Note‑handledningshubben där vi visar dig **hur man importerar PDF till OneNote** och sedan utnyttjar OneNotes rika funktionsuppsättning fullt ut. Oavsett om du bygger en .NET‑skrivbordsapp eller en Java‑webbtjänst, kommer dessa steg‑för‑steg‑guider att hjälpa dig att effektivisera dokumentbehandlingen, från licensiering och bildhantering till utskrift av OneNote‑dokument och hantering av taggar. I slutet av den här genomgången kommer du exakt att veta hur du för in PDF‑filer i OneNote, skapar hyperlänkar, bygger tabeller och till och med integrerar Outlook‑uppgifter – utan att lämna din utvecklingsmiljö.
@@ -87,9 +83,8 @@ Att importera PDF‑filer till OneNote låter dig centralisera referensmaterial,
 - **Outlook‑uppgiftsintegration onenote:** Konvertera taggade objekt till Outlook‑uppgifter för uppföljning.
 
 ## Aspose.Note för .NET‑handledningar
-{{% alert color="primary" %}}
-Ge dig ut på en transformerande resa med Aspose.Note för .NET, där omfattande handledningar omdefinierar ditt sätt att hantera OneNote‑dokument. Från licensintrikacitet till bildhanteringens briljans, utforska steg‑för‑steg‑guider som stärker dina .NET‑applikationer. Höj dina färdigheter i bilagor, hyperlänkar och textmanipulation, och lås upp hela potentialen i Aspose.Note för sömlös dokumentutveckling. Släpp loss kraften i exakt tabellskapande, effektiva PDF‑import och mästerlig tagghantering. Skriv ut dina OneNote‑skapelser med anpassningsalternativ, och dyka ner i laddning, sparande och anteckningsboksoperationer utan ansträngning. Med Aspose.Note, revolutionera din dokumentmanipuleringsupplevelse, en handledning i taget.
-{{% /alert %}}
+> [!NOTE]
+> Ge dig ut på en transformerande resa med Aspose.Note för .NET, där omfattande handledningar omdefinierar ditt sätt att hantera OneNote‑dokument. Från licensintrikacitet till bildhanteringens briljans, utforska steg‑för‑steg‑guider som stärker dina .NET‑applikationer. Höj dina färdigheter i bilagor, hyperlänkar och textmanipulation, och lås upp hela potentialen i Aspose.Note för sömlös dokumentutveckling. Släpp loss kraften i exakt tabellskapande, effektiva PDF‑import och mästerlig tagghantering. Skriv ut dina OneNote‑skapelser med anpassningsalternativ, och dyka ner i laddning, sparande och anteckningsboksoperationer utan ansträngning. Med Aspose.Note, revolutionera din dokumentmanipuleringsupplevelse, en handledning i taget.
 
 These are links to some useful resources:
  
@@ -107,9 +102,8 @@ These are links to some useful resources:
 - [Text Manipulation](./net/text-manipulation/)
 
 ## Aspose.Note för Java‑handledningar
-{{% alert color="primary" %}}
-Ge dig ut på en transformerande resa med Aspose.Note‑handledningar för Java, utformade för att lyfta din OneNote‑upplevelse och förenkla Java‑utveckling. Fördjupa dig i omfattande guider som täcker Java‑integration, dokumentmanipulation, hyperlänkar, bilder, licensiering, prestandaoptimering, dokumentsparning, anteckningsboksoperationer, sidmanipulation, utskrift, stilar, tabellmanipulation, taggoperationer, textmanipulation och Outlook‑integration. Släpp loss hela potentialen i Aspose.Note, förbättra dina dokumentbehandlingsmöjligheter och bemästra konsten att utveckla Java effektivt. 
-{{% /alert %}}
+> [!NOTE]
+> Ge dig ut på en transformerande resa med Aspose.Note‑handledningar för Java, utformade för att lyfta din OneNote‑upplevelse och förenkla Java‑utveckling. Fördjupa dig i omfattande guider som täcker Java‑integration, dokumentmanipulation, hyperlänkar, bilder, licensiering, prestandaoptimering, dokumentsparning, anteckningsboksoperationer, sidmanipulation, utskrift, stilar, tabellmanipulation, taggoperationer, textmanipulation och Outlook‑integration. Släpp loss hela potentialen i Aspose.Note, förbättra dina dokumentbehandlingsmöjligheter och bemästra konsten att utveckla Java effektivt. 
 
 These are links to some useful resources:
  
@@ -152,9 +146,3 @@ A: Bearbeta PDF‑filen i delar (t.ex. en sida åt gången) och frigör mellanst
 **Senast uppdaterad:** 2026-06-30  
 **Testat med:** Aspose.Note 26.4 för .NET & Java  
 **Författare:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

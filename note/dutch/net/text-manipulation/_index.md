@@ -7,12 +7,7 @@ weight: 31
 url: /nl/net/text-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstmanipulatie in OneNote met Aspose.Note voor .NET
-
 
 ## Invoering
 
@@ -116,9 +111,3 @@ Ontgrendel het potentieel van Aspose.Note voor .NET met onze stapsgewijze handle
 Ontdek de kracht van Aspose.Note voor .NET met onze stapsgewijze handleiding voor het instellen van standaard alineastijlen. Verbeter moeiteloos uw vaardigheden op het gebied van documentmanipulatie.
 ### [Stel de controletaal voor tekst in Aspose.Note in](./set-proofing-language-text/)
 Ontgrendel krachtige tekstmanipulatie met Aspose.Note voor .NET. Stel moeiteloos de proeftaal in met stapsgewijze begeleiding. Verbeter nu uw .NET-projecten!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

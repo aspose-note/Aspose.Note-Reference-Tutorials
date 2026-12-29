@@ -68,10 +68,6 @@ url: /sv/java/onenote-page-manipulation/push-current-page-version/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar OneNote-sidversion – tryck aktuell sidversion i OneNote
 
 I den här handledningen lär du dig **hur man sparar OneNote-sidversion** genom att trycka den aktuella sidversionen med Aspose.Note för Java. Oavsett om du behöver ett revisionsspår för efterlevnad, en samarbetsredigeringshistorik eller en pålitlig backup‑strategi, så guidar stegen nedan dig genom att ladda en OneNote‑fil, lägga till historikposter, klona sidan och programatiskt spara den uppdaterade versionen.
@@ -190,11 +186,3 @@ A: Besök [Aspose.Note forum](https://forum.aspose.com/c/note/28) för gemenskap
 - [Hur man ändrar OneNote‑sidhistorik med Aspose.Note](/note/java/onenote-page-manipulation/modify-page-history/)
 - [Ändra OneNote‑sidbakgrund – Aspose.Note för Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Aspose Note Java: OneNote‑dokumentmanipulation](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

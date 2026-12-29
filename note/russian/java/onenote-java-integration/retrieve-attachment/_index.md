@@ -9,10 +9,6 @@ url: /ru/java/onenote-java-integration/retrieve-attachment/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь вложения OneNote с помощью Java
 
 ## Введение
@@ -160,10 +156,3 @@ A: Да, разработчики могут получить всесторон
 **Последнее обновление:** 31.12.2025
 **Протестировано с:** Aspose.Note для Java 26.4
 **Автор:** Aspose 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /sv/java/onenote-styles/set-default-paragraph-style/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in standard teckenstorlek onenote – Ställ in standard styckeformat i OneNote
 
 ## Introduktion
@@ -235,11 +231,3 @@ A: Ja, du kan få en gratis provversion av Aspose.Note från [website](https://r
 - [Ändra textstil i OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Ställ in styckeformat vid skapande av OneNote‑dokument i Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Ställ in standardlokal i OneNote – Aspose.Note Java](/note/java/onenote-notebook-operations/working-with-locales/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

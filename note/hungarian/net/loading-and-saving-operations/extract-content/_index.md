@@ -73,10 +73,6 @@ url: /hu/net/loading-and-saving-operations/extract-content/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése a OneNote-ból az Aspose.Note for .NET segítségével
 
 ## Bevezetés
@@ -252,8 +248,6 @@ A5: Igen, az Aspose dedikált technikai támogatást nyújt a fórumukon kereszt
 **Tesztelve ezzel:** Aspose.Note 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 MyOneNoteToTxtWriter myConverter = new MyOneNoteToTxtWriter();
 doc.Accept(myConverter);
@@ -266,7 +260,3 @@ Console.WriteLine(myConverter.GetText());
 - [OneNote dokumentumkezelés az Aspose.Note for .NET segítségével](/note/net/loading-and-saving-operations/)
 - [Szövegkezelés a OneNote-ban az Aspose.Note for .NET segítségével](/note/net/text-manipulation/)
 - [Rich Text olvasása az Aspose Note .NET-ben](/note/net/notebook-operations/read-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

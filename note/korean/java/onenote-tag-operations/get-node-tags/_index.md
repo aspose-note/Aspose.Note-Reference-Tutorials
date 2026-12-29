@@ -45,10 +45,6 @@ url: /ko/java/onenote-tag-operations/get-node-tags/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note를 사용하여 OneNote에서 태그 추출하는 방법
 
 ## 소개
@@ -193,11 +189,3 @@ Aspose 커뮤니티의 도움을 받으려면 지원 포럼 [Aspose.Note 지원 
 - [노트북 객체 생성 Java – 옵션으로 OneNote 파일 로드 - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [OneNote를 일반 텍스트로 변환 – Aspose.Note for Java로 모든 텍스트 추출](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Aspose.Note for Java를 사용해 OneNote 첨부 파일 가져오기](/note/java/onenote-java-integration/retrieve-attachment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

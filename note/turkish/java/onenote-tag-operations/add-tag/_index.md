@@ -48,10 +48,6 @@ url: /tr/java/onenote-tag-operations/add-tag/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'ta etiket ekleme ve taslak oluşturma
 
 ## Giriş
@@ -204,11 +200,3 @@ Oluşan PDF, taslak hiyerarşisini ve görsel etiketleri korur, böylece aranabi
 - [OneNote'a Etiket Ekle – Aspose.Note ile Etiketli OneNote Belgesi Oluştur](/note/java/onenote-tag-operations/)
 - [OneNote belgesi nasıl oluşturulur - Aspose.Note kullanarak Etiketli Metin Düğümü Ekle](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Aspose.Note for Java ile Toplantı Notları Şablonu Oluştur – OneNote'ta Taslak Oluştur](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

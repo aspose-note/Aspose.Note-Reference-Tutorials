@@ -55,10 +55,6 @@ url: /ko/java/onenote-notebook-operations/remove-child-node/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java delete onenote 페이지 – OneNote 노트북에서 자식 노드 제거
 
 ## 소개
@@ -183,11 +179,6 @@ A: 직접적으로는 불가능합니다. 나중에 복구가 필요하면 삭�
 - [Aspose.Note for Java를 사용한 OneNote 페이지 수 가져오기](/note/java/onenote-page-manipulation/get-page-count/)
 - [OneNote를 PDF로 변환 – Aspose.Note로 노트북을 PDF로 변환](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 import java.io.IOException;
 
@@ -215,6 +206,3 @@ for (INotebookChildNode child : new List<>(notebook)) {
 dataDir = dataDir + "RemoveChildNodeFromOneNoteNotebook_out.onetoc2";
 notebook.save(dataDir);
 ```
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

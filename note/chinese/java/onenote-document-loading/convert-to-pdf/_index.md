@@ -71,10 +71,6 @@ url: /zh/java/onenote-document-loading/convert-to-pdf/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 OneNote 转换为 PDF – Java 指南（使用 Aspose.Note）
 
 ## 简介
@@ -199,14 +195,8 @@ A: 可在 [here](https://releases.aspose.com/) 下载免费试用版。
 **已测试：** Aspose.Note for Java 26.4  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [创建 OneNote 文档 – 使用 Aspose.Note 加载笔记本](/note/java/onenote-notebook-operations/loading-notebook/)
 - [导出 OneNote 页面 – 使用 Java 将特定页面范围转换为 PDF](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [使用 PdfSaveOptions 将 OneNote 转换为 PDF（Aspose.Note）](/note/java/onenote-document-loading/load-pdf-save-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

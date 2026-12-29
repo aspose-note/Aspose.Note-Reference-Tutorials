@@ -9,10 +9,6 @@ url: /cs/java/onenote-text-manipulation/extract-text/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod OneNote na text pomocí Aspose.Note
 
 ## Úvod
@@ -143,10 +139,3 @@ Po absolvování tohoto tutoriálu nyní víte, jak **převést OneNote na text*
 **Poslední aktualizace:** 2026-03-08  
 **Testováno s:** Aspose.Note pro Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

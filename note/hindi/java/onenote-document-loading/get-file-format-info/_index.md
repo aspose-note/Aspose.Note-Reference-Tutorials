@@ -47,10 +47,6 @@ url: /hi/java/onenote-document-loading/get-file-format-info/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote फ़ॉर्मेट को Aspose.Note for Java के साथ कैसे पता करें
 
 ## परिचय
@@ -166,10 +162,3 @@ A: हाँ, आप `Document` ऑब्जेक्ट बनाते सम�
 - [Java के साथ OneNote फ़ाइल लोड करें: Aspose.Note का उपयोग करके OneNote दस्तावेज़ लोड करें](/note/java/onenote-document-loading/load-onenote-document/)
 - [Aspose.Note for Java के साथ OneNote पेज काउंट प्राप्त करें](/note/java/onenote-page-manipulation/get-page-count/)
 - [Aspose Java ट्यूटोरियल - OneNote में पेजों की जानकारी प्राप्त करें - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

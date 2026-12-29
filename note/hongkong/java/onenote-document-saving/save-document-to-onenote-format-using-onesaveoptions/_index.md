@@ -61,10 +61,6 @@ url: /zh-hant/java/onenote-document-saving/save-document-to-onenote-format-using
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何儲存 OneNote
 
 ## 簡介
@@ -169,10 +165,3 @@ A: 您可在 [Aspose website](https://forum.aspose.com/c/note/28) 上找到完�
 - [使用 Java 載入 OneNote 檔案：使用 Aspose.Note 載入 OneNote 文件](/note/java/onenote-document-loading/load-onenote-document/)
 - [使用 Aspose.Note – Java 偵測 OneNote 檔案格式](/note/java/onenote-document-loading/get-file-format-info/)
 - [將 onenote 轉換為 pdf – 使用 Aspose.Note 將筆記本轉換為 PDF](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /sv/net/tag-management/add-table-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till tabellnod med tagg i Aspose.Note
 
 ## Introduktion
@@ -143,9 +139,3 @@ S4: Ja, Aspose.Note tillhandahåller stöd för kryptering av OneNote-dokument f
 ### F5: Finns teknisk support tillgänglig för Aspose.Note-användare?
 
  S5: Ja, teknisk support tillhandahålls via Aspose-forumen[här](https://forum.aspose.com/c/note/28), där du kan söka hjälp från experter.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

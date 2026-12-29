@@ -7,10 +7,6 @@ weight: 13
 url: /ar/net/table-manipulation/extract-text-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من خلايا الجدول في Aspose.Note
 
 ## مقدمة
@@ -101,9 +97,3 @@ foreach (Table table in nodes)
 ### س5: هل Aspose.Note مناسب للاستخدام الشخصي والتجاري؟
 
 ج5: نعم، يوفر Aspose.Note خيارات ترخيص مناسبة للاستخدام الشخصي والتجاري، مما يوفر المرونة وقابلية التوسع.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

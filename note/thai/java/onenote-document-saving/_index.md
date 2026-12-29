@@ -53,10 +53,6 @@ url: /th/java/onenote-document-saving/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าความละเอียดภาพขณะบันทึก OneNote ด้วย Aspose.Note
 
 ## บทนำ
@@ -246,10 +242,3 @@ A: API การสตรีมของไลบรารีร่วมกั�
 - [วิธีส่งออกหน้าของ OneNote เป็นภาพ PNG ใน Java ด้วย Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [วิธีปรับค่าเกณฑ์เมื่อบันทึก OneNote เป็นภาพไบนารี](/note/java/onenote-document-saving/save-to-binary-image-using-fixed-threshold/)
 - [วิธีบันทึก OneNote ไปยังสตรีม – Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

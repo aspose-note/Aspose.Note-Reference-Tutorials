@@ -70,10 +70,6 @@ url: /nl/java/onenote-page-manipulation/push-current-page-version/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OneNote-pagina versie op te slaan – huidige pagina versie pushen in OneNote
 
 In deze tutorial leer je **hoe je een OneNote-pagina versie opslaat** door de huidige pagina versie te pushen met Aspose.Note for Java. Of je nu een audit trail nodig hebt voor compliance, een collaboratieve bewerkingsgeschiedenis, of een betrouwbare back‑upstrategie, de onderstaande stappen leiden je door het laden van een OneNote‑bestand, het toevoegen van geschiedenisvermeldingen, het klonen van de pagina en het programmatisch opslaan van de bijgewerkte versie.
@@ -192,10 +188,3 @@ A: Bezoek het [Aspose.Note forum](https://forum.aspose.com/c/note/28) voor commu
 - [Hoe onenote-pagina geschiedenis te wijzigen met Aspose.Note](/note/java/onenote-page-manipulation/modify-page-history/)
 - [OneNote-pagina achtergrond wijzigen – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Aspose Note Java: OneNote Document Manipulatie](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

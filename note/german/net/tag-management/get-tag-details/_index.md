@@ -7,10 +7,6 @@ weight: 14
 url: /de/net/tag-management/get-tag-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erhalten Sie Tag-Details in Aspose.Note-Dokumenten
 
 ## Einführung
@@ -109,9 +105,3 @@ A4: Ja, Aspose.Note bietet umfangreiche Anpassungsoptionen für Tags, einschlie�
 ### F5: Wo finde ich weitere Ressourcen und Support für Aspose.Note?
 
 A5: Sie können das Aspose.Note-Forum besuchen oder in der Dokumentation nachschlagen, um umfassende Anleitungen und Unterstützung zu erhalten.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

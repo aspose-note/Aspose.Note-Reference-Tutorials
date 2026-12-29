@@ -7,10 +7,6 @@ weight: 15
 url: /ko/net/note-manipulation/modify-page-history/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note에서 페이지 기록 수정
 
 ## 소개
@@ -100,10 +96,3 @@ A4: 예, 개발자는 .NET용 Aspose.Note 전용 Aspose 지원 포럼에서 지�
 ### Q5: 구매하기 전에 .NET용 Aspose.Note를 사용해 볼 수 있나요?
 
 A5: 물론 개발자는 .NET용 Aspose.Note의 무료 평가판을 사용하여 프로젝트에 대한 기능과 적합성을 평가할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /el/net/notebook-operations/convert-to-image-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή σημειωματάριων σε εικόνα (επίπεδη) στο Aspose Note .NET
 
 ## Εισαγωγή
@@ -99,9 +95,3 @@ A1: Ναι, το Aspose.Note για .NET είναι ικανό να χειρίζ
 ### Ε5: Πού μπορώ να βρω τεκμηρίωση για το Aspose.Note για .NET;
 
  A5: Μπορείτε να βρείτε την τεκμηρίωση[εδώ](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

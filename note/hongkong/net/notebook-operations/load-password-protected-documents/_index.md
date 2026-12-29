@@ -7,10 +7,6 @@ weight: 22
 url: /zh-hant/net/notebook-operations/load-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose Note .NET 中載入受密碼保護的文檔
 
 ## 介紹
@@ -83,9 +79,3 @@ A4：是的，您可以使用 Aspose.Note for .NET 為筆記本中的不同子�
 ### Q5：Aspose.Note for .NET 有試用版嗎？
 
  A5：是的，您可以存取 Aspose.Note for .NET 的免費試用版：[這裡](https://releases.aspose.com/)，讓您可以在購買前探索其功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

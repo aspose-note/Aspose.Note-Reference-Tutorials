@@ -7,10 +7,6 @@ weight: 20
 url: /hi/net/note-manipulation/working-with-page-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote दस्तावेज़ों में पृष्ठ संशोधन में महारत हासिल करना
 
 ## परिचय
@@ -118,9 +114,3 @@ A4: Aspose.Note को महत्वपूर्ण संख्या मे�
 ### Q5: क्या मैं Aspose.Note का उपयोग करके पृष्ठ संशोधनों को प्रबंधित करने की प्रक्रिया को स्वचालित कर सकता हूँ?
 
 A5: हां, Aspose.Note व्यापक एपीआई प्रदान करता है जो डेवलपर्स को पेज संशोधन से संबंधित कार्यों को स्वचालित करने, वर्कफ़्लो प्रक्रियाओं को सुव्यवस्थित करने की अनुमति देता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -108,10 +108,6 @@ url: /pl/java/licensing-java/manage-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać OneNote jako PDF z licencją rozliczaną według zużycia w Javie
 
 ## Wprowadzenie
@@ -254,10 +250,3 @@ Masz teraz kompletny, gotowy do produkcji przepływ pracy, aby **zapisać OneNot
 - [Licencjonowanie Aspose.Note w Javie – Jak monitorować kredyty](/note/java/licensing-java/)
 - [konwertuj onenote do pdf – Konwertuj notatnik do PDF przy użyciu Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 - [Konwertuj notatnik do PDF z opcjami w OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

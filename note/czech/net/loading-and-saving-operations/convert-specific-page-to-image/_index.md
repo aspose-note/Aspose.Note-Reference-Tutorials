@@ -54,10 +54,6 @@ url: /cs/net/loading-and-saving-operations/convert-specific-page-to-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod obrázku stránky OneNote pomocí Aspose.Note
 
 ## Úvod
@@ -199,13 +195,7 @@ Dodržením výše uvedených kroků můžete **convert onenote page image** do 
 **Testováno s:** Aspose.Note 23.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Převod poznámkových bloků na obrázek v Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
 - [Extrahování informací o stránce pomocí Aspose.Note pro .NET](/note/net/note-manipulation/extract-page-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -60,10 +60,6 @@ url: /ar/net/loading-and-saving-operations/save-doc-to-onenote-format/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء ملف OneNote برمجيًا باستخدام Aspose.Note
 
 ## مقدمة
@@ -167,11 +163,3 @@ doc.Save(dataDir + outputFile);
 - [إنشاء مستند نص غني باستخدام Aspose.Note لـ .NET](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
 - [إنشاء مستند OneNote وإرفاق ملف بالمسار باستخدام Aspose.Note API](/note/net/attachments/attach-file-by-path/)
 - [إنشاء مستند OneNote وإدراج صورة باستخدام Aspose.Note](/note/net/images/build-doc-insert-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

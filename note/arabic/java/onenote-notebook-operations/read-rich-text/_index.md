@@ -18,10 +18,6 @@ url: /ar/java/onenote-notebook-operations/read-rich-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من OneNote – قراءة النص المنسق من دفتر ملاحظات OneNote باستخدام Aspose.Note
 
 ## مقدمة
@@ -137,10 +133,3 @@ for (RichText richTextNode : allRichTextNodes) {
 **آخر تحديث:** 2026-04-24  
 **تم الاختبار مع:** Aspose.Note for Java 26.4  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

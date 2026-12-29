@@ -7,10 +7,6 @@ weight: 26
 url: /hi/net/notebook-operations/write-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET में पासवर्ड-संरक्षित दस्तावेज़ लिखें
 
 ## परिचय
@@ -96,9 +92,3 @@ A4: हाँ, .NET के लिए Aspose.Note आपके दस्ताव
 ### Q5: क्या .NET के लिए Aspose.Note के लिए तकनीकी सहायता उपलब्ध है?
 
  A5: हाँ, तकनीकी सहायता उपलब्ध है[Aspose.नोट फोरम](https://forum.aspose.com/c/note/28), जहां आप विशेषज्ञों से सहायता और मार्गदर्शन प्राप्त कर सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /th/java/licensing-java/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตรวจสอบเครดิตแบบเรียลไทม์ด้วย Aspose.Note สำหรับ Java
 
 ## บทนำ
@@ -172,10 +168,3 @@ A: No. The credit validation requires an online call to Aspose’s licensing ser
 - [แปลง OneNote เป็น PDF และจัดการใบอนุญาตแบบมีการวัดใน Java](/note/java/licensing-java/manage-metered-license/)
 - [โหลดไฟล์ OneNote ด้วย Java: ใช้ Aspose.Note เพื่อโหลดเอกสาร OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [แปลง OneNote เป็น PDF ด้วยการตั้งค่าหน้าโดยใช้ Aspose.Note สำหรับ Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

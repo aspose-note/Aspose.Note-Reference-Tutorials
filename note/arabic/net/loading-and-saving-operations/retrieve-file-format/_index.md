@@ -49,10 +49,6 @@ url: /ar/net/loading-and-saving-operations/retrieve-file-format/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية اكتشاف تنسيق ملف OneNote باستخدام Aspose.Note
 
 ## مقدمة
@@ -162,11 +158,3 @@ switch (document.FileFormat)
 - [كيفية تحميل مستندات OneNote باستخدام Aspose.Note لـ .NET](/note/net/loading-and-saving-operations/)
 - [استخراج النص من OneNote باستخدام Aspose.Note لـ .NET](/note/net/loading-and-saving-operations/extract-content/)
 - [حفظ المستند بتنسيق OneNote في Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

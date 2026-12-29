@@ -7,10 +7,6 @@ weight: 22
 url: /sv/net/notebook-operations/load-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda lösenordsskyddade dokument i Aspose Note .NET
 
 ## Introduktion
@@ -83,9 +79,3 @@ S4: Ja, du kan ställa in olika lösenord för olika underordnade dokument i en 
 ### F5: Finns det en testversion tillgänglig för Aspose.Note för .NET?
 
  S5: Ja, du kan komma åt en gratis testversion av Aspose.Note för .NET från[här](https://releases.aspose.com/), så att du kan utforska dess funktioner innan du gör ett köp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

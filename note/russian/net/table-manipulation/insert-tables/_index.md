@@ -7,10 +7,6 @@ weight: 16
 url: /ru/net/table-manipulation/insert-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка таблиц в документы Aspose.Note
 
 ## Введение
@@ -137,9 +133,3 @@ A4: Интеграция проста; просто добавьте ссылк�
 ### Вопрос 5: Предлагает ли Aspose.Note поддержку различных форматов файлов?
 
 О5: Да, Aspose.Note поддерживает различные форматы файлов, включая OneNote (ONE), PDF, HTML и форматы изображений для экспорта и импорта документов.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

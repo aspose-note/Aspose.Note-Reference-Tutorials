@@ -89,10 +89,6 @@ url: /ko/java/onenote-java-integration/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 경로로 OneNote 첨부하기
 
 ## 소개
@@ -283,15 +279,8 @@ dataDir = dataDir + "AttachFileByPath_out.one";
 doc.save(dataDir);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [OneNote 노트북 만들기 – Aspose.Note for Java를 사용한 작업](/note/java/onenote-notebook-operations/)
 - [OneNote 문서 Java 만들기 - 파일 첨부 및 아이콘 설정](/note/java/onenote-java-integration/attach-file-and-set-icon/)
 - [Aspose.Note를 사용해 OneNote 노트북을 스트림에 저장하는 방법](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

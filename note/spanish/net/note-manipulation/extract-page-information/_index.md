@@ -7,10 +7,6 @@ weight: 13
 url: /es/net/note-manipulation/extract-page-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraiga información de la página con Aspose.Note para .NET
 
 ## Introducción
@@ -109,9 +105,3 @@ R4: Sí, puede extraer, modificar y agregar archivos adjuntos usando Aspose.Note
 ### P5: ¿Dónde puedo encontrar más soporte y recursos para Aspose.Note para .NET?
 
  R5: Puede visitar el foro Aspose.Note para .NET[aquí](https://forum.aspose.com/c/note/28) para cualquier ayuda o consulta que pueda tener.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

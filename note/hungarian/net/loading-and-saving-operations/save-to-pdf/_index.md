@@ -7,10 +7,6 @@ weight: 26
 url: /hu/net/loading-and-saving-operations/save-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentse PDF-be az Aspose.Note-ban
 
 ## Bevezetés
@@ -39,7 +35,6 @@ using Aspose.Note.Saving;
 Most, hogy az előfeltételeket lefedtük, és a névtereket importáltuk, folytassuk a dokumentumok PDF-be mentését különböző oldalelrendezésekkel.
 
 ## 1. lépés: Mentse PDF-be a Letter Page Settings segítségével
-
 
 ```csharp
 public static void SaveToPdfUsingLetterPageSettings()
@@ -116,9 +111,3 @@ Ebben az oktatóanyagban megtanultuk, hogyan lehet dokumentumokat PDF formátumb
 ### 5. kérdés: További segítségre van szüksége?
 
  5. válasz: Nyugodtan tegyen fel kérdéseket, vagy kérjen támogatást az Aspose.Note fórumon[itt](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

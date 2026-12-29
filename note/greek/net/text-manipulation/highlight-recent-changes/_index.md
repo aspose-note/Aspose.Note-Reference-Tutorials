@@ -7,10 +7,6 @@ weight: 19
 url: /el/net/text-manipulation/highlight-recent-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επισημάνετε όλες τις πρόσφατες αλλαγές στο κείμενο Aspose.Note
 
 ## Εισαγωγή
@@ -76,9 +72,3 @@ Console.WriteLine("\nText's recent changes are highlighted successfully.");
 Απολύτως! Το Aspose.Note παρέχει ένα ευρύ φάσμα δυνατοτήτων για τη μορφοποίηση κειμένου, συμπεριλαμβανομένων των στυλ γραμματοσειρών, των μεγεθών και άλλων.
 ### Μπορώ να ενσωματώσω αυτήν τη λύση σε μια εφαρμογή web;
 Ναι, μπορείτε να ενσωματώσετε το Aspose.Note για .NET σε εφαρμογές web για να βελτιώσετε τις δυνατότητες επεξεργασίας εγγράφων.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

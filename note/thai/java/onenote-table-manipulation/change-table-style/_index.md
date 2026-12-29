@@ -61,10 +61,6 @@ url: /th/java/onenote-table-manipulation/change-table-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าสีพื้นหลังของแถวในตาราง OneNote – Aspose.Note
 
 ## บทนำ
@@ -193,11 +189,3 @@ A: คุณสามารถซื้อไลบรารีได้จา�
 - [ตั้งค่าสีพื้นหลังของเซลล์ใน OneNote - Aspose.Note](/note/java/onenote-table-manipulation/setting-cell-background-color/)
 - [ดึงข้อความแถวจากตารางในเอกสาร OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [แทรกแถวตาราง Java - เพิ่มโหนดตารางพร้อมแท็กใน OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

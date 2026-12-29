@@ -33,10 +33,6 @@ url: /hi/net/licensing/apply-license-embedded-resource/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # लाइसेंस को एम्बेड कैसे करें – एम्बेडेड रिसोर्स से Aspose.Note लाइसेंस लागू करें
 
 ## परिचय
@@ -138,17 +134,11 @@ A: आप Aspose.Note लाइसेंस [यहाँ](https://purchase.aspo
 **परीक्षित संस्करण:** Aspose.Note 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [पाथ से Aspose.Note लाइसेंस लागू करें](/note/net/licensing/apply-license-from-path/)
 - [FileStream का उपयोग करके Aspose.Note लाइसेंस लागू करें](/note/net/licensing/apply-license-using-filestream/)
 - [OneNote इंटीग्रेशन के लिए Aspose.Note लाइसेंसिंग में महारत हासिल करना](/note/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 license.SetLicense("Aspose.Note.lic");

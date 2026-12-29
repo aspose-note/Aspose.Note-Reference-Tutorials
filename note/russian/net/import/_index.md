@@ -70,10 +70,6 @@ url: /ru/net/import/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление PDF‑файлов – импорт в OneNote с помощью Aspose.Note
 
 ## Введение
@@ -162,8 +158,3 @@ A: Да, сгенерированные файлы .one полностью со�
 - [Импорт PDF‑документов в Aspose.Note](/note/net/import/import-pdf-documents/)
 - [Конвертация блокнотов в PDF в Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Манипуляция документами OneNote с Aspose.Note для .NET](/note/net/loading-and-saving-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

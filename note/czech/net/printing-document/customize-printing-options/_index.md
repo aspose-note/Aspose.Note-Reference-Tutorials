@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/printing-document/customize-printing-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobte si tisk pomocí Aspose.Note Print Options
 
 ## Úvod
@@ -101,9 +97,3 @@ Odpověď 4: Aspose.Note podporuje tisk na široké škále tiskáren kompatibil
 ### Q5: Mohu automatizovat tiskové úlohy pomocí Aspose.Note?
 
 Odpověď 5: Ano, Aspose.Note umožňuje vývojářům automatizovat tiskové úlohy integrací možností tisku do jejich aplikací .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

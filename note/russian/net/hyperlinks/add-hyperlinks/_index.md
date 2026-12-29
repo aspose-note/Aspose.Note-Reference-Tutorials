@@ -16,10 +16,6 @@ url: /ru/net/hyperlinks/add-hyperlinks/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить гиперссылку в документы Aspose.Note
 
 ## Введение
@@ -168,10 +164,3 @@ A: Библиотека работает с OneNote 2010 и новее, вклю
 **Последнее обновление:** 2026-04-03  
 **Тестировано с:** Aspose.Note for .NET 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

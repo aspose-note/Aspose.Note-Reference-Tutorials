@@ -41,10 +41,6 @@ url: /zh-hant/java/onenote-page-manipulation/get-revisions-of-pages/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 取得 OneNote 頁面修改時間
 
 ## 介紹
@@ -176,11 +172,3 @@ for (Page pageRevision : revisions) {
 - [Aspose Java 教學 - 取得 OneNote 頁面資訊 - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [aspose.note 頁面修訂教學 – 取得 OneNote 頁面修訂](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [追蹤變更 OneNote – 使用 Aspose.Note 管理頁面修訂](/note/java/onenote-page-manipulation/working-with-page-revisions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

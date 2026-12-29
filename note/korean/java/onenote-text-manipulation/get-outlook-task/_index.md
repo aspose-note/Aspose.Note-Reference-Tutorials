@@ -9,10 +9,6 @@ url: /ko/java/onenote-text-manipulation/get-outlook-task/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote Outlook 작업에서 작업 추출하는 방법
 
 ## Introduction
@@ -130,10 +126,3 @@ A: 임시 라이선스는 [here](https://purchase.aspose.com/temporary-license/)
 **Last Updated:** 2026-03-27  
 **Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

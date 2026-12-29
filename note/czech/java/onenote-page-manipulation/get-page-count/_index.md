@@ -66,10 +66,6 @@ url: /cs/java/onenote-page-manipulation/get-page-count/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání počtu stránek OneNote pomocí Aspose.Note pro Java API
 
 ## Úvod
@@ -183,11 +179,3 @@ A: Ano, iterujte přes `doc.getChildNodes(Page.class)` a pro každou stránku za
 - [Aspose Java Tutoriál – Získání informací o stránkách v OneNote – Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [aspose.note tutoriál revizí stránek – Získání revizí stránek v OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [Export stránek OneNote – Převod konkrétního rozsahu stránek do PDF pomocí Javy](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /zh/java/onenote-document-loading/create-password-protected-onenote/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 对 OneNote 文档进行密码保护
 
 在本教程中，您将学习如何使用 Java 和 Aspose.Note 库 **对 OneNote** 文件进行密码保护。无论是存放机密会议纪要、财务计划还是个人研究，添加密码都能为笔记本提供额外的加密层，防止未授权的人员打开笔记本。我们将一步步演示——从安装 SDK 到保存加锁笔记本——帮助您在十分钟内完成 OneNote 笔记本的安全加固。
@@ -150,11 +146,3 @@ document.save(dataDir + "CreatePasswordProtected_out.one", saveOptions);
 - [加载受密码保护的 OneNote 文档 – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [创建笔记本对象 Java – 使用选项加载 OneNote 文件 - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [创建 OneNote 笔记本 – 使用 Aspose.Note for Java 进行操作](/note/java/onenote-notebook-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

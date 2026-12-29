@@ -66,10 +66,6 @@ url: /tr/java/onenote-page-manipulation/modify-page-history/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote sayfa geçmişini Aspose.Note ile nasıl değiştirilir
 
 ## Hızlı Yanıtlar
@@ -210,15 +206,8 @@ Evet, yardım ve örnek paylaşımı için [Aspose.Note forumunu](https://forum.
 **Test Edilen Versiyon:** Aspose.Note for Java 24.11 (yazım zamanındaki en son sürüm)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [aspose.note sayfa revizyonları öğreticisi – OneNote'ta Sayfa Revizyonlarını Al](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [OneNote Sayfa Sürümünü Kaydetme – Mevcut Sayfa Sürümünü OneNote'a İtme - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [onenote değişikliklerini izleme – Aspose.Note ile Sayfa Revizyonlarını Yönet](/note/java/onenote-page-manipulation/working-with-page-revisions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

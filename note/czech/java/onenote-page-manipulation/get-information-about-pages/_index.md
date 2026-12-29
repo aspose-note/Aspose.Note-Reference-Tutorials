@@ -67,10 +67,6 @@ url: /cs/java/onenote-page-manipulation/get-information-about-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podrobnosti stránky Aspose Note – Java tutoriál pro OneNote
 
 ## Úvod
@@ -192,10 +188,3 @@ Právě jste dokončili **aspose java tutorial**, který extrahuje podrobné **a
 - [Jak získat čas poslední úpravy stránek OneNote – Aspose.Note](/note/java/onenote-page-manipulation/get-revisions-of-pages/)
 - [Získat počet stránek OneNote pomocí Aspose.Note pro Java](/note/java/onenote-page-manipulation/get-page-count/)
 - [Extrahovat text ze stránky v OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

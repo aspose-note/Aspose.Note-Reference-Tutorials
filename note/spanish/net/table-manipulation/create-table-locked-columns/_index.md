@@ -7,10 +7,6 @@ weight: 12
 url: /es/net/table-manipulation/create-table-locked-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear tabla con columnas bloqueadas usando Aspose.Note
 
 ## Introducción
@@ -153,9 +149,3 @@ R4: Sí, puede acceder al soporte técnico a través del[Foro Aspose.Note](https
 ### P5: ¿Puedo probar Aspose.Note para .NET antes de comprarlo?
 
  R5: Sí, puede descargar una versión de prueba gratuita de Aspose.Note para .NET desde[aquí](https://releases.aspose.com/) para evaluar sus características y compatibilidad con sus requerimientos.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

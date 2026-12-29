@@ -7,10 +7,6 @@ weight: 14
 url: /net/table-manipulation/extract-text-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Table Rows in Aspose.Note
 
 ## Introduction
@@ -104,10 +100,3 @@ A4: Yes, technical support is provided via the [Aspose.Note forum](https://forum
 ### Q5: Can I try Aspose.Note for .NET before purchasing?
 
 A5: Certainly, you can avail of a free trial from the [release page](https://releases.aspose.com/) to explore its features and capabilities.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

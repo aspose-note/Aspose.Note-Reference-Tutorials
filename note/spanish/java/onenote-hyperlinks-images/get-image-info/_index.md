@@ -76,10 +76,6 @@ url: /es/java/onenote-hyperlinks-images/get-image-info/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo obtener dimensiones de imagen Java desde OneNote
 
 ## Introducción
@@ -252,10 +248,3 @@ Al seguir los pasos descritos arriba, puede obtener eficientemente **cómo obten
 - [Cómo extraer imágenes de un documento OneNote usando Java](/note/java/onenote-hyperlinks-images/extract-images/)
 - [Cómo exportar una página de OneNote a imagen PNG en Java usando Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Convertir cuaderno a imagen en OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

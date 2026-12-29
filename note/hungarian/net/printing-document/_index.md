@@ -7,10 +7,6 @@ weight: 28
 url: /hu/net/printing-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A OneNote-nyomtatás elsajátítása az Aspose.Note for .NET segítségével
 
 ## Bevezetés
@@ -55,9 +51,3 @@ Miután megismerte a nyomtatási beállításokat, merüljön el a OneNote-dokum
 Ismerje meg, hogyan nyomtathat ki OneNote-dokumentumokat az Aspose.Note for .NET használatával. Lépésről lépésre útmutató a .NET-alkalmazásokba való zökkenőmentes integrációhoz.
 ### [Testreszabhatja a nyomtatást az Aspose.Note nyomtatási beállításaival](./customize-printing-options/)
 Ismerje meg, hogyan szabhatja testre a dokumentumnyomtatást az Aspose.Note for .NET segítségével. Finomítsa a beállításokat az optimális nyomatok érdekében.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

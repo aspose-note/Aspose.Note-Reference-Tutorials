@@ -50,10 +50,6 @@ url: /th/net/licensing/apply-license-using-filestream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เริ่มต้นวัตถุใบอนุญาต Aspose.Note ด้วย FileStream
 
 ## บทนำ
@@ -157,14 +153,8 @@ A: มี, ใบอนุญาตชั่วคราวพร้อมให
 **ทดสอบด้วย:** Aspose.Note 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [ใช้ใบอนุญาต Aspose.Note จากทรัพยากรที่ฝังอยู่](/note/net/licensing/apply-license-embedded-resource/)
 - [เชี่ยวชาญการให้ใบอนุญาต Aspose.Note สำหรับการรวม OneNote](/note/net/licensing/)
 - [การให้ใบอนุญาตแบบตามการใช้งานกับ Aspose.Note](/note/net/licensing/metered-licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

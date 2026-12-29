@@ -38,10 +38,6 @@ url: /fr/java/onenote-table-manipulation/get-cell-text-from-row/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir un tableau en tableau texte brut dans OneNote (Java)
 
 ## Introduction
@@ -167,12 +163,3 @@ R : Explorez la documentation d’Aspose.Note pour une multitude de documents 
 - [Extract Row Text from Table in OneNote Document - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Extract Text From Table in OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-text-from-table/)
 - [Extract All Text in OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

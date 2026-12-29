@@ -7,10 +7,6 @@ weight: 12
 url: /ja/net/notebook-operations/convert-to-image-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET でノートブックを画像 (フラット化) に変換する
 
 ## 導入
@@ -99,9 +95,3 @@ A1: はい、Aspose.Note for .NET は複雑なノートブックを効率的に�
 ### Q5: Aspose.Note for .NET のドキュメントはどこで見つけられますか?
 
  A5: ドキュメントは見つかります。[ここ](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

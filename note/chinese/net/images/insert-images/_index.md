@@ -12,10 +12,6 @@ url: /zh/net/images/insert-images/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中向 Aspose.Note 文档插入图像
 
 ## 介绍
@@ -147,9 +143,3 @@ A: 确保源图像分辨率足够，并避免将其放大超过原始尺寸。
 **最后更新：** 2026-05-05  
 **测试环境：** Aspose.Note 23.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

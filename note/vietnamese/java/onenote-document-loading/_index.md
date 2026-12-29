@@ -56,10 +56,6 @@ url: /vi/java/onenote-document-loading/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu OneNote dưới dạng HTML, tạo tệp được bảo vệ bằng mật khẩu và tải hoặc chuyển đổi tài liệu trong Java
 
 Nếu bạn là một nhà phát triển Java đang tìm kiếm **how to save onenote** dưới dạng HTML, bảo vệ chúng bằng mật khẩu, hoặc chuyển đổi các trang sang PDF và hình ảnh, hướng dẫn này cung cấp cho bạn một quy trình đầy đủ, từng bước. Bạn sẽ hiểu tại sao mỗi lời gọi API quan trọng, xem mã chính xác bạn cần, và khám phá các sub‑tutorial liên quan cho mọi quy trình làm việc — từ việc tải sổ OneNote 2007 cổ điển đến xuất một trang duy nhất dưới dạng PNG độ phân giải cao.
@@ -231,10 +227,3 @@ A: Lưu tài liệu bằng `SaveFormat.HTML` và đặt `HtmlSaveOptions.embedRe
 
 - [Cách lưu tài liệu OneNote với Aspose.Note cho Java](/note/java/onenote-document-saving/)
 - [Cách lưu OneNote dưới dạng hình PNG với Aspose.Note cho Java](/note/java/onenote-document-loading/convert-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

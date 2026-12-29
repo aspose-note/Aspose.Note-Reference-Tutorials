@@ -7,10 +7,6 @@ weight: 12
 url: /it/net/notebook-operations/convert-to-image-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti taccuini in immagini (appiattiti) in Aspose Note .NET
 
 ## introduzione
@@ -99,9 +95,3 @@ A1: Sì, Aspose.Note per .NET è in grado di gestire notebook complessi in modo 
 ### Q5: Dove posso trovare la documentazione per Aspose.Note per .NET?
 
  A5: È possibile trovare la documentazione[Qui](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

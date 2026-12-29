@@ -10,10 +10,6 @@ url: /th/java/onenote-notebook-operations/convert-notebook-to-flattened-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำให้ Notebook แบนราบ – แปลง OneNote เป็น PNG
 
 ## Introduction
@@ -156,10 +152,3 @@ A5: คุณสามารถหาแหล่งสนับสนุนแ�
 **อัปเดตล่าสุด:** 2025-12-25  
 **ทดสอบกับ:** Aspose.Note for Java 26.4  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

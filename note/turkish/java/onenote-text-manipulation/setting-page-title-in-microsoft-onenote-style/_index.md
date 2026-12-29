@@ -53,10 +53,6 @@ url: /tr/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote sayfası oluşturmayı başlıkla otomatikleştirme
 
 ## Giriş
@@ -192,11 +188,3 @@ C: `RichText` nesnesinin `LanguageId` özelliğini ayarlayarak başlığa atamad
 - [Java ile OneNote Belgesi Oluşturma – Aspose Note Java Eğitimi](/note/java/onenote-document-manipulation/)
 - [Aspose.Note for Java ile OneNote'a Tablo Ekle](/note/java/onenote-table-manipulation/compose-table/)
 - [Aspose.Note for Java ile Sayfa Ayarlarını Kullanarak OneNote'u PDF'e Dönüştür](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

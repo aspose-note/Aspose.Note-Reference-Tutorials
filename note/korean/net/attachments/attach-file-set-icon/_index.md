@@ -15,10 +15,6 @@ url: /ko/net/attachments/attach-file-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note에서 사용자 정의 아이콘 설정 및 파일 첨부
 
 ## 소개
@@ -171,10 +167,3 @@ A: Aspose.Note 자체에 강제 제한은 없지만, 매우 큰 파일은 메모
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

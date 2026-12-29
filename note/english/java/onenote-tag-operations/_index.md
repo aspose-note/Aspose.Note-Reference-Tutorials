@@ -47,10 +47,6 @@ schemas:
     answer: Java 8 or higher is supported.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Tags to OneNote – Create Tagged OneNote Document
 
 ## Introduction
@@ -164,15 +160,8 @@ A: Retrieve the node’s tag collection, remove the unwanted tag, and save the d
 **Tested With:** Aspose.Note for Java (latest)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Add Tag in OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-tag/)
 - [Add Text Node with Tag in OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Add Tag to Image in OneNote with Aspose.Note – Java](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

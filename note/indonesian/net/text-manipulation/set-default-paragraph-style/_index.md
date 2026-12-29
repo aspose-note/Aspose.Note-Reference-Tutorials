@@ -7,10 +7,6 @@ weight: 24
 url: /id/net/text-manipulation/set-default-paragraph-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tetapkan Gaya Paragraf Default di Aspose.Note
 
 ## Perkenalan
@@ -86,9 +82,3 @@ Ya, Anda dapat membuat beberapa kerangka atau halaman dengan gaya paragraf defau
 Ya, Aspose.Note diperbarui secara berkala untuk memastikan kompatibilitas dengan kerangka .NET terbaru.
 ### Apakah lisensi sementara tersedia untuk Aspose.Note?
  Ya, Anda bisa mendapatkan lisensi sementara untuk Aspose.Note dari[Di Sini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

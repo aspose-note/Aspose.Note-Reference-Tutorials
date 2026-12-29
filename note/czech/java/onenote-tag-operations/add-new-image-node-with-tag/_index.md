@@ -79,10 +79,6 @@ url: /cs/java/onenote-tag-operations/add-new-image-node-with-tag/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení obrázku do OneNote a přidání značky pomocí Aspose.Note – Java
 
 ## Úvod
@@ -265,11 +261,3 @@ Ovládnutí Aspose.Note pro Java otevírá vzrušující možnosti v manipulaci 
 - [Jak přidat obrázek do OneNote pomocí Java – Vytvořit dokument a vložit obrázek](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [Jak uložit OneNote jako PDF s Aspose.Note pro Java](/note/java/onenote-document-loading/load-save-format/)
 - [Vložit řádek tabulky Java – Přidat uzel tabulky se značkou v OneNote – Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

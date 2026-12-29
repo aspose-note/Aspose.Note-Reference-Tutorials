@@ -48,10 +48,6 @@ url: /vi/java/onenote-tag-operations/add-tag/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm thẻ onenote và tạo dàn mục trong OneNote
 
 ## Giới thiệu
@@ -204,11 +200,3 @@ A: Hoàn toàn có thể. Gọi `richText.getTags().add()` nhiều lần với c
 - [Thêm Thẻ vào OneNote – Tạo Tài liệu OneNote có Thẻ với Aspose.Note](/note/java/onenote-tag-operations/)
 - [Cách tạo tài liệu OneNote - Thêm Nút Văn bản với Thẻ bằng Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Tạo Mẫu Ghi chú Cuộc họp với Aspose.Note cho Java – Tạo Dàn mục trong OneNote](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

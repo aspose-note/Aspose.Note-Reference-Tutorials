@@ -71,10 +71,6 @@ url: /hu/java/onenote-page-manipulation/push-current-page-version/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a OneNote oldal verzióját – az aktuális oldal verziójának feltöltése a OneNote-ban
 
 Ebben az útmutatóban megtanulja, hogyan **hogyan mentse el a OneNote oldal verzióját** az aktuális oldal verziójának feltöltésével az Aspose.Note for Java segítségével. Akár audit nyomvonalra van szüksége a megfelelőséghez, akár együttműködő szerkesztési előzményre, vagy megbízható biztonsági mentési stratégiára, az alábbi lépések végigvezetik a OneNote fájl betöltésén, a történetbejegyzések hozzáadásán, az oldal klónozásán és a frissített verzió programozott mentésén.
@@ -193,10 +189,3 @@ A: Látogassa meg az [Aspose.Note fórumot](https://forum.aspose.com/c/note/28) 
 - [Hogyan módosítsuk a OneNote oldal történetét az Aspose.Note segítségével](/note/java/onenote-page-manipulation/modify-page-history/)
 - [OneNote oldal háttérszínének módosítása – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Aspose Note Java: OneNote dokumentum manipuláció](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

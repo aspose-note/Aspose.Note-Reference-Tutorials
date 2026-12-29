@@ -8,10 +8,6 @@ url: /java/onenote-image-alternative-text/add-alternative-text-to-image/
 date: 2026-03-21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create OneNote Document & Add Alt Text to Images in Java
 
 ## Introduction
@@ -170,10 +166,3 @@ By following this guide you now know **how to create OneNote document**, **appen
 **Last Updated:** 2025-12-23  
 **Tested With:** Aspose.Note for Java 26.4  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /nl/java/onenote-document-loading/check-document-encrypted/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controleer of OneNote-document versleuteld is – Java  
 
 ## Inleiding  
@@ -189,18 +185,12 @@ In deze gids hebben we **hoe je OneNote‑versleuteling controleert** gedemonstr
 **Getest met:** Aspose.Note 26.4 for Java  
 **Auteur:** Aspose  
 
-
-
 ## Gerelateerde tutorials
 
 - [OneNote‑document maken – Notitieblok laden met Aspose.Note](/note/java/onenote-notebook-operations/loading-notebook/)
 - [OneNote met wachtwoord beveiligen met Aspose.Note voor Java](/note/java/onenote-notebook-operations/write-password-protected-document/)
 - [Aspose Note bestandsformaat‑info ophalen uit OneNote met Java](/note/java/onenote-document-loading/get-file-format-info/)
 
-
-
-
-
 ```java
 import com.aspose.note.Document;
 import com.aspose.note.LoadOptions;
@@ -216,10 +206,3 @@ import java.io.FileInputStream;
 import java.io.IOException;
 import java.nio.file.Paths;
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

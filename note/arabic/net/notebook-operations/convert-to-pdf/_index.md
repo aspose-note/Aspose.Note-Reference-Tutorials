@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/notebook-operations/convert-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل دفاتر الملاحظات إلى PDF في Aspose Note .NET
 
 ## مقدمة
@@ -92,9 +88,3 @@ notebook.Save(dataDir);
 ### س5: هل يمكنني تجربة Aspose.Note لـ .NET قبل الشراء؟
 
 ج5: نعم، يمكنك استكشاف إمكانيات Aspose.Note لـ .NET عن طريق تنزيل نسخة تجريبية مجانية من موقع الويب.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

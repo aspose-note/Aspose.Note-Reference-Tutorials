@@ -48,10 +48,6 @@ url: /id/java/onenote-document-loading/load-onenote-document/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memuat file OneNote dengan Java menggunakan Aspose.Note
 
 ## Jawaban Cepat
@@ -150,11 +146,3 @@ A: Ya, berikan kata sandi ke konstruktor `Document` atau gunakan overload metode
 - [Buat Objek Notebook Java – Memuat File OneNote dengan Opsi - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Muat Dokumen OneNote yang Dilindungi Kata Sandi – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Simpan OneNote ke Stream dengan Aspose.Note – Panduan Java](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

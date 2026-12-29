@@ -7,10 +7,6 @@ weight: 12
 url: /net/tag-management/add-text-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Text Node with Tag in Aspose.Note
 
 ## Introduction
@@ -113,10 +109,3 @@ A4: Yes, Aspose.Note for .NET supports document encryption to ensure data securi
 ### Q5: Where can I find more resources and support for Aspose.Note for .NET?
 
 A5: You can explore the [Aspose.Note for .NET documentation](https://reference.aspose.com/note/net/) and seek assistance from the [Aspose.Note forum](https://forum.aspose.com/c/note/28).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -77,10 +77,6 @@ url: /ko/java/onenote-document-saving/save-document-to-onenote-format/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 형식으로 문서 저장 – onenote 저장 방법
 
 ## 소개
@@ -220,11 +216,3 @@ doc.save(dataDir + "SaveDocToOneNoteFormat_out.one");
 - [save onenote java: OneSaveOptions를 사용한 OneNote 문서 저장 - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [SaveFormat을 사용한 Java OneNote 문서 저장 – Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-saveformat/)
 - [OneNote PDF를 스트림으로 저장 - Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

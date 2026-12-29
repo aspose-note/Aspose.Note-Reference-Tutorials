@@ -56,10 +56,6 @@ url: /ru/net/loading-and-saving-operations/create-doc-with-rich-text/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание документа с форматированным текстом с помощью Aspose.Note для .NET
 
 ## Введение  
@@ -324,11 +320,3 @@ doc.Save(dataDir);
 - [Создать документ с заголовком страницы в Aspose.Note](/note/net/loading-and-saving-operations/create-doc-with-page-title/)
 - [Сохранить документ в формате OneNote в Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Манипуляция текстом в OneNote с помощью Aspose.Note для .NET](/note/net/text-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

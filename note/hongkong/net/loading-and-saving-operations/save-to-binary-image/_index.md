@@ -68,10 +68,6 @@ url: /zh-hant/net/loading-and-saving-operations/save-to-binary-image/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 將筆記轉換為 PNG
 
 ## 介紹
@@ -202,11 +198,3 @@ oneFile.Save(outputFilePath, saveOptions);
 - [使用 Aspose.Note 轉換 OneNote 頁面影像](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [在 Aspose Note .NET 中將筆記本轉換為影像](/note/net/notebook-operations/convert-to-image/)
 - [在 Aspose Note .NET 中使用選項將筆記本轉換為影像](/note/net/notebook-operations/convert-to-image-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

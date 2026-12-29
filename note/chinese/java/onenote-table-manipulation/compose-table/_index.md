@@ -31,10 +31,6 @@ url: /zh/java/onenote-table-manipulation/compose-table/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note for Java 将表格添加到 OneNote
 
 ## 简介
@@ -160,10 +156,3 @@ d.save(Paths.get(dataDir, "ComposeTable_out.one").toString());
 - [在 OneNote 中更改表格样式 - Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [使用 Aspose.Note (Java) 将 OneNote 表格转换为文本](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [在 OneNote 中使用标签添加新表格节点 - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

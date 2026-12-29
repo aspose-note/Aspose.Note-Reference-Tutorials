@@ -50,10 +50,6 @@ url: /de/java/onenote-notebook-operations/retrieve-documents-from-onenote-notebo
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote‑Seiten programmgesteuert abrufen – Aspose.Note Java
 
 ## Einführung
@@ -171,12 +167,3 @@ A: Die Aspose.Note‑Dokumentation und das offizielle Beispiel‑Repository enth
 - [Aspose Java Tutorial – Informationen zu Seiten in OneNote erhalten – Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [Wie man eine OneNote‑Seite in ein PNG‑Bild in Java mit Aspose.Note exportiert](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Bestimmte Seiten als PDF in OneNote speichern – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

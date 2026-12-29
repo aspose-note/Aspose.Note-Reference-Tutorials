@@ -74,10 +74,6 @@ url: /ru/java/onenote-document-loading/convert-to-pdf/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация OneNote в PDF – руководство Java с Aspose.Note
 
 ## Введение
@@ -204,15 +200,8 @@ A: Бесплатная пробная версия доступна для ск
 **Тестировано с:** Aspose.Note for Java 26.4  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создание документа OneNote – загрузка записной книжки с Aspose.Note](/note/java/onenote-notebook-operations/loading-notebook/)
 - [Экспорт страниц OneNote – конвертация диапазона страниц в PDF с Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [Конвертация OneNote в PDF с Aspose.Note с использованием PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

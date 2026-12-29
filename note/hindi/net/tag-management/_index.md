@@ -7,12 +7,7 @@ weight: 30
 url: /hi/net/tag-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET टैग प्रबंधन ट्यूटोरियल के लिए Aspose.Note
-
 
 ## परिचय
 
@@ -55,9 +50,3 @@ url: /hi/net/tag-management/
 .NET के लिए Aspose.Note का उपयोग करके प्रोग्रामेटिक रूप से Microsoft OneNote फ़ाइलों में हेरफेर करना सीखें। टैग के साथ कुशलतापूर्वक प्रोजेक्ट खोलें और बंद करें।
 ### [Aspose.Note में टैग के साथ रिपोर्टिंग](./reporting-tags/)
 .NET के लिए Aspose.Note का उपयोग करके डिजिटल दस्तावेज़ों से व्यावहारिक रिपोर्ट तैयार करना सीखें। चरण-दर-चरण मार्गदर्शिका प्रदान की गई.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

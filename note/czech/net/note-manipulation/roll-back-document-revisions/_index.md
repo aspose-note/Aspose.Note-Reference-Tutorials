@@ -7,10 +7,6 @@ weight: 18
 url: /cs/net/note-manipulation/roll-back-document-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vrátit zpět revize v dokumentech Aspose.Note
 
 ## Úvod
@@ -105,9 +101,3 @@ A4: Ano, můžete integrovat funkci vrácení zpět do svých aplikací a automa
 ### Otázka 5: Poskytuje Aspose.Note podporu, pokud během procesu vrácení zpět zaznamenám nějaké problémy?
 
  A5: Ano, Aspose poskytuje vyhrazenou podporu prostřednictvím svých fór. Můžete navštívit[Aspose.Note fórum](https://forum.aspose.com/c/note/28) pro pomoc.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

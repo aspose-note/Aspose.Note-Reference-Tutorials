@@ -67,10 +67,6 @@ url: /zh/net/loading-and-saving-operations/consequent-export-operations/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note 将 OneNote 保存为 PDF
 
 ## 介绍
@@ -202,10 +198,3 @@ doc.Save(dataDir + "ConsequentExportOperations_out.bmp");
 - [在 Aspose.Note 中保存为 PDF](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [在 Aspose.Note 中将页面范围保存为 PDF](/note/net/loading-and-saving-operations/save-range-pages-as-pdf/)
 - [在 Aspose Note .NET 中将笔记本转换为 PDF](/note/net/notebook-operations/convert-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

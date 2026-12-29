@@ -7,12 +7,7 @@ weight: 27
 url: /ko/net/note-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Note를 사용하여 OneNote 통합 마스터하기
-
 
 ## 소개
 
@@ -75,9 +70,3 @@ C#을 사용하여 Aspose.Note 문서의 페이지 수를 계산하는 방법을
 단계별 가이드를 통해 C# 프로그래밍 언어를 사용하여 Aspose.Note 문서에서 페이지의 배경색을 설정하는 방법을 알아보세요.
 ### [페이지 개정 작업 - Aspose.Note 팁](./working-with-page-revisions/)
 Aspose.Note를 사용하여 Microsoft OneNote 페이지 개정을 관리하는 방법을 알아보세요. .NET 애플리케이션의 원활한 통합 및 버전 제어를 위한 단계별 가이드입니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

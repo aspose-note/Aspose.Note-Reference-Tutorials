@@ -42,10 +42,6 @@ url: /ru/java/onenote-hyperlinks-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Гиперссылки и изображения в OneNote
 
 ## Введение
@@ -145,15 +141,8 @@ A: Одно изображение может содержать только о
 **Тестировано с:** Aspose.Note for Java 26.4  
 **Автор:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебники
 
 - [Сохранить OneNote как PDF и добавить гиперссылку в OneNote с Java](/note/java/onenote-hyperlinks-images/add-hyperlink/)
 - [Как добавить изображение в OneNote с помощью Java – Создание документа и вставка изображения](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [Извлечение изображений из OneNote с помощью Document Visitor — Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

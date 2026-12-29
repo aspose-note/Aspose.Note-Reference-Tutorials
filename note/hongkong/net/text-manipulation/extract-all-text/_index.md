@@ -7,10 +7,6 @@ weight: 16
 url: /zh-hant/net/text-manipulation/extract-all-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 的 OneNote 文字擷取指南
 
 ## 介紹
@@ -61,9 +57,3 @@ Console.WriteLine(text);
 答：不需要，Aspose.Note for .NET 可以無限制地處理不同大小的文件。
 ### Q：從大型文件中提取文字時是否有任何效能考量？
 答：Aspose.Note for .NET 針對效能進行了最佳化，即使從大型文件中也能確保高效率的文字擷取。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ url: /ar/net/loading-and-saving-operations/create-doc-with-rich-text/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند نص غني باستخدام Aspose.Note لـ .NET
 
 ## مقدمة  
@@ -325,10 +321,3 @@ doc.Save(dataDir);
 - [إنشاء مستند مع عنوان صفحة في Aspose.Note](/note/net/loading-and-saving-operations/create-doc-with-page-title/)
 - [حفظ المستند بتنسيق OneNote في Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [معالجة النص في OneNote باستخدام Aspose.Note لـ .NET](/note/net/text-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

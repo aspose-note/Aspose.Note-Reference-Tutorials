@@ -7,10 +7,6 @@ weight: 15
 url: /pl/net/tag-management/open-close-projects-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otwieraj i zamykaj projekty za pomocą tagów w Aspose.Note
 
 ## Wstęp
@@ -118,9 +114,3 @@ O1: Aspose.Note obsługuje Microsoft OneNote 2010 i nowsze wersje.
 ### P5: Gdzie mogę uzyskać wsparcie dla Aspose.Note?
 
  O5: Aby uzyskać pomoc, możesz odwiedzić stronę Aspose.Note[forum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

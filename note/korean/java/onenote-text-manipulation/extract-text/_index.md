@@ -9,10 +9,6 @@ url: /ko/java/onenote-text-manipulation/extract-text/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note를 사용하여 OneNote를 텍스트로 변환하기
 
 ## Introduction
@@ -141,10 +137,3 @@ A: `getStyle()` 메서드를 사용해 스타일이나 계층 구조별로 `Rich
 **마지막 업데이트:** 2026-03-08  
 **테스트 환경:** Aspose.Note for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

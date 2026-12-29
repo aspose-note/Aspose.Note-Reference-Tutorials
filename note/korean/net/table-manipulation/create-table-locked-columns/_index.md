@@ -7,10 +7,6 @@ weight: 12
 url: /ko/net/table-manipulation/create-table-locked-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note를 사용하여 잠긴 열이 있는 테이블 만들기
 
 ## 소개
@@ -153,9 +149,3 @@ A4: 예, 다음을 통해 기술 지원을 받을 수 있습니다.[Aspose.Note 
 ### Q5: 구매하기 전에 Aspose.Note for .NET을 사용해 볼 수 있나요?
 
  A5: 예, 다음에서 .NET용 Aspose.Note의 무료 평가판을 다운로드할 수 있습니다.[여기](https://releases.aspose.com/) 기능과 요구 사항과의 호환성을 평가합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

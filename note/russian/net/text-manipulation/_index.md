@@ -7,12 +7,7 @@ weight: 31
 url: /ru/net/text-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Манипулирование текстом в OneNote с помощью Aspose.Note для .NET
-
 
 ## Введение
 
@@ -116,9 +111,3 @@ url: /ru/net/text-manipulation/
 Изучите возможности Aspose.Note для .NET с помощью нашего пошагового руководства по настройке стилей абзацев по умолчанию. Совершенствуйте свои навыки работы с документами без особых усилий.
 ### [Установите язык проверки текста в Aspose.Note](./set-proofing-language-text/)
 Откройте для себя мощные возможности управления текстом с помощью Aspose.Note для .NET. Легко настройте язык проверки с помощью пошаговых инструкций. Улучшите свои .NET-проекты прямо сейчас!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

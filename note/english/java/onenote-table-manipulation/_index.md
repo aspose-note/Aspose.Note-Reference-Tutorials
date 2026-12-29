@@ -36,10 +36,6 @@ schemas:
       code snippet demonstrating the `Table.setLockedColumns(true)` method.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # programmatically create onenote table – OneNote Table Manipulation
 
 ## Introduction
@@ -138,15 +134,8 @@ A: Yes, the “Create Table with Locked Columns” tutorial includes a ready‑t
 **Tested With:** Aspose.Note for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Compose Table in OneNote - Aspose.Note](/note/java/onenote-table-manipulation/compose-table/)
 - [Change Table Style in OneNote - Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [Create Table with Locked Columns in OneNote - Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

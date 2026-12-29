@@ -48,10 +48,6 @@ url: /zh-hant/java/onenote-document-loading/create-password-protected-onenote/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 為 OneNote 文件設定密碼保護
 
 在本教學中，您將學會使用 Java 以及 Aspose.Note 函式庫 **為 OneNote** 檔案設定密碼保護。無論是機密會議記錄、財務計畫或個人研究，加入密碼都能提供額外的加密層，防止未授權的人員開啟筆記本。我們將逐步說明從安裝 SDK 到儲存受保護筆記本的每個步驟，讓您在十分鐘內完成 OneNote 筆記本的安全設定。
@@ -150,11 +146,3 @@ A: 絕對適合。它為高效能伺服器端處理而設計，並具備企業�
 - [載入受密碼保護的 OneNote 文件 – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [建立 Notebook 物件 Java – 使用選項載入 OneNote 檔案 - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [建立 OneNote Notebook – 使用 Aspose.Note for Java 進行操作](/note/java/onenote-notebook-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

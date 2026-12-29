@@ -41,10 +41,6 @@ url: /ar/java/onenote-table-manipulation/extract-row-text-from-table/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج نص الصف من جدول OneNote باستخدام Aspose.Note للغة Java - استخراج نص الصف onenote
 
 ## مقدمة
@@ -173,15 +169,8 @@ CODE_BLOCK_PLACEHOLDER_5_END
 **تم الاختبار مع:** Aspose.Note 24.11 للغة Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [استخراج النص من جدول في OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-text-from-table/)
 - [تحويل الجدول إلى نص في OneNote باستخدام Aspose.Note (Java)](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [استخراج كل النص في OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -13,10 +13,6 @@ url: /ar/java/onenote-notebook-operations/load-password-protected-documents/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل مستندات OneNote المحمية بكلمة مرور
 
 في هذا الدرس ستكتشف **كيفية تحميل ملفات OneNote المحمية بكلمة مرور** برمجيًا باستخدام Aspose.Note for Java. سواءً كنت تبني أداة ترحيل، أو محرك تقارير، أو عارض مستندات آمن، فإن القدرة على فتح أقسام OneNote المشفرة تتيح لك الحفاظ على سرية البيانات مع إعطائك الوصول الكامل إلى محتوى الدفتر.
@@ -107,10 +103,3 @@ notebook.loadChildDocument(dataDir + "Locked Pass2.one", documentLoadOptions2);
 **آخر تحديث:** 2026-04-24  
 **تم الاختبار مع:** Aspose.Note 26.4 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

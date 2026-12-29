@@ -7,10 +7,6 @@ weight: 25
 url: /th/net/notebook-operations/retrieve-documents-from-onenote-notebook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงเอกสารจาก OneNote Notebook ใน Aspose Note .NET
 
 ## การแนะนำ
@@ -101,9 +97,3 @@ A3: แน่นอน! ไม่ว่าคุณจะเป็นนัก�
 ### คำถามที่ 5: ฉันจะรับการสนับสนุนหรือความช่วยเหลือเพิ่มเติมเกี่ยวกับ Aspose.Note ได้ที่ไหน
 
  A5: หากมีข้อสงสัยหรือความช่วยเหลือ คุณสามารถไปที่ฟอรัม Aspose.Note ได้ที่[ฟอรั่มการสนับสนุน](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

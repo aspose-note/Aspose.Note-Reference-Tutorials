@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/net/text-manipulation/change-page-title-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Note 中變更頁面標題樣式
 
 ## 介紹
@@ -76,9 +72,3 @@ Console.WriteLine("\nTitle's styles are changed successfully.");
 您可以購買 Aspose.Note 的許可證[這裡](https://purchase.aspose.com/buy).
 ### 我需要臨時許可證才能進行測試嗎？
 是的，如果您正在測試 Aspose.Note，您可以獲得臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

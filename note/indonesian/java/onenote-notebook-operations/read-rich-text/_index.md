@@ -17,10 +17,6 @@ url: /id/java/onenote-notebook-operations/read-rich-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks onenote – Baca Teks Kaya dari Notebook OneNote menggunakan Aspose.Note
 
 ## Pendahuluan
@@ -136,10 +132,3 @@ A5: Anda dapat menemukan dukungan dan bantuan di [forum Aspose.Note](https://for
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Note for Java 26.4  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /ru/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование блокнота в PDF с помощью параметров в OneNote - Aspose.Note
 
 ## Введение
@@ -96,9 +92,3 @@ A2: Aspose.Note поддерживает Microsoft OneNote 2010 и более п
 ### В5: Как я могу получить поддержку Aspose.Note?
 
  A5: Для получения любой технической помощи или вопросов вы можете посетить форум поддержки Aspose.Note.[здесь](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

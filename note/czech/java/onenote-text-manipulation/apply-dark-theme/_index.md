@@ -10,10 +10,6 @@ url: /cs/java/onenote-text-manipulation/apply-dark-theme/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použít tmavý motiv na text v OneNote - Aspose.Note
 
 ## Úvod
@@ -132,13 +128,6 @@ A: Konverze zachovává pořadí stránek a základní formátování, ale slož
 
 ## Závěr
 Podle tohoto krok‑za‑krokem průvodce můžete snadno **convert OneNote to PDF** s profesionálním tmavým motivem, změnit barvu textu a ovládat pozadí stránky – vše pomocí Aspose.Note pro Java. Tato technika nejen zvyšuje vizuální atraktivitu, ale také připravuje vaše poznámky k bezpečnému a sdílenému šíření.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -7,10 +7,6 @@ weight: 26
 url: /sv/net/loading-and-saving-operations/save-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara till PDF i Aspose.Note
 
 ## Introduktion
@@ -39,7 +35,6 @@ using Aspose.Note.Saving;
 Nu när vi har täckta förutsättningarna och namnrymden importerade, låt oss fortsätta med att spara dokument till PDF i olika sidlayouter.
 
 ## Steg 1: Spara till PDF med hjälp av Letter Page Settings
-
 
 ```csharp
 public static void SaveToPdfUsingLetterPageSettings()
@@ -116,9 +111,3 @@ S1: Ja, Aspose.Note stöder olika funktioner och funktioner för att effektivt h
 ### F5: Behöver du ytterligare hjälp?
 
  S5: Ställ gärna några frågor eller sök support på Aspose.Note-forumet[här](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

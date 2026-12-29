@@ -7,10 +7,6 @@ weight: 13
 url: /zh/net/text-manipulation/change-page-title-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Note 中更改页面标题样式
 
 ## 介绍
@@ -76,9 +72,3 @@ Console.WriteLine("\nTitle's styles are changed successfully.");
 您可以购买 Aspose.Note 的许可证[这里](https://purchase.aspose.com/buy).
 ### 我需要临时许可证才能进行测试吗？
 是的，如果您正在测试 Aspose.Note，您可以获得临时许可证[这里](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

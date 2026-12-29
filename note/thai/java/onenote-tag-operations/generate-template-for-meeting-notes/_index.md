@@ -52,10 +52,6 @@ url: /th/java/onenote-tag-operations/generate-template-for-meeting-notes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มกล่องตรวจสอบใน OneNote และสร้างเทมเพลตบันทึกโน้ตใน Java
 
 ## บทนำ
@@ -248,10 +244,3 @@ Aspose.Note ทำงานร่วมกับผลิตภัณฑ์ Aspo
 - [เพิ่มแท็กใน OneNote – สร้างเอกสาร OneNote ที่มีแท็กด้วย Aspose.Note](/note/java/onenote-tag-operations/)
 - [วิธีปรับแต่งสไตล์ OneNote ด้วย Aspose.Note for Java](/note/java/onenote-styles/)
 - [สร้างเอกสาร OneNote ด้วย Java – บทแนะนำ Aspose Note Java](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

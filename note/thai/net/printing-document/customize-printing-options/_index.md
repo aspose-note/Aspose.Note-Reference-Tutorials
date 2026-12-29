@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/printing-document/customize-printing-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับแต่งการพิมพ์ด้วยตัวเลือกการพิมพ์ Aspose.Note
 
 ## การแนะนำ
@@ -101,9 +97,3 @@ A4: Aspose.Note รองรับการพิมพ์ไปยังเค�
 ### คำถามที่ 5: ฉันสามารถทำให้งานพิมพ์อัตโนมัติโดยใช้ Aspose.Note ได้หรือไม่
 
 A5: ใช่ Aspose.Note ช่วยให้นักพัฒนาสามารถดำเนินการพิมพ์งานอัตโนมัติโดยการรวมตัวเลือกการพิมพ์เข้ากับแอปพลิเคชัน .NET ของตน
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

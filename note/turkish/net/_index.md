@@ -15,10 +15,6 @@ url: /tr/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'ta Aspose.Note for .NET ile Köprü Gömme
 
 ## Giriş
@@ -147,10 +143,3 @@ Etiket yönetimi ile Aspose.Note'un ustası olun. Görseller, tablolar, metin d�
 
 ### [Metin Manipülasyonu](./text-manipulation/)
 Aspose.Note for .NET ile OneNote belgelerinizi dönüştürün! Madde işaretleri ve numaralandırma uygulamaktan stilleri değiştirmeye kadar metin manipülasyonu tekniklerini öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

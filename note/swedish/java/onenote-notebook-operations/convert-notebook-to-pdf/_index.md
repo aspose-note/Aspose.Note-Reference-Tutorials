@@ -71,10 +71,6 @@ url: /sv/java/onenote-notebook-operations/convert-notebook-to-pdf/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java generate pdf – Konvertera OneNote till PDF med Aspose.Note
 
 ## Introduktion
@@ -188,15 +184,8 @@ Du har nu lärt dig hur du **java generate pdf**, **save onenote pdf**, och till
 **Testat med:** Aspose.Note 26.4 for Java  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Konvertera anteckningsbok till PDF med alternativ i OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [Konvertera anteckningsbok till platt PDF i OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-flattened-pdf/)
 - [Exportera OneNote‑sidor – Konvertera specifikt sidintervall till PDF med Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

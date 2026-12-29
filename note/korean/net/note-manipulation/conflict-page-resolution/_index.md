@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/note-manipulation/conflict-page-resolution/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note 문서의 충돌 해결
 
 ## 소개
@@ -106,9 +102,3 @@ A4: 예, Aspose.Note API를 사용하여 .NET 애플리케이션 내에서 사�
 ### Q5: Aspose.Note는 실시간 협업 기능을 지원합니까?
 
 A5: Aspose.Note는 주로 문서 조작에 중점을 두고 있으며 기본적으로 실시간 공동 작업 기능을 제공하지 않습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

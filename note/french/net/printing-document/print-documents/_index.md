@@ -7,10 +7,6 @@ weight: 10
 url: /fr/net/printing-document/print-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imprimer des documents à l'aide d'Aspose.Note pour .NET
 
 ## Introduction
@@ -94,9 +90,3 @@ A4 : Oui, Aspose.Note vous permet d'imprimer des documents en silence en spécif
 ### Q5 : Aspose.Note prend-il en charge l'impression au format PDF ou d'autres formats de fichiers ?
 
 A5 : Oui, outre l'impression sur des imprimantes physiques, Aspose.Note facilite l'impression sur divers formats de fichiers, notamment PDF, XPS et formats d'image.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

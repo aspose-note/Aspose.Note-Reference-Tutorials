@@ -9,10 +9,6 @@ url: /ar/java/onenote-notebook-operations/load-notebook-instantly/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين أداء OneNote – تحميل فوري للمفكرة باستخدام Aspose.Note للـ Java
 
 ## المقدمة
@@ -135,10 +131,3 @@ for (INotebookChildNode notebookChildNode : notebook) {
 **آخر تحديث:** 2025-12-31  
 **تم الاختبار مع:** Aspose.Note for Java 26.4 (latest)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

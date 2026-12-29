@@ -47,10 +47,6 @@ url: /nl/java/onenote-document-loading/convert-page-to-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OneNote-pagina's efficiënt exporteren naar afbeeldingen met Java
 
 ## Inleiding
@@ -192,10 +188,3 @@ A: De bibliotheek kan afbeeldingen renderen tot 10.000 × 10.000 pixels, all
 - [Export OneNote-pagina's – Specifiek paginabereik converteren naar PDF met Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [Notitieboek naar afbeelding converteren in OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image/)
 - [Aspose Java Tutorial - Informatie over pagina's in OneNote ophalen - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

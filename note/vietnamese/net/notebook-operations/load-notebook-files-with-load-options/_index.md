@@ -7,10 +7,6 @@ weight: 20
 url: /vi/net/notebook-operations/load-notebook-files-with-load-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải tệp Notebook với Tùy chọn tải trong Aspose Note .NET
 
 ## Giới thiệu
@@ -100,9 +96,3 @@ Câu trả lời 2: Có, bạn có thể tận dụng bản dùng thử miễn p
 ### Câu hỏi 5: Tôi có thể tìm kiếm trợ giúp ở đâu nếu gặp bất kỳ vấn đề nào hoặc có thắc mắc liên quan đến Aspose.Note dành cho .NET?
 
  Câu trả lời 5: Bạn có thể truy cập diễn đàn Aspose.Note[đây](https://forum.aspose.com/c/note/28) để tìm kiếm sự hỗ trợ, đặt câu hỏi và tương tác với các nhà phát triển và chuyên gia đồng nghiệp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

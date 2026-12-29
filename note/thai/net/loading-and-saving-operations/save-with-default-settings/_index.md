@@ -7,10 +7,6 @@ weight: 29
 url: /th/net/loading-and-saving-operations/save-with-default-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกด้วยการตั้งค่าเริ่มต้นใน Aspose.Note
 
 ## การแนะนำ
@@ -92,9 +88,3 @@ A3: แน่นอน! Aspose.Note นำเสนอฟีเจอร์แ�
 ### คำถามที่ 5: ฉันสามารถลองใช้ Aspose.Note ก่อนซื้อได้หรือไม่
 
  A5: ได้ คุณสามารถดาวน์โหลดรุ่นทดลองใช้ฟรีได้จาก[เว็บไซต์](https://releases.aspose.com/) เพื่อสำรวจคุณสมบัติของ Aspose.Note ก่อนตัดสินใจซื้อ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

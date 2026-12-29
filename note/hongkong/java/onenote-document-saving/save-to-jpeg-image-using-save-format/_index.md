@@ -58,10 +58,6 @@ url: /zh-hant/java/onenote-document-saving/save-to-jpeg-image-using-save-format/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note for Java 將 OneNote 轉換為 JPEG
 
 ## 簡介
@@ -183,11 +179,3 @@ A：從 `Document` 取得目標 `Page` 物件，然後呼叫 `page.save(outputPa
 - [使用 Aspose.Note for Java 圖像儲存選項匯出 OneNote 為 BMP 圖像](/note/java/onenote-document-saving/save-to-bmp-image-using-image-save-options/)
 - [使用 Aspose.Note for Java 以選項儲存 OneNote 為 PNG – 將筆記本轉換為圖像](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
 - [使用 Java 匯出 OneNote 頁面為圖像](/note/java/onenote-document-loading/convert-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

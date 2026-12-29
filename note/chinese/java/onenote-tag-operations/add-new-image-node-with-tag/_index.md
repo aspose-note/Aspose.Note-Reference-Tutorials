@@ -76,10 +76,6 @@ url: /zh/java/onenote-tag-operations/add-new-image-node-with-tag/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 OneNote 中插入图像并使用 Aspose.Note – Java 添加标签
 
 ## 介绍
@@ -256,11 +252,3 @@ doc.save(dataDir + "AddNewImageNodeWithTag_out.pdf", SaveFormat.Pdf);
 - [如何使用 Java 向 OneNote 添加图片 – 构建文档并插入图像](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [如何使用 Aspose.Note for Java 将 OneNote 保存为 PDF](/note/java/onenote-document-loading/load-save-format/)
 - [在 OneNote 中插入表格行 Java - 使用标签添加表格节点 - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

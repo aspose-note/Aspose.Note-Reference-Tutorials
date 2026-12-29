@@ -10,10 +10,6 @@ url: /ar/java/onenote-document-saving/save-to-bmp-image-using-image-save-options
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير OneNote إلى صورة BMP باستخدام خيارات حفظ الصورة
 
 ## كيفية تصدير OneNote إلى صورة BMP
@@ -105,10 +101,3 @@ oneFile.save(dataDir, new ImageSaveOptions(SaveFormat.Bmp));
 **آخر تحديث:** 2026-03-05  
 **تم الاختبار مع:** Aspose.Note for Java 26.4  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

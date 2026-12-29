@@ -16,10 +16,6 @@ url: /th/net/hyperlinks/add-hyperlinks/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มไฮเปอร์ลิงก์ในเอกสาร Aspose.Note
 
 ## บทนำ
@@ -168,10 +164,3 @@ A: ไลบรารีทำงานกับ OneNote 2010 ขึ้นไป
 **อัปเดตล่าสุด:** 2026-04-03  
 **ทดสอบด้วย:** Aspose.Note for .NET 24.11  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

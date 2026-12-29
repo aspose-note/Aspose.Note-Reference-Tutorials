@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/table-manipulation/compose-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note로 테이블 작성
 
 ## 소개
@@ -176,9 +172,3 @@ A3: 물론입니다. Aspose.Note를 사용하면 테이블을 PDF, DOCX 및 HTML
 ### Q5: Aspose.Note 사용자에게 기술 지원이 제공됩니까?
    
 A5: 네, Aspose는 포럼과 전용 지원 채널을 통해 포괄적인 기술 지원을 제공합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -18,10 +18,6 @@ url: /pl/java/onenote-notebook-operations/read-rich-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu onenote – Odczyt tekstu sformatowanego z notatnika OneNote przy użyciu Aspose.Note
 
 ## Wprowadzenie
@@ -136,10 +132,3 @@ A5: Wsparcie i pomoc można znaleźć na [Aspose.Note forum](https://forum.aspos
 **Ostatnia aktualizacja:** 2026-04-24  
 **Testowano z:** Aspose.Note for Java 26.4  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

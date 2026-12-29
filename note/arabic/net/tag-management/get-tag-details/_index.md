@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/tag-management/get-tag-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على تفاصيل العلامة في مستندات Aspose.Note
 
 ## مقدمة
@@ -109,9 +105,3 @@ A1: تم تصميم Aspose.Note for .NET خصيصًا لتطبيقات .NET. و�
 ### س5: أين يمكنني العثور على المزيد من الموارد والدعم لـ Aspose.Note؟
 
 ج5: يمكنك زيارة منتدى Aspose.Note أو الرجوع إلى الوثائق للحصول على إرشادات ومساعدة شاملة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

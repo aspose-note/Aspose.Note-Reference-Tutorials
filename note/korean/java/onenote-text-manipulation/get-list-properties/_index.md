@@ -9,10 +9,6 @@ url: /ko/java/onenote-text-manipulation/get-list-properties/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote에서 목록 속성 추출 방법 - Aspose.Note
 
 ## Introduction
@@ -141,10 +137,3 @@ A: 제품을 구매하려면 **[여기](https://purchase.aspose.com/buy)**에서
 **Last Updated:** 2026-03-08  
 **Tested With:** Aspose.Note for Java (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /ja/net/loading-and-saving-operations/load-onenote-document/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET を使用した OneNote ドキュメントの読み取り方法
 
 ## はじめに
@@ -263,11 +259,3 @@ A: [Aspose purchase page](https://purchase.aspose.com/temporary-license/) から
 - [Aspose Note .NET でロードオプションを使用してノートブック ファイルを読み込む](/note/net/notebook-operations/load-notebook-files-with-load-options/)
 - [Aspose Note .NET でパスワード保護されたドキュメントを読み込む](/note/net/notebook-operations/load-password-protected-documents/)
 - [Aspose.Note for .NET を使用して OneNote からテキストを抽出する](/note/net/loading-and-saving-operations/extract-content/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

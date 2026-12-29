@@ -7,10 +7,6 @@ weight: 24
 url: /cs/net/notebook-operations/remove-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrat podřízené uzly v Aspose Note .NET
 
 ## Úvod
@@ -98,9 +94,3 @@ A4: Rozhodně! Aspose.Note nabízí robustní funkce pro vytváření, čtení a
 ### Q5: Kde najdu další podporu pro Aspose.Note?
 
  A5: Pro další pomoc nebo dotazy můžete navštívit[Aspose.Note fórum](https://forum.aspose.com/c/note/28) kde jsou k dispozici odborníci a kolegové vývojáři, kteří vám pomohou.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

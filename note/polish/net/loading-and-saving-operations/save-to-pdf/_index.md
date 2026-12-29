@@ -7,10 +7,6 @@ weight: 26
 url: /pl/net/loading-and-saving-operations/save-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz w formacie PDF w Aspose.Note
 
 ## Wstęp
@@ -39,7 +35,6 @@ using Aspose.Note.Saving;
 Teraz, gdy mamy już spełnione wymagania wstępne i zaimportowane przestrzenie nazw, przejdźmy do zapisywania dokumentów w formacie PDF w różnych układach stron.
 
 ## Krok 1: Zapisz w formacie PDF, korzystając z ustawień strony listowej
-
 
 ```csharp
 public static void SaveToPdfUsingLetterPageSettings()
@@ -116,9 +111,3 @@ Odpowiedź 1: Tak, Aspose.Note obsługuje różne funkcje i funkcjonalności, ab
 ### P5: Potrzebujesz dalszej pomocy?
 
  A5: Zachęcamy do zadawania pytań lub szukania pomocy na forum Aspose.Note[Tutaj](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

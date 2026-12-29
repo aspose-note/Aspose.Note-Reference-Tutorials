@@ -58,10 +58,6 @@ url: /tr/java/onenote-table-manipulation/extract-text-from-table/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote Tablosundan Metin Çıkar – onenote'dan metin çıkar
 
 ## Giriş
@@ -197,11 +193,3 @@ Aspose.Note for Java'ı kullanarak, **extract text from onenote** tablolarını 
 - [OneNote Belgesindeki Tablo Satır Metnini Çıkar - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [OneNote'taki Tüm Metni Çıkar - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
 - [OneNote'ta Bir Sayfadan Metin Çıkar - Aspose.Note](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

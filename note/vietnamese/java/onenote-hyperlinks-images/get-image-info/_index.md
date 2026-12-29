@@ -76,10 +76,6 @@ url: /vi/java/onenote-hyperlinks-images/get-image-info/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy kích thước hình ảnh Java từ OneNote
 
 ## Giới thiệu
@@ -252,10 +248,3 @@ Bằng cách làm theo các bước đã nêu ở trên, bạn có thể hiệu 
 - [Cách trích xuất hình ảnh từ tài liệu OneNote bằng Java](/note/java/onenote-hyperlinks-images/extract-images/)
 - [Cách xuất trang OneNote thành ảnh PNG trong Java bằng Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Chuyển đổi sổ tay thành ảnh trong OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /pt/java/onenote-notebook-operations/convert-notebook-to-flattened-pdf/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como achatar PDF de um caderno OneNote – Aspose.Note
 
 ## Introdução
@@ -131,10 +127,3 @@ A: Normalmente, achatar reduz o tamanho do arquivo porque objetos interativos s�
 **Última atualização:** 2026-03-24  
 **Testado com:** Aspose.Note for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

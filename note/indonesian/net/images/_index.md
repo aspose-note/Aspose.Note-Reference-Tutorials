@@ -15,10 +15,6 @@ url: /id/net/images/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyisipkan Gambar ke OneNote – Menguasai Manipulasi Gambar OneNote
 
 ## Pendahuluan
@@ -97,10 +93,3 @@ Pelajari cara menyisipkan gambar secara mulus ke dokumen Aspose.Note menggunakan
 **Terakhir Diperbarui:** 2026-04-06  
 **Diuji Dengan:** Aspose.Note for .NET (latest release)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,10 +13,6 @@ url: /sv/java/onenote-page-manipulation/conflict-page-manipulation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strategi för konfliktlösning för OneNote‑sidor – Aspose.Note
 
 ## Introduktion
@@ -154,10 +150,3 @@ A: Nej. Att ändra konfliktflaggan påverkar endast hur sidan behandlas vid spar
 **Senast uppdaterad:** 2026-04-30  
 **Testat med:** Aspose.Note för Java 24.11  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

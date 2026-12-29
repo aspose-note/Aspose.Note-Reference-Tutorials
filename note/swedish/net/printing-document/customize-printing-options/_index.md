@@ -7,10 +7,6 @@ weight: 11
 url: /sv/net/printing-document/customize-printing-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa utskrift med Aspose.Note utskriftsalternativ
 
 ## Introduktion
@@ -101,9 +97,3 @@ S4: Aspose.Note stöder utskrift till ett brett utbud av skrivare som är kompat
 ### F5: Kan jag automatisera utskriftsuppgifter med Aspose.Note?
 
 S5: Ja, Aspose.Note tillåter utvecklare att automatisera utskriftsuppgifter genom att integrera utskriftsalternativ i sina .NET-applikationer.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

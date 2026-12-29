@@ -7,10 +7,6 @@ weight: 23
 url: /de/net/notebook-operations/read-rich-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lesen Sie Rich Text in Aspose Note .NET
 
 ## Einführung
@@ -103,9 +99,3 @@ A1: Ja, mit Aspose.Note für .NET können Sie OneNote-Dateien programmgesteuert 
 ### F5: Wo finde ich eine ausführliche Dokumentation zu Aspose.Note für .NET?
 
  A5: Eine umfassende Dokumentation zu Aspose.Note für .NET finden Sie auf der[Referenzseite](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /nl/net/tag-management/reporting-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rapporteren met tags in Aspose.Note
 
 ## Invoering
@@ -139,9 +135,3 @@ A2: Ja, u kunt toegang krijgen tot een gratis proefversie van Aspose.Note voor .
 ## V5: Kan ik de rapportagecriteria in Aspose.Note voor .NET aanpassen?
 
 A5: Ja, u kunt de rapportagecriteria afstemmen op uw specifieke vereisten met behulp van de meegeleverde API's en voorbeelden.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

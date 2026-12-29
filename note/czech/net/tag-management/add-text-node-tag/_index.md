@@ -7,10 +7,6 @@ weight: 12
 url: /cs/net/tag-management/add-text-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidejte textový uzel s tagem v Aspose.Note
 
 ## Úvod
@@ -113,9 +109,3 @@ Odpověď 4: Ano, Aspose.Note pro .NET podporuje šifrování dokumentů, aby by
 ### Q5: Kde najdu další zdroje a podporu pro Aspose.Note pro .NET?
 
  A5: Můžete prozkoumat[Aspose.Note pro dokumentaci .NET](https://reference.aspose.com/note/net/) vyhledat pomoc u[Aspose.Note fórum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

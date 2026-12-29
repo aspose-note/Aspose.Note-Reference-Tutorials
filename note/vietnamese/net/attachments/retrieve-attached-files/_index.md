@@ -14,10 +14,6 @@ url: /vi/net/attachments/retrieve-attached-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Tài liệu OneNote & Truy xuất Tệp đính kèm – Aspose.Note
 
 ## Giới thiệu
@@ -131,10 +127,3 @@ A: Bạn có thể yêu cầu giấy phép tạm thời từ Aspose để đánh
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /zh/java/onenote-document-loading/convert-page-range-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 导出 OneNote 页面 – 使用 Java 将特定页面范围转换为 PDF
 
 ## 介绍
@@ -175,14 +171,8 @@ A: 当然可以。遍历一组 `.one` 文件，使用相同的 `PdfSaveOptions`�
 **测试环境：** Aspose.Note for Java 26.4  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 PdfSaveOptions 将 OneNote 转换为 PDF（Aspose.Note）](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [在 OneNote 中保存特定页面为 PDF - Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [将 onenote 转换为 pdf – 使用 Aspose.Note 将笔记本转换为 PDF](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

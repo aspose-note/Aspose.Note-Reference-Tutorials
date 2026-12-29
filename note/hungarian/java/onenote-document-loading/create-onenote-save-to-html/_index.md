@@ -77,10 +77,6 @@ url: /hu/java/onenote-document-loading/create-onenote-save-to-html/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljuk a OneNote-ot HTML-re és exportáljuk a betűtípusokat Java-ban
 
 ## Bevezetés
@@ -269,10 +265,3 @@ Most már tudja, **hogyan exportálja a betűtípusokat**, miközben **konvertá
 - [Használja az Aspose.Note for Java-t a OneNote PDF‑ként mentéséhez a megadott betűtípus alrendszerrel](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [OneNote konvertálása szöveggé és képek kinyerése a Document Visitor használatával – Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [OneNote konvertálása PDF‑re oldalbeállítások használatával az Aspose.Note for Java-val](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

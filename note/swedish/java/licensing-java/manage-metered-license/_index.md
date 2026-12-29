@@ -110,10 +110,6 @@ url: /sv/java/licensing-java/manage-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar OneNote som PDF med en mätt licens i Java
 
 ## Introduktion
@@ -256,10 +252,3 @@ Du har nu ett komplett, produktionsklart arbetsflöde för att **spara OneNote s
 - [Aspose.Note-licensiering med Java – Hur man övervakar krediter](/note/java/licensing-java/)
 - [konvertera onenote till pdf – Konvertera anteckningsbok till PDF med Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 - [Konvertera anteckningsbok till PDF med alternativ i OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

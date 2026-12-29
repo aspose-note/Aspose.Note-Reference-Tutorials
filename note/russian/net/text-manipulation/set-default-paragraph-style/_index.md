@@ -7,10 +7,6 @@ weight: 24
 url: /ru/net/text-manipulation/set-default-paragraph-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установите стиль абзаца по умолчанию в Aspose.Note
 
 ## Введение
@@ -86,9 +82,3 @@ document.Save(Path.Combine("Your Document Directory", "SetDefaultParagraphStyle.
 Да, Aspose.Note регулярно обновляется, чтобы обеспечить совместимость с новейшими платформами .NET.
 ### Доступны ли временные лицензии для Aspose.Note?
  Да, вы можете получить временную лицензию для Aspose.Note на сайте[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

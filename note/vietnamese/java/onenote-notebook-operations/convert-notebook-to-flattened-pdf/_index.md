@@ -9,10 +9,6 @@ url: /vi/java/onenote-notebook-operations/convert-notebook-to-flattened-pdf/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Làm Phẳng PDF từ Sổ Ghi Chú OneNote – Aspose.Note
 
 ## Introduction
@@ -132,10 +128,3 @@ A: Thông thường, làm phẳng giảm kích thước tệp vì các đối t�
 **Cập nhật lần cuối:** 2026-03-24  
 **Đã kiểm tra với:** Aspose.Note for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

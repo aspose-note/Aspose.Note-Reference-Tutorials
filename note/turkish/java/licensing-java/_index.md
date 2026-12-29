@@ -63,10 +63,6 @@ url: /tr/java/licensing-java/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for Java ile Gerçek Zamanlı Kredi İzleme
 
 ## Giriş
@@ -177,11 +173,3 @@ C: Hayır. Kredi doğrulaması, Aspose’un lisans sunucusuna çevrimiçi bir ç
 - [Convert OneNote to PDF and Manage Metered License in Java](/note/java/licensing-java/manage-metered-license/)
 - [Load OneNote File with Java: Use Aspose.Note to Load OneNote Documents](/note/java/onenote-document-loading/load-onenote-document/)
 - [Convert OneNote to PDF Using Page Settings with Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

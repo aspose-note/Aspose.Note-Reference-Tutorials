@@ -7,10 +7,6 @@ weight: 20
 url: /cs/net/text-manipulation/insert-chinese-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložte seznam čínských čísel do textu Aspose.Note
 
 ## Úvod
@@ -97,9 +93,3 @@ Odpověď: Prozkoumejte komplexní[Aspose.Note dokumentaci](https://reference.as
  A: Získejte dočasnou licenci[tady](https://purchase.aspose.com/temporary-license/).
 ### Otázka: Kde mohu vyhledat pomoc nebo prodiskutovat dotazy týkající se Aspose.Note?
  A: Navštivte[Fórum podpory Aspose.Note](https://forum.aspose.com/c/note/28) za podporu komunity.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

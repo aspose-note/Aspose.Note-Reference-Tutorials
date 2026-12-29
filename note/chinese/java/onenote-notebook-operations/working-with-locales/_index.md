@@ -51,10 +51,6 @@ url: /zh/java/onenote-notebook-operations/working-with-locales/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 OneNote 中设置区域设置 – Aspose.Note Java
 
 ## 简介
@@ -166,10 +162,3 @@ A: 当然，您可以通过网站提供的免费试用来探索 Aspose.Note 的�
 - [创建 OneNote 笔记本 – 使用 Aspose.Note for Java 进行操作](/note/java/onenote-notebook-operations/)
 - [创建笔记本对象并使用选项加载 OneNote 文件 - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [使用选项将笔记本转换为图像（OneNote） - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

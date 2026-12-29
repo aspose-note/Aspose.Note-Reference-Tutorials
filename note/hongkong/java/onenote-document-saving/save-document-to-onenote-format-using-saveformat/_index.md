@@ -59,10 +59,6 @@ url: /zh-hant/java/onenote-document-saving/save-document-to-onenote-format-using
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 建立 OneNote 檔案（Java）
 
 ## 儲存 OneNote 文件（Java） – 簡介
@@ -174,11 +170,3 @@ A5: Yes, you can obtain a temporary license for Aspose.Note for Java from the [t
 - [使用 Java 載入 OneNote 檔案：使用 Aspose.Note 載入 OneNote 文件](/note/java/onenote-document-loading/load-onenote-document/)
 - [save onenote java：使用 OneSaveOptions 儲存 OneNote 文件 - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [建立 OneNote 文件（Java） – Aspose Note Java 教學](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

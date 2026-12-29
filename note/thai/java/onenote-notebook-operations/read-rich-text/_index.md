@@ -16,10 +16,6 @@ url: /th/java/onenote-notebook-operations/read-rich-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความ onenote – อ่าน Rich Text จากโน้ตบุ๊ก OneNote ด้วย Aspose.Note
 
 ## บทนำ
@@ -135,10 +131,3 @@ A5: คุณสามารถหาแหล่งสนับสนุนแ�
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Note for Java 26.4  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

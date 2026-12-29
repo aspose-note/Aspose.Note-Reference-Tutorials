@@ -16,10 +16,6 @@ url: /es/net/images/get-info-of-images/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer metadatos de imagen con Aspose.Note para .NET
 
 En este tutorial práctico aprenderás **cómo extraer metadatos de imagen**—incluyendo ancho, alto, tamaño original, nombre de archivo y hora de modificación—de archivos Microsoft OneNote usando la biblioteca Aspose.Note para C#. Ya sea que necesites mostrar miniaturas de imágenes, validar tamaños de imágenes o crear un catálogo de recursos incrustados, extraer esta información programáticamente te ahorra innumerables pasos manuales.
@@ -125,10 +121,3 @@ A: Visita el foro de Aspose.Note [aquí](https://forum.aspose.com/c/note/28) par
 **Última actualización:** 2026-04-09  
 **Probado con:** Aspose.Note 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

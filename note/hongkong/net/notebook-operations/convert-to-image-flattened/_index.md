@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/net/notebook-operations/convert-to-image-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose Note .NET 中將筆記本轉換為映像（扁平化）
 
 ## 介紹
@@ -99,9 +95,3 @@ A1：是的，Aspose.Note for .NET 能夠有效地處理複雜的筆記本。
 ### Q5：在哪裡可以找到 Aspose.Note for .NET 的文件？
 
  A5：你可以找到文檔[這裡](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

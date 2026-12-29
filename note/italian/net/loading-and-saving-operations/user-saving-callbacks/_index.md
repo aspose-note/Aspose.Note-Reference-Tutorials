@@ -7,10 +7,6 @@ weight: 31
 url: /it/net/loading-and-saving-operations/user-saving-callbacks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Richiamate per il salvataggio degli utenti in Aspose.Note
 
 ## introduzione
@@ -124,9 +120,3 @@ R4: Sebbene questi callback offrano flessibilità, assicurarsi che siano impleme
 ### Q5: Posso modificare dinamicamente il comportamento di salvataggio in base all'input dell'utente o ad altre condizioni?
 
 R5: Sì, è possibile incorporare la logica condizionale nei metodi di callback per regolare dinamicamente il comportamento di salvataggio in base a vari fattori.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

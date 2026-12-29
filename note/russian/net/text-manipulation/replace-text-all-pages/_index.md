@@ -7,10 +7,6 @@ weight: 21
 url: /ru/net/text-manipulation/replace-text-all-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заменить текст на всех страницах в Aspose.Note
 
 В динамичной среде разработки .NET Aspose.Note выделяется как мощный инструмент для простого манипулирования и управления документами. В этом подробном руководстве мы рассмотрим тонкости замены текста на всех страницах с помощью Aspose.Note для .NET. Независимо от того, являетесь ли вы опытным разработчиком или только начинаете свой путь, следуйте инструкциям по каждому шагу, чтобы использовать весь потенциал этой универсальной библиотеки.
@@ -86,9 +82,3 @@ Console.WriteLine("\nText replaced successfully on all pages.\nFile saved at " +
  А: Посетите[документация](https://reference.aspose.com/note/net/) для получения подробных ресурсов и учебных пособий.
 ### Вопрос: Могу ли я использовать Aspose.Note для коммерческих проектов?
 О: Да, изучите варианты лицензирования и совершайте покупки.[здесь](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

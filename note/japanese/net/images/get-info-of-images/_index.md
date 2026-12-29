@@ -15,10 +15,6 @@ url: /ja/net/images/get-info-of-images/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET を使用した画像メタデータの抽出
 
 このハンズオンチュートリアルでは、C# 用の Aspose.Note ライブラリを使用して、Microsoft OneNote ファイルから幅、高さ、元のサイズ、ファイル名、変更時刻などの **画像メタデータの抽出方法** を学びます。画像サムネイルの表示、画像サイズの検証、埋め込み資産のカタログ作成など、プログラムでこの情報を抽出することで、手作業の手間を大幅に削減できます。
@@ -124,10 +120,3 @@ A: ヒントやサンプルコード、コミュニティからの回答は Aspo
 **最終更新日:** 2026-04-09  
 **テスト環境:** Aspose.Note 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

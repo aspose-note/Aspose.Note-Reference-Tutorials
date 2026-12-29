@@ -38,10 +38,6 @@ url: /id/java/onenote-table-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # membuat tabel onenote secara programatik – Manipulasi Tabel OneNote
 
 ## Pendahuluan
@@ -142,15 +138,8 @@ A: Ya, tutorial “Buat Tabel dengan Kolom Terkunci” menyertakan potongan kode
 **Diuji Dengan:** Aspose.Note for Java 24.11  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Susun Tabel di OneNote - Aspose.Note](/note/java/onenote-table-manipulation/compose-table/)
 - [Ubah Gaya Tabel di OneNote - Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [Buat Tabel dengan Kolom Terkunci di OneNote - Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

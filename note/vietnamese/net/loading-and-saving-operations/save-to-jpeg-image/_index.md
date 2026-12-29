@@ -49,10 +49,6 @@ url: /vi/net/loading-and-saving-operations/save-to-jpeg-image/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng Aspose.Note để lưu OneNote dưới dạng hình ảnh JPEG
 
 Trong hướng dẫn này, bạn sẽ học **cách sử dụng Aspose.Note** để xuất một trang sổ tay OneNote dưới dạng hình ảnh JPEG bằng .NET. Thư viện xử lý các yếu tố trang phức tạp—văn bản, mực, bảng và phương tiện nhúng—để bạn có thể tạo ra các hình ảnh chất lượng cao mà không cần cài đặt Microsoft OneNote. Hãy làm theo hướng dẫn từng bước dưới đây để có được giải pháp hoạt động trong vài phút.
@@ -146,11 +142,3 @@ A: Bạn có thể tìm kiếm trợ giúp tại **diễn đàn cộng đồng A
 - [Chuyển đổi hình ảnh trang OneNote bằng Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Lưu dưới dạng hình ảnh TIFF trong Aspose.Note](/note/net/loading-and-saving-operations/save-to-tiff-image/)
 - [Chuyển đổi sổ tay sang hình ảnh trong Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

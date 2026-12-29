@@ -7,10 +7,6 @@ weight: 22
 url: /hu/net/text-manipulation/replace-text-particular-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg cseréje egy adott oldalon az Aspose.Note-ban
 
 ## Bevezetés
@@ -88,9 +84,3 @@ Teljesen. Ez az oktatóanyag a RichText csomópontokra összpontosított, de az 
 A hibakezelést try-catch blokkokkal valósíthatja meg a folyamat során esetlegesen előforduló kivételek kezelésére.
 ### K: Létezik közösségi fórum az Aspose.Note támogatására?
  Igen, kérhet segítséget, és megoszthatja tapasztalatait az oldalon[Aspose.Note fórum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

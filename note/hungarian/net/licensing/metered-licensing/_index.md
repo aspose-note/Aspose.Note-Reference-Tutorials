@@ -50,10 +50,6 @@ url: /hu/net/licensing/metered-licensing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum mentése PDF‑ként metered licenceléssel az Aspose.Note‑ban
 
 ## Bevezetés
@@ -168,11 +164,3 @@ Console.WriteLine($"Consumption quantity before operation: {Metered.GetConsumpti
 - [Metered licencelés az Aspose.Note‑nal](/note/net/licensing/metered-licensing/)
 - [Mentés PDF‑be az Aspose.Note‑ban](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [Jegyzetfüzetek konvertálása PDF‑re az Aspose Note .NET‑ben](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

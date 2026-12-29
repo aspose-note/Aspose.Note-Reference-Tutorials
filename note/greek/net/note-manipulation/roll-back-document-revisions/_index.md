@@ -7,10 +7,6 @@ weight: 18
 url: /el/net/note-manipulation/roll-back-document-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επαναφορά αναθεωρήσεων στα έγγραφα Aspose.Note
 
 ## Εισαγωγή
@@ -105,9 +101,3 @@ A4: Ναι, μπορείτε να ενσωματώσετε τη λειτουργ
 ### Ε5: Το Aspose.Note παρέχει υποστήριξη εάν αντιμετωπίσω προβλήματα κατά τη διαδικασία επαναφοράς;
 
  A5: Ναι, η Aspose παρέχει αποκλειστική υποστήριξη μέσω των φόρουμ της. Μπορείτε να επισκεφθείτε το[Aspose.Note φόρουμ](https://forum.aspose.com/c/note/28) για βοήθεια.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

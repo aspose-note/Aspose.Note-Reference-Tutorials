@@ -7,12 +7,7 @@ weight: 29
 url: /th/net/table-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียนรู้ตารางด้วยการรวม OneNote
-
 
 ## การแนะนำ
 
@@ -68,9 +63,3 @@ Aspose.Note สำหรับ .NET ช่วยให้คุณสามา�
 เรียนรู้วิธีแทรกตารางลงในเอกสาร Note ด้วย Aspose.Note สำหรับ .NET จัดระเบียบข้อมูลได้อย่างราบรื่นเพื่อให้อ่านและนำเสนอได้ดีขึ้น
 ### [ตั้งค่าสีพื้นหลังของเซลล์ในตาราง Aspose.Note](./set-cell-background-color/)
 เรียนรู้วิธีตั้งค่าสีพื้นหลังของเซลล์ในตาราง Aspose.Note โดยใช้คำแนะนำทีละขั้นตอน ปรับปรุงภาพเอกสารได้อย่างง่ายดาย
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

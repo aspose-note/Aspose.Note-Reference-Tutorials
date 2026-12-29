@@ -7,10 +7,6 @@ weight: 27
 url: /hi/net/loading-and-saving-operations/save-to-tiff-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note में TIFF छवि में सहेजें
 
 ## परिचय
@@ -137,9 +133,3 @@ A4: हां, आप Aspose.Note API के साथ बैच प्रोस
 ### Q5: क्या Aspose.Note के लिए कोई परीक्षण संस्करण उपलब्ध है?
 
 A5: हाँ, आप Aspose.Note का निःशुल्क परीक्षण प्राप्त कर सकते हैं[यहाँ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

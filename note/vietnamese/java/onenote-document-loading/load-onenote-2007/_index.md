@@ -65,10 +65,6 @@ url: /vi/java/onenote-document-loading/load-onenote-2007/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải tài liệu OneNote 2007 trong Java
 
 ## Giới thiệu
@@ -201,11 +197,3 @@ A: Giấy phép tạm thời được cung cấp qua trang giấy phép tạm th
 - [Chuyển đổi OneNote sang Văn bản và Trích xuất Hình ảnh bằng Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [Cách xuất Trang OneNote sang ảnh PNG trong Java bằng Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Tạo đối tượng Notebook Java – Tải tệp OneNote với tùy chọn - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /ja/java/onenote-java-integration/retrieve-attachment/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用した OneNote 添付ファイルの抽出方法
 
 ## はじめに
@@ -159,10 +155,3 @@ A: Yes, developers can access comprehensive support through the Aspose.Note foru
 **最終更新日:** 2025-12-31  
 **テスト環境:** Aspose.Note for Java 26.4  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

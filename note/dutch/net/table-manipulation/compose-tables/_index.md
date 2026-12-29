@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/table-manipulation/compose-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel tabellen samen met Aspose.Note
 
 ## Invoering
@@ -176,9 +172,3 @@ A4: Ja, u kunt tabellen dynamisch vullen door gegevens op te halen uit databases
 ### V5: Is er technische ondersteuning beschikbaar voor Aspose.Note-gebruikers?
    
 A5: Ja, Aspose biedt uitgebreide technische ondersteuning via hun forums en speciale ondersteuningskanalen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

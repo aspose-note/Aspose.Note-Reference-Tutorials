@@ -7,10 +7,6 @@ weight: 13
 url: /tr/net/text-manipulation/change-page-title-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta Sayfa Başlığı Stilini Değiştirme
 
 ## giriiş
@@ -76,9 +72,3 @@ Tebrikler! Aspose.Note for .NET'te sayfa başlığı stillerini nasıl değişti
  Aspose.Note için lisans satın alabilirsiniz[Burada](https://purchase.aspose.com/buy).
 ### Test amacıyla geçici bir lisansa ihtiyacım var mı?
  Evet, Aspose.Note'u test ediyorsanız geçici bir lisans alabilirsiniz.[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

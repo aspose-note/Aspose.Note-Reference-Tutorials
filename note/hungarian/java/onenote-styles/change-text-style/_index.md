@@ -63,10 +63,6 @@ url: /hu/java/onenote-styles/change-text-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűméret módosítása a OneNote-ban – Aspose.Note
 
 ## Bevezetés
@@ -192,9 +188,3 @@ A fenti lépések követésével most már tudja, **how to change font size onen
 - [Alapértelmezett bekezdésstílus beállítása a OneNote-ban – Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [Helyesírási nyelv beállítása a szöveghez a OneNote-ban – Aspose.Note](/note/java/onenote-text-manipulation/set-proofing-language-for-text/)
 - [Oldalcím beállítása a Microsoft OneNote stílusban – Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

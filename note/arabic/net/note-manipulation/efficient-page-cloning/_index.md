@@ -7,10 +7,6 @@ weight: 16
 url: /ar/net/note-manipulation/efficient-page-cloning/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استنساخ الصفحات بكفاءة مع Aspose.Note
 
 ## مقدمة
@@ -96,9 +92,3 @@ cloned.AppendChildLast(document.FirstChild.Clone(true));
 ### س5: أين يمكنني الحصول على الدعم إذا واجهت أية مشكلات أثناء استخدام Aspose.Note؟
 
  ج5: يمكنك الحصول على الدعم من منتدى Aspose.Note[هنا](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

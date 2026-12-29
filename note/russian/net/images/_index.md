@@ -15,10 +15,6 @@ url: /ru/net/images/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка изображения в OneNote – Мастерство работы с изображениями в OneNote
 
 ## Введение
@@ -97,10 +93,3 @@ weight: 23
 **Последнее обновление:** 2026-04-06  
 **Тестировано с:** Aspose.Note for .NET (latest release)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

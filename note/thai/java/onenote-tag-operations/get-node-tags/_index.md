@@ -45,10 +45,6 @@ url: /th/java/onenote-tag-operations/get-node-tags/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงแท็กจาก OneNote ด้วย Aspose.Note
 
 ## บทนำ
@@ -193,10 +189,3 @@ Aspose.Note รองรับรูปแบบไฟล์ OneNote ต่า�
 - [สร้างอ็อบเจกต์ Notebook ด้วย Java – โหลดไฟล์ OneNote พร้อมตัวเลือก - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [แปลง OneNote เป็นข้อความธรรมดา – ดึงข้อความทั้งหมดด้วย Aspose.Note สำหรับ Java](/note/java/onenote-text-manipulation/extract-all-text/)
 - [ดึงไฟล์แนบจาก OneNote โดยใช้ Aspose.Note สำหรับ Java](/note/java/onenote-java-integration/retrieve-attachment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /sv/java/onenote-notebook-operations/create-notebook/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar OneNote-anteckningsbok – hur man skapar onenote
 
 ## Introduktion
@@ -176,15 +172,8 @@ A: Biblioteket fungerar med Java 8 och senare versioner, inklusive Java 11, 
 **Testat med:** Aspose.Note for Java 26.4  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Skapa Notebook‑objekt och ladda OneNote‑fil med alternativ - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Hur man lägger till barnnod i OneNote‑anteckningsbok - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
 - [konvertera onenote till pdf – Konvertera anteckningsbok till PDF med Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /th/java/onenote-text-manipulation/create-numbered-list/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก OneNote เป็น PDF – สร้างรายการลำดับเลขด้วย Aspose.Note
 
 ## บทนำ
@@ -147,13 +143,6 @@ A: คุณสามารถซื้อไลเซนส์ได้จา�
 
 ## สรุป
 ในบทเรียนนี้ เราได้สาธิตวิธี **บันทึก OneNote เป็น PDF** พร้อมกับการสร้างรายการลำดับเลขที่เรียบง่ายโดยใช้ Aspose.Note for Java โดยการตั้งค่ารูปแบบข้อความเริ่มต้น, ปรับแต่งรูปแบบการนับเลข, และทำตามคู่มือขั้นตอน คุณสามารถสร้าง PDF ระดับมืออาชีพจากหน้า OneNote ได้อย่างรวดเร็วและเชื่อถือได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

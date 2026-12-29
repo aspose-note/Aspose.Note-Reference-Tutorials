@@ -63,10 +63,6 @@ url: /zh-hant/java/onenote-document-saving/save-to-stream/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 OneNote 儲存至 Stream – Aspose.Note
 
 ## 介紹
@@ -188,16 +184,8 @@ System.out.println("Stream Size: " + stream.size() + " bytes");
 **測試環境:** Aspose.Note for Java 26.4 (latest)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.Note for Java 儲存 OneNote 文件](/note/java/onenote-document-saving/)
 - [如何使用 OneSaveOptions 儲存 OneNote 文件 - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [如何使用 Aspose.Note 將 OneNote 筆記本儲存至串流](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

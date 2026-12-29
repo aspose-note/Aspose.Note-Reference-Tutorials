@@ -7,10 +7,6 @@ weight: 13
 url: /ru/net/notebook-operations/convert-to-image-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование блокнотов в изображения с помощью параметров в Aspose Note .NET
 
 ## Введение
@@ -101,9 +97,3 @@ notebook.Save(dataDir, notebookSaveOptions);
 ### Вопрос 5. Поддерживает ли Aspose.Note для .NET другие форматы изображений, кроме PNG?
 
 О5: Да, Aspose.Note для .NET поддерживает несколько форматов изображений, включая JPEG, BMP, GIF и TIFF.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

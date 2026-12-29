@@ -56,10 +56,6 @@ url: /fr/java/onenote-document-saving/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la résolution d'image lors de l'enregistrement de OneNote avec Aspose.Note
 
 ## Introduction
@@ -228,10 +224,3 @@ Si vous devez découper un grand carnet OneNote en morceaux plus petits et plus 
 - [Comment exporter une page OneNote en image PNG en Java avec Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Comment ajuster le seuil lors de l'enregistrement de OneNote en image binaire](/note/java/onenote-document-saving/save-to-binary-image-using-fixed-threshold/)
 - [Comment enregistrer OneNote dans un flux – Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

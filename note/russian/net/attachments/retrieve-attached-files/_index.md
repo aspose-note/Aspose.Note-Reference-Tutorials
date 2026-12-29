@@ -14,10 +14,6 @@ url: /ru/net/attachments/retrieve-attached-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузить документ OneNote и извлечь вложения – Aspose.Note
 
 ## Введение
@@ -131,10 +127,3 @@ foreach (AttachedFile file in nodes)
 **Последнее обновление:** 2026-04-03  
 **Тестировано с:** Aspose.Note 24.11 для .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

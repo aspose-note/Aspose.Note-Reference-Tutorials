@@ -48,10 +48,6 @@ url: /ko/java/onenote-java-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote Java 통합
 
 ## 소개
@@ -133,8 +129,3 @@ A: 아니요, Aspose.Note는 OneNote 애플리케이션과 독립적으로 작�
 - [OneNote 노트북 만들기 – Aspose.Note for Java로 작업](/note/java/onenote-notebook-operations/)
 - [Aspose를 사용하여 OneNote 문서 가져오기 - Aspose.Note](/note/java/onenote-notebook-operations/retrieve-documents-from-onenote-notebook/)
 - [Aspose.Note for Java로 OneNote 문서 저장하기](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

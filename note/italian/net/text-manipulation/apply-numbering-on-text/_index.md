@@ -7,10 +7,6 @@ weight: 12
 url: /it/net/text-manipulation/apply-numbering-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applica la numerazione al testo in Aspose.Note
 
 ## introduzione
@@ -87,9 +83,3 @@ Assolutamente! Aspose.Note si integra perfettamente con Visual Studio per un'esp
  Certamente! Puoi esplorare una prova gratuita[Qui](https://releases.aspose.com/).
 ### 5. Dove posso ottenere supporto per Aspose.Note?
  Per qualsiasi assistenza o domanda, visitare il[Forum Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

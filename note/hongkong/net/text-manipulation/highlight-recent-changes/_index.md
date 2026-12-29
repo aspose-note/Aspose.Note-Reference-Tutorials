@@ -7,10 +7,6 @@ weight: 19
 url: /zh-hant/net/text-manipulation/highlight-recent-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 反白顯示 Aspose.Note 文字中的所有最新更改
 
 ## 介紹
@@ -76,9 +72,3 @@ Aspose.Note 會定期更新其程式庫，以確保與最新的 .NET 框架相�
 絕對地！ Aspose.Note 提供了廣泛的文字格式化功能，包括字體樣式、大小等。
 ### 我可以將此解決方案整合到 Web 應用程式中嗎？
 是的，您可以將 Aspose.Note for .NET 整合到 Web 應用程式中以增強文件處理能力。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

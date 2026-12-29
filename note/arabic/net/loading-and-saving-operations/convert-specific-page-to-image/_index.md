@@ -53,10 +53,6 @@ url: /ar/net/loading-and-saving-operations/convert-specific-page-to-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل صورة صفحة OneNote باستخدام Aspose.Note
 
 ## مقدمة
@@ -200,13 +196,7 @@ doc.Save(dataDir, new ImageSaveOptions(SaveFormat.Jpeg) { Resolution = 220 });
 **تم الاختبار مع:** Aspose.Note 23.11 لـ .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تحويل دفاتر الملاحظات إلى صورة في Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
 - [استخراج معلومات الصفحة باستخدام Aspose.Note لـ .NET](/note/net/note-manipulation/extract-page-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

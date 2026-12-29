@@ -51,10 +51,6 @@ url: /pt/java/onenote-document-loading/check-document-encrypted/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verificar se o documento OneNote está criptografado – Java
 
 ## Introdução
@@ -189,18 +185,12 @@ Neste guia demonstramos **como verificar a criptografia do OneNote** usando Aspo
 **Testado com:** Aspose.Note 26.4 for Java  
 **Autor:** Aspose  
 
-
-
 ## Tutoriais relacionados
 
 - [Criar documento OneNote – Carregar caderno com Aspose.Note](/note/java/onenote-notebook-operations/loading-notebook/)
 - [Proteger OneNote com senha usando Aspose.Note para Java](/note/java/onenote-notebook-operations/write-password-protected-document/)
 - [Obter informações de formato de arquivo Aspose Note a partir do OneNote usando Java](/note/java/onenote-document-loading/get-file-format-info/)
 
-
-
-
-
 ```java
 import com.aspose.note.Document;
 import com.aspose.note.LoadOptions;
@@ -216,10 +206,3 @@ import java.io.FileInputStream;
 import java.io.IOException;
 import java.nio.file.Paths;
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

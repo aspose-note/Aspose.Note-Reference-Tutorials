@@ -49,10 +49,6 @@ url: /th/java/onenote-hyperlinks-images/add-hyperlink/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก OneNote เป็น PDF และเพิ่มไฮเปอร์ลิงก์ใน OneNote ด้วย Java
 
 ## บทนำ
@@ -241,11 +237,3 @@ import com.aspose.note.Title;
 - [วิธีบันทึก OneNote เป็น PDF ด้วย Aspose.Note สำหรับ Java](/note/java/onenote-document-loading/load-save-format/)
 - [แปลง OneNote เป็น PDF ด้วย Aspose.Note โดยใช้ PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [เพิ่มไฮเปอร์ลิงก์ให้กับรูปภาพใน OneNote ด้วย Java](/note/java/onenote-hyperlinks-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

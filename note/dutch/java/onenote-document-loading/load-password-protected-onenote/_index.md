@@ -68,10 +68,6 @@ url: /nl/java/onenote-document-loading/load-password-protected-onenote/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Open wachtwoordbeveiligde OneNote-documenten met Java
 
 In deze tutorial leer je **hoe je wachtwoordbeveiligde OneNote**-bestanden kunt openen met Aspose.Note for Java. Of je nu een desktop‑hulpmiddel, een micro‑service of een web‑gebaseerde verwerkingspipeline bouwt, het kunnen ontgrendelen van versleutelde OneNote‑notitieblokken is essentieel voor veilige documentworkflows. We behandelen ook hoe je **het OneNote‑bestandsformaat kunt ophalen** en hoe je **afbeeldingen uit OneNote kunt extraheren** nadat het notitieblok is ontgrendeld.
@@ -189,10 +185,3 @@ A: Zodra het document succesvol is geladen, kun je de pagina's doorlopen en afbe
 - [OneNote met wachtwoord beveiligen met Aspose.Note voor Java](/note/java/onenote-notebook-operations/write-password-protected-document/)
 - [Hoe OneNote‑bestandsformaat te detecteren met Aspose.Note – Java](/note/java/onenote-document-loading/get-file-format-info/)
 - [OneNote converteren naar tekst en afbeeldingen extraheren met Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

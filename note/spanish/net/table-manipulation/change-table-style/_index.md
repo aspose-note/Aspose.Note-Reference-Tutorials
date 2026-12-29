@@ -7,10 +7,6 @@ weight: 10
 url: /es/net/table-manipulation/change-table-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar estilo de tabla en Aspose.Note
 
 ## Introducción
@@ -101,9 +97,3 @@ R4: Ciertamente, puede generar dinámicamente nuevas tablas dentro de documentos
 ### P5: ¿Dónde puedo encontrar más recursos y soporte para Aspose.Note?
 
  R5: Puede explorar la documentación de Aspose.Note[aquí](https://reference.aspose.com/note/net/) y busque ayuda en los foros de la comunidad Aspose.Note[aquí](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

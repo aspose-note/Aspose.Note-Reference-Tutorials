@@ -55,10 +55,6 @@ url: /cs/java/onenote-document-loading/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit OneNote jako HTML, vytvořit soubory chráněné heslem a načíst nebo převést dokumenty v Javě
 
 Pokud jste vývojář Java a hledáte **jak uložit onenote** soubory jako HTML, chránit je heslem nebo převádět stránky do PDF a obrázků, tento průvodce vám poskytne kompletní, krok‑za‑krokem návod. Pochopíte, proč je každé volání API důležité, uvidíte přesný kód, který potřebujete, a objevíte související podtutoriály pro každý pracovní postup — od načítání starých OneNote 2007 sešitů po export jedné stránky jako vysoce‑rozlišeného PNG.
@@ -230,10 +226,3 @@ A: Uložte dokument s `SaveFormat.HTML` a nastavte `HtmlSaveOptions.embedResourc
 
 - [Jak ukládat OneNote dokumenty pomocí Aspose.Note pro Java](/note/java/onenote-document-saving/)
 - [Jak uložit OneNote jako PNG obrázek pomocí Aspose.Note pro Java](/note/java/onenote-document-loading/convert-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

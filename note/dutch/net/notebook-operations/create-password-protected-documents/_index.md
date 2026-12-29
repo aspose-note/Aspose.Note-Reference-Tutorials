@@ -7,10 +7,6 @@ weight: 18
 url: /nl/net/notebook-operations/create-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak met een wachtwoord beveiligde documenten in Aspose Note .NET
 
 ## Invoering
@@ -82,9 +78,3 @@ A4: Ja, Aspose.Note voor .NET ondersteunt sterke encryptie-algoritmen om robuust
 ### V5: Kan ik het maken van met een wachtwoord beveiligde documenten eenvoudig integreren in mijn .NET-applicatie?
 
 A5: Absoluut! Aspose.Note voor .NET biedt een eenvoudige en intuïtieve API, die een naadloze integratie van met een wachtwoord beveiligde documentcreatie in uw .NET-applicaties mogelijk maakt.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

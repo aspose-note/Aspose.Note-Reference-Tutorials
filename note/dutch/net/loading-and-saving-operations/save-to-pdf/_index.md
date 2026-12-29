@@ -7,10 +7,6 @@ weight: 26
 url: /nl/net/loading-and-saving-operations/save-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opslaan als PDF in Aspose.Note
 
 ## Invoering
@@ -39,7 +35,6 @@ using Aspose.Note.Saving;
 Nu we aan de vereisten hebben voldaan en de naamruimten hebben geïmporteerd, gaan we verder met het opslaan van documenten in PDF in verschillende paginalay-outs.
 
 ## Stap 1: Opslaan naar PDF met behulp van Letter-pagina-instellingen
-
 
 ```csharp
 public static void SaveToPdfUsingLetterPageSettings()
@@ -116,9 +111,3 @@ A1: Ja, Aspose.Note ondersteunt verschillende functies en functionaliteiten om c
 ### Vraag 5: Heeft u verdere hulp nodig?
 
  A5: Stel gerust vragen of zoek ondersteuning op het Aspose.Note-forum[hier](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

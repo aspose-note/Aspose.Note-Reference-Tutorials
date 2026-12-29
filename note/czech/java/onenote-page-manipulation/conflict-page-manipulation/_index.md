@@ -13,10 +13,6 @@ url: /cs/java/onenote-page-manipulation/conflict-page-manipulation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strategie řešení konfliktů pro stránky OneNote – Aspose.Note
 
 ## Úvod
@@ -156,10 +152,3 @@ A: Ne. Změna příznaku konfliktu ovlivní pouze to, jak je stránka zpracován
 **Poslední aktualizace:** 2026-04-30  
 **Testováno s:** Aspose.Note pro Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

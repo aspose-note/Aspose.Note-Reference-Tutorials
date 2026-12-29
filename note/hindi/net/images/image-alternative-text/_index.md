@@ -14,10 +14,6 @@ url: /hi/net/images/image-alternative-text/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note में छवियों के लिए Alt Text कैसे जोड़ें
 
 ## परिचय
@@ -153,10 +149,3 @@ A5: हाँ, आप [here](https://releases.aspose.com/) पर जाकर A
 **अंतिम अपडेट:** 2026-04-09  
 **परीक्षित संस्करण:** Aspose.Note 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

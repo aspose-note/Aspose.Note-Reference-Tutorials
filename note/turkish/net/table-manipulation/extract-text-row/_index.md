@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/table-manipulation/extract-text-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta Tablo Satırlarından Metin Çıkarma
 
 ## giriiş
@@ -104,9 +100,3 @@ Cevap2: Kesinlikle, Aspose.Note for .NET, çıkarılan metni gereksinimlerinize 
 ### S5: Satın almadan önce Aspose.Note for .NET'i deneyebilir miyim?
 
  C5: Elbette, ücretsiz deneme sürümünden yararlanabilirsiniz.[yayın sayfası](https://releases.aspose.com/) özelliklerini ve yeteneklerini keşfetmek için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

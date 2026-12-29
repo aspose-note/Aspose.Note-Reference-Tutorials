@@ -7,10 +7,6 @@ weight: 22
 url: /nl/net/notebook-operations/load-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Laad met een wachtwoord beveiligde documenten in Aspose Note .NET
 
 ## Invoering
@@ -83,9 +79,3 @@ A4: Ja, u kunt verschillende wachtwoorden instellen voor verschillende onderligg
 ### V5: Is er een proefversie beschikbaar voor Aspose.Note voor .NET?
 
  A5: Ja, u kunt toegang krijgen tot een gratis proefversie van Aspose.Note voor .NET vanaf[hier](https://releases.aspose.com/), zodat u de functies ervan kunt verkennen voordat u een aankoop doet.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

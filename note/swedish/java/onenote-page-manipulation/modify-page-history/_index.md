@@ -65,10 +65,6 @@ url: /sv/java/onenote-page-manipulation/modify-page-history/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man modifierar onenote sidans historik med Aspose.Note
 
 I den här handledningen lär du dig **hur man modifierar onenote sidans historik** steg‑för‑steg med Aspose.Note för Java API. Oavsett om du behöver radera gamla revisioner, byta namn på en historisk sida eller infoga ett nytt inlägg, så guidar den dig genom ett produktionsklart arbetsflöde som fungerar med vilken OneNote‑anteckningsbok som helst.
@@ -213,15 +209,8 @@ A: Yes, you can visit the [Aspose.Note forum](https://forum.aspose.com/c/note/28
 **Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [aspose.note sidrevisionshandledning – Hämta sidrevisioner i OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [Hur man sparar OneNote-sidversion – Skjut aktuell sidversion i OneNote - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [spåra ändringar onenote – Hantera sidrevisioner med Aspose.Note](/note/java/onenote-page-manipulation/working-with-page-revisions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

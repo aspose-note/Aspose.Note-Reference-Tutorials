@@ -7,10 +7,6 @@ weight: 21
 url: /ru/net/attachments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вложения и извлечение файлов в документах OneNote
 
 ## Введение
@@ -43,9 +39,3 @@ url: /ru/net/attachments/
 Узнайте, как программно прикреплять файлы к документам Microsoft OneNote с помощью Aspose.Note для .NET. Упростите процесс разработки с помощью этого подробного руководства.
 ### [Получить вложенные файлы с помощью Aspose.Note](./retrieve-attached-files/)
 Узнайте, как получить прикрепленные файлы из документов Microsoft OneNote с помощью Aspose.Note для .NET. Следуйте инструкциям по загрузке, получению узлов и перебору вложений.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /tr/java/onenote-page-manipulation/insert-pages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'a Sayfa Ekleme - Aspose.Note
 
 ## Giriş
@@ -237,13 +233,7 @@ C: Evet. Sayfa kenar boşluklarını, arka plan renklerini, varsayılan fontlar�
 **Test Edilen Sürüm:** Aspose.Note for Java 24.11  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Microsoft OneNote Stiliyle Sayfa Başlığı Ayarlama - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
 - [Aspose Java Öğreticisi - OneNote Sayfaları Hakkında Bilgi Almak - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

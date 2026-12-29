@@ -9,10 +9,6 @@ url: /nl/java/onenote-text-manipulation/get-outlook-task/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe taak uit OneNote Outlook‑taken te extraheren
 
 ## Introductie
@@ -130,10 +126,3 @@ Je hebt nu **hoe taak te extraheren** details uit OneNote met Aspose.Note for Ja
 **Laatst bijgewerkt:** 2026-03-27  
 **Getest met:** Aspose.Note for Java 24.11 (latest at time of writing)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

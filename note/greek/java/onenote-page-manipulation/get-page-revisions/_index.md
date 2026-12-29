@@ -65,10 +65,6 @@ url: /el/java/onenote-page-manipulation/get-page-revisions/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παρακολούθηση αλλαγών στο OneNote – εκδόσεις σελίδας με Aspose.Note
 
 Σε αυτό το σεμινάριο θα μάθετε πώς να **παρακολουθείτε αλλαγές στο OneNote** εξάγοντας το πλήρες ιστορικό εκδόσεων μιας σελίδας χρησιμοποιώντας το Aspose.Note Java API. Θα καλύψουμε τα πάντα, από τη ρύθμιση του περιβάλλοντος ανάπτυξης μέχρι την εκτύπωση του συγγραφέα, των χρονικών σημάνσεων και του τίτλου κάθε έκδοσης, ώστε να μπορείτε να δημιουργήσετε αξιόπιστες λειτουργίες καταγραφής ελέγχου για οποιαδήποτε λύση βασισμένη στο OneNote.
@@ -178,14 +174,8 @@ A5: Ναι, μπορείτε να κατεβάσετε μια δωρεάν δο�
 **Δοκιμάστηκε με:** Aspose.Note for Java (τελευταία έκδοση)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Σεμινάρια
 
 - [παρακολούθηση αλλαγών onenote – Διαχείριση εκδόσεων σελίδας με Aspose.Note](/note/java/onenote-page-manipulation/working-with-page-revisions/)
 - [Aspose Java Tutorial - Λήψη πληροφοριών για σελίδες στο OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [Αλλαγή φόντου σελίδας OneNote – Aspose.Note για Java](/note/java/onenote-page-manipulation/set-page-background-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

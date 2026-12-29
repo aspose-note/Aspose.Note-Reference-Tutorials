@@ -10,10 +10,6 @@ url: /sv/java/onenote-text-manipulation/create-chinese-numbered-list/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara OneNote som PDF med kinesisk numrerad lista – Aspose.Note
 
 ## Introduktion
@@ -200,10 +196,3 @@ A: Den senaste stabila releasen (per 2026) stödjer alla funktioner som demonstr
 **Senast uppdaterad:** 2026-03-08  
 **Testad med:** Aspose.Note for Java 24.12  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

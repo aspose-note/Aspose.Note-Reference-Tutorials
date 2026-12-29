@@ -31,10 +31,6 @@ schemas:
     answer: A temporary license can be requested [here](https://purchase.aspose.com/temporary-license/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Table to OneNote with Aspose.Note for Java
 
 ## Introduction
@@ -160,11 +156,3 @@ A: A temporary license can be requested [here](https://purchase.aspose.com/tempo
 - [Change Table Style in OneNote - Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [Convert Table to Text in OneNote with Aspose.Note (Java)](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [Add New Table Node with Tag in OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

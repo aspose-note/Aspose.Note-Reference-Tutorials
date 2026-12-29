@@ -52,10 +52,6 @@ url: /fr/java/onenote-styles/set-default-paragraph-style/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la taille de police par défaut onenote – Définir le style de paragraphe par défaut dans OneNote
 
 ## Introduction
@@ -227,10 +223,3 @@ A : Oui, vous pouvez accéder à une version d’essai gratuite d’Aspose.Not
 - [Modifier le style du texte dans OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Définir le style de paragraphe lors de la création d’un document OneNote en Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Définir la locale par défaut dans OneNote – Aspose.Note Java](/note/java/onenote-notebook-operations/working-with-locales/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

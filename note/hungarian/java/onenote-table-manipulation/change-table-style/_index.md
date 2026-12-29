@@ -63,10 +63,6 @@ url: /hu/java/onenote-table-manipulation/change-table-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sor háttérszín beállítása OneNote táblázatokban – Aspose.Note
 
 ## Bevezetés
@@ -195,11 +191,3 @@ V: A könyvtárat megvásárolhatja az [Aspose.Note vásárlási oldalon](https:
 - [Cellák háttérszínének beállítása OneNote-ban - Aspose.Note](/note/java/onenote-table-manipulation/setting-cell-background-color/)
 - [Sor szövegének kinyerése táblázatból OneNote dokumentumban - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Táblázatsor beszúrása Java - Táblázat csomópont hozzáadása címkével OneNote-ban - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

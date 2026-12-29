@@ -68,10 +68,6 @@ url: /zh-hant/java/onenote-document-manipulation/create-onenote-document-formatt
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Note 將 OneNote 儲存為 PDF
 
 ## 介紹
@@ -241,11 +237,3 @@ A: 支援 PDF、HTML、PNG、JPEG 等多種匯出格式，讓您能將 OneNote �
 - [學習使用 Aspose.Note 及 PdfSaveOptions 將 OneNote 轉換為 PDF](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [將 OneNote PDF 儲存至串流 - Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
 - [儲存 OneNote 指定頁面為 PDF - Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

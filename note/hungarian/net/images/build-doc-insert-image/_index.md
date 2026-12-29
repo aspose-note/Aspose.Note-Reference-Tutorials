@@ -16,10 +16,6 @@ url: /hu/net/images/build-doc-insert-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote dokumentum létrehozása és kép beszúrása az Aspose.Note segítségével
 
 ## Bevezetés
@@ -184,10 +180,3 @@ A5: Az Aspose.Note dokumentációt [itt](https://reference.aspose.com/note/net/)
 **Utoljára frissítve:** 2026-04-06  
 **Tesztelve a következővel:** Aspose.Note 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

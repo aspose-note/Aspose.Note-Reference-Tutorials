@@ -62,10 +62,6 @@ url: /ko/java/onenote-styles/change-text-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote에서 글꼴 크기 변경 - Aspose.Note
 
 ## 소개
@@ -190,8 +186,3 @@ A: Aspose.Note 문서 포털을 방문하고, 전체 API 레퍼런스 PDF를 다
 - [OneNote에서 기본 단락 스타일 설정 - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [OneNote 텍스트에 교정 언어 설정 - Aspose.Note](/note/java/onenote-text-manipulation/set-proofing-language-for-text/)
 - [Microsoft OneNote 스타일에서 페이지 제목 설정 - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

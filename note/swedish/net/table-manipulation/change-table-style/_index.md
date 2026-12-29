@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/table-manipulation/change-table-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra tabellstil i Aspose.Note
 
 ## Introduktion
@@ -101,9 +97,3 @@ S4: Visst, du kan dynamiskt generera nya tabeller i OneNote-dokument med Aspose.
 ### F5: Var kan jag hitta fler resurser och support för Aspose.Note?
 
  S5: Du kan utforska Aspose.Note-dokumentationen[här](https://reference.aspose.com/note/net/) och sök hjälp från Aspose.Notes communityforum[här](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

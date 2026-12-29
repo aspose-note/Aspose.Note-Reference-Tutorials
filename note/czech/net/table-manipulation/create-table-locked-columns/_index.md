@@ -7,10 +7,6 @@ weight: 12
 url: /cs/net/table-manipulation/create-table-locked-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte tabulku s uzamčenými sloupci pomocí Aspose.Note
 
 ## Úvod
@@ -153,9 +149,3 @@ A4: Ano, máte přístup k technické podpoře prostřednictvím[Aspose.Note fó
 ### Q5: Mohu vyzkoušet Aspose.Note pro .NET před nákupem?
 
  A5: Ano, můžete si stáhnout bezplatnou zkušební verzi Aspose.Note pro .NET z[tady](https://releases.aspose.com/) vyhodnotit jeho vlastnosti a kompatibilitu s vašimi požadavky.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /vi/java/onenote-styles/set-default-paragraph-style/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Kích Thước Phông Mặc Định onenote – Đặt Kiểu Đoạn Văn Mặc Định trong OneNote
 
 ## Giới thiệu
@@ -233,11 +229,3 @@ A: Có, bạn có thể truy cập bản dùng thử miễn phí của Aspose.No
 - [Thay đổi Kiểu Văn bản trong OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Đặt Kiểu Đoạn Văn khi Tạo Tài liệu OneNote trong Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Đặt Ngôn ngữ Mặc định trong OneNote – Aspose.Note Java](/note/java/onenote-notebook-operations/working-with-locales/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

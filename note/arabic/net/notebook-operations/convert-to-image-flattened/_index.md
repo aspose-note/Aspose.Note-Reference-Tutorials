@@ -7,10 +7,6 @@ weight: 12
 url: /ar/net/notebook-operations/convert-to-image-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل دفاتر الملاحظات إلى صورة (مسطحة) في Aspose Note .NET
 
 ## مقدمة
@@ -99,9 +95,3 @@ notebook.Save(dataDir, notebookSaveOptions);
 ### س5: أين يمكنني العثور على وثائق Aspose.Note لـ .NET؟
 
  ج5: يمكنك العثور على الوثائق[هنا](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /ko/java/onenote-page-manipulation/get-information-about-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note 페이지 세부 정보 – OneNote용 Java 튜토리얼
 
 ## 소개
@@ -188,10 +184,3 @@ A: 예, [here](https://releases.aspose.com/)에서 Aspose.Note for Java 무료 �
 - [OneNote 페이지의 마지막 수정 시간 가져오기 – Aspose.Note](/note/java/onenote-page-manipulation/get-revisions-of-pages/)
 - [Aspose.Note for Java로 OneNote 페이지 수 가져오기](/note/java/onenote-page-manipulation/get-page-count/)
 - [OneNote 페이지에서 텍스트 추출 – Aspose.Note](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

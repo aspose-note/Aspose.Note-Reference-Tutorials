@@ -10,10 +10,6 @@ url: /vi/java/onenote-text-manipulation/extract-text-from-a-page/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Trích Xuất Văn Bản OneNote Từ Một Trang – Aspose.Note Java
 
 ## Giới thiệu
@@ -122,13 +118,6 @@ Bạn có thể mua sản phẩm [tại đây](https://purchase.aspose.com/buy).
 
 ### Tôi có cần giấy phép tạm thời cho Aspose.Note cho Java không?
 Nếu bạn cần giấy phép tạm thời, bạn có thể lấy nó [tại đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

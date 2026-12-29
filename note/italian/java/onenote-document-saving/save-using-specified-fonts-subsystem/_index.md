@@ -73,10 +73,6 @@ url: /it/java/onenote-document-saving/save-using-specified-fonts-subsystem/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva OneNote come PDF usando il sottosistema di font PDF predefinito
 
 ## Introduzione
@@ -266,11 +262,3 @@ In questo tutorial abbiamo imparato come **salvare OneNote come PDF** controllan
 - [Converti OneNote in PDF usando le impostazioni di pagina con Aspose.Note per Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Salva PDF di pagine specifiche in OneNote – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [dimensione font predefinita onenote – Imposta lo stile di paragrafo predefinito in OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

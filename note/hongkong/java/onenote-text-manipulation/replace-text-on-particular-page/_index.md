@@ -42,10 +42,6 @@ url: /zh-hant/java/onenote-text-manipulation/replace-text-on-particular-page/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 OneNote 儲存為 PDF 並以 Aspose.Note 取代頁面文字
 
 ## 簡介
@@ -161,10 +157,3 @@ A: 請至官方下載頁面取得最新函式庫 [Aspose.Note Java download page
 - [將 OneNote 儲存為 PDF 並取代所有頁面的文字 – Aspose.Note](/note/java/onenote-text-manipulation/replace-text-on-all-pages/)
 - [使用頁面設定將 OneNote 轉換為 PDF（適用於 Aspose.Note for Java）](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [如何從頁面擷取 OneNote 文字 – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ schemas:
       allowing you to evaluate all features without restrictions.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Apply License from Path with Aspose.Note for .NET
 
 ## Introduction
@@ -151,15 +147,8 @@ By following the steps above, you now know **how to apply license** from a path 
 **Tested With:** Aspose.Note 24.10 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Mastering Aspose.Note Licensing for OneNote Integration](/note/net/licensing/)
 - [Apply Aspose.Note License from Embedded Resource](/note/net/licensing/apply-license-embedded-resource/)
 - [Apply Aspose.Note License using FileStream](/note/net/licensing/apply-license-using-filestream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /ko/java/onenote-text-manipulation/apply-dark-theme/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 텍스트에 다크 테마 적용 - Aspose.Note
 
 ## Introduction
@@ -131,13 +127,6 @@ A: 변환은 페이지 순서와 기본 포맷을 유지하지만, 잉크 주석
 
 ## Conclusion
 이 단계별 가이드를 따르면 Aspose.Note for Java만을 사용해 전문적인 다크 테마와 텍스트 색상 변경, 페이지 배경 제어를 통해 **OneNote를 PDF로 변환**할 수 있습니다. 이 방법은 시각적 매력을 높일 뿐만 아니라 노트를 안전하고 공유 가능한 형태로 준비합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -64,10 +64,6 @@ url: /it/java/onenote-document-loading/load-onenote-2007/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come caricare documenti OneNote 2007 in Java
 
 ## Introduzione
@@ -200,11 +196,3 @@ Ora sai **come caricare OneNote** documenti 2007 in Java con Aspose.Note, e disp
 - [Converti OneNote in testo ed estrai immagini usando Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [Come esportare una pagina OneNote in immagine PNG in Java usando Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Crea oggetto Notebook Java – Carica file OneNote con opzioni - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

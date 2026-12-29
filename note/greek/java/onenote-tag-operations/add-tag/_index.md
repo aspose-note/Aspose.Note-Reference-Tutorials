@@ -48,10 +48,6 @@ url: /el/java/onenote-tag-operations/add-tag/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε ετικέτα στο OneNote και να δημιουργήσετε περίγραμμα στο OneNote
 
 ## Εισαγωγή
@@ -202,11 +198,3 @@ A: Απόλυτα. Καλέστε `richText.getTags().add()` πολλές φορ
 - [Προσθήκη ετικετών στο OneNote – Δημιουργία Ετικετοποιημένου Εγγράφου OneNote με Aspose.Note](/note/java/onenote-tag-operations/)
 - [Πώς να δημιουργήσετε έγγραφο OneNote - Προσθήκη κόμβου κειμένου με ετικέτα χρησιμοποιώντας Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Δημιουργία προτύπου σημειώσεων συνάντησης με Aspose.Note for Java – Δημιουργία περιγράμματος στο OneNote](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

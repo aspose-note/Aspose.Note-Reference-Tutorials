@@ -7,10 +7,6 @@ weight: 13
 url: /nl/net/notebook-operations/convert-to-image-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer notitieboekjes naar afbeeldingen met opties in Aspose Note .NET
 
 ## Invoering
@@ -101,9 +97,3 @@ A4: Ja, Aspose.Note voor .NET biedt verschillende opties voor het aanpassen van 
 ### V5: Ondersteunt Aspose.Note voor .NET andere afbeeldingsformaten dan PNG?
 
 A5: Ja, Aspose.Note voor .NET ondersteunt verschillende afbeeldingsformaten, waaronder JPEG, BMP, GIF en TIFF.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

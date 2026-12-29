@@ -7,10 +7,6 @@ weight: 15
 url: /ja/net/table-manipulation/extract-text-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note のテーブルからテキストを抽出する
 
 ## 導入
@@ -105,9 +101,3 @@ A4: はい、Aspose.Note は Java や Python などの複数のプラットフ�
 ### Q5: Aspose.Note のその他のリソースとサポートはどこで入手できますか?
 
  A5: 広範なドキュメント、チュートリアル、サポート フォーラムが次の場所にあります。[Aspose.Note フォーラム](https://forum.aspose.com/c/note/28)を使用すると、開発中に発生した疑問や問題を調査して解決できます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /ko/net/loading-and-saving-operations/consequent-export-operations/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note를 사용하여 OneNote를 PDF로 저장하는 방법
 
 ## 소개
@@ -204,11 +200,3 @@ A: Aspose.Note [documentation](https://docs.aspose.com/note/net/) 및 Aspose 커
 - [Aspose.Note에서 PDF로 저장](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [Aspose.Note에서 페이지 범위를 PDF로 저장](/note/net/loading-and-saving-operations/save-range-pages-as-pdf/)
 - [Aspose Note .NET에서 노트북을 PDF로 변환](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

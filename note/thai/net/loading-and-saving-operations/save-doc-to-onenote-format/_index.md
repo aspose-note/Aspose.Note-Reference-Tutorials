@@ -60,10 +60,6 @@ url: /th/net/loading-and-saving-operations/save-doc-to-onenote-format/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างไฟล์ onenote ด้วยโปรแกรมโดยใช้ Aspose.Note
 
 ## บทนำ
@@ -167,11 +163,3 @@ doc.Save(dataDir + outputFile);
 - [สร้างเอกสาร Rich Text ด้วย Aspose.Note สำหรับ .NET](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
 - [สร้างเอกสาร OneNote และแนบไฟล์โดยใช้เส้นทางด้วย Aspose.Note API](/note/net/attachments/attach-file-by-path/)
 - [สร้างเอกสาร OneNote และแทรกรูปภาพด้วย Aspose.Note](/note/net/images/build-doc-insert-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

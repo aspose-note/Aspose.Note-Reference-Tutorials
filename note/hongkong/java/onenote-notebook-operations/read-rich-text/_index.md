@@ -15,10 +15,6 @@ url: /zh-hant/java/onenote-notebook-operations/read-rich-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提取 OneNote 文字 – 使用 Aspose.Note 讀取 OneNote 筆記本的富文字
 
 ## 介紹
@@ -134,10 +130,3 @@ A5：您可於 [Aspose.Note 論壇](https://forum.aspose.com/c/note/28) 獲得�
 **最後更新：** 2026-04-24  
 **測試環境：** Aspose.Note for Java 26.4  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

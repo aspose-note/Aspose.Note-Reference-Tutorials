@@ -50,10 +50,6 @@ url: /hu/java/onenote-java-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote Java integráció
 
 ## Bevezetés
@@ -135,8 +131,3 @@ Tanuld meg, hogyan kérj le csatolmányokat a OneNote-ból Java-val az Aspose.No
 - [OneNote jegyzetfüzet létrehozása – műveletek az Aspose.Note for Java-val](/note/java/onenote-notebook-operations/)
 - [Hogyan használjuk az Aspose‑t OneNote dokumentumok lekéréséhez – Aspose.Note](/note/java/onenote-notebook-operations/retrieve-documents-from-onenote-notebook/)
 - [Hogyan mentsünk OneNote dokumentumokat az Aspose.Note for Java-val](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

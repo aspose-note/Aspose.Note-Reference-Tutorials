@@ -7,10 +7,6 @@ weight: 29
 url: /el/net/loading-and-saving-operations/save-with-default-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση με τις προεπιλεγμένες ρυθμίσεις στο Aspose.Note
 
 ## Εισαγωγή
@@ -92,9 +88,3 @@ A1: Ναι, το Aspose.Note υποστηρίζει διάφορες εκδόσ�
 ### Ε5: Μπορώ να δοκιμάσω το Aspose.Note πριν από την αγορά;
 
  A5: Ναι, μπορείτε να κάνετε λήψη μιας δωρεάν δοκιμής από το[δικτυακός τόπος](https://releases.aspose.com/) για να εξερευνήσετε τις δυνατότητες του Aspose.Note πριν κάνετε μια αγορά.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

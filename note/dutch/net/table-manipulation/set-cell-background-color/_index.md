@@ -7,10 +7,6 @@ weight: 17
 url: /nl/net/table-manipulation/set-cell-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel de celachtergrondkleur in Aspose.Note-tabellen in
 
 ## Invoering
@@ -128,9 +124,3 @@ A4: Aspose.Note voor .NET richt zich specifiek op OneNote-bestandsindelingen. Vo
 ### V5: Waar kan ik meer bronnen en ondersteuning vinden voor Aspose.Note voor .NET?
 
  A5: U kunt de verkennen[Aspose.Note-documentatie](https://reference.aspose.com/note/net/) voor gedetailleerde API-referenties en voorbeelden. Bovendien kunt u hulp zoeken bij de Aspose-gemeenschap op de website[Aspose.Note-forum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

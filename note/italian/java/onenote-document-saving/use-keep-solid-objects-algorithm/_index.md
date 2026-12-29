@@ -47,10 +47,6 @@ url: /it/java/onenote-document-saving/use-keep-solid-objects-algorithm/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti OneNote in PDF con l'Algoritmo Keep Solid Objects
 
 ## Introduzione
@@ -165,11 +161,3 @@ A: Puoi acquistare una licenza per Aspose.Note per Java nella [pagina di acquist
 - [Crea documento OneNote Java – Tutorial Aspose Note Java](/note/java/onenote-document-manipulation/)
 - [Usa Aspose.Note per Java per salvare OneNote come PNG con opzioni – Converti notebook in immagine](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
 - [Converti OneNote in testo semplice – Estrai tutto il testo con Aspose.Note per Java](/note/java/onenote-text-manipulation/extract-all-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

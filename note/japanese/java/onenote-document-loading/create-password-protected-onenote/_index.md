@@ -48,10 +48,6 @@ url: /ja/java/onenote-document-loading/create-password-protected-onenote/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用して OneNote ドキュメントにパスワード保護を設定する方法
 
 このチュートリアルでは、Java と Aspose.Note ライブラリを使用して **password protect OneNote** ファイルを作成する方法を学びます。機密会議の議事録、財務計画、個人研究などを保存する場合でも、パスワードを追加することで、ノートブックを開くことができる権限のない目から守る追加の暗号化層が得られます。SDK のインストールからロックされたノートブックの保存まで、すべての手順を順に解説するので、10 分未満で OneNote ノートブックを保護できます。
@@ -150,11 +146,3 @@ Java と Aspose.Note を使用して **password protect OneNote** を行う方�
 - [パスワード保護された OneNote ドキュメントのロード – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Notebook オブジェクトの作成 Java – オプション付き OneNote ファイルのロード - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [OneNote Notebook の作成 – Aspose.Note for Java による操作](/note/java/onenote-notebook-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

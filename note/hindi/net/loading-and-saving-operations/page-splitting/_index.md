@@ -67,10 +67,6 @@ url: /hi/net/loading-and-saving-operations/page-splitting/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote को PDF में पेज विभाजन के साथ Aspose.Note में परिवर्तित करें
 
 ## परिचय
@@ -185,10 +181,3 @@ A: आप [Aspose.Note समुदाय फ़ोरम](https://forum.aspose.
 - [Aspose Note .NET में नोटबुक्स को PDF में परिवर्तित करें](/note/net/notebook-operations/convert-to-pdf/)
 - [Aspose Note .NET में विकल्पों के साथ नोटबुक्स को PDF में परिवर्तित करें](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Aspose Note .NET में नोटबुक्स को PDF (फ़्लैटेंड) में परिवर्तित करें](/note/net/notebook-operations/convert-to-pdf-flattened/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

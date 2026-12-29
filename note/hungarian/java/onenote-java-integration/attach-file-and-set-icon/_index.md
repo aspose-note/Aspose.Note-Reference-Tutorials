@@ -62,10 +62,6 @@ url: /hu/java/onenote-java-integration/attach-file-and-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote dokumentum létrehozása Java-ban: fájl csatolása és ikon beállítása
 
 Az OneNote egy népszerű eszköz a jegyzetkészítéshez és az információk rendszerezéséhez, és az **Aspose.Note for Java** segítségével **programozottan létrehozhat OneNote dokumentumot Java-ban**. Ebben az útmutatóban végigvezetünk a fájl csatolásán és egy egyedi ikon beállításán, hogy jegyzetei rendezettek legyenek és azonnal felismerhetők. A végére megérti, miért takarít meg időt ez a megközelítés, és hogyan integrálódik tisztán bármely Java projektbe.
@@ -227,11 +223,3 @@ Az Aspose.Note **50+** bemeneti és kimeneti formátumot támogat, képes **szá
 - [Bekezdés stílusának beállítása OneNote dokumentum Java-ban történő létrehozása közben](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Hogyan mentse el a OneNote dokumentumokat az Aspose.Note for Java-val](/note/java/onenote-document-saving/)
 - [Hogyan hozzon létre OneNote dokumentumot Java-ban – Dokumentum építése és kép beszúrása adatfolammal](/note/java/onenote-hyperlinks-images/build-doc-insert-image-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

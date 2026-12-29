@@ -52,10 +52,6 @@ url: /hi/java/onenote-styles/set-default-paragraph-style/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डिफ़ॉल्ट फ़ॉन्ट आकार onenote सेट करें – OneNote में डिफ़ॉल्ट पैराग्राफ शैली सेट करें
 
 ## परिचय
@@ -232,11 +228,3 @@ A: हाँ, आप Aspose.Note का मुफ्त ट्रायल [webs
 - [OneNote में टेक्स्ट शैली बदलें - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Java में OneNote दस्तावेज़ बनाते समय पैराग्राफ शैली सेट करें](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [OneNote में डिफ़ॉल्ट लोकैल सेट करें – Aspose.Note Java](/note/java/onenote-notebook-operations/working-with-locales/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

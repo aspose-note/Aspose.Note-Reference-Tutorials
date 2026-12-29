@@ -60,10 +60,6 @@ url: /hu/net/loading-and-saving-operations/save-range-pages-as-pdf/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specifikus oldalak PDF mentése az Aspose.Note segítségével
 
 ## Bevezetés
@@ -188,11 +184,3 @@ A5: További támogatásért, dokumentációért és közösségi interakcióér
 - [Jegyzetfüzetek konvertálása PDF‑re az Aspose Note .NET‑ben](/note/net/notebook-operations/convert-to-pdf/)
 - [Jegyzetfüzetek konvertálása PDF‑re opciókkal az Aspose Note .NET‑ben](/note/net/notebook-operations/convert-to-pdf-options/)
 - [OneNote oldal képének konvertálása az Aspose.Note‑val](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

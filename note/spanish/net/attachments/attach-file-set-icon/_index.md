@@ -16,10 +16,6 @@ url: /es/net/attachments/attach-file-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer ícono personalizado y adjuntar archivo en Aspose.Note
 
 ## Introducción
@@ -172,10 +168,3 @@ doc.Save(dataDir);
 **Última actualización:** 2026-04-03  
 **Probado con:** Aspose.Note 24.11 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

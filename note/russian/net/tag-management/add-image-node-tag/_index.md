@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/tag-management/add-image-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавьте узел изображения с тегом в Aspose.Note
 
 ## Введение
@@ -116,9 +112,3 @@ A4: Aspose.Note в первую очередь поддерживает доба
 ### Вопрос 5. Существуют ли какие-либо ограничения на размер или формат добавляемых изображений?
 
 A5: Aspose.Note поддерживает широкий спектр форматов изображений и не накладывает строгих ограничений на размер изображений, что позволяет включать в ваши документы разнообразные визуальные эффекты.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

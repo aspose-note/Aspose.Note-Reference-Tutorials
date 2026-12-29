@@ -52,10 +52,6 @@ url: /zh-hant/java/onenote-page-manipulation/roll-back-to-previous-page-version/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何還原先前的 OneNote 版本 – Aspose.Note
 
 ## 介紹
@@ -177,15 +173,8 @@ A: 有，您可前往 [Aspose.Note 論壇](https://forum.aspose.com/c/note/28) �
 **測試環境：** Aspose.Note for Java（最新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何儲存 OneNote 頁面版本 – 推送當前頁面版本於 OneNote - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [Aspose Java 教學 - 取得 OneNote 頁面資訊 - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [使用 Aspose.Note for Java 取得 OneNote 頁面計數](/note/java/onenote-page-manipulation/get-page-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

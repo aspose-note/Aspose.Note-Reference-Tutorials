@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/table-manipulation/extract-text-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Sel Tabel di Aspose.Note
 
 ## Perkenalan
@@ -101,9 +97,3 @@ A4: Ya, Anda dapat menyesuaikan proses ekstraksi berdasarkan kebutuhan Anda, mem
 ### Q5: Apakah Aspose.Note cocok untuk penggunaan pribadi dan komersial?
 
 A5: Ya, Aspose.Note menawarkan opsi lisensi yang sesuai untuk penggunaan pribadi dan komersial, memberikan fleksibilitas dan skalabilitas.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

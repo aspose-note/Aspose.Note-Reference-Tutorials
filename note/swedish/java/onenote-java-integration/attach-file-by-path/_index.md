@@ -91,10 +91,6 @@ url: /sv/java/onenote-java-integration/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bifogar OneNote via sökväg med Java
 
 ## Introduktion
@@ -285,15 +281,8 @@ dataDir = dataDir + "AttachFileByPath_out.one";
 doc.save(dataDir);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Skapa OneNote‑anteckningsbok – operationer med Aspose.Note för Java](/note/java/onenote-notebook-operations/)
 - [Skapa OneNote‑dokument Java – bifoga fil och ange ikon](/note/java/onenote-java-integration/attach-file-and-set-icon/)
 - [Hur man sparar OneNote‑anteckningsbok till ström med Aspose.Note](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

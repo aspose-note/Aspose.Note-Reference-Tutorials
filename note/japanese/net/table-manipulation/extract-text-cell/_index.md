@@ -7,10 +7,6 @@ weight: 13
 url: /ja/net/table-manipulation/extract-text-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note の表のセルからテキストを抽出する
 
 ## 導入
@@ -101,9 +97,3 @@ A4: はい、要件に基づいて抽出プロセスをカスタマイズして�
 ### Q5: Aspose.Note は個人使用と商用使用の両方に適していますか?
 
 A5: はい、Aspose.Note は個人使用と商用使用の両方に適したライセンス オプションを提供し、柔軟性と拡張性を提供します。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

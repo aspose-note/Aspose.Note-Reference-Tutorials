@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/net/table-manipulation/extract-text-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Aspose.Note 中的表格單元格中提取文本
 
 ## 介紹
@@ -101,9 +97,3 @@ A4：是的，您可以根據您的要求自訂提取過程，允許從特定單
 ### Q5：Aspose.Note 適合個人和商業用途嗎？
 
 A5：是的，Aspose.Note 提供適合個人和商業用途的授權選項，提供靈活性和可擴充性。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

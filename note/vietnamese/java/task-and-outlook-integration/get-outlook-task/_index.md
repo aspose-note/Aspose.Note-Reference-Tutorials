@@ -14,10 +14,6 @@ url: /vi/java/task-and-outlook-integration/get-outlook-task/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Nhiệm vụ Outlook trong OneNote - Aspose.Note
 
 ## Giới thiệu
@@ -132,10 +128,3 @@ A: Bạn có thể tìm tài liệu mẫu trong tài liệu Aspose.Note [here](h
 **Last Updated:** 2026-04-01  
 **Tested With:** Aspose.Note for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

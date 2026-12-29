@@ -65,10 +65,6 @@ url: /de/java/onenote-page-manipulation/get-page-revisions/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Änderungen in OneNote – Seitenrevisionen mit Aspose.Note
 
 In diesem Tutorial lernen Sie, wie Sie **Änderungen in OneNote** nachverfolgen, indem Sie die vollständige Revisionshistorie einer Seite mit der Aspose.Note Java API extrahieren. Wir behandeln alles von der Einrichtung Ihrer Entwicklungsumgebung bis zum Ausgeben des Autors, der Zeitstempel und des Titels jeder Revision, sodass Sie zuverlässige Audit‑Trail‑Funktionen für jede OneNote‑basierte Lösung erstellen können.
@@ -178,15 +174,8 @@ A5: Ja, Sie können eine kostenlose Testversion von der [website](https://releas
 **Getestet mit:** Aspose.Note für Java (neueste Version)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Änderungen in OneNote nachverfolgen – Seitenrevisionen verwalten mit Aspose.Note](/note/java/onenote-page-manipulation/working-with-page-revisions/)
 - [Aspose Java Tutorial – Informationen zu Seiten in OneNote abrufen – Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [OneNote‑Seitenhintergrund ändern – Aspose.Note für Java](/note/java/onenote-page-manipulation/set-page-background-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -77,10 +77,6 @@ url: /java/onenote-document-loading/create-onenote-save-to-html/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to convert OneNote to HTML and export fonts in Java
 
 ## Introduction
@@ -269,11 +265,3 @@ You now know **how to export fonts** while you **convert OneNote to HTML** using
 - [Use Aspose.Note for Java to Save OneNote as PDF with Specified Fonts Subsystem](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [Convert OneNote to Text and Extract Images using Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [Convert OneNote to PDF Using Page Settings with Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

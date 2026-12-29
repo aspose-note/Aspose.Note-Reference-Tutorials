@@ -49,10 +49,6 @@ url: /hu/java/onenote-tag-operations/add-tag/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá címkét a OneNote-hoz és hozza létre a vázlatot a OneNote-ban
 
 ## Bevezetés
@@ -205,11 +201,3 @@ A: Természetesen. Hívja meg a `richText.getTags().add()`-t többször különb
 - [Címkék hozzáadása a OneNote-hoz – Címkézett OneNote dokumentum létrehozása az Aspose.Note segítségével](/note/java/onenote-tag-operations/)
 - [Hogyan hozzunk létre OneNote dokumentumot – Szövegcsoport hozzáadása címkével az Aspose.Note használatával](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Találkozó jegyzet sablon generálása az Aspose.Note for Java-val – Vázlat létrehozása a OneNote-ban](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

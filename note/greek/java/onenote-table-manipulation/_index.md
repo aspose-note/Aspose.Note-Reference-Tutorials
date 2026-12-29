@@ -38,10 +38,6 @@ url: /el/java/onenote-table-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προγραμματιστική δημιουργία πίνακα OneNote – Διαχείριση Πίνακα OneNote
 
 ## Εισαγωγή
@@ -142,15 +138,8 @@ A: Ναι, το tutorial “Create Table with Locked Columns” περιλαμβ
 **Δοκιμάστηκε Με:** Aspose.Note for Java 24.11  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Tutorials
 
 - [Σύνθεση Πίνακα στο OneNote - Aspose.Note](/note/java/onenote-table-manipulation/compose-table/)
 - [Αλλαγή Στυλ Πίνακα στο OneNote - Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [Δημιουργία Πίνακα με Κλειδωμένες Στήλες στο OneNote - Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

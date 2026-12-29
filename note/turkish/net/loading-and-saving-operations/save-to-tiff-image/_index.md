@@ -7,10 +7,6 @@ weight: 27
 url: /tr/net/loading-and-saving-operations/save-to-tiff-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta TIFF Görüntüsüne Kaydet
 
 ## giriiş
@@ -137,9 +133,3 @@ Cevap4: Evet, Aspose.Note API'leri ile toplu işlemeyi kullanarak dönüştürme
 ### S5: Aspose.Note'un deneme sürümü mevcut mu?
 
 Cevap5: Evet, Aspose.Note'un ücretsiz deneme sürümünü şu adresten edinebilirsiniz:[Burada](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

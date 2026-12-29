@@ -49,10 +49,6 @@ schemas:
       its suitability depends on factors such as usage patterns and cost considerations.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document as PDF with Metered Licensing in Aspose.Note
 
 ## Introduction
@@ -167,11 +163,3 @@ Console.WriteLine($"Consumption quantity before operation: {Metered.GetConsumpti
 - [Metered Licensing with Aspose.Note](../../net/licensing/metered-licensing/)
 - [Save to PDF in Aspose.Note](../../net/loading-and-saving-operations/save-to-pdf/)
 - [Convert Notebooks to PDF in Aspose Note .NET](../../net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

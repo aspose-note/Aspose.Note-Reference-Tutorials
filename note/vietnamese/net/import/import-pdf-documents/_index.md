@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/import/import-pdf-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhập tài liệu PDF vào Aspose.Note
 
 ## Giới thiệu
@@ -157,9 +153,3 @@ Câu trả lời 4: Có, Aspose.Note tương thích với .NET Core, cho phép b
 ### Câu hỏi 5: Tôi có thể tìm thêm hỗ trợ hoặc nguồn lực ở đâu?
 
  Câu trả lời 5: Để được hỗ trợ thêm, tài liệu hoặc trợ giúp cộng đồng, hãy truy cập[Diễn đàn Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

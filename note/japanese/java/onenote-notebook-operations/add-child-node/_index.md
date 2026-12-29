@@ -8,10 +8,6 @@ url: /ja/java/onenote-notebook-operations/add-child-node/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 子ノードの追加方法 – Aspose.Note を使用した OneNote の追加方法
 
 ## はじめに
@@ -144,10 +140,3 @@ A7: 読み取り専用ノートブックに変更を保存しようとすると 
 **最終更新日:** 2025年12月25日
 **テスト環境:** Aspose.Note for Java 26.4
 **作成者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

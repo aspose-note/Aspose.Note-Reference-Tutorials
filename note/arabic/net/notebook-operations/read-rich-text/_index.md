@@ -7,10 +7,6 @@ weight: 23
 url: /ar/net/notebook-operations/read-rich-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة النص المنسق في Aspose Note .NET
 
 ## مقدمة
@@ -103,9 +99,3 @@ foreach (RichText richTextNode in allRichTextNodes)
 ### س5: أين يمكنني العثور على الوثائق التفصيلية لـ Aspose.Note لـ .NET؟
 
  ج5: يمكنك العثور على وثائق شاملة لـ Aspose.Note لـ .NET على الموقع[الصفحه المرجعيه](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /it/java/onenote-notebook-operations/working-with-locales/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare la lingua locale in OneNote – Aspose.Note Java
 
 ## Introduzione
@@ -158,10 +154,3 @@ Seguendo questi passaggi hai imparato **come impostare la lingua locale**, **car
 - [Crea notebook OneNote – Operazioni con Aspose.Note per Java](/note/java/onenote-notebook-operations/)
 - [Crea oggetto Notebook e carica file OneNote con opzioni - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Converti notebook in immagine con opzioni in OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

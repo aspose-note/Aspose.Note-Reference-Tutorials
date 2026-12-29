@@ -50,10 +50,6 @@ url: /vi/java/onenote-document-loading/convert-to-image-default-options/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi OneNote sang PNG bằng các tùy chọn mặc định trong Java
 
 ## Giới thiệu
@@ -175,11 +171,3 @@ Bằng cách thực hiện các bước ngắn gọn này, bạn đã biết **c
 - [Cách xuất trang OneNote sang ảnh PNG trong Java bằng Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Đặt độ phân giải ảnh khi lưu OneNote với Aspose.Note](/note/java/onenote-document-saving/)
 - [Chuyển đổi sổ ghi chú sang ảnh với tùy chọn trong OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

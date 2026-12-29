@@ -47,10 +47,6 @@ url: /ar/java/onenote-text-manipulation/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج كل النص في OneNote ومعالجة نص OneNote
 
 ## مقدمة
@@ -203,10 +199,3 @@ weight: 34
 - [كيفية استخراج نص OneNote من صفحة – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [استخراج النص في OneNote – قراءة النص المنسق من دفتر OneNote باستخدام Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [استخراج نص الصف من جدول OneNote باستخدام Aspose.Note for Java - extract row text onenote](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

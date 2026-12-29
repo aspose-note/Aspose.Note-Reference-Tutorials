@@ -8,10 +8,6 @@ url: /java/onenote-notebook-operations/load-notebook-instantly/
 date: 2026-03-27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Improve OneNote Performance – Instant Loading Notebook with Aspose.Note for Java
 
 ## Introduction
@@ -134,10 +130,3 @@ You’ve now learned how to **improve OneNote performance** by leveraging instan
 **Last Updated:** 2025-12-31  
 **Tested With:** Aspose.Note for Java 26.4 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

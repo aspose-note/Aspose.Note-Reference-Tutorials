@@ -16,10 +16,6 @@ url: /tr/net/images/insert-image-using-image-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note kullanarak Görüntü Akışıyla OneNote'a Resim Ekle
 
 ## Giriş
@@ -168,10 +164,3 @@ Kapsamlı dokümantasyon, forumlar ve desteği [Aspose Forum](https://forum.aspo
 **Son Güncelleme:** 2026-04-13  
 **Test Edilen Sürüm:** Aspose.Note 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

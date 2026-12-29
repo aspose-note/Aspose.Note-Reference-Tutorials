@@ -78,10 +78,6 @@ url: /hu/java/onenote-hyperlinks-images/get-image-info/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan nyerhetjük ki a képméreteket Java-val a OneNote-ból
 
 ## Bevezetés
@@ -254,10 +250,3 @@ A fenti lépések követésével hatékonyan **hogyan nyerhetjük ki a képmére
 - [How to Extract Images from OneNote Document using Java](/note/java/onenote-hyperlinks-images/extract-images/)
 - [How to Export OneNote Page to PNG Image in Java using Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Convert Notebook to Image in OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

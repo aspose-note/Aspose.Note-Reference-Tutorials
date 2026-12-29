@@ -64,10 +64,6 @@ url: /id/java/onenote-document-saving/save-to-binary-image-using-fixed-threshold
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi OneNote ke PNG dengan ambang yang dapat disesuaikan
 
 ## Pendahuluan
@@ -208,10 +204,3 @@ Kami telah menunjukkan **cara mengonversi OneNote ke PNG** dengan ambang yang da
 - [Cara Mengekspor Halaman OneNote ke Gambar PNG dalam Java menggunakan Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Cara Mengonversi OneNote ke PNG – Memipihkan Notebook menjadi Gambar dengan Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-flattened-image/)
 - [Mengatur Resolusi Gambar Saat Menyimpan OneNote dengan Aspose.Note](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /de/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wenden Sie Aufzählungszeichen auf Text in Aspose.Note an
 
 ## Einführung
@@ -92,9 +88,3 @@ Aspose.Note unterstützt verschiedene Versionen von Microsoft OneNote und gewäh
  Ja, Sie können eine kostenlose Testversion herunterladen[Hier](https://releases.aspose.com/).
 ### Wo finde ich zusätzliche Unterstützung und Ressourcen?
  Sie können das Aspose.Note-Community-Forum besuchen[Hier](https://forum.aspose.com/c/note/28) für Unterstützung und Diskussionen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

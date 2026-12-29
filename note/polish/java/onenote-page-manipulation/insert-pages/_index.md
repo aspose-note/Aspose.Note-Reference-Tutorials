@@ -67,10 +67,6 @@ url: /pl/java/onenote-page-manipulation/insert-pages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj strony do OneNote - Aspose.Note
 
 ## Wprowadzenie
@@ -237,14 +233,7 @@ A: Tak. Możesz ustawić marginesy strony, kolory tła, domyślne czcionki oraz 
 **Testowano z:** Aspose.Note for Java 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Ustawianie tytułu strony w stylu Microsoft OneNote - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
 - [Samouczek Aspose Java - Pobieranie informacji o stronach w OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

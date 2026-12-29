@@ -48,10 +48,6 @@ url: /ar/java/onenote-document-loading/create-password-protected-onenote/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حماية مستندات OneNote بكلمة مرور باستخدام Java
 
 في هذا الدرس ستتعلم كيفية **password protect OneNote** باستخدام Java ومكتبة Aspose.Note. سواءً كنت تخزن محاضر اجتماعات سرية، خطط مالية، أو أبحاث شخصية، فإن إضافة كلمة مرور توفر طبقة إضافية من التشفير تمنع العيون غير المصرح لها من فتح الدفتر. سنستعرض كل خطوة — من تثبيت SDK إلى حفظ دفتر محمي — حتى تتمكن من تأمين دفاتر OneNote الخاصة بك في أقل من عشر دقائق.
@@ -150,11 +146,3 @@ document.save(dataDir + "CreatePasswordProtected_out.one", saveOptions);
 - [تحميل مستندات OneNote المحمية بكلمة مرور – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [إنشاء كائن دفتر ملاحظات Java – تحميل ملف OneNote مع الخيارات - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [إنشاء دفتر ملاحظات OneNote – عمليات مع Aspose.Note for Java](/note/java/onenote-notebook-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

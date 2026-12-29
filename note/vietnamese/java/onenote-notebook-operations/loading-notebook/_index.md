@@ -64,10 +64,6 @@ url: /vi/java/onenote-notebook-operations/loading-notebook/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài liệu OneNote Java – Tải Sổ ghi chú với Aspose.Note
 
 ## Giới thiệu
@@ -204,11 +200,3 @@ Chúng ta đã đi qua toàn bộ vòng đời của **tạo tài liệu OneNote
 - [Cách tạo sổ ghi chú OneNote - Aspose.Note](/note/java/onenote-notebook-operations/create-notebook/)
 - [Tạo đối tượng Notebook và tải tệp OneNote với tùy chọn - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Tải nhanh sổ ghi chú OneNote – Aspose.Note cho Java](/note/java/onenote-notebook-operations/load-notebook-instantly/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

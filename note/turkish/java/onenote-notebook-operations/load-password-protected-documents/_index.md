@@ -13,10 +13,6 @@ url: /tr/java/onenote-notebook-operations/load-password-protected-documents/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şifre Koruması Olan OneNote Belgelerini Yükleme
 
 Bu öğreticide, Aspose.Note for Java ile programlı olarak **şifre korumalı onenote dosyalarını nasıl yükleyeceğinizi** keşfedeceksiniz. İster bir taşıma aracı, bir raporlama motoru ya da güvenli bir belge görüntüleyici oluşturuyor olun, şifrelenmiş OneNote bölümlerini açabilmek, verileri gizli tutmanıza ve yine de not defterinin içeriğine tam erişim sağlamanıza olanak tanır.
@@ -107,10 +103,3 @@ Yukarıdaki adımları izleyerek, artık Java'da şifre korumalı onenote not de
 **Son Güncelleme:** 2026-04-24  
 **Test Edilen Sürüm:** Aspose.Note 26.4 for Java  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

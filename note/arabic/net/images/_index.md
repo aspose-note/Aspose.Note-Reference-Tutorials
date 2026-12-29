@@ -14,10 +14,6 @@ url: /ar/net/images/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج صورة في OneNote – إتقان معالجة الصور في OneNote
 
 ## مقدمة
@@ -96,10 +92,3 @@ weight: 23
 **Last Updated:** 2026-04-06  
 **Tested With:** Aspose.Note for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

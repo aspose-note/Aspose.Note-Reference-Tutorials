@@ -7,10 +7,6 @@ weight: 21
 url: /hu/net/attachments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fájlmellékletek és visszakeresés a OneNote-dokumentumokban
 
 ## Bevezetés
@@ -43,9 +39,3 @@ Ismerje meg, hogyan csatolhat fájlokat és állíthat be ikonokat az Aspose.Not
 Ismerje meg, hogyan csatolhat fájlokat a Microsoft OneNote dokumentumokhoz programozottan az Aspose.Note for .NET használatával. Egyszerűsítse le fejlesztési folyamatát ezzel az átfogó oktatóanyaggal.
 ### [A csatolt fájlok letöltése az Aspose.Note segítségével](./retrieve-attached-files/)
 Ismerje meg, hogyan kérhet le csatolt fájlokat a Microsoft OneNote dokumentumokból az Aspose.Note for .NET használatával. Kövesse a lépéseket a betöltéshez, a csomópontok lekéréséhez és a mellékleteken keresztüli iterációhoz.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

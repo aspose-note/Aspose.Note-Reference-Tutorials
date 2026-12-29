@@ -7,10 +7,6 @@ weight: 12
 url: /ar/net/text-manipulation/apply-numbering-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق الترقيم على النص في Aspose.Note
 
 ## مقدمة
@@ -87,9 +83,3 @@ Console.WriteLine("\nNumbering applied successfully on a text.\nFile saved at " 
  بالتأكيد! يمكنك استكشاف نسخة تجريبية مجانية[هنا](https://releases.aspose.com/).
 ### 5. أين يمكنني الحصول على الدعم لـ Aspose.Note؟
  لأي مساعدة أو استفسار قم بزيارة[منتدى Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 23
 url: /vi/net/text-manipulation/retrieve-bullet-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy xuất danh sách dấu đầu dòng hoặc số trong văn bản Aspose.Note
 
 ## Giới thiệu
@@ -93,9 +89,3 @@ Có, Aspose.Note hỗ trợ nhiều định dạng OneNote, đảm bảo khả n
 Bạn có thể tìm hiểu và tìm kiếm sự trợ giúp trong[Diễn đàn Aspose.Note](https://forum.aspose.com/c/note/28) cho bất kỳ truy vấn hoặc vấn đề nào bạn có thể gặp phải.
 ### Có phiên bản dùng thử miễn phí của Aspose.Note cho .NET không?
  Có, bạn có thể truy cập phiên bản dùng thử miễn phí của Aspose.Note cho .NET[đây](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

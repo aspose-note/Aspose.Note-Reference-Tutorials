@@ -14,10 +14,6 @@ url: /ru/net/licensing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение лицензирования Aspose.Note для интеграции с OneNote
 
 ## Введение
@@ -98,10 +94,3 @@ A: Вызовите `License.SetMeteredLicenseUsage(0)` после провер�
 **Last Updated:** 2026-05-05  
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

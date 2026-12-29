@@ -7,10 +7,6 @@ weight: 15
 url: /cs/net/notebook-operations/convert-to-pdf-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod poznámkových bloků do formátu PDF (sloučený) v Aspose Note .NET
 
 ## Úvod
@@ -97,9 +93,3 @@ A3: Rozhodně! Aspose.Note poskytuje rozsáhlé možnosti přizpůsobení během
 ### Q5: Kde mohu získat podporu, pokud narazím na nějaké problémy?
 
  A5: Můžete požádat o podporu od komunity Aspose na[Aspose.Note fóra](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

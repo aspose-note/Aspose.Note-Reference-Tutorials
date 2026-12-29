@@ -42,10 +42,6 @@ url: /hu/java/onenote-hyperlinks-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote hiperhivatkozások és képek
 
 ## Bevezetés
@@ -145,14 +141,8 @@ A: Egy kép csak egy hiperhivatkozást tartalmazhat. Több link biztosításáho
 **Tesztelt verzió:** Aspose.Note for Java 26.4  
 **Szerző:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [OneNote mentése PDF-ként és hiperhivatkozás hozzáadása OneNote-ban Java-val](/note/java/onenote-hyperlinks-images/add-hyperlink/)
 - [Kép hozzáadása OneNote-hoz Java-val – Dokumentum építése és kép beszúrása](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [Képek kinyerése OneNote-ból Document Visitor használatával – Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

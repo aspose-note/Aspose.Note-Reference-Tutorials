@@ -7,10 +7,6 @@ weight: 13
 url: /cs/net/note-manipulation/extract-page-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahujte informace o stránce pomocí Aspose.Note pro .NET
 
 ## Úvod
@@ -109,9 +105,3 @@ A4: Ano, můžete extrahovat, upravovat a přidávat přílohy pomocí Aspose.No
 ### Q5: Kde najdu další podporu a zdroje pro Aspose.Note pro .NET?
 
  Odpověď 5: Můžete navštívit fórum Aspose.Note for .NET[tady](https://forum.aspose.com/c/note/28) pro případnou pomoc nebo dotazy.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

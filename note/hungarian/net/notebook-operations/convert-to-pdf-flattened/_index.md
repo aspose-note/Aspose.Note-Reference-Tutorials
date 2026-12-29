@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/notebook-operations/convert-to-pdf-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jegyzetfüzetek konvertálása PDF formátumba (lapított) az Aspose Note .NET-ben
 
 ## Bevezetés
@@ -97,9 +93,3 @@ A3: Abszolút! Az Aspose.Note széles körű testreszabási lehetőségeket kín
 ### 5. kérdés: Hol kaphatok támogatást, ha problémákba ütközöm?
 
  5. válasz: Kérhet támogatást az Aspose közösségtől a címen[Aspose.Note fórumok](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

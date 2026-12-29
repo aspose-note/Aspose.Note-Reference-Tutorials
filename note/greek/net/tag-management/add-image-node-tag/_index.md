@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/tag-management/add-image-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη κόμβου εικόνας με ετικέτα στο Aspose.Note
 
 ## Εισαγωγή
@@ -116,9 +112,3 @@ A4: Το Aspose.Note υποστηρίζει κυρίως την προσθήκη
 ### Ε5: Υπάρχουν περιορισμοί στο μέγεθος ή τη μορφή των εικόνων που μπορούν να προστεθούν;
 
 A5: Το Aspose.Note υποστηρίζει ένα ευρύ φάσμα μορφών εικόνας και δεν επιβάλλει αυστηρούς περιορισμούς στο μέγεθος της εικόνας, επιτρέποντάς σας να ενσωματώνετε διάφορα οπτικά στοιχεία στα έγγραφά σας.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

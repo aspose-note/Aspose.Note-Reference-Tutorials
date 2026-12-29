@@ -55,10 +55,6 @@ url: /zh/java/onenote-page-manipulation/set-page-background-color/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更改 OneNote 页面背景 – Aspose.Note for Java
 
 ## 简介
@@ -184,10 +180,3 @@ A: 访问 Aspose.Note 论坛，查阅官方 API 参考，或联系支持团队�
 - [如何使用 Aspose.Note 在 Java 中将 OneNote 页面导出为 PNG 图像](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [如何使用 Aspose.Note for Java 的保存格式渲染 OneNote 页面图像（JPEG）](/note/java/onenote-document-saving/save-to-jpeg-image-using-save-format/)
 - [Aspose Java 教程 - 获取 OneNote 页面信息 - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

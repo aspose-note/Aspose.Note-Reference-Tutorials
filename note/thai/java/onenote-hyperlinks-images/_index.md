@@ -42,10 +42,6 @@ url: /th/java/onenote-hyperlinks-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ไฮเปอร์ลิงก์และรูปภาพใน OneNote
 
 ## บทนำ
@@ -145,15 +141,8 @@ A: รูปภาพหนึ่งสามารถมีไฮเปอร�
 **ทดสอบด้วย:** Aspose.Note for Java 26.4  
 **ผู้เขียน:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [บันทึก OneNote เป็น PDF และเพิ่มไฮเปอร์ลิงก์ใน OneNote ด้วย Java](/note/java/onenote-hyperlinks-images/add-hyperlink/)
 - [วิธีเพิ่มรูปภาพลงใน OneNote ด้วย Java – สร้างเอกสารและแทรกรูปภาพ](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [ดึงรูปภาพจาก OneNote ด้วย Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -72,10 +72,6 @@ url: /nl/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OneNote met Java te maken – Uitgebreide tutorial
 
 ## Introductie
@@ -233,15 +229,8 @@ Ontgrendel het potentieel van Aspose.Note Java met onze tutorials over [Task and
 **Getest met:** Aspose.Note for Java nieuwste release  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe OneNote‑documenten op te slaan met Aspose.Note for Java](/note/java/onenote-document-saving/)
 - [OneNote‑notebook maken – Bewerkingen met Aspose.Note for Java](/note/java/onenote-notebook-operations/)
 - [Hoe alt‑tekst toe te voegen aan afbeelding in OneNote met Java](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

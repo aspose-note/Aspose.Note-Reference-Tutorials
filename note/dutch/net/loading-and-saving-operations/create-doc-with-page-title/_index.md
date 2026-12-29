@@ -70,10 +70,6 @@ url: /nl/net/loading-and-saving-operations/create-doc-with-page-title/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe stel je de paginatitel in een OneNote-document in met Aspose.Note
 
 ## Inleiding
@@ -228,11 +224,3 @@ doc.Save(dataDir);
 - [Paginatitelstijl wijzigen in Aspose.Note](/note/net/text-manipulation/change-page-title-style/)
 - [Titel maken met MS‑stijl in Aspose.Note](/note/net/text-manipulation/create-title-ms-style/)
 - [Standaard alinea‑stijl instellen in Aspose.Note](/note/net/text-manipulation/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

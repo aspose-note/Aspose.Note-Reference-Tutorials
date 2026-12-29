@@ -54,10 +54,6 @@ url: /hu/java/onenote-table-manipulation/create-table-with-locked-columns/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat hozzáadása a OneNote-hoz zárolt oszlopokkal – Aspose.Note Java
 
 ## Bevezetés
@@ -196,12 +192,3 @@ A: Látogassa meg az [ideiglenes licenc oldalt](https://purchase.aspose.com/temp
 - [Táblázat konvertálása szöveggé a OneNote-ban az Aspose.Note (Java) segítségével](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [Táblázatsor beszúrása Java - Táblázat csomópont hozzáadása címkével a OneNote-ban - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
 - [Aspose Note Java: OneNote dokumentum manipuláció](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

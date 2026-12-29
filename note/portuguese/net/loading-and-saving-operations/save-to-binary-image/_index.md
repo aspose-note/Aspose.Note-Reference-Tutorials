@@ -70,10 +70,6 @@ url: /pt/net/loading-and-saving-operations/save-to-binary-image/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como converter nota para png usando Aspose.Note
 
 ## Introdução
@@ -204,11 +200,3 @@ Agora você tem um método completo e pronto para produção para **converter no
 - [Converter imagem de página OneNote com Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Converter cadernos para imagem no Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
 - [Converter cadernos para imagem com opções no Aspose Note .NET](/note/net/notebook-operations/convert-to-image-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

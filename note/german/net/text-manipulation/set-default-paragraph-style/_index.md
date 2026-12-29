@@ -7,10 +7,6 @@ weight: 24
 url: /de/net/text-manipulation/set-default-paragraph-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Legen Sie den Standard-Absatzstil in Aspose.Note fest
 
 ## Einführung
@@ -86,9 +82,3 @@ Ja, Sie können innerhalb desselben Dokuments mehrere Gliederungen oder Seiten m
 Ja, Aspose.Note wird regelmäßig aktualisiert, um die Kompatibilität mit den neuesten .NET-Frameworks sicherzustellen.
 ### Sind temporäre Lizenzen für Aspose.Note verfügbar?
  Ja, Sie können eine temporäre Lizenz für Aspose.Note erhalten von[Hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

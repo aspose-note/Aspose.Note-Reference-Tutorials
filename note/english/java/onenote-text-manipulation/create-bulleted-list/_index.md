@@ -48,10 +48,6 @@ url: /java/onenote-text-manipulation/create-bulleted-list/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert OneNote to PDF with Aspose.Note for Java
 
 ## Introduction
@@ -195,11 +191,3 @@ Aspose.Note for Java makes it straightforward to **convert OneNote to PDF**, sty
 - [Convert OneNote to PDF Using Page Settings with Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [How to Export OneNote to PDF with Aspose.Note – Performance Optimization Guide](/note/java/onenote-performance-optimization/)
 - [convert onenote to pdf with options - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /el/net/notebook-operations/create-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφων που προστατεύονται με κωδικό πρόσβασης στο Aspose Note .NET
 
 ## Εισαγωγή
@@ -82,9 +78,3 @@ A4: Ναι, το Aspose.Note για .NET υποστηρίζει ισχυρούς
 ### Ε5: Μπορώ να ενσωματώσω εύκολα τη δημιουργία εγγράφου που προστατεύεται με κωδικό πρόσβασης στην εφαρμογή μου .NET;
 
 Α5: Απολύτως! Το Aspose.Note για .NET παρέχει ένα απλό και διαισθητικό API, επιτρέποντας την απρόσκοπτη ενσωμάτωση της δημιουργίας εγγράφων που προστατεύεται με κωδικό πρόσβασης στις εφαρμογές σας .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

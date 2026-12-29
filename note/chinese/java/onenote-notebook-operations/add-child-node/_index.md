@@ -8,10 +8,6 @@ url: /zh/java/onenote-notebook-operations/add-child-node/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何添加 OneNote 子节点 – 使用 Aspise.Note 添加 OneNote
 
 ## Introduction
@@ -144,10 +140,3 @@ A7: 对只读笔记本尝试保存更改会抛出 `IOException`。请在保存�
 **最后更新：** 2025-12-25  
 **测试环境：** Aspose.Note for Java 26.4  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

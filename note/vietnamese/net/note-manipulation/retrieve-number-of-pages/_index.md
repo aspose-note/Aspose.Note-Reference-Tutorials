@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/note-manipulation/retrieve-number-of-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy xuất số trang trong tài liệu Aspose.Note
 
 ## Giới thiệu
@@ -106,9 +102,3 @@ Câu trả lời 2: Hoàn toàn có thể, Aspose.Note hỗ trợ chuyển đổ
 ### Câu hỏi 5: Làm cách nào tôi có thể nhận được hỗ trợ kỹ thuật cho Aspose.Note?
 
  Câu trả lời 5: Bạn có thể tìm kiếm sự trợ giúp và tương tác với cộng đồng trên[Diễn đàn hỗ trợ Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

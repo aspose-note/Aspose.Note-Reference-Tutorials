@@ -71,10 +71,6 @@ url: /el/net/loading-and-saving-operations/consequent-export-operations/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε το OneNote ως PDF με το Aspose.Note
 
 ## Εισαγωγή
@@ -206,11 +202,3 @@ A: Επισκεφθείτε την [τεκμηρίωση](https://docs.aspose.co
 - [Αποθήκευση σε PDF στο Aspose.Note](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [Αποθήκευση εύρους σελίδων ως PDF στο Aspose.Note](/note/net/loading-and-saving-operations/save-range-pages-as-pdf/)
 - [Μετατροπή σημειωματάριων σε PDF στο Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

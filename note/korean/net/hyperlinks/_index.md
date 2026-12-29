@@ -52,10 +52,6 @@ url: /ko/net/hyperlinks/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET에서 하이퍼링크 추가 방법
 
 이 튜토리얼에서는 .NET API를 사용하여 Aspose.Note 문서에 **하이퍼링크를 추가하는 방법**을 알아보고, 독자를 외부 리소스, 관련 페이지 또는 OneNote 섹션으로 안내하는 **대화형 노트** 경험을 만들 수 있습니다. 개념, 실전 단계 및 모범 사례를 살펴보며 몇 분 안에 문서 인터랙티브성을 향상시킬 수 있습니다.
@@ -136,11 +132,3 @@ Aspose.Note for .NET을 사용하여 Aspose.Note 문서에 하이퍼링크를 �
 - [Aspose.Note 문서에 하이퍼링크 추가](/note/net/hyperlinks/add-hyperlinks/)
 - [Aspose.Note에 하이퍼링크가 포함된 이미지 삽입](/note/net/images/insert-image-hyperlink/)
 - [Aspose.Note에서 서식 있는 텍스트로 문서 만들기](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

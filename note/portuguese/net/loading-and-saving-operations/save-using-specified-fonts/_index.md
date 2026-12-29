@@ -7,10 +7,6 @@ weight: 28
 url: /pt/net/loading-and-saving-operations/save-using-specified-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar usando fontes especificadas em Aspose.Note
 
 ## Introdução
@@ -137,9 +133,3 @@ A4: Sim, Aspose.Note permite incorporar fontes para garantir a portabilidade do 
 ### Q5: Onde posso obter mais assistência com Aspose.Note?
 
  A5: Para obter mais assistência ou suporte técnico, você pode visitar o[Fórum Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

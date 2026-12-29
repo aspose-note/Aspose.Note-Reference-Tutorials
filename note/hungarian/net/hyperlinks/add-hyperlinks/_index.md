@@ -16,10 +16,6 @@ url: /hu/net/hyperlinks/add-hyperlinks/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá hiperhivatkozást az Aspose.Note dokumentumokhoz
 
 ## Bevezetés
@@ -170,10 +166,3 @@ A: A könyvtár működik a OneNote 2010 és újabb verzióival, beleértve a Wi
 **Legutóbb frissítve:** 2026-04-03  
 **Tesztelve a következővel:** Aspose.Note for .NET 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /zh-hant/net/note-manipulation/efficient-page-cloning/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 高效能克隆頁面
 
 ## 介紹
@@ -96,9 +92,3 @@ A4：是的，您可以在將複製頁面儲存到新文件之前根據需要對
 ### Q5：如果在使用 Aspose.Note 時遇到任何問題，我可以在哪裡獲得支援？
 
  A5：您可以從Aspose.Note論壇獲得支持[這裡](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

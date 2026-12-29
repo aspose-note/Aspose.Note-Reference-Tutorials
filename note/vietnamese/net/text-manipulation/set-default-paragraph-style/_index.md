@@ -7,10 +7,6 @@ weight: 24
 url: /vi/net/text-manipulation/set-default-paragraph-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt kiểu đoạn văn mặc định trong Aspose.Note
 
 ## Giới thiệu
@@ -86,9 +82,3 @@ Có, bạn có thể tạo nhiều dàn bài hoặc nhiều trang với các ki�
 Có, Aspose.Note được cập nhật thường xuyên để đảm bảo khả năng tương thích với các khung .NET mới nhất.
 ### Giấy phép tạm thời có sẵn cho Aspose.Note không?
  Có, bạn có thể xin giấy phép tạm thời cho Aspose.Note từ[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /nl/net/loading-and-saving-operations/password-protected-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een met wachtwoord beveiligd document te laden in Aspose.Note
 
 In deze tutorial leer je **hoe je wachtwoord‑beveiligde document**‑bestanden laadt met Aspose.Note voor .NET. Wachtwoordbeveiliging voegt een extra beveiligingslaag toe, en Aspose.Note biedt een eenvoudige API om die bestanden te openen zonder het wachtwoord in je code bloot te stellen.
@@ -167,11 +163,3 @@ Het verwerken van met wachtwoord beveiligde documenten in Aspose.Note voor .NET 
 - [Documenten met wachtwoord beveiligen maken in Aspose Note .NET](/note/net/notebook-operations/create-password-protected-documents/)
 - [Documenten met wachtwoord beveiligen schrijven in Aspose Note .NET](/note/net/notebook-operations/write-password-protected-documents/)
 - [Notebook‑bestanden laden met laadopties in Aspose Note .NET](/note/net/notebook-operations/load-notebook-files-with-load-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

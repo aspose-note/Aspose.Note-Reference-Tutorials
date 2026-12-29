@@ -10,10 +10,6 @@ url: /sv/java/onenote-notebook-operations/load-notebook-instantly/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förbättra OneNote-prestanda – Omedelbar inläsning av anteckningsbok med Aspose.Note för Java
 
 ## Introduktion
@@ -136,10 +132,3 @@ Du har nu lärt dig hur du **förbättrar OneNote-prestanda** genom att utnyttja
 **Senast uppdaterad:** 2025-12-31
 **Testad med:** Aspose.Note för Java 26.4 (senaste)
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

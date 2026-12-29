@@ -7,10 +7,6 @@ weight: 16
 url: /el/net/tag-management/reporting-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναφορά με ετικέτες στο Aspose.Σημείωση
 
 ## Εισαγωγή
@@ -139,9 +135,3 @@ A2: Ναι, μπορείτε να έχετε πρόσβαση σε μια δωρ
 ## Ε5: Μπορώ να προσαρμόσω τα κριτήρια αναφοράς στο Aspose.Note για .NET;
 
 A5: Ναι, μπορείτε να προσαρμόσετε τα κριτήρια αναφοράς σύμφωνα με τις συγκεκριμένες απαιτήσεις σας χρησιμοποιώντας τα παρεχόμενα API και παραδείγματα.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

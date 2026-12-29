@@ -7,10 +7,6 @@ weight: 18
 url: /vi/net/text-manipulation/generate-document-from-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu từ mẫu trong Aspose.Note
 
 ## Giới thiệu
@@ -86,9 +82,3 @@ Có, bạn có thể khám phá các khả năng của Aspose.Note dành cho .NE
  Có, bạn có thể có được giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/) nhằm mục đích kiểm tra và đánh giá.
 ### Tôi có thể tìm tài liệu toàn diện về Aspose.Note cho .NET ở đâu?
  Tham khảo đến[tài liệu](https://reference.aspose.com/note/net/) để biết thông tin chuyên sâu về cách sử dụng Aspose.Note cho .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

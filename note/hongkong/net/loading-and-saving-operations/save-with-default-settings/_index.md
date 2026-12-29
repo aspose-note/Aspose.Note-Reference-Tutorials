@@ -7,10 +7,6 @@ weight: 29
 url: /zh-hant/net/loading-and-saving-operations/save-with-default-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Note 中使用預設設定保存
 
 ## 介紹
@@ -92,9 +88,3 @@ A3：當然！ Aspose.Note 提供強大的功能和效能，使其適用於小�
 ### Q5: 我可以在購買前試用 Aspose.Note 嗎？
 
  A5：是的，您可以從[網站](https://releases.aspose.com/)在購買前探索 Aspose.Note 的功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

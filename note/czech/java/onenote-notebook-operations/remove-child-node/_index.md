@@ -57,10 +57,6 @@ url: /cs/java/onenote-notebook-operations/remove-child-node/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java smazat stránku onenote – Odstranit podřízený uzel v OneNote sešitu
 
 ## Úvod
@@ -192,11 +188,6 @@ V tomto tutoriálu jsme prošli **jak v Javě smazat stránku onenote** — 
 - [Získat počet stránek OneNote pomocí Aspose.Note pro Java](/note/java/onenote-page-manipulation/get-page-count/)
 - [convert onenote to pdf – Převést sešit do PDF s Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 import java.io.IOException;
 
@@ -224,6 +215,3 @@ for (INotebookChildNode child : new List<>(notebook)) {
 dataDir = dataDir + "RemoveChildNodeFromOneNoteNotebook_out.onetoc2";
 notebook.save(dataDir);
 ```
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

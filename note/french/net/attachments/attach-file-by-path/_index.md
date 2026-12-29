@@ -13,10 +13,6 @@ url: /fr/net/attachments/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document OneNote et joindre un fichier par chemin avec Aspose.Note
 
 ## Introduction
@@ -181,10 +177,3 @@ R5 : Vous pouvez obtenir du support sur les forums communautaires d’Aspose.N
 **Dernière mise à jour :** 2026-04-01  
 **Testé avec :** Aspose.Note 24.11 pour .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

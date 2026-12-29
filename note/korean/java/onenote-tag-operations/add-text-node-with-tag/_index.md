@@ -49,10 +49,6 @@ url: /ko/java/onenote-tag-operations/add-text-node-with-tag/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note를 사용하여 텍스트 노드에 태그를 추가하여 OneNote 문서에 태그를 추가하는 방법
 
 ## 소개
@@ -218,11 +214,3 @@ A: 문서는 Aspose.Note Java API 문서 페이지에서 확인할 수 있습니
 - [OneNote에 태그 추가 – Aspose.Note로 태그가 달린 OneNote 문서 만들기](/note/java/onenote-tag-operations/)
 - [Aspose.Note for Java로 회의 메모 템플릿 생성 – OneNote에 개요 만들기](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
 - [Java로 OneNote 문서 만들기 – Aspose Note Java 튜토리얼](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

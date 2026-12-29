@@ -9,10 +9,6 @@ url: /th/java/onenote-notebook-operations/add-child-node/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มโหนดลูกของ OneNote – วิธีเพิ่ม Onenote ด้วย Aspise.Note
 
 ## บทนำ
@@ -145,10 +141,3 @@ A7: การพยายามบันทึกการเปลี่ยน�
 **อัปเดตล่าสุด:** 25-12-2568
 **ทดสอบกับ:** Aspose.Note สำหรับ Java 26.4
 **ผู้เขียน:** สมมติ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /ar/net/tag-management/open-close-projects-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح وإغلاق المشاريع باستخدام العلامات في Aspose.Note
 
 ## مقدمة
@@ -118,9 +114,3 @@ oneFile.Save(Path.Combine(dataDir, "ProjectNoteWithOpenProjectC.one"));
 ### س5: أين يمكنني الحصول على الدعم لـ Aspose.Note؟
 
  ج5: للحصول على الدعم، يمكنك زيارة Aspose.Note[المنتدى](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

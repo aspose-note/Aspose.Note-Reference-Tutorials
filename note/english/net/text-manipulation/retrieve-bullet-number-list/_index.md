@@ -7,10 +7,6 @@ weight: 23
 url: /net/text-manipulation/retrieve-bullet-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Retrieve Bullet or Number List in Aspose.Note Text
 
 ## Introduction
@@ -93,10 +89,3 @@ Visit [this link](https://purchase.aspose.com/temporary-license/) to obtain a te
 You can explore and seek assistance in the [Aspose.Note forum](https://forum.aspose.com/c/note/28) for any queries or issues you may encounter.
 ### Is there a free trial version of Aspose.Note for .NET?
 Yes, you can access the free trial version of Aspose.Note for .NET [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

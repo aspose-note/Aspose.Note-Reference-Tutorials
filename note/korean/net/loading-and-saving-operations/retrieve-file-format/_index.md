@@ -48,10 +48,6 @@ url: /ko/net/loading-and-saving-operations/retrieve-file-format/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note를 사용하여 OneNote 파일 형식 감지하는 방법
 
 ## 소개
@@ -161,10 +157,3 @@ A: API가 `FileFormat.Unknown`을 반환하면 사용자가 원본 파일을 확
 - [Aspose.Note for .NET으로 OneNote 문서 로드하는 방법](/note/net/loading-and-saving-operations/)
 - [Aspose.Note for .NET으로 OneNote에서 텍스트 추출](/note/net/loading-and-saving-operations/extract-content/)
 - [Aspose.Note에서 문서를 OneNote 형식으로 저장](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

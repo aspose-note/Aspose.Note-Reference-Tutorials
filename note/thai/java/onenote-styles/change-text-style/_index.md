@@ -62,10 +62,6 @@ url: /th/java/onenote-styles/change-text-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนขนาดฟอนต์ใน OneNote - Aspose.Note
 
 ## บทนำ
@@ -194,9 +190,3 @@ A: เยี่ยมชมพอร์ทัลเอกสารของ Aspo
 - [ตั้งค่าสไตล์ย่อหน้าเริ่มต้นใน OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [ตั้งค่าภาษา Proofing สำหรับข้อความใน OneNote - Aspose.Note](/note/java/onenote-text-manipulation/set-proofing-language-for-text/)
 - [ตั้งค่าชื่อหน้าในสไตล์ Microsoft OneNote - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -16,10 +16,6 @@ url: /vi/net/hyperlinks/add-hyperlinks/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Siêu Liên Kết trong Tài Liệu Aspose.Note
 
 ## Giới thiệu
@@ -168,10 +164,3 @@ A: Thư viện hoạt động với OneNote 2010 và các phiên bản sau, bao 
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.Note for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

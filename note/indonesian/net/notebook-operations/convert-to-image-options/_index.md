@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/notebook-operations/convert-to-image-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Buku Catatan menjadi Gambar dengan Opsi di Aspose Note .NET
 
 ## Perkenalan
@@ -101,9 +97,3 @@ A4: Ya, Aspose.Note untuk .NET menyediakan berbagai opsi untuk menyesuaikan kelu
 ### Q5: Apakah Aspose.Note untuk .NET mendukung format gambar lain selain PNG?
 
 A5: Ya, Aspose.Note untuk .NET mendukung beberapa format gambar, termasuk JPEG, BMP, GIF, dan TIFF.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

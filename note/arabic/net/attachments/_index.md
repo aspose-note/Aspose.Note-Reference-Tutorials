@@ -7,10 +7,6 @@ weight: 21
 url: /ar/net/attachments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مرفقات الملفات واسترجاعها في مستندات OneNote
 
 ## مقدمة
@@ -43,9 +39,3 @@ url: /ar/net/attachments/
 تعرف على كيفية إرفاق الملفات بمستندات Microsoft OneNote برمجياً باستخدام Aspose.Note لـ .NET. قم بتبسيط عملية التطوير الخاصة بك مع هذا البرنامج التعليمي الشامل.
 ### [استرداد الملفات المرفقة مع Aspose.Note](./retrieve-attached-files/)
 تعرف على كيفية استرداد الملفات المرفقة من مستندات Microsoft OneNote باستخدام Aspose.Note لـ .NET. اتبع خطوات التحميل والحصول على العقد والتكرار عبر المرفقات.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

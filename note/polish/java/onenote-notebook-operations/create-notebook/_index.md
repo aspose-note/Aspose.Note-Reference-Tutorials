@@ -62,10 +62,6 @@ url: /pl/java/onenote-notebook-operations/create-notebook/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć notes OneNote – jak utworzyć onenote
 
 ## Wprowadzenie
@@ -176,14 +172,8 @@ A: The library works with Java 8 and later versions, including Java 11, Java
 **Tested With:** Aspose.Note for Java 26.4  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Utwórz obiekt Notebook i załaduj plik OneNote z opcjami - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Jak dodać węzeł potomny w notesie OneNote - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
 - [convert onenote to pdf – Konwertuj notes na PDF przy użyciu Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

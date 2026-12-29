@@ -15,10 +15,6 @@ url: /vi/net/attachments/attach-file-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt biểu tượng tùy chỉnh và đính kèm tệp trong Aspose.Note
 
 ## Giới thiệu
@@ -171,10 +167,3 @@ doc.Save(dataDir);
 **Cập nhật lần cuối:** 2026-04-03  
 **Được kiểm tra với:** Aspose.Note 24.11 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

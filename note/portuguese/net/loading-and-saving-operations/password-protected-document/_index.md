@@ -64,10 +64,6 @@ url: /pt/net/loading-and-saving-operations/password-protected-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como carregar documento protegido por senha no Aspose.Note
 
 Neste tutorial você aprenderá **como carregar arquivos de documento protegidos por senha** usando Aspose.Note para .NET. A proteção por senha adiciona uma camada extra de segurança, e o Aspose.Note fornece uma API simples para abrir esses arquivos sem expor a senha no seu código.
@@ -167,11 +163,3 @@ Manipular documentos protegidos por senha no Aspose.Note para .NET é simples co
 - [Criar documentos protegidos por senha no Aspose Note .NET](/note/net/notebook-operations/create-password-protected-documents/)
 - [Escrever documentos protegidos por senha no Aspose Note .NET](/note/net/notebook-operations/write-password-protected-documents/)
 - [Carregar arquivos de caderno com opções de carregamento no Aspose Note .NET](/note/net/notebook-operations/load-notebook-files-with-load-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

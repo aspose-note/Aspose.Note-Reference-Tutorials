@@ -7,10 +7,6 @@ weight: 12
 url: /nl/net/table-manipulation/create-table-locked-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een tabel met vergrendelde kolommen met Aspose.Note
 
 ## Invoering
@@ -153,9 +149,3 @@ A4: Ja, u kunt toegang krijgen tot technische ondersteuning via de[Aspose.Note-f
 ### V5: Kan ik Aspose.Note voor .NET uitproberen voordat ik een aankoop doe?
 
  A5: Ja, u kunt een gratis proefversie van Aspose.Note voor .NET downloaden van[hier](https://releases.aspose.com/) om de functies en compatibiliteit ervan met uw vereisten te evalueren.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

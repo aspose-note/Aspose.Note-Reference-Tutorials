@@ -42,10 +42,6 @@ url: /vi/java/onenote-hyperlinks-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liên kết và Hình ảnh OneNote
 
 ## Giới thiệu
@@ -154,15 +150,8 @@ A: Một hình ảnh chỉ có thể chứa một siêu liên kết. Để cung 
 **Kiểm tra với:** Aspose.Note for Java 26.4  
 **Tác giả:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Lưu OneNote dưới dạng PDF và Thêm Siêu liên kết trong OneNote bằng Java](/note/java/onenote-hyperlinks-images/add-hyperlink/)
 - [Cách thêm ảnh vào OneNote bằng Java – Xây dựng Tài liệu và Chèn Hình ảnh](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [Trích xuất Hình ảnh từ OneNote bằng Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

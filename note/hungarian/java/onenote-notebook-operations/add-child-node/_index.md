@@ -11,10 +11,6 @@ url: /hu/java/onenote-notebook-operations/add-child-node/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá OneNote alcsomópontot – Hogyan adjunk hozzá OneNote-ot az Aspose.Note segítségével
 
 ## Bevezetés
@@ -147,10 +143,3 @@ Ebben a bemutatóban áttekintettük, **hogyan adjunk hozzá OneNote** alcsomóp
 **Legutóbb frissítve:** 2025-12-25  
 **Tesztelt verzió:** Aspose.Note for Java 26.4  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

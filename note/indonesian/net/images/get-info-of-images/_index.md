@@ -16,10 +16,6 @@ url: /id/net/images/get-info-of-images/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Metadata Gambar dengan Aspose.Note untuk .NET
 
 Dalam tutorial praktis ini Anda akan belajar **cara mengekstrak metadata gambar**—termasuk lebar, tinggi, ukuran asli, nama file, dan waktu modifikasi—dari file Microsoft OneNote menggunakan pustaka Aspose.Note untuk C#. Baik Anda perlu menampilkan thumbnail gambar, memvalidasi ukuran gambar, atau membangun katalog aset tersemat, mengekstrak informasi ini secara programatik menghemat banyak langkah manual.
@@ -125,10 +121,3 @@ A: Kunjungi forum Aspose.Note [di sini](https://forum.aspose.com/c/note/28) untu
 **Terakhir Diperbarui:** 2026-04-09  
 **Diuji Dengan:** Aspose.Note 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

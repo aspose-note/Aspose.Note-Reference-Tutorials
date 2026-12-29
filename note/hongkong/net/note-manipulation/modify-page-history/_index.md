@@ -7,10 +7,6 @@ weight: 15
 url: /zh-hant/net/note-manipulation/modify-page-history/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在Aspose.Note中修改頁面歷史記錄
 
 ## 介紹
@@ -100,10 +96,3 @@ A4：是的，開發人員可以從專門針對 Aspose.Note for .NET 的 Aspose 
 ### Q5：我可以在購買前試用 Aspose.Note for .NET 嗎？
 
 A5：當然，開發人員可以利用 Aspose.Note for .NET 的免費試用版來評估其功能和對其項目的適用性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

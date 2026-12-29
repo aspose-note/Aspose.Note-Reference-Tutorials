@@ -7,10 +7,6 @@ weight: 24
 url: /ko/net/notebook-operations/remove-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET에서 하위 노드 제거
 
 ## 소개
@@ -98,9 +94,3 @@ A4: 물론이죠! Aspose.Note는 OneNote 파일 내에서 페이지 콘텐츠를
 ### Q5: Aspose.Note에 대한 추가 지원은 어디서 찾을 수 있나요?
 
  A5: 추가 지원이나 문의 사항이 있는 경우[Aspose.Note 포럼](https://forum.aspose.com/c/note/28) 전문가와 동료 개발자가 도움을 드릴 수 있는 곳입니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

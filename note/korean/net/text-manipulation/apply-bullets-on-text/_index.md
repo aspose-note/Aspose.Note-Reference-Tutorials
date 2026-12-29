@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note에서 텍스트에 글머리 기호 적용
 
 ## 소개
@@ -92,9 +88,3 @@ Aspose.Note는 다양한 버전의 Microsoft OneNote를 지원하여 이전 버�
  예, 무료 평가판을 다운로드할 수 있습니다[여기](https://releases.aspose.com/).
 ### 추가 지원과 리소스는 어디에서 찾을 수 있나요?
  Aspose.Note 커뮤니티 포럼을 방문하실 수 있습니다[여기](https://forum.aspose.com/c/note/28) 지원과 토론을 위해.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

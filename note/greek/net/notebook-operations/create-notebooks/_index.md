@@ -7,10 +7,6 @@ weight: 17
 url: /el/net/notebook-operations/create-notebooks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε σημειωματάρια στο Aspose Note .NET
 
 ## Εισαγωγή
@@ -103,12 +99,3 @@ A4: Ναι, μπορείτε να αποκτήσετε μια προσωρινή
 ### Ε5: Πού μπορώ να βρω ολοκληρωμένη τεκμηρίωση για το Aspose.Note για .NET;
 
  A5: Μπορείτε να ανατρέξετε στην τεκμηρίωση που είναι διαθέσιμη στη διεύθυνση:[Τεκμηρίωση](https://reference.aspose.com/note/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

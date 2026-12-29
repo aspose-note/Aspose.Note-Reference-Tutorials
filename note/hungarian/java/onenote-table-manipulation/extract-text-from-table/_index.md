@@ -59,10 +59,6 @@ url: /hu/java/onenote-table-manipulation/extract-text-from-table/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése OneNote táblázatból – szöveg kinyerése onenote
 
 ## Bevezetés
@@ -197,11 +193,3 @@ Az Aspose.Note for Java használatával gyorsan és megbízhatóan **kivonhat sz
 - [Sor szövegének kinyerése táblázatból OneNote dokumentumban – Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Minden szöveg kinyerése OneNote-ban – Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Szöveg kinyerése egy oldalról OneNote-ban – Aspose.Note](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /zh/java/onenote-notebook-operations/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note OneNote 笔记本教程
 
 ## 介绍
@@ -168,10 +164,3 @@ Learn how to **write password protected** documents in OneNote using Aspose.Note
 - [如何读取 OneNote - 从 OneNote 笔记本读取富文本 - Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [创建受密码保护的 OneNote – 加载与转换（Java）](/note/java/onenote-document-loading/)
 - [如何在 OneNote 笔记本中添加子节点 - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

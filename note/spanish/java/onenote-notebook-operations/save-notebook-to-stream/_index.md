@@ -14,10 +14,6 @@ url: /es/java/onenote-notebook-operations/save-notebook-to-stream/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar un cuaderno de OneNote en un flujo con Aspose.Note
 
 En este tutorial aprenderá **cómo guardar OneNote en un flujo** usando la API de Aspose.Note para Java. Al final de la guía podrá exportar un cuaderno completo de OneNote, manejar sus documentos secundarios y canalizar el flujo de bytes resultante a cualquier proceso posterior, ya sea almacenamiento en la nube, un servicio web u otro producto de Aspose.
@@ -135,10 +131,3 @@ El flujo que genere puede enviarse directamente a otros productos de Aspose (p.�
 **Última actualización:** 2026-04-24  
 **Probado con:** Aspose.Note para Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

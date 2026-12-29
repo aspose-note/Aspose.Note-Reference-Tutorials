@@ -14,10 +14,6 @@ weight: 16
 
 Let's assemble.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo extraer texto de OneNote de una página – Aspose.Note Java
 
 ## Introduction
@@ -126,13 +122,6 @@ Puedes comprar el producto [here](https://purchase.aspose.com/buy).
 
 ### ¿Necesito una licencia temporal para Aspose.Note for Java?
 Si necesitas una licencia temporal, puedes obtener una [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

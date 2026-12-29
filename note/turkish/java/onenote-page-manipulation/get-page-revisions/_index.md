@@ -65,10 +65,6 @@ url: /tr/java/onenote-page-manipulation/get-page-revisions/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'ta değişiklikleri izleme – sayfa revizyonları Aspose.Note ile
 
 Bu öğreticide, Aspose.Note Java API'sını kullanarak bir sayfanın tam revizyon geçmişini çıkararak **OneNote'ta değişiklikleri izlemeyi** öğreneceksiniz. Geliştirme ortamınızı kurmaktan her revizyonun yazarını, zaman damgalarını ve başlığını yazdırmaya kadar her şeyi ele alacağız, böylece herhangi bir OneNote tabanlı çözüm için güvenilir denetim izi özellikleri oluşturabilirsiniz.
@@ -178,14 +174,8 @@ A5: Evet, [website](https://releases.aspose.com/) adresinden ücretsiz deneme s�
 **Test Edilen:** Aspose.Note for Java (latest release)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [OneNote'ta değişiklikleri izleme – Aspose.Note ile Sayfa Revizyonlarını Yönet](/note/java/onenote-page-manipulation/working-with-page-revisions/)
 - [Aspose Java Öğreticisi - OneNote'taki Sayfalar Hakkında Bilgi Al - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [OneNote Sayfa Arka Planını Değiştir – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

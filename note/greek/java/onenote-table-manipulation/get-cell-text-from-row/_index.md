@@ -38,10 +38,6 @@ url: /el/java/onenote-table-manipulation/get-cell-text-from-row/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Πίνακα σε Απλό Κείμενο Πίνακα στο OneNote (Java)
 
 ## Εισαγωγή
@@ -165,12 +161,3 @@ A: Εξερευνήστε την τεκμηρίωση του Aspose.Note για 
 - [Extract Row Text from Table in OneNote Document - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Extract Text From Table in OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-text-from-table/)
 - [Extract All Text in OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

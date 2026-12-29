@@ -49,10 +49,6 @@ url: /de/java/onenote-text-manipulation/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle OneNote‑Texte extrahieren und manipulieren
 
 ## Einleitung
@@ -205,10 +201,3 @@ A: Nein. Das gleiche Aspose.Note‑JAR funktioniert mit Java 8, 11, 17 und
 - [Wie man OneNote‑Text von einer Seite extrahiert – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [OneNote‑Text extrahieren – Rich‑Text aus OneNote‑Notizbuch lesen mit Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Zeilen‑Text aus OneNote‑Tabelle extrahieren mit Aspose.Note für Java – Zeilen‑Text extrahieren](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

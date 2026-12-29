@@ -79,10 +79,6 @@ url: /ru/java/onenote-document-saving/specify-save-options/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить определённые страницы pdf в OneNote – Aspose.Note
 
 ## Введение
@@ -226,11 +222,3 @@ A7: Да, `PdfSaveOptions` поддерживает дополнительные
 - [Конвертировать OneNote в PDF с использованием настроек страниц с Aspose.Note для Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [конвертировать onenote в pdf с параметрами - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [Экспортировать PDF OneNote с методом разбиения алгоритма – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

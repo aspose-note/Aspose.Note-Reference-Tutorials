@@ -7,10 +7,6 @@ weight: 17
 url: /hu/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jegyzetfüzet konvertálása PDF-be a OneNote beállításaival – Aspose.Note
 
 ## Bevezetés
@@ -96,9 +92,3 @@ Ebben az oktatóanyagban megvizsgáltuk, hogyan konvertálhat OneNote-jegyzetfü
 ### 5. kérdés: Hogyan kaphatok támogatást az Aspose.Note-hoz?
 
  5. válasz: Bármilyen technikai segítségért vagy kérdésért keresse fel az Aspose.Note támogatási fórumot[itt](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

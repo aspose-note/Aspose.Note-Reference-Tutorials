@@ -39,10 +39,6 @@ url: /vi/net/loading-and-saving-operations/
 weight: 25
 ---
 
-{{< blocks/products/products-backtop-button >}}
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải tài liệu OneNote bằng Aspose.Note cho .NET
 
 ## Giới thiệu
@@ -181,15 +177,8 @@ A: Không. Một giấy phép Aspose.Note cho .NET duy nhất bao phủ .NET Fra
 **Tested With:** Aspose.Note 24.12 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/pf/main-container >}}
-
 ## Hướng dẫn liên quan
 
 - [Tải tài liệu OneNote trong Aspose.Note](/note/net/loading-and-saving-operations/load-onenote-document/)
 - [Lưu tài liệu sang định dạng OneNote trong Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Chuyển đổi sổ tay sang PDF trong Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

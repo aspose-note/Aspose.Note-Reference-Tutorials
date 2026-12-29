@@ -7,10 +7,6 @@ weight: 16
 url: /tr/net/text-manipulation/extract-all-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note kullanarak OneNote için Metin Çıkarma Kılavuzu
 
 ## giriiş
@@ -61,9 +57,3 @@ C: Kesinlikle, .NET uygulamanızda çıkarılan metnin biçimlendirmesi üzerind
 C: Hayır, Aspose.Note for .NET, farklı boyutlardaki belgeleri sınırlama olmaksızın işleyebilir.
 ### S: Büyük belgelerden metin ayıklarken performansla ilgili herhangi bir husus var mı?
 C: Aspose.Note for .NET performans açısından optimize edilmiştir ve büyük belgelerden bile verimli metin çıkarma olanağı sağlar.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

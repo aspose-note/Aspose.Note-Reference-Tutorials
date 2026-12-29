@@ -39,10 +39,6 @@ url: /tr/java/onenote-image-alternative-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile OneNote Erişilebilir Hale Getirme – Görüntü Alternatif Metni
 
 ## Giriş
@@ -133,15 +129,8 @@ Java ve Aspose.Note kullanarak OneNote belgelerindeki görüntülere alternatif 
 **Test Edilen:** Aspose.Note Java API (latest stable release)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Java için Aspose.Note ile OneNote Belgesi Oluşturma – Kapsamlı Öğreticiler](/note/java/)
 - [Java için Aspose.Note ile OneNote Belgelerini Kaydetme](/note/java/onenote-document-saving/)
 - [Java için Aspose.Note ile OneNote'u PDF Olarak Kaydetme](/note/java/onenote-document-loading/load-save-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

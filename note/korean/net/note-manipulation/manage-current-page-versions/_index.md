@@ -7,10 +7,6 @@ weight: 17
 url: /ko/net/note-manipulation/manage-current-page-versions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note에서 현재 페이지 버전 푸시 및 관리
 
 ## 소개
@@ -96,9 +92,3 @@ A4: 예, .NET용 Aspose.Note는 OneNote 문서의 섹션, 노트북, 페이지 �
 ### Q5: .NET용 Aspose.Note를 사용하여 페이지 버전 푸시 프로세스를 자동화할 수 있습니까?
 
 A5: 물론이죠! Aspose.Note for .NET은 강력한 자동화 기능을 제공하므로 버전 제어를 애플리케이션에 원활하게 통합할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

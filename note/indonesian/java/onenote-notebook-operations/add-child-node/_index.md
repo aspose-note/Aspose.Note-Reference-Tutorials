@@ -9,10 +9,6 @@ url: /id/java/onenote-notebook-operations/add-child-node/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Node Anak OneNote – Cara Menambahkan Onenote dengan Aspise.Note
 
 ## Introduction
@@ -145,10 +141,3 @@ Dalam tutorial ini kami telah membahas **how to add onenote** node anak mengguna
 **Terakhir Diperbarui:** 2025-12-25  
 **Diuji Dengan:** Aspose.Note untuk Java 26.4  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

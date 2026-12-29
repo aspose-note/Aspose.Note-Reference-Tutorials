@@ -7,10 +7,6 @@ weight: 17
 url: /sv/net/notebook-operations/create-notebooks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa anteckningsböcker i Aspose Note .NET
 
 ## Introduktion
@@ -103,12 +99,3 @@ A4: Ja, du kan skaffa en tillfällig licens från Aspose-webbplatsen:[Tillfälli
 ### F5: Var kan jag hitta omfattande dokumentation för Aspose.Note för .NET?
 
  S5: Du kan hänvisa till dokumentationen som finns tillgänglig på:[Dokumentation](https://reference.aspose.com/note/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

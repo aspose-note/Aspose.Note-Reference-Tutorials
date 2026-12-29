@@ -36,10 +36,6 @@ url: /zh-hant/net/licensing/apply-license-from-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從路徑套用 Aspose.Note for .NET 授權
 
 ## 介紹
@@ -151,15 +147,8 @@ A: 當然可以，Aspose 官網提供免費試用版，讓您在無限制的情�
 **測試環境：** Aspose.Note 24.10 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [精通 Aspose.Note 授權於 OneNote 整合](/note/net/licensing/)
 - [從嵌入資源套用 Aspose.Note 授權](/note/net/licensing/apply-license-embedded-resource/)
 - [使用 FileStream 套用 Aspose.Note 授權](/note/net/licensing/apply-license-using-filestream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

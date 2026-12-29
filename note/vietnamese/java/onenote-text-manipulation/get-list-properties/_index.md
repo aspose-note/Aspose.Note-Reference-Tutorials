@@ -10,10 +10,6 @@ url: /vi/java/onenote-text-manipulation/get-list-properties/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Trích Xuất Thuộc Tính Danh Sách trong OneNote - Aspose.Note
 
 ## Giới thiệu
@@ -142,10 +138,3 @@ A: Bạn có thể mua sản phẩm **[tại đây](https://purchase.aspose.com/
 **Cập nhật lần cuối:** 2026-03-08  
 **Kiểm tra với:** Aspose.Note cho Java (phiên bản mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

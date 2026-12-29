@@ -12,10 +12,6 @@ weight: 13
 
 Now produce final content with all translations.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote opslaan als PDF met Chinese genummerde lijst – Aspose.Note
 
 ## Introductie
@@ -202,10 +198,3 @@ A: De nieuwste stabiele release (vanaf 2026) ondersteunt alle hier getoonde func
 **Laatst bijgewerkt:** 2026-03-08  
 **Getest met:** Aspose.Note for Java 24.12  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

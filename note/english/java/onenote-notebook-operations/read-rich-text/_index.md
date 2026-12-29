@@ -14,10 +14,6 @@ keywords:
   - migrate onenote content
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text onenote – Read Rich Text from OneNote Notebook using Aspose.Note
 
 ## Introduction
@@ -133,10 +129,3 @@ A5: You can find support and assistance on the [Aspose.Note forum](https://forum
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Note for Java 26.4  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

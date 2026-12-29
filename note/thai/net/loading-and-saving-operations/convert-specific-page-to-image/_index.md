@@ -53,10 +53,6 @@ url: /th/net/loading-and-saving-operations/convert-specific-page-to-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงภาพหน้า OneNote ด้วย Aspose.Note
 
 ## บทนำ
@@ -198,14 +194,7 @@ doc.Save(dataDir, new ImageSaveOptions(SaveFormat.Jpeg) { Resolution = 220 });
 **Tested With:** Aspose.Note 23.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [แปลงโน้ตบุ๊กเป็นภาพใน Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
 - [ดึงข้อมูลหน้าด้วย Aspose.Note for .NET](/note/net/note-manipulation/extract-page-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

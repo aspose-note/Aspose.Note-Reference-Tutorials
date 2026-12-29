@@ -77,10 +77,6 @@ url: /th/java/onenote-document-saving/save-to-pdf-using-page-settings/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งขนาดหน้า PDF เมื่อแปลง OneNote เป็น PDF ใน Java
 
 ## บทนำ
@@ -226,10 +222,3 @@ oneFile.save(dst, options);
 - [แปลง onenote เป็น pdf ด้วยตัวเลือก - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [ส่งออก OneNote PDF ด้วยวิธี Splitting Algorithm – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
 - [วิธีบันทึก OneNote ไปยัง Stream – Aspose.Note](/note/java/onenote-document-saving/save-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

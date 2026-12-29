@@ -7,10 +7,6 @@ weight: 12
 url: /el/net/table-manipulation/create-table-locked-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε πίνακα με κλειδωμένες στήλες χρησιμοποιώντας το Aspose.Note
 
 ## Εισαγωγή
@@ -153,9 +149,3 @@ A4: Ναι, μπορείτε να έχετε πρόσβαση σε τεχνικ�
 ### Ε5: Μπορώ να δοκιμάσω το Aspose.Note για .NET πριν το αγοράσω;
 
  A5: Ναι, μπορείτε να κάνετε λήψη μιας δωρεάν δοκιμαστικής έκδοσης του Aspose.Note για .NET από[εδώ](https://releases.aspose.com/) για να αξιολογήσετε τα χαρακτηριστικά και τη συμβατότητά του με τις απαιτήσεις σας.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /cs/java/onenote-table-manipulation/create-table-with-locked-columns/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat tabulku do OneNote se zamčenými sloupci – Aspose.Note Java
 
 ## Úvod
@@ -196,12 +192,3 @@ A: Navštivte [stránku dočasné licence](https://purchase.aspose.com/temporary
 - [Převést tabulku na text v OneNote pomocí Aspose.Note (Java)](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [Vložit řádek tabulky Java – Přidat uzel tabulky s tagem v OneNote – Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
 - [Aspose Note Java: Manipulace s dokumentem OneNote](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

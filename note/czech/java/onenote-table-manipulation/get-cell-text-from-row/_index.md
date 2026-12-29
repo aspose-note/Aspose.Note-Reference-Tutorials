@@ -38,10 +38,6 @@ url: /cs/java/onenote-table-manipulation/get-cell-text-from-row/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod tabulky na prostý textový tabulkový formát v OneNote (Java)
 
 ## Úvod
@@ -165,12 +161,3 @@ A: Prozkoumejte dokumentaci Aspose.Note, kde najdete bohatou sbírku ukázkovýc
 - [Extrahovat text řádku z tabulky v dokumentu OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Extrahovat text z tabulky v OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-text-from-table/)
 - [Extrahovat veškerý text v OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

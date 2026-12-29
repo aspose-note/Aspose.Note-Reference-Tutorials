@@ -7,10 +7,6 @@ weight: 11
 url: /sv/net/table-manipulation/compose-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komponera tabeller med Aspose.Note
 
 ## Introduktion
@@ -176,9 +172,3 @@ S4: Ja, du kan fylla i tabeller dynamiskt genom att hämta data från databaser,
 ### F5: Finns teknisk support tillgänglig för Aspose.Note-användare?
    
 S5: Ja, Aspose tillhandahåller omfattande teknisk support genom sina forum och dedikerade supportkanaler.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

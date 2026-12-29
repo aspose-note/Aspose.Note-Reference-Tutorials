@@ -7,10 +7,6 @@ weight: 19
 url: /id/net/notebook-operations/load-notebooks-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat Notebook dari Stream di Aspose Note .NET
 
 ## Perkenalan
@@ -98,9 +94,3 @@ A1: Ya, Aspose.Note untuk .NET mendukung berbagai versi file OneNote, termasuk .
 ### Q5: Apakah ada pilihan untuk lisensi sementara?
 
  A5: Ya, Anda bisa mendapatkan lisensi sementara dari[Di Sini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

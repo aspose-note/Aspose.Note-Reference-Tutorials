@@ -49,10 +49,6 @@ url: /hu/java/onenote-document-loading/convert-to-image-default-options/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote átalakítása PNG formátumba alapértelmezett beállításokkal Java-ban
 
 ## Bevezetés
@@ -175,10 +171,3 @@ Ezeket a tömör lépéseket követve most már tudja, **hogyan alakítsa át a 
 - [Hogyan exportáljon OneNote oldalt PNG képként Java-ban az Aspose.Note használatával](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Képfelbontás beállítása OneNote mentésekor az Aspose.Note használatával](/note/java/onenote-document-saving/)
 - [Jegyzetfüzet konvertálása képpé opciókkal a OneNote-ban – Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

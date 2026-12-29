@@ -7,10 +7,6 @@ weight: 16
 url: /id/net/note-manipulation/efficient-page-cloning/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengkloning Halaman Secara Efisien dengan Aspose.Note
 
 ## Perkenalan
@@ -96,9 +92,3 @@ A4: Ya, Anda dapat memanipulasi halaman kloning sesuai kebutuhan sebelum menyimp
 ### Q5: Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah apa pun saat menggunakan Aspose.Note?
 
  A5: Anda bisa mendapatkan dukungan dari forum Aspose.Note[Di Sini](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

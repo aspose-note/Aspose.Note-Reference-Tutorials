@@ -7,10 +7,6 @@ weight: 21
 url: /el/net/attachments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συνημμένα και ανάκτηση αρχείων σε έγγραφα του OneNote
 
 ## Εισαγωγή
@@ -43,9 +39,3 @@ url: /el/net/attachments/
 Μάθετε πώς να επισυνάπτετε αρχεία σε έγγραφα του Microsoft OneNote μέσω προγραμματισμού χρησιμοποιώντας το Aspose.Note για .NET. Απλοποιήστε τη διαδικασία ανάπτυξής σας με αυτό το ολοκληρωμένο σεμινάριο.
 ### [Ανακτήστε τα συνημμένα αρχεία με το Aspose.Note](./retrieve-attached-files/)
 Μάθετε πώς να ανακτάτε συνημμένα αρχεία από έγγραφα του Microsoft OneNote χρησιμοποιώντας το Aspose.Note για .NET. Ακολουθήστε τα βήματα για φόρτωση, λήψη κόμβων και επανάληψη μέσω συνημμένων.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -89,10 +89,6 @@ url: /hu/java/onenote-document-manipulation/create-onenote-document-simple-rich-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beállítsa a bekezdés stílusát OneNote dokumentum létrehozásakor Java-ban
 
 ## Bevezetés
@@ -296,11 +292,3 @@ Most már tudja, hogyan **állítsa be a bekezdés stílusát**, **adjon hozzá 
 - [Hogyan mentse a OneNote-ot PDF-ként az Aspose.Note for Java használatával](/note/java/onenote-document-loading/load-save-format/)
 - [Tanulja meg a OneNote PDF-be konvertálását az Aspose.Note PdfSaveOptions használatával](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Alapértelmezett bekezdésstílus beállítása a OneNote-ban – Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

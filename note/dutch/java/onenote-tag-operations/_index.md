@@ -49,10 +49,6 @@ url: /nl/java/onenote-tag-operations/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tags toevoegen aan OneNote – Tagged OneNote-document maken
 
 ## Inleiding
@@ -166,15 +162,8 @@ A: Haal de tag‑collectie van de node op, verwijder de ongewenste tag en sla he
 **Getest met:** Aspose.Note for Java (latest)  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Tag toevoegen in OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-tag/)
 - [Tekstnode met tag toevoegen in OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Tag toevoegen aan afbeelding in OneNote met Aspose.Note – Java](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /cs/net/notebook-operations/create-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvářejte dokumenty chráněné heslem v Aspose Note .NET
 
 ## Úvod
@@ -82,9 +78,3 @@ Odpověď 4: Ano, Aspose.Note pro .NET podporuje silné šifrovací algoritmy pr
 ### Q5: Mohu snadno integrovat vytváření dokumentů chráněných heslem do své aplikace .NET?
 
 A5: Rozhodně! Aspose.Note for .NET poskytuje jednoduché a intuitivní rozhraní API, které umožňuje bezproblémovou integraci vytváření dokumentů chráněných heslem do vašich aplikací .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

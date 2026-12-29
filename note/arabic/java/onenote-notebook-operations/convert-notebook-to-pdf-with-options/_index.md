@@ -7,10 +7,6 @@ weight: 17
 url: /ar/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل دفتر الملاحظات إلى PDF باستخدام الخيارات في OneNote - Aspose.Note
 
 ## مقدمة
@@ -96,9 +92,3 @@ notebook.save(dataDir, notebookSaveOptions);
 ### س5: كيف يمكنني الحصول على الدعم لـ Aspose.Note؟
 
  ج5: للحصول على أي مساعدة فنية أو استفسارات، يمكنك زيارة منتدى دعم Aspose.Note[هنا](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

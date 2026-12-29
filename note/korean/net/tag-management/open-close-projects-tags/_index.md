@@ -7,10 +7,6 @@ weight: 15
 url: /ko/net/tag-management/open-close-projects-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note에서 태그를 사용하여 프로젝트 열기 및 닫기
 
 ## 소개
@@ -118,9 +114,3 @@ A1: Aspose.Note는 Microsoft OneNote 2010 및 최신 버전을 지원합니다.
 ### Q5: Aspose.Note에 대한 지원은 어디서 받을 수 있나요?
 
  A5: 지원을 받으려면 Aspose.Note를 방문하세요.[법정](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

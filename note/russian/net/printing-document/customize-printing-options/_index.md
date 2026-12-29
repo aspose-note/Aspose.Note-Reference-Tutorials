@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/printing-document/customize-printing-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройте печать с помощью параметров печати Aspose.Note
 
 ## Введение
@@ -101,9 +97,3 @@ A4: Aspose.Note поддерживает печать на широком спе
 ### Вопрос 5: Могу ли я автоматизировать задачи печати с помощью Aspose.Note?
 
 О5: Да, Aspose.Note позволяет разработчикам автоматизировать задачи печати, интегрируя параметры печати в свои .NET-приложения.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

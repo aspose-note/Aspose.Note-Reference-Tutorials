@@ -70,10 +70,6 @@ url: /el/java/onenote-document-loading/load-pdf-save-options/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή OneNote σε PDF με Aspose.Note χρησιμοποιώντας PdfSaveOptions
 
 ## Εισαγωγή
@@ -192,11 +188,3 @@ oneFile.save(dataDir + "LoadDocIntoAsposeNoteUsingPdfsaveoptions_out.pdf", new P
 - [Μετατροπή OneNote σε PDF χρησιμοποιώντας ρυθμίσεις σελίδας με Aspose.Note για Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [convert onenote to pdf with options - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [Χρήση Aspose.Note για Java για αποθήκευση OneNote ως PNG με επιλογές – Μετατροπή σημειωματάριου σε εικόνα](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

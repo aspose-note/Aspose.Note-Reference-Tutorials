@@ -7,10 +7,6 @@ weight: 17
 url: /ru/net/note-manipulation/manage-current-page-versions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отправка и управление текущими версиями страниц в Aspose.Note
 
 ## Введение
@@ -96,9 +92,3 @@ A3: Вы можете вернуться к предыдущей версии с
 ### Вопрос 5: Могу ли я автоматизировать процесс отправки версий страниц с помощью Aspose.Note для .NET?
 
 А5: Абсолютно! Aspose.Note для .NET предлагает надежные возможности автоматизации, позволяющие легко интегрировать контроль версий в ваши приложения.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

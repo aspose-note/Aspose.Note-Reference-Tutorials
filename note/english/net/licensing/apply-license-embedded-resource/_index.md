@@ -30,10 +30,6 @@ schemas:
     answer: You can purchase Aspose.Note licenses [Aspose.Note purchase page](https://purchase.aspose.com/buy).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Aspose.Note License from Embedded Resource in .NET
 
 ## Introduction
@@ -135,20 +131,11 @@ A: You can purchase Aspose.Note licenses [Aspose.Note purchase page](https://pur
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
-- [Apply Aspose.Note License from Path]({{< relref "/net/licensing/apply-license-from-path/" >}})
-- [Apply Aspose.Note License using FileStream]({{< relref "/net/licensing/apply-license-using-filestream/" >}})
+- [Apply Aspose.Note License from Path](../apply-license-from-path/)
+- [Apply Aspose.Note License using FileStream](../apply-license-using-filestream/)
 
 ```csharp
 license.SetLicense("Aspose.Note.lic");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /cs/net/notebook-operations/convert-to-image-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převeďte notebooky na obrázek s možnostmi v Aspose Note .NET
 
 ## Úvod
@@ -101,9 +97,3 @@ Odpověď 4: Ano, Aspose.Note pro .NET poskytuje různé možnosti přizpůsoben
 ### Q5: Podporuje Aspose.Note pro .NET jiné formáty obrázků kromě PNG?
 
 Odpověď 5: Ano, Aspose.Note for .NET podporuje několik formátů obrázků, včetně JPEG, BMP, GIF a TIFF.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

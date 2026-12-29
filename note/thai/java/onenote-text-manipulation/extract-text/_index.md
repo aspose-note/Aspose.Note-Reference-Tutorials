@@ -9,21 +9,6 @@ url: /th/java/onenote-text-manipulation/extract-text/
 weight: 17
 ---
 
-
-
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง OneNote เป็นข้อความด้วย Aspose.Note
 
 ## แนะนำ
@@ -153,10 +138,3 @@ for (Page p : pages) {
 **อัปเดตล่าสุด:** 2026-03-08  
 **ทดสอบกับ:** Aspose.Note for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

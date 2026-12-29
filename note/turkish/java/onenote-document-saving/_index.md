@@ -56,10 +56,6 @@ url: /tr/java/onenote-document-saving/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'u Aspose.Note ile kaydederken görüntü çözünürlüğünü ayarlama
 
 ## Giriş
@@ -231,10 +227,3 @@ C: Kütüphanenin akış API'si, `ImageSaveOptions` ve Splitting Algorithm birle
 - [How to Export OneNote Page to PNG Image in Java using Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [How to Adjust Threshold When Saving OneNote to Binary Image](/note/java/onenote-document-saving/save-to-binary-image-using-fixed-threshold/)
 - [How to Save OneNote to Stream – Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

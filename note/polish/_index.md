@@ -38,10 +38,6 @@ url: /pl/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importuj PDF do OneNote przy użyciu Aspose.Note
 
 Witamy w centrum samouczków Aspose.Note, gdzie pokazujemy **jak importować PDF do OneNote** i w pełni wykorzystać bogaty zestaw funkcji OneNote. Niezależnie od tego, czy tworzysz aplikację .NET na pulpit, czy usługę internetową w Javie, te przewodniki krok po kroku pomogą Ci usprawnić przetwarzanie dokumentów, od licencjonowania i obsługi obrazów po drukowanie dokumentów OneNote i zarządzanie znacznikami. Po zakończeniu tego przewodnika dokładnie wiesz, jak przenieść pliki PDF do OneNote, tworzyć hiperłącza, budować tabele i nawet integrować zadania Outlook — bez opuszczania środowiska programistycznego.
@@ -88,9 +84,8 @@ Metoda `ImportPdf` zapewnia prosty sposób na wprowadzenie PDF do OneNote. Odczy
 - **Integracja zadań Outlook w OneNote:** Konwertuj oznaczone elementy na zadania Outlook w celu dalszego śledzenia.  
 
 ## Samouczki Aspose.Note dla .NET
-{{% alert color="primary" %}}
-Rozpocznij transformacyjną podróż z Aspose.Note dla .NET, gdzie kompleksowe samouczki redefiniują Twoje podejście do manipulacji dokumentami OneNote. Od zawiłości licencjonowania po doskonałość obsługi obrazów, odkrywaj przewodniki krok po kroku, które wzmacniają Twoje aplikacje .NET. Podnieś umiejętności w zakresie załączników, hiperłączy i manipulacji tekstem, odblokowując pełny potencjał Aspose.Note dla płynnego rozwoju dokumentów. Uwolnij moc precyzyjnego tworzenia tabel, efektywnego importu PDF‑ów i mistrzowskiego zarządzania znacznikami. Drukuj swoje twórczości OneNote z opcjami dostosowywania i zanurz się w ładowaniu, zapisywaniu oraz operacjach notatnika bez wysiłku. Z Aspose.Note zrewolucjonizuj doświadczenie manipulacji dokumentami, jeden samouczek na raz.
-{{% /alert %}}
+> [!NOTE]
+> Rozpocznij transformacyjną podróż z Aspose.Note dla .NET, gdzie kompleksowe samouczki redefiniują Twoje podejście do manipulacji dokumentami OneNote. Od zawiłości licencjonowania po doskonałość obsługi obrazów, odkrywaj przewodniki krok po kroku, które wzmacniają Twoje aplikacje .NET. Podnieś umiejętności w zakresie załączników, hiperłączy i manipulacji tekstem, odblokowując pełny potencjał Aspose.Note dla płynnego rozwoju dokumentów. Uwolnij moc precyzyjnego tworzenia tabel, efektywnego importu PDF‑ów i mistrzowskiego zarządzania znacznikami. Drukuj swoje twórczości OneNote z opcjami dostosowywania i zanurz się w ładowaniu, zapisywaniu oraz operacjach notatnika bez wysiłku. Z Aspose.Note zrewolucjonizuj doświadczenie manipulacji dokumentami, jeden samouczek na raz.
 
 Oto linki do przydatnych zasobów:
 
@@ -108,9 +103,8 @@ Oto linki do przydatnych zasobów:
 - [Manipulacja tekstem](./net/text-manipulation/)
 
 ## Samouczki Aspose.Note dla Java
-{{% alert color="primary" %}}
-Rozpocznij transformacyjną podróż z samouczkami Aspose.Note dla Java, zaprojektowanymi, aby podnieść Twoje doświadczenia z OneNote i usprawnić rozwój w Javie. Zagłęb się w kompleksowe przewodniki obejmujące integrację Java, manipulację dokumentami, hiperłącza, obrazy, licencjonowanie, optymalizację wydajności, zapisywanie dokumentów, operacje notatnika, manipulację stronami, drukowanie, style, manipulację tabelami, operacje znaczników, manipulację tekstem oraz integrację z Outlookiem. Uwolnij pełny potencjał Aspose.Note, zwiększając możliwości przetwarzania dokumentów i opanowując sztukę efektywnego rozwoju w Javie.
-{{% /alert %}}
+> [!NOTE]
+> Rozpocznij transformacyjną podróż z samouczkami Aspose.Note dla Java, zaprojektowanymi, aby podnieść Twoje doświadczenia z OneNote i usprawnić rozwój w Javie. Zagłęb się w kompleksowe przewodniki obejmujące integrację Java, manipulację dokumentami, hiperłącza, obrazy, licencjonowanie, optymalizację wydajności, zapisywanie dokumentów, operacje notatnika, manipulację stronami, drukowanie, style, manipulację tabelami, operacje znaczników, manipulację tekstem oraz integrację z Outlookiem. Uwolnij pełny potencjał Aspose.Note, zwiększając możliwości przetwarzania dokumentów i opanowując sztukę efektywnego rozwoju w Javie.
 
 Oto linki do przydatnych zasobów:
 
@@ -151,9 +145,3 @@ O: Przetwarzaj PDF w partiach (np. po jednej stronie) i zwalniaj obiekty pośred
 **Ostatnia aktualizacja:** 2026-06-30  
 **Testowano z:** Aspose.Note 26.4 for .NET & Java  
 **Autor:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

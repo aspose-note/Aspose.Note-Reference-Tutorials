@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/printing-document/print-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note for .NET 列印文檔
 
 ## 介紹
@@ -94,9 +90,3 @@ A4：是的，Aspose.Note 允許您透過以程式設計方式指定列印選項
 ### Q5：Aspose.Note支援列印為PDF或其他文件格式嗎？
 
 A5：是的，除了列印到實體印表機之外，Aspose.Note 還可以列印到各種文件格式，包括 PDF、XPS 和圖像格式。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

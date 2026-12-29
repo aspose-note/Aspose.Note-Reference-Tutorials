@@ -14,10 +14,6 @@ keywords:
 - multiple images onenote
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create OneNote Document and Insert Image using Aspose.Note
 
 ## Introduction
@@ -182,10 +178,3 @@ A5: You can explore the Aspose.Note documentation [here](https://reference.aspos
 **Last Updated:** 2026-04-06  
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

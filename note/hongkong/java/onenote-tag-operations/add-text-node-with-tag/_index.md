@@ -49,10 +49,6 @@ url: /zh-hant/java/onenote-tag-operations/add-text-node-with-tag/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note 透過加入文字節點為 OneNote 文件新增標籤
 
 ## 介紹
@@ -216,11 +212,3 @@ A: 文件可於以下取得 Aspose.Note Java API documentation [Aspose.Note Java
 - [在 OneNote 中新增標籤 – 使用 Aspose.Note 建立帶標籤的 OneNote 文件](/note/java/onenote-tag-operations/)
 - [使用 Aspose.Note for Java 產生會議筆記範本 – 在 OneNote 中建立大綱](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
 - [建立 OneNote 文件（Java） – Aspose Note Java 教學](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

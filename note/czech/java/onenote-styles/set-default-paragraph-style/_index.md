@@ -50,10 +50,6 @@ url: /cs/java/onenote-styles/set-default-paragraph-style/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte výchozí velikost písma onenote – Nastavte výchozí styl odstavce v OneNote
 
 ## Úvod
@@ -234,11 +230,3 @@ A: Ano, můžete získat bezplatnou zkušební verzi Aspose.Note na [webových s
 - [Změna stylu textu v OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Nastavení stylu odstavce při vytváření dokumentu OneNote v Javě](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Nastavení výchozího národního prostředí v OneNote – Aspose.Note Java](/note/java/onenote-notebook-operations/working-with-locales/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

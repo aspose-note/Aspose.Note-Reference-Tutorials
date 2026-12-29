@@ -50,10 +50,6 @@ url: /es/net/licensing/metered-licensing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar documento como PDF con licencia medida en Aspose.Note
 
 ## Introducción
@@ -168,11 +164,3 @@ Console.WriteLine($"Consumption quantity before operation: {Metered.GetConsumpti
 - [Licencia medida con Aspose.Note](/note/net/licensing/metered-licensing/)
 - [Guardar como PDF en Aspose.Note](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [Convertir cuadernos a PDF en Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

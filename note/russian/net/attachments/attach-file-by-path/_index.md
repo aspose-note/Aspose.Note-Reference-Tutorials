@@ -13,10 +13,6 @@ url: /ru/net/attachments/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать документ OneNote и прикрепить файл по пути с Aspose.Note
 
 ## Введение
@@ -179,10 +175,3 @@ A5: Вы можете получить поддержку на форумах с
 **Последнее обновление:** 2026-04-01  
 **Проверено с:** Aspose.Note 24.11 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

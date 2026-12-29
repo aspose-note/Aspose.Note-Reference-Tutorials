@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/table-manipulation/compose-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note के साथ तालिकाएँ लिखें
 
 ## परिचय
@@ -176,9 +172,3 @@ A4: हां, आप डेटाबेस, एपीआई या उपयो
 ### Q5: क्या Aspose.Note उपयोगकर्ताओं के लिए तकनीकी सहायता उपलब्ध है?
    
 A5: हाँ, Aspose अपने मंचों और समर्पित समर्थन चैनलों के माध्यम से व्यापक तकनीकी सहायता प्रदान करता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /zh-hant/net/loading-and-saving-operations/convert-specific-page-to-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 轉換 OneNote 頁面圖像
 
 ## 介紹
@@ -197,14 +193,7 @@ A: 可以 – 在 `ImageSaveOptions` 中指定 `SaveFormat.Png` 並呼叫 `Save`
 **測試環境：** Aspose.Note 23.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [將筆記本轉換為圖像（Aspose Note .NET）](/note/net/notebook-operations/convert-to-image/)
 - [使用 Aspose.Note for .NET 擷取頁面資訊](/note/net/note-manipulation/extract-page-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -61,10 +61,6 @@ url: /tr/java/onenote-java-integration/attach-file-and-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote Belgesi Java Oluşturma: Dosya Ekle ve Simge Ayarla
 
 OneNote, not alma ve bilgi düzenleme için popüler bir araçtır ve **Aspose.Note for Java** ile programlı olarak **OneNote belgesi Java** oluşturabilirsiniz. Bu öğreticide bir dosya eklemeyi ve özel bir simge ayarlamayı adım adım göstereceğiz, böylece notlarınız düzenli görünür ve anında tanınabilir. Sonunda bu yaklaşımın zaman tasarrufu sağladığını ve herhangi bir Java projesine nasıl sorunsuz entegre olduğunu anlayacaksınız.
@@ -226,10 +222,3 @@ Aspose.Note, **50+** giriş ve çıkış formatını destekler, **yüzlerce sayf
 - [OneNote Belgesi Java Oluştururken Paragraf Stili Ayarlama](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Aspose.Note for Java ile OneNote Belgelerini Kaydetme](/note/java/onenote-document-saving/)
 - [OneNote belgesi Java oluşturma – Belge Oluşturma ve Akış ile Resim Ekleme](/note/java/onenote-hyperlinks-images/build-doc-insert-image-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

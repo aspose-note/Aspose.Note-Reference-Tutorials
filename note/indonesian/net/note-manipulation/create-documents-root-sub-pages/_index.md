@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/note-manipulation/create-documents-root-sub-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen dengan Root dan Sub-Halaman menggunakan Aspose.Note
 
 ## Perkenalan
@@ -136,9 +132,3 @@ A4: Aspose.Note terutama berfokus pada pengembangan lokal, namun Anda dapat meng
 ### Q5: Apakah dukungan teknis tersedia untuk Aspose.Note?
 
 A5: Ya, Aspose menyediakan dukungan teknis khusus melalui forum mereka di mana Anda dapat mengajukan pertanyaan dan mendapatkan bantuan.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /hu/java/onenote-text-manipulation/create-chinese-numbered-list/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote mentése PDF-ként kínai számozott listával – Aspose.Note
 
 ## Bevezetés
@@ -200,10 +196,3 @@ V: A legújabb stabil kiadás (2026‑tól) támogatja az itt bemutatott összes
 **Utolsó frissítés:** 2026-03-08  
 **Tesztelve:** Aspose.Note for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

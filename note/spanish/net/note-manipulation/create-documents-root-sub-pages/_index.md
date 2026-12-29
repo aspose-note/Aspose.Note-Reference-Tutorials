@@ -7,10 +7,6 @@ weight: 11
 url: /es/net/note-manipulation/create-documents-root-sub-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cree documentos con raíz y subpáginas usando Aspose.Note
 
 ## Introducción
@@ -136,9 +132,3 @@ R4: Aspose.Note se centra principalmente en el desarrollo local, pero puede util
 ### P5: ¿Hay soporte técnico disponible para Aspose.Note?
 
 R5: Sí, Aspose brinda soporte técnico dedicado a través de su foro donde puede hacer preguntas y obtener asistencia.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

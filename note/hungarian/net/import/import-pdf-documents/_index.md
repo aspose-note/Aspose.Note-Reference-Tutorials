@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/import/import-pdf-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importáljon PDF-dokumentumokat az Aspose.Note-ba
 
 ## Bevezetés
@@ -157,9 +153,3 @@ PDF-dokumentumok integrálása .NET-alkalmazásaiba az Aspose.Note segítségév
 ### 5. kérdés: Hol találhatok további támogatást vagy forrásokat?
 
  5. válasz: További támogatásért, dokumentációért vagy közösségi segítségért keresse fel a[Aspose.Note fórum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

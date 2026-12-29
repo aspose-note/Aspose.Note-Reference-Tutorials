@@ -59,10 +59,6 @@ url: /hi/net/loading-and-saving-operations/save-range-pages-as-pdf/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note के साथ विशिष्ट पृष्ठों को PDF में सहेजें
 
 ## परिचय
@@ -190,11 +186,3 @@ A5: अतिरिक्त समर्थन, दस्तावेज़ी�
 - [Aspose Note .NET में नोटबुक्स को PDF में बदलें](/note/net/notebook-operations/convert-to-pdf/)
 - [Aspose Note .NET में विकल्पों के साथ नोटबुक्स को PDF में बदलें](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Aspose.Note के साथ OneNote पेज इमेज को बदलें](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

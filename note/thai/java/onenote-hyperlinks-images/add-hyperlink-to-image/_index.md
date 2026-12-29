@@ -63,10 +63,6 @@ url: /th/java/onenote-hyperlinks-images/add-hyperlink-to-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มไฮเปอร์ลิงก์ให้กับรูปภาพใน OneNote ด้วย Java
 
 ## บทนำ
@@ -241,10 +237,3 @@ A: ใช่ มันสามารถแปลงไฟล์ OneNote เป�
 - [วิธีเพิ่มรูปภาพไปยัง OneNote ด้วย Java](/note/java/onenote-hyperlinks-images/insert-image/)
 - [วิธีเพิ่มรูปภาพไปยัง OneNote ด้วย Java – สร้างเอกสารและแทรกรูปภาพ](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [วิธีเพิ่มข้อความแทนรูปภาพใน OneNote ด้วย Java](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

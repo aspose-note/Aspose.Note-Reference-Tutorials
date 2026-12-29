@@ -13,10 +13,6 @@ url: /th/java/task-and-outlook-integration/get-outlook-task/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงงาน Outlook ใน OneNote - Aspose.Note
 
 ## บทนำ
@@ -131,10 +127,3 @@ A: คุณสามารถค้นหาเอกสารตัวอย�
 **Last Updated:** 2026-04-01  
 **ทดสอบกับ:** Aspose.Note for Java 24.12 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

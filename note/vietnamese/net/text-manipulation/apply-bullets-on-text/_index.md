@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng dấu đầu dòng trên văn bản trong Aspose.Note
 
 ## Giới thiệu
@@ -92,9 +88,3 @@ Aspose.Note hỗ trợ nhiều phiên bản khác nhau của Microsoft OneNote, 
  Có, bạn có thể tải xuống bản dùng thử miễn phí[đây](https://releases.aspose.com/).
 ### Tôi có thể tìm thêm sự hỗ trợ và nguồn lực ở đâu?
  Bạn có thể truy cập diễn đàn cộng đồng Aspose.Note[đây](https://forum.aspose.com/c/note/28) để được hỗ trợ và thảo luận.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

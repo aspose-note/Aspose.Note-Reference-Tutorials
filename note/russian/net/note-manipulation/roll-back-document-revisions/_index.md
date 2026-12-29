@@ -7,10 +7,6 @@ weight: 18
 url: /ru/net/note-manipulation/roll-back-document-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Откат изменений в документах Aspose.Note
 
 ## Введение
@@ -105,9 +101,3 @@ document.Save(dataDir + "RollBackRevisions_out.one");
 ### Вопрос 5: Предоставляет ли Aspose.Note поддержку, если у меня возникнут какие-либо проблемы в процессе отката?
 
  О5: Да, Aspose предоставляет специальную поддержку на своих форумах. Вы можете посетить[Форум Aspose.Note](https://forum.aspose.com/c/note/28) для оказания помощи.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

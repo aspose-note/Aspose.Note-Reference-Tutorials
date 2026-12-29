@@ -9,10 +9,6 @@ url: /zh-hant/java/onenote-notebook-operations/convert-notebook-to-flattened-ima
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將筆記本扁平化 – 將 OneNote 轉換為 PNG
 
 ## 介紹
@@ -145,10 +141,3 @@ A5: 您可於 Aspose.Note 論壇 [here](https://forum.aspose.com/c/note/28) 找�
 **最後更新：** 2025-12-25  
 **測試環境：** Aspose.Note for Java 26.4  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

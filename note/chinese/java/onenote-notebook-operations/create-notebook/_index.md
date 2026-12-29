@@ -61,10 +61,6 @@ url: /zh/java/onenote-notebook-operations/create-notebook/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何创建 OneNote 笔记本 – how to create onenote
 
 ## 介绍
@@ -175,15 +171,8 @@ A: 该库兼容 Java 8 及更高版本，包括 Java 11、Java 17 以及�
 **测试环境：** Aspose.Note for Java 26.4  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [创建 Notebook 对象并使用选项加载 OneNote 文件 - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [如何在 OneNote 笔记本中添加子节点 - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
 - [convert onenote to pdf – 使用 Aspose.Note 将笔记本转换为 PDF](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

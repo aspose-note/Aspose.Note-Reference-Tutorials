@@ -33,10 +33,6 @@ url: /el/net/licensing/apply-license-embedded-resource/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ενσωματώσετε Άδεια – Εφαρμογή Άδειας Aspose.Note από Ενσωματωμένο Πόρο
 
 ## Εισαγωγή
@@ -138,17 +134,11 @@ A: Μπορείτε να αγοράσετε άδειες Aspose.Note [here](http
 **Δοκιμή Με:** Aspose.Note 24.11 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Σεμινάρια
 
 - [Εφαρμογή Άδειας Aspose.Note από Διαδρομή](/note/net/licensing/apply-license-from-path/)
 - [Εφαρμογή Άδειας Aspose.Note χρησιμοποιώντας FileStream](/note/net/licensing/apply-license-using-filestream/)
 - [Κατανόηση της Αδειοδότησης Aspose.Note για Ενσωμάτωση OneNote](/note/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 license.SetLicense("Aspose.Note.lic");

@@ -7,10 +7,6 @@ weight: 10
 url: /pl/net/tag-management/add-image-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj węzeł obrazu ze znacznikiem w Aspose.Note
 
 ## Wstęp
@@ -116,9 +112,3 @@ O4: Aspose.Note obsługuje przede wszystkim dodawanie obrazów z katalogów loka
 ### P5: Czy istnieją jakieś ograniczenia dotyczące rozmiaru lub formatu obrazów, które można dodać?
 
 Odpowiedź 5: Aspose.Note obsługuje szeroką gamę formatów obrazów i nie nakłada żadnych ścisłych ograniczeń na rozmiar obrazu, co pozwala na włączenie różnorodnych elementów wizualnych do dokumentów.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

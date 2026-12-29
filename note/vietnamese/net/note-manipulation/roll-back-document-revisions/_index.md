@@ -7,10 +7,6 @@ weight: 18
 url: /vi/net/note-manipulation/roll-back-document-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khôi phục các bản sửa đổi trong tài liệu Aspose.Note
 
 ## Giới thiệu
@@ -105,9 +101,3 @@ Câu trả lời 4: Có, bạn có thể tích hợp chức năng khôi phục v
 ### Câu hỏi 5: Aspose.Note có cung cấp hỗ trợ nếu tôi gặp bất kỳ vấn đề nào trong quá trình khôi phục không?
 
  Câu trả lời 5: Có, Aspose cung cấp hỗ trợ tận tình thông qua diễn đàn của họ. Bạn có thể ghé thăm[Diễn đàn Aspose.Note](https://forum.aspose.com/c/note/28) để được hỗ trợ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

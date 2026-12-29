@@ -64,10 +64,6 @@ url: /hu/java/onenote-document-saving/save-to-binary-image-using-fixed-threshold
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk OneNote-ot PNG-re állítható küszöbértékkel
 
 ## Bevezetés
@@ -208,10 +204,3 @@ Bemutattuk, **hogyan konvertáljunk OneNote-ot PNG-re** állítható, fix küsz�
 - [Hogyan exportáljunk OneNote oldalt PNG képre Java-ban az Aspose.Note használatával](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Hogyan konvertáljunk OneNote-ot PNG-re – Jegyzetfüzet laposítása képpé az Aspose.Note segítségével](/note/java/onenote-notebook-operations/convert-notebook-to-flattened-image/)
 - [Kép felbontás beállítása OneNote mentésekor az Aspose.Note használatával](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

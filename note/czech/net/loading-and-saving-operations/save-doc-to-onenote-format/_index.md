@@ -60,10 +60,6 @@ url: /cs/net/loading-and-saving-operations/save-doc-to-onenote-format/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak programově vytvořit soubor OneNote pomocí Aspose.Note
 
 ## Úvod
@@ -167,11 +163,3 @@ doc.Save(dataDir + outputFile);
 - [Vytvořit dokument s bohatým textem pomocí Aspose.Note pro .NET](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
 - [Vytvořit dokument OneNote a připojit soubor podle cesty pomocí Aspose.Note API](/note/net/attachments/attach-file-by-path/)
 - [Vytvořit dokument OneNote a vložit obrázek pomocí Aspose.Note](/note/net/images/build-doc-insert-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

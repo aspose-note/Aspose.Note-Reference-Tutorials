@@ -16,10 +16,6 @@ url: /ar/net/hyperlinks/add-hyperlinks/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة ارتباط تشعبي في مستندات Aspose.Note
 
 ## مقدمة
@@ -168,10 +164,3 @@ doc.Save(outputFilePath);
 **آخر تحديث:** 2026-04-03  
 **تم الاختبار مع:** Aspose.Note for .NET 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

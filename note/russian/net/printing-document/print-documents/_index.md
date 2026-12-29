@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/printing-document/print-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Печать документов с помощью Aspose.Note для .NET
 
 ## Введение
@@ -94,9 +90,3 @@ A4: Да, Aspose.Note позволяет печатать документы в 
 ### В5: Поддерживает ли Aspose.Note печать в PDF или другие форматы файлов?
 
 О5: Да, помимо печати на физических принтерах, Aspose.Note поддерживает печать в различных форматах файлов, включая PDF, XPS и форматы изображений.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /es/net/notebook-operations/convert-to-image-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convierta cuadernos en imágenes (aplanadas) en Aspose Note .NET
 
 ## Introducción
@@ -99,9 +95,3 @@ R1: Sí, Aspose.Note para .NET es capaz de manejar cuadernos complejos de manera
 ### P5: ¿Dónde puedo encontrar documentación para Aspose.Note para .NET?
 
  A5: Puedes encontrar la documentación.[aquí](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

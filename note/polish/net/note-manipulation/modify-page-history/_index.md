@@ -7,10 +7,6 @@ weight: 15
 url: /pl/net/note-manipulation/modify-page-history/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modyfikuj historię stron w Aspose.Note
 
 ## Wstęp
@@ -100,10 +96,3 @@ O4: Tak, programiści mogą szukać pomocy i wskazówek na forum wsparcia Aspose
 ### P5: Czy mogę wypróbować Aspose.Note dla .NET przed dokonaniem zakupu?
 
 Odpowiedź 5: Oczywiście programiści mogą skorzystać z bezpłatnej wersji próbnej Aspose.Note dla .NET, aby ocenić jego funkcje i przydatność dla swoich projektów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /th/net/attachments/attach-file-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าไอคอนแบบกำหนดเองและแนบไฟล์ใน Aspose.Note
 
 ## บทนำ
@@ -170,10 +166,3 @@ A: Aspose.Note เองไม่ได้กำหนดขีดจำกั�
 **อัปเดตล่าสุด:** 2026-04-03  
 **ทดสอบด้วย:** Aspose.Note 24.11 สำหรับ .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

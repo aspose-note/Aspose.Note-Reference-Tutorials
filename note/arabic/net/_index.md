@@ -15,10 +15,6 @@ url: /ar/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين ارتباط تشعبي في OneNote باستخدام Aspose.Note لـ .NET
 
 ## مقدمة
@@ -136,10 +132,3 @@ weight: 10
 إتقان Aspose.Note من خلال إدارة العلامات. أضف صورًا، جداول، عقد نصية، وأنشئ ملاحظات اجتماعات. استرجع تفاصيل العلامات وحسّن معالجة المستندات.
 ### [معالجة النص](./text-manipulation/)
 حوّل مستندات OneNote الخاصة بك باستخدام Aspose.Note لـ .NET! تعلم تقنيات معالجة النص، من تطبيق القوائم النقطية والرقمية إلى تغيير الأنماط.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

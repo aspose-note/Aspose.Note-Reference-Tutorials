@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/note-manipulation/page-revisions-exploration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khám phá các bản sửa đổi trang trong tài liệu Aspose.Note
 
 ## Giới thiệu
@@ -94,9 +90,3 @@ Câu trả lời 3: Có, bạn có thể tải xuống bản dùng thử miễn 
 ### Câu hỏi 5: Tôi có thể tìm hỗ trợ cho Aspose.Note cho .NET ở đâu?
 
  Câu trả lời 5: Bạn có thể tìm thấy sự hỗ trợ và tài nguyên trên[Diễn đàn Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

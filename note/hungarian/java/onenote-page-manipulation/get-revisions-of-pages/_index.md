@@ -46,10 +46,6 @@ url: /hu/java/onenote-page-manipulation/get-revisions-of-pages/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote oldal módosítási idő lekérése az Aspose.Note segítségével
 
 ## Bevezetés
@@ -181,11 +177,3 @@ for (Page pageRevision : revisions) {
 - [Aspose Java oktatóanyag – Információk lekérése a OneNote oldalakról – Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [aspose.note oldal revíziók oktatóanyag – Page revíziók lekérése a OneNote-ban](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [változások nyomon követése OneNote – Oldal revíziók kezelése az Aspose.Note segítségével](/note/java/onenote-page-manipulation/working-with-page-revisions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

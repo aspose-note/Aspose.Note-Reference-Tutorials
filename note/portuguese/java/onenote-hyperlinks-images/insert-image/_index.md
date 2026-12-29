@@ -10,10 +10,6 @@ url: /pt/java/onenote-hyperlinks-images/insert-image/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir uma Imagem em um Documento OneNote com Java
 
 ## Introdução
@@ -161,10 +157,3 @@ Agora você tem um exemplo completo, pronto para produção, que mostra **como a
 **Última atualização:** 2025-12-21  
 **Testado com:** Aspose.Note for Java 26.4  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

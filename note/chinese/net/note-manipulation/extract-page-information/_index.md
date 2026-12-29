@@ -7,10 +7,6 @@ weight: 13
 url: /zh/net/note-manipulation/extract-page-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note for .NET 提取页面信息
 
 ## 介绍
@@ -109,9 +105,3 @@ A4：是的，您可以使用 Aspose.Note for .NET 提取、修改和添加附�
 ### Q5：在哪里可以找到有关 Aspose.Note for .NET 的更多支持和资源？
 
  A5：您可以访问Aspose.Note for .NET 论坛[这里](https://forum.aspose.com/c/note/28)如果您有任何帮助或疑问。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

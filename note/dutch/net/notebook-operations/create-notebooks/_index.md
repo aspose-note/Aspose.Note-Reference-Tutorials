@@ -7,10 +7,6 @@ weight: 17
 url: /nl/net/notebook-operations/create-notebooks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak notitieboekjes in Aspose Note .NET
 
 ## Invoering
@@ -103,12 +99,3 @@ A4: Ja, u kunt een tijdelijke licentie verkrijgen via de Aspose-website:[Tijdeli
 ### V5: Waar kan ik uitgebreide documentatie vinden voor Aspose.Note voor .NET?
 
  A5: U kunt de documentatie raadplegen die beschikbaar is op:[Documentatie](https://reference.aspose.com/note/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

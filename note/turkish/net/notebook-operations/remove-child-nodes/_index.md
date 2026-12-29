@@ -7,10 +7,6 @@ weight: 24
 url: /tr/net/notebook-operations/remove-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET'te Alt Düğümleri Kaldır
 
 ## giriiş
@@ -98,9 +94,3 @@ Cevap4: Kesinlikle! Aspose.Note, OneNote dosyalarındaki sayfa içeriğini oluş
 ### S5: Aspose.Note için ek desteği nerede bulabilirim?
 
  A5: Daha fazla yardım veya sorularınız için şu adresi ziyaret edebilirsiniz:[Aspose.Note forumu](https://forum.aspose.com/c/note/28) uzmanların ve geliştirici arkadaşlarının yardıma hazır olduğu yer.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

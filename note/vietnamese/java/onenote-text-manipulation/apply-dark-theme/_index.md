@@ -10,10 +10,6 @@ url: /vi/java/onenote-text-manipulation/apply-dark-theme/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng Chủ đề Tối cho Văn bản trong OneNote - Aspose.Note
 
 ## Introduction
@@ -132,13 +128,6 @@ A: Quá trình chuyển đổi giữ thứ tự trang và định dạng cơ b�
 
 ## Conclusion
 Thông qua hướng dẫn từng bước này, bạn có thể dễ dàng **chuyển đổi OneNote sang PDF** với một chủ đề tối chuyên nghiệp, thay đổi màu văn bản và kiểm soát nền trang — tất cả đều sử dụng Aspose.Note for Java. Kỹ thuật này không chỉ nâng cao tính thẩm mỹ mà còn chuẩn bị ghi chú của bạn để phân phối an toàn, có thể chia sẻ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

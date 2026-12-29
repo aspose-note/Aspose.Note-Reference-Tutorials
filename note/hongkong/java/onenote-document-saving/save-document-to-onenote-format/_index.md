@@ -76,10 +76,6 @@ url: /zh-hant/java/onenote-document-saving/save-document-to-onenote-format/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 儲存文件為 OneNote 格式 – 如何儲存 onenote
 
 ## 介紹
@@ -217,11 +213,3 @@ doc.save(dataDir + "SaveDocToOneNoteFormat_out.one");
 - [save onenote java：使用 OneSaveOptions 儲存 OneNote 文件 - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [使用 SaveFormat 儲存 OneNote 文件（Java） – Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-saveformat/)
 - [將 OneNote PDF 儲存至串流 - Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

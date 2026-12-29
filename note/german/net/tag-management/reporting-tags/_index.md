@@ -7,10 +7,6 @@ weight: 16
 url: /de/net/tag-management/reporting-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Berichterstellung mit Tags in Aspose.Note
 
 ## Einführung
@@ -139,9 +135,3 @@ A2: Ja, Sie können über die auf eine kostenlose Testversion von Aspose.Note f�
 ## F5: Kann ich die Berichtskriterien in Aspose.Note für .NET anpassen?
 
 A5: Ja, Sie können die Berichtskriterien mithilfe der bereitgestellten APIs und Beispiele an Ihre spezifischen Anforderungen anpassen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

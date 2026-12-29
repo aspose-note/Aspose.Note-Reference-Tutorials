@@ -54,10 +54,6 @@ url: /el/java/onenote-page-manipulation/roll-back-to-previous-page-version/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Επαναφέρετε Προηγούμενη Έκδοση OneNote – Aspose.Note
 
 ## Εισαγωγή
@@ -179,15 +175,8 @@ A: Ναι, μπορείτε να επισκεφθείτε το [Aspose.Note foru
 **Δοκιμή Με:** Aspose.Note for Java (latest release)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Αποθηκεύσετε Έκδοση Σελίδας OneNote – Προώθηση Τρέχουσας Έκδοσης Σελίδας στο OneNote - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [Aspose Java Tutorial - Λήψη Πληροφοριών για Σελίδες στο OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [Λήψη Αριθμού Σελίδων OneNote με Aspose.Note for Java](/note/java/onenote-page-manipulation/get-page-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

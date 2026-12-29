@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/text-manipulation/apply-numbering-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Számozás alkalmazása a szövegen az Aspose.Note-ban
 
 ## Bevezetés
@@ -87,9 +83,3 @@ Teljesen! Az Aspose.Note zökkenőmentesen integrálható a Visual Studióval a 
  Biztosan! Megtekintheti az ingyenes próbaverziót[itt](https://releases.aspose.com/).
 ### 5. Hol kaphatok támogatást az Aspose.Note-hoz?
  Bármilyen segítségre vagy kérdésre keresse fel a[Aspose.Note fórum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

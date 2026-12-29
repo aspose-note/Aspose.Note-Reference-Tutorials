@@ -65,10 +65,6 @@ url: /th/java/onenote-document-loading/load-password-protected-onenote/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิดเอกสาร OneNote ที่ป้องกันด้วยรหัสผ่านโดยใช้ Java
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้ **วิธีเปิดไฟล์ OneNote ที่ป้องกันด้วยรหัสผ่าน** ด้วย Aspose.Note for Java ไม่ว่าคุณจะกำลังสร้างยูทิลิตี้บนเดสก์ท็อป, ไมโครเซอร์วิส, หรือไพรบ์ไลน์การประมวลผลบนเว็บ การสามารถปลดล็อกโน้ตบุ๊ก OneNote ที่เข้ารหัสเป็นสิ่งสำคัญสำหรับกระบวนการทำงานของเอกสารที่ปลอดภัย เราจะครอบคลุมวิธี **ดึงรูปแบบไฟล์ OneNote** และวิธี **ดึงรูปภาพจาก OneNote** หลังจากโน้ตบุ๊กถูกปลดล็อก
@@ -184,11 +180,3 @@ A: เมื่อเอกสารถูกโหลดสำเร็จ, ค
 - [ป้องกันรหัสผ่าน onenote ด้วย Aspose.Note for Java](/note/java/onenote-notebook-operations/write-password-protected-document/)
 - [วิธีตรวจจับรูปแบบไฟล์ OneNote ด้วย Aspose.Note – Java](/note/java/onenote-document-loading/get-file-format-info/)
 - [แปลง OneNote เป็นข้อความและดึงรูปภาพโดยใช้ Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 29
 url: /hu/net/loading-and-saving-operations/save-with-default-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentés az Aspose.Note alapértelmezett beállításaival
 
 ## Bevezetés
@@ -92,9 +88,3 @@ A3: Abszolút! Az Aspose.Note robusztus szolgáltatásokat és teljesítményt k
 ### 5. kérdés: Kipróbálhatom az Aspose.Note-t a vásárlás előtt?
 
  5. válasz: Igen, letölthet egy ingyenes próbaverziót a webhelyről[weboldal](https://releases.aspose.com/) hogy vásárlás előtt fedezze fel az Aspose.Note funkcióit.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /el/java/onenote-table-manipulation/insert-table/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε πίνακα στο OneNote με το Aspose.Note
 
 ## Εισαγωγή
@@ -126,8 +122,6 @@ weight: 16
 **Δοκιμή με:** Aspose.Note for Java 24.12  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 import com.aspose.note.*;
 import java.awt.*;
@@ -206,7 +200,3 @@ public static OutlineElement GetOutlineElementWithText(String text)
 - [Δημιουργία Πίνακα με Κλειδωμένες Στήλες στο OneNote - Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
 - [Μετατροπή Πίνακα σε Κείμενο στο OneNote με Aspose.Note (Java)](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [Προσθήκη Νέου Κόμβου Πίνακα με Ετικέτα στο OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -38,10 +38,6 @@ url: /hi/net/licensing/apply-license-from-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पथ से लाइसेंस कैसे लागू करें Aspose.Note for .NET के साथ
 
 ## परिचय
@@ -156,14 +152,8 @@ A: बिल्कुल – Aspose वेबसाइट पर एक मु�
 **परीक्षित संस्करण:** Aspose.Note 24.10 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [OneNote इंटीग्रेशन के लिए Aspose.Note लाइसेंसिंग में महारत](/note/net/licensing/)
 - [Embedded Resource से Aspose.Note लाइसेंस लागू करें](/note/net/licensing/apply-license-embedded-resource/)
 - [FileStream का उपयोग करके Aspose.Note लाइसेंस लागू करें](/note/net/licensing/apply-license-using-filestream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

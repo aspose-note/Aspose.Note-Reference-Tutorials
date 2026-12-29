@@ -71,10 +71,6 @@ url: /zh/net/loading-and-saving-operations/extract-content/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 OneNote 中提取文本，使用 Aspose.Note for .NET
 
 ## 介绍
@@ -250,8 +246,6 @@ System.IO.File.WriteAllText("output.txt", visitor.ExtractedText);
 **测试环境：** Aspose.Note 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 MyOneNoteToTxtWriter myConverter = new MyOneNoteToTxtWriter();
 doc.Accept(myConverter);
@@ -264,7 +258,3 @@ Console.WriteLine(myConverter.GetText());
 - [使用 Aspose.Note for .NET 的 OneNote 文档操作](/note/net/loading-and-saving-operations/)
 - [使用 Aspose.Note for .NET 在 OneNote 中的文本操作](/note/net/text-manipulation/)
 - [在 Aspose Note .NET 中读取富文本](/note/net/notebook-operations/read-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

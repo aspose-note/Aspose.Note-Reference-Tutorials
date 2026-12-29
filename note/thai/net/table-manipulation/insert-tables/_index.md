@@ -7,10 +7,6 @@ weight: 16
 url: /th/net/table-manipulation/insert-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกตารางลงในเอกสาร Aspose.Note
 
 ## การแนะนำ
@@ -137,9 +133,3 @@ A4: การบูรณาการทำได้ตรงไปตรงม�
 ### คำถามที่ 5: Aspose.Note รองรับไฟล์รูปแบบต่างๆ หรือไม่
 
 A5: ใช่ Aspose.Note รองรับรูปแบบไฟล์ต่างๆ รวมถึง OneNote (ONE), PDF, HTML และรูปแบบรูปภาพสำหรับการส่งออกและนำเข้าเอกสาร
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

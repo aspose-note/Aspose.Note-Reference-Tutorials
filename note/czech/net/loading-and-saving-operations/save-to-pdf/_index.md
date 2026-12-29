@@ -7,10 +7,6 @@ weight: 26
 url: /cs/net/loading-and-saving-operations/save-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit do PDF v Aspose.Note
 
 ## Úvod
@@ -39,7 +35,6 @@ using Aspose.Note.Saving;
 Nyní, když máme pokryty předpoklady a importované jmenné prostory, pojďme pokračovat s ukládáním dokumentů do PDF v různých rozvrženích stránky.
 
 ## Krok 1: Uložte do PDF pomocí nastavení stránky Letter
-
 
 ```csharp
 public static void SaveToPdfUsingLetterPageSettings()
@@ -116,9 +111,3 @@ Odpověď 1: Ano, Aspose.Note podporuje různé funkce a funkce pro efektivní z
 ### Q5: Potřebujete další pomoc?
 
  A5: Neváhejte se zeptat na jakékoli otázky nebo vyhledat podporu na fóru Aspose.Note[tady](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

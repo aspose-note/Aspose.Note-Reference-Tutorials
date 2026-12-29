@@ -51,10 +51,6 @@ url: /tr/java/onenote-tag-operations/add-new-table-node-with-tag/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'u PDF olarak kaydet ve Java'da bir tablo satırı ekle
 
 ## Giriş
@@ -179,13 +175,6 @@ C: Topluluk yardımı için [Aspose.Note Forum](https://forum.aspose.com/c/note/
 **Test Edilen:** Aspose.Note for Java 24.12  
 **Yazar:** Aspose
 
-
-
-
-
-
-
-
 ```java
 import java.io.IOException;
 import com.aspose.note.Document;
@@ -260,11 +249,3 @@ doc.save(dataDir + "AddNewTableNodeWithTag_out.pdf", SaveFormat.Pdf);
 - [Aspose.Note for Java ile OneNote'u PDF olarak nasıl kaydedilir](/note/java/onenote-document-loading/load-save-format/)
 - [Aspose.Note – Java ile OneNote'ta Görsele Etiket Ekleme](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
 - [OneNote'u PDF olarak kaydet ve Tüm Sayfalarda Metni Değiştir – Aspose.Note](/note/java/onenote-text-manipulation/replace-text-on-all-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

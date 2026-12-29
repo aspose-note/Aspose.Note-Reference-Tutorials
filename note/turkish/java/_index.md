@@ -72,10 +72,6 @@ url: /tr/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile OneNote Oluşturma – Kapsamlı Eğitim
 
 ## Giriş
@@ -217,15 +213,8 @@ Aspose.Note for Java kullanarak [OneNote Table Manipulation](./onenote-table-man
 **Test Edilen Versiyon:** Aspose.Note for Java en son sürüm  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.Note for Java ile OneNote Belgelerini Kaydetme](/note/java/onenote-document-saving/)
 - [OneNote Defteri Oluşturma – Aspose.Note for Java ile İşlemler](/note/java/onenote-notebook-operations/)
 - [Java kullanarak OneNote'ta Görsele Alt Metin Ekleme](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

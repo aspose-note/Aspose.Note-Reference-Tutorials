@@ -7,10 +7,6 @@ weight: 12
 url: /ru/net/text-manipulation/apply-numbering-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение нумерации к тексту в Aspose.Note
 
 ## Введение
@@ -87,9 +83,3 @@ Aspose.Note предоставляет широкий спектр параме�
  Конечно! Вы можете изучить бесплатную пробную версию[здесь](https://releases.aspose.com/).
 ### 5. Где я могу получить поддержку Aspose.Note?
  Для получения любой помощи или вопросов посетите[Форум Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

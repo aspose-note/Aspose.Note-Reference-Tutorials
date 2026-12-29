@@ -42,10 +42,6 @@ url: /el/java/onenote-hyperlinks-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υπερσυνδέσεις και Εικόνες OneNote
 
 ## Εισαγωγή
@@ -143,15 +139,8 @@ A: Μία εικόνα μπορεί να περιέχει μόνο έναν υπ
 **Δοκιμάστηκε Με:** Aspose.Note for Java 26.4  
 **Συγγραφέας:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Αποθήκευση OneNote ως PDF και Προσθήκη Υπερσυνδέσμου στο OneNote με Java](/note/java/onenote-hyperlinks-images/add-hyperlink/)
 - [Πώς να προσθέσετε εικόνα στο OneNote χρησιμοποιώντας Java – Δημιουργία Εγγράφου και Εισαγωγή Εικόνας](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [Εξαγωγή Εικόνων από OneNote χρησιμοποιώντας Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

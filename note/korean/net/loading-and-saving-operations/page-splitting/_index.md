@@ -65,10 +65,6 @@ url: /ko/net/loading-and-saving-operations/page-splitting/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note에서 페이지 분할을 사용하여 OneNote를 PDF로 변환하기
 
 ## 소개
@@ -182,10 +178,3 @@ A: [Aspose.Note 커뮤니티 포럼](https://forum.aspose.com/c/note/28)에서 �
 - [Aspose Note .NET에서 노트북을 PDF로 변환](/note/net/notebook-operations/convert-to-pdf/)
 - [옵션을 사용하여 Aspose Note .NET에서 노트북을 PDF로 변환](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Aspose Note .NET에서 노트북을 PDF(플래튼)로 변환](/note/net/notebook-operations/convert-to-pdf-flattened/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /hi/net/table-manipulation/insert-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note दस्तावेज़ों में तालिकाएँ सम्मिलित करें
 
 ## परिचय
@@ -137,9 +133,3 @@ A2: Aspose.Note .NET फ्रेमवर्क, .NET कोर और .NET म
 ### Q5: क्या Aspose.Note विभिन्न फ़ाइल स्वरूपों के लिए समर्थन प्रदान करता है?
 
 A5: हाँ, Aspose.Note दस्तावेज़ों को निर्यात और आयात करने के लिए OneNote (ONE), PDF, HTML और छवि स्वरूपों सहित विभिन्न फ़ाइल स्वरूपों का समर्थन करता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /id/java/onenote-tag-operations/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Tag ke OneNote – Buat Dokumen OneNote Ber‑tag
 
 ## Pendahuluan
@@ -170,15 +166,8 @@ A: Dapatkan koleksi tag node, hapus tag yang tidak diinginkan, dan simpan dokume
 **Diuji Dengan:** Aspose.Note untuk Java (terbaru)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Tambahkan Tag di OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-tag/)
 - [Tambahkan Node Teks dengan Tag di OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Tambahkan Tag ke Gambar di OneNote dengan Aspose.Note – Java](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/note-manipulation/modify-page-history/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Módosítsa az oldalelőzményeket az Aspose.Note-ban
 
 ## Bevezetés
@@ -100,10 +96,3 @@ Az oldalelőzmények módosítása az Aspose.Note for .NET-ben egy egyszerűsít
 ### 5. kérdés: Kipróbálhatom az Aspose.Note-ot .NET-hez vásárlás előtt?
 
 5. válasz: A fejlesztők természetesen igénybe vehetik az Aspose.Note for .NET ingyenes próbaverzióját, hogy kiértékeljék annak funkcióit és alkalmasságát projektjeikhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

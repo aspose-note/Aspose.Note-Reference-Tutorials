@@ -56,10 +56,6 @@ url: /es/java/onenote-document-loading/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar OneNote como HTML, crear archivos protegidos con contraseña y cargar o convertir documentos en Java
 
 Si eres un desarrollador Java que busca **cómo guardar onenote** archivos como HTML, protegerlos con una contraseña o convertir páginas a PDF e imágenes, esta guía te brinda un recorrido completo paso a paso. Entenderás por qué cada llamada a la API es importante, verás el código exacto que necesitas y descubrirás sub‑tutoriales relacionados para cada flujo de trabajo, desde cargar cuadernos heredados de OneNote 2007 hasta exportar una sola página como PNG de alta resolución.
@@ -228,10 +224,3 @@ A: Guarda el documento con `SaveFormat.HTML` y establece `HtmlSaveOptions.embedR
 ## Tutoriales relacionados
 - [Cómo guardar documentos OneNote con Aspose.Note para Java](/note/java/onenote-document-saving/)
 - [Cómo guardar OneNote como imagen PNG con Aspose.Note para Java](/note/java/onenote-document-loading/convert-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

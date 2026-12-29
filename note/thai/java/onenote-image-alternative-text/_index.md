@@ -39,10 +39,6 @@ url: /th/java/onenote-image-alternative-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำให้ OneNote เข้าถึงได้ด้วย Java – ข้อความแทนภาพ
 
 ## บทนำ
@@ -122,13 +118,7 @@ A: เวอร์ชันล่าสุดใด ๆ ที่รองรั
 **ทดสอบด้วย:** Aspose.Note Java API (latest stable release)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 - [สร้างเอกสาร OneNote ด้วย Aspose.Note สำหรับ Java – บทเรียนเชิงลึก](/note/java/)
 - [วิธีบันทึกเอกสาร OneNote ด้วย Aspose.Note สำหรับ Java](/note/java/onenote-document-saving/)
 - [วิธีบันทึก OneNote เป็น PDF ด้วย Aspose.Note สำหรับ Java](/note/java/onenote-document-loading/load-save-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

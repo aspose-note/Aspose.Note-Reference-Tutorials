@@ -41,10 +41,6 @@ url: /cs/java/onenote-performance-optimization/optimize-performance-consequent-e
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat OneNote – optimalizace výkonu v Javě
 
 Exportování notebooků OneNote může představovat úzké místo, když máte stovky stránek nebo potřebujete za běhu generovat PDF, HTML nebo obrázky. V tomto tutoriálu vám ukážeme **jak exportovat OneNote** rychle a spolehlivě pomocí Aspose.Note pro Javu, a zároveň demonstrujeme, jak **nastavit výchozí styl textu** pro konzistentní formátování. Na konci budete mít připravený vzor pro produkční nasazení, který minimalizuje využití paměti a maximalizuje propustnost.
@@ -209,15 +205,8 @@ A: Podporu pro Aspose.Note pro Javu najdete na [fóru](https://forum.aspose.com/
 **Testováno s:** Aspose.Note for Java 23.10  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Exportovat stránku OneNote do PNG obrázku v Javě pomocí Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Jak uložit OneNote jako PDF s Aspose.Note pro Javu](/note/java/onenote-document-loading/load-save-format/)
 - [Exportovat stránky OneNote metodou rozdělovacího algoritmu – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

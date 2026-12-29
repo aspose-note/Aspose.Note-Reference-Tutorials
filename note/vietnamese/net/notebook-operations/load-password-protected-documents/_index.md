@@ -7,10 +7,6 @@ weight: 22
 url: /vi/net/notebook-operations/load-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải tài liệu được bảo vệ bằng mật khẩu trong Aspose Note .NET
 
 ## Giới thiệu
@@ -83,9 +79,3 @@ Câu trả lời 4: Có, bạn có thể đặt các mật khẩu khác nhau cho
 ### Câu hỏi 5: Có phiên bản dùng thử cho Aspose.Note cho .NET không?
 
  Câu trả lời 5: Có, bạn có thể truy cập phiên bản dùng thử miễn phí của Aspose.Note dành cho .NET từ[đây](https://releases.aspose.com/), cho phép bạn khám phá các tính năng của nó trước khi mua hàng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

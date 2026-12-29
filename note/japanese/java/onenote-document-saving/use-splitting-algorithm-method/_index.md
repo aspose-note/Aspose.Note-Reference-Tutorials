@@ -47,10 +47,6 @@ url: /ja/java/onenote-document-saving/use-splitting-algorithm-method/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 分割アルゴリズムを使用した onenote の PDF エクスポート Aspose.Note
 
 ## はじめに
@@ -182,10 +178,3 @@ A: 試用期間中に製品を評価するために、[temporary license](https:
 - [Aspose.Note for Java を使用したページ設定で OneNote を PDF に変換](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Aspose.Note で OneNote を PDF にエクスポートする方法 – パフォーマンス最適化ガイド](/note/java/onenote-performance-optimization/)
 - [オプション付きで onenote を pdf に変換 - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

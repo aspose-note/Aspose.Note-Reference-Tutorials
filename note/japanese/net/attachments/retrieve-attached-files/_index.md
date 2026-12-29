@@ -12,10 +12,6 @@ url: /ja/net/attachments/retrieve-attached-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote ドキュメントの読み込みと添付ファイルの取得 – Aspose.Note
 
 ## はじめに
@@ -131,10 +127,3 @@ A: 開発環境で API のフル機能を評価するために、Aspose から�
 **最終更新日:** 2026-04-03  
 **テスト対象:** Aspose.Note 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

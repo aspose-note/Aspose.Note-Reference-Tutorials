@@ -7,10 +7,6 @@ weight: 13
 url: /net/note-manipulation/extract-page-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Page Information with Aspose.Note for .NET
 
 ## Introduction
@@ -109,10 +105,3 @@ A4: Yes, you can extract, modify, and add attachments using Aspose.Note for .NET
 ### Q5: Where can I find more support and resources for Aspose.Note for .NET?
 
 A5: You can visit the Aspose.Note for .NET forum [here](https://forum.aspose.com/c/note/28) for any assistance or queries you may have.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

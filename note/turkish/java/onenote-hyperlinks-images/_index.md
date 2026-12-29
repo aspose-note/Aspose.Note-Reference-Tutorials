@@ -42,10 +42,6 @@ url: /tr/java/onenote-hyperlinks-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote Bağlantıları ve Görselleri
 
 ## Giriş
@@ -143,15 +139,8 @@ A: Bir görsel yalnızca bir bağlantı tutabilir. Birden fazla bağlantı sağl
 **Tested With:** Aspose.Note for Java 26.4  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [OneNote'u PDF olarak kaydet ve Java ile OneNote'ta Bağlantı Ekle](/note/java/onenote-hyperlinks-images/add-hyperlink/)
 - [Java kullanarak OneNote'a resim ekleme – Belge Oluştur ve Görsel Ekle](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [Document Visitor kullanarak OneNote'tan Görselleri Çıkar - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

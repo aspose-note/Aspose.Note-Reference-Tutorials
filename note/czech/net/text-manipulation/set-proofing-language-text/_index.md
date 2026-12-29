@@ -7,10 +7,6 @@ weight: 25
 url: /cs/net/text-manipulation/set-proofing-language-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte jazyk kontroly pravopisu pro text v Aspose.Note
 
 ## Úvod
@@ -95,9 +91,3 @@ Absolutně! Aspose.Note je pravidelně aktualizován, aby byla zajištěna kompa
  Rozhodně! Můžete získat přístup k bezplatné zkušební verzi Aspose.Note pro .NET[tady](https://releases.aspose.com/).
 ### Čelíte problémům nebo potřebujete pomoc?
  Navštivte[Fórum podpory Aspose.Note](https://forum.aspose.com/c/note/28) spojit se s komunitou a získat odbornou pomoc.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

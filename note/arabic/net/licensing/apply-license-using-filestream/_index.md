@@ -50,10 +50,6 @@ url: /ar/net/licensing/apply-license-using-filestream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تهيئة كائن ترخيص Aspose.Note باستخدام FileStream
 
 ## مقدمة
@@ -161,14 +157,8 @@ license.SetLicense(myStream);
 **تم الاختبار مع:** Aspose.Note 24.11 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تطبيق ترخيص Aspose.Note من مورد مدمج](/note/net/licensing/apply-license-embedded-resource/)
 - [إتقان ترخيص Aspose.Note لتكامل OneNote](/note/net/licensing/)
 - [الترخيص القائم على الاستهلاك مع Aspose.Note](/note/net/licensing/metered-licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -62,10 +62,6 @@ url: /nl/java/onenote-styles/change-text-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettergrootte wijzigen in OneNote - Aspose.Note
 
 ## Introductie
@@ -191,8 +187,3 @@ Door de bovenstaande stappen te volgen, weet je nu **hoe je lettergrootte onenot
 - [Standaard alinea‑stijl instellen in OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [Controlertaal voor tekst instellen in OneNote - Aspose.Note](/note/java/onenote-text-manipulation/set-proofing-language-for-text/)
 - [Paginatitel instellen in Microsoft OneNote‑stijl - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

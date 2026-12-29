@@ -12,10 +12,6 @@ keywords:
   - remove onenote conflict pages
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conflict Resolution Strategy for OneNote Pages – Aspose.Note
 
 ## Introduction
@@ -155,10 +151,3 @@ A: No. Changing the conflict flag only influences how the page is treated during
 **Last Updated:** 2026-04-30  
 **Tested With:** Aspose.Note for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /vi/java/onenote-notebook-operations/create-notebook/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Sổ Ghi Chú OneNote – cách tạo onenote
 
 ## Giới thiệu
@@ -176,16 +172,8 @@ A: Thư viện hoạt động với Java 8 và các phiên bản sau, bao gồ
 **Kiểm thử với:** Aspose.Note for Java 26.4  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo Đối tượng Notebook và Tải Tệp OneNote với Các Tùy chọn - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Cách Thêm Node Con trong Sổ ghi chú OneNote - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
 - [chuyển đổi onenote sang pdf – Chuyển Đổi Sổ ghi chú sang PDF với Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

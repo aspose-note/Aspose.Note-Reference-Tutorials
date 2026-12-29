@@ -41,10 +41,6 @@ url: /el/java/onenote-styles/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσαρμόσετε τα στυλ OneNote με το Aspose.Note για Java
 
 Σε αυτό το tutorial θα ανακαλύψετε **πώς να προσαρμόσετε το OneNote** προγραμματιστικά χρησιμοποιώντας το Aspose.Note για Java. Θα περάσουμε από την αλλαγή χρώματος γραμματοσειράς, την προσαρμογή μεγέθους γραμματοσειράς, την εφαρμογή επισήμανσης και τον ορισμό προεπιλεγμένου στυλ παραγράφου ώστε τα σημειωματάριά σας να φαίνονται ακριβώς όπως θέλετε. Είτε δημιουργείτε μια εφαρμογή λήψης σημειώσεων είτε αυτοματοποιείτε τη δημιουργία αναφορών, αυτές οι τεχνικές σας δίνουν λεπτομερή έλεγχο του περιεχομένου OneNote.
@@ -162,8 +158,3 @@ A: Aspose.Note can handle notebooks with thousands of pages; memory usage stays 
 - [Ορισμός Προεπιλεγμένου Στυλ Παραγράφου στο OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [Αλλαγή Στυλ Κειμένου στο OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Ορισμός Στυλ Παραγράφου κατά τη Δημιουργία Εγγράφου OneNote σε Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

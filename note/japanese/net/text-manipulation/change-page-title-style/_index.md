@@ -7,10 +7,6 @@ weight: 13
 url: /ja/net/text-manipulation/change-page-title-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note でページ タイトルのスタイルを変更する
 
 ## 導入
@@ -76,9 +72,3 @@ Console.WriteLine("\nTitle's styles are changed successfully.");
  Aspose.Note のライセンスを購入できます。[ここ](https://purchase.aspose.com/buy).
 ### テスト目的で一時ライセンスが必要ですか?
 はい、Aspose.Note をテストしている場合は、一時ライセンスを取得できます。[ここ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

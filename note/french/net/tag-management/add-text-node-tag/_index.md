@@ -7,10 +7,6 @@ weight: 12
 url: /fr/net/tag-management/add-text-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un nœud de texte avec une balise dans Aspose.Note
 
 ## Introduction
@@ -113,9 +109,3 @@ A4 : Oui, Aspose.Note pour .NET prend en charge le cryptage des documents pour g
 ### Q5 : Où puis-je trouver plus de ressources et d’assistance pour Aspose.Note pour .NET ?
 
  A5 : Vous pouvez explorer le[Aspose.Note pour la documentation .NET](https://reference.aspose.com/note/net/)et solliciter l'aide du[Forum Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

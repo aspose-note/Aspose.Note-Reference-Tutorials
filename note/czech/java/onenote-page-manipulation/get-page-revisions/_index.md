@@ -65,10 +65,6 @@ url: /cs/java/onenote-page-manipulation/get-page-revisions/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sledování změn v OneNote – revize stránek s Aspose.Note
 
 V tomto tutoriálu se naučíte, jak **sledovat změny v OneNote** extrahováním úplné historie revizí stránky pomocí Aspose.Note Java API. Pokryjeme vše od nastavení vývojového prostředí až po výpis autora, časových razítek a názvu každé revize, abyste mohli vytvořit spolehlivé funkce auditního záznamu pro jakékoli řešení založené na OneNote.
@@ -178,15 +174,8 @@ A5: Ano, můžete si stáhnout bezplatnou zkušební verzi z [webové stránky](
 **Testováno s:** Aspose.Note for Java (latest release)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [sledování změn onenote – Správa revizí stránek s Aspose.Note](/note/java/onenote-page-manipulation/working-with-page-revisions/)
 - [Aspose Java Tutorial - Získání informací o stránkách v OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [Změna pozadí stránky OneNote – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

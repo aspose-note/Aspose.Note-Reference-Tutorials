@@ -70,10 +70,6 @@ url: /id/net/loading-and-saving-operations/create-doc-with-page-title/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur judul halaman dalam dokumen OneNote menggunakan Aspose.Note
 
 ## Pendahuluan
@@ -228,11 +224,3 @@ doc.Save(dataDir);
 - [Ubah Gaya Judul Halaman di Aspose.Note](/note/net/text-manipulation/change-page-title-style/)
 - [Buat Judul dengan Gaya MS di Aspose.Note](/note/net/text-manipulation/create-title-ms-style/)
 - [Atur Gaya Paragraf Default di Aspose.Note](/note/net/text-manipulation/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

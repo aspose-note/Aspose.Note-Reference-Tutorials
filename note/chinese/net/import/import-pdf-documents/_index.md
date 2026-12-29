@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/import/import-pdf-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 PDF 文档导入 Aspose.Note
 
 ## 介绍
@@ -157,9 +153,3 @@ A4：是的，Aspose.Note 与 .NET Core 兼容，允许您将 PDF 导入功能�
 ### Q5：我在哪里可以找到额外的支持或资源？
 
  A5：如需更多支持、文档或社区帮助，请访问[Aspose.Note 论坛](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

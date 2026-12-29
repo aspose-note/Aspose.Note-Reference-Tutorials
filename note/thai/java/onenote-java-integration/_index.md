@@ -49,10 +49,6 @@ url: /th/java/onenote-java-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การบูรณาการ OneNote กับ Java
 
 ## บทนำ
@@ -134,8 +130,3 @@ A: ไม่, Aspose.Note ทำงานแยกจากแอปพลิเ
 - [สร้างสมุดบันทึก OneNote – การดำเนินการกับ Aspose.Note for Java](/note/java/onenote-notebook-operations/)
 - [วิธีใช้ Aspose เพื่อดึงเอกสาร OneNote - Aspose.Note](/note/java/onenote-notebook-operations/retrieve-documents-from-onenote-notebook/)
 - [วิธีบันทึกเอกสาร OneNote ด้วย Aspose.Note for Java](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -70,10 +70,6 @@ url: /el/net/import/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη αρχείων PDF – Εισαγωγή στο OneNote με το Aspose.Note
 
 ## Εισαγωγή
@@ -159,9 +155,3 @@ weight: 24
 - [Εισαγωγή εγγράφων PDF στο Aspose.Note](/note/net/import/import-pdf-documents/)
 - [Μετατροπή σημειωματάριων σε PDF στο Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Διαχείριση εγγράφων OneNote με Aspose.Note για .NET](/note/net/loading-and-saving-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

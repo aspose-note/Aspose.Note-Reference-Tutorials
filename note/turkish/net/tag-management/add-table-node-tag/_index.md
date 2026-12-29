@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/tag-management/add-table-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta Etiketli Tablo Düğümü Ekleme
 
 ## giriiş
@@ -143,9 +139,3 @@ Cevap4: Evet, Aspose.Note, veri güvenliğini sağlamak amacıyla OneNote belgel
 ### S5: Aspose.Note kullanıcıları için teknik destek mevcut mu?
 
  Cevap5: Evet, teknik destek Aspose forumları aracılığıyla sağlanıyor[Burada](https://forum.aspose.com/c/note/28)uzmanlardan yardım alabileceğiniz yer.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

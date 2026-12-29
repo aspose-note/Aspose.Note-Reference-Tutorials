@@ -65,10 +65,6 @@ url: /ar/java/onenote-page-manipulation/modify-page-history/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل سجل صفحات OneNote باستخدام Aspose.Note
 
 في هذا الدرس ستتعلم **كيفية تعديل سجل صفحات OneNote** خطوة بخطوة باستخدام Aspose.Note for Java API. سواء كنت بحاجة إلى حذف إصدارات قديمة، أو إعادة تسمية صفحة تاريخية، أو إدراج إدخال جديد، فإن الدليل يوضح لك سير عمل جاهز للإنتاج يعمل مع أي دفتر ملاحظات OneNote.
@@ -213,14 +209,8 @@ document.save(dataDir + "ModifyPageHistory_out.one");
 **تم الاختبار مع:** Aspose.Note for Java 24.11 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [aspose.note page revisions tutorial – Get Page Revisions in OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [How to Save OneNote Page Version – Push Current Page Version in OneNote - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [track changes onenote – Manage Page Revisions with Aspose.Note](/note/java/onenote-page-manipulation/working-with-page-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

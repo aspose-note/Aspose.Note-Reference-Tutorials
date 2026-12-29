@@ -7,10 +7,6 @@ weight: 17
 url: /hi/net/note-manipulation/manage-current-page-versions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note में वर्तमान पृष्ठ संस्करणों को पुश और प्रबंधित करें
 
 ## परिचय
@@ -96,9 +92,3 @@ A4: हाँ, .NET के लिए Aspose.Note OneNote दस्तावे�
 ### Q5: क्या मैं .NET के लिए Aspose.Note का उपयोग करके पेज संस्करणों को पुश करने की प्रक्रिया को स्वचालित कर सकता हूँ?
 
 ए5: बिल्कुल! .NET के लिए Aspose.Note मजबूत स्वचालन क्षमताएं प्रदान करता है, जिससे आप संस्करण नियंत्रण को अपने अनुप्रयोगों में सहजता से एकीकृत कर सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

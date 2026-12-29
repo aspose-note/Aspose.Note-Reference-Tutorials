@@ -7,10 +7,6 @@ weight: 21
 url: /hi/net/notebook-operations/load-notebooks-instantly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET में तुरंत नोटबुक लोड करें
 
 ## परिचय
@@ -90,9 +86,3 @@ A1: हां, .NET के लिए Aspose.Note नवीनतम सहित
 ### Q5: मैं .NET के लिए Aspose.Note का पूर्ण लाइसेंस कहां से खरीद सकता हूं?
 
  A5: आप .NET के लिए Aspose.Note का पूर्ण लाइसेंस खरीद सकते हैं[यहाँ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

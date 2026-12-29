@@ -49,10 +49,6 @@ url: /tr/java/onenote-tag-operations/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'a Etiket Ekle – Etiketli OneNote Belgesi Oluştur
 
 ## Giriş
@@ -166,15 +162,8 @@ Aspose.Note for Java ile OneNote'un sırlarını keşfedin. Bu rehber, düğüm 
 **Test Edilen Versiyon:** Aspose.Note for Java (en son)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [OneNote'ta Etiket Ekle - Aspose.Note](/note/java/onenote-tag-operations/add-tag/)
 - [OneNote'ta Metin Düğüm Etiketi Ekle - Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [OneNote'ta Görsele Etiket Ekle - Aspose.Note – Java](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

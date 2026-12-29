@@ -69,10 +69,6 @@ url: /zh-hant/java/onenote-notebook-operations/convert-notebook-to-pdf/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java generate pdf – 使用 Aspose.Note 將 OneNote 轉換為 PDF
 
 ## 介紹
@@ -186,14 +182,8 @@ A: 可以，Aspose.Note 是純 Java 函式庫，伺服器上不需要 Office。
 **測試環境：** Aspose.Note 26.4 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [在 OneNote 中使用選項將筆記本轉換為 PDF - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [在 OneNote 中將筆記本轉換為平面 PDF - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-flattened-pdf/)
 - [匯出 OneNote 頁面 – 使用 Java 將特定頁面範圍轉換為 PDF](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

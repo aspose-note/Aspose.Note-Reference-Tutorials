@@ -11,10 +11,6 @@ url: /tr/java/onenote-notebook-operations/convert-notebook-to-image-with-options
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote’u PNG Olarak Kaydetme ve Seçenekler – Not Defterini Görsele Dönüştürme
 
 ## Giriş
@@ -110,13 +106,6 @@ C4: Evet, Aspose geliştiricilere forumları ve kapsamlı dokümantasyonu aracı
 
 ### S5: Aspose.Note for Java için ücretsiz deneme mevcut mu?
 C5: Evet, [buradan](https://releases.aspose.com/) Aspose.Note for Java ücretsiz deneme sürümüne ulaşabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

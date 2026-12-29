@@ -75,10 +75,6 @@ url: /nl/java/onenote-document-loading/create-onenote-save-to-html/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OneNote naar HTML te converteren en lettertypen te exporteren in Java
 
 ## Inleiding
@@ -267,10 +263,3 @@ Je weet nu **hoe je lettertypen kunt exporteren** terwijl je **OneNote naar HTML
 - [Aspose.Note for Java gebruiken om OneNote op te slaan als PDF met gespecificeerd lettertype‑subsystem](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [OneNote converteren naar tekst en afbeeldingen extraheren met Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [OneNote converteren naar PDF met paginainstellingen met Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

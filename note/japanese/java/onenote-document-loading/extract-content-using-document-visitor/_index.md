@@ -69,10 +69,6 @@ url: /ja/java/onenote-document-loading/extract-content-using-document-visitor/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでOneNoteをテキストに変換し、画像を抽出する方法
 
 ## はじめに
@@ -255,11 +251,3 @@ A: `myConverter.GetText()` が `String` を返したら、標準的な Java I/O�
 - [テキスト抽出 onenote – Aspose.Note を使用して OneNote ノートブックからリッチテキストを読む](/note/java/onenote-notebook-operations/read-rich-text/)
 - [ページから OneNote テキストを抽出する方法 – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [Aspose.Note の PdfSaveOptions を使用して OneNote を PDF に変換する方法を学ぶ](/note/java/onenote-document-loading/load-pdf-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

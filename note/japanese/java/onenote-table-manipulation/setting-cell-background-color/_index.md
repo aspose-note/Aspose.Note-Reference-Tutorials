@@ -9,10 +9,6 @@ url: /ja/java/onenote-table-manipulation/setting-cell-background-color/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Onenote テーブルの書式設定: セルの背景色を設定する
 
 ## はじめに
@@ -123,10 +119,3 @@ A: ライブラリは [here](https://purchase.aspose.com/buy) から購入でき
 **Last Updated:** 2026-03-05  
 **Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

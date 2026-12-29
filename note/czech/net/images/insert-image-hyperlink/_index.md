@@ -15,10 +15,6 @@ url: /cs/net/images/insert-image-hyperlink/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat hypertextový odkaz na obrázky v Aspose.Note
 
 ## Úvod
@@ -133,10 +129,3 @@ V tomto tutoriálu jsme pokryli **how to add hyperlink** na obrázek pomocí Asp
 **Poslední aktualizace:** 2026-04-09  
 **Testováno s:** Aspose.Note 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /id/java/onenote-document-loading/create-password-protected-onenote/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara melindungi dokumen OneNote dengan kata sandi menggunakan Java
 
 Dalam tutorial ini Anda akan belajar cara **melindungi OneNote dengan kata sandi** menggunakan Java dan pustaka Aspose.Note. Apakah Anda menyimpan notulen rapat rahasia, rencana keuangan, atau riset pribadi, menambahkan kata sandi memberikan lapisan enkripsi tambahan yang menghentikan mata yang tidak berwenang membuka notebook. Kami akan memandu setiap langkah—dari menginstal SDK hingga menyimpan notebook yang terkunci—sehingga Anda dapat mengamankan notebook OneNote Anda dalam waktu kurang dari sepuluh menit.
@@ -152,11 +148,3 @@ Anda sekarang tahu **cara melindungi OneNote dengan kata sandi** dengan membuat 
 - [Muat Dokumen OneNote yang Dilindungi Kata Sandi – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Buat Objek Notebook Java – Muat File OneNote dengan Opsi - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Buat Notebook OneNote – Operasi dengan Aspose.Note untuk Java](/note/java/onenote-notebook-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -108,10 +108,6 @@ url: /th/java/licensing-java/manage-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก OneNote เป็น PDF ด้วยใบอนุญาตแบบมีการวัดใน Java
 
 ## บทนำ
@@ -252,10 +248,3 @@ A: ถามคำถามในฟอรั่มชุมชนของ Aspo
 - [การให้ใบอนุญาต Aspose.Note ด้วย Java – วิธีตรวจสอบเครดิต](/note/java/licensing-java/)
 - [แปลง onenote เป็น pdf – แปลงโน้ตบุ๊กเป็น PDF ด้วย Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 - [แปลงโน้ตบุ๊กเป็น PDF พร้อมตัวเลือกใน OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

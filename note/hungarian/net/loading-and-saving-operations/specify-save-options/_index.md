@@ -7,10 +7,6 @@ weight: 30
 url: /hu/net/loading-and-saving-operations/specify-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adja meg a mentési beállításokat az Aspose.Note-ban
 
 ## Bevezetés
@@ -100,9 +96,3 @@ Ebben az oktatóanyagban megvizsgáltuk, hogyan adhatunk meg mentési beállít�
 ### 5. kérdés: Az Aspose.Note kínál-e támogatást és segítséget a problémákkal küzdő fejlesztőknek?
 
 5. válasz: Igen, a fejlesztők kérhetnek segítséget és segítséget az Aspose.Note támogatási csapatától a fórumon keresztül, vagy közvetlenül az Aspose-hoz fordulva bármilyen probléma vagy kérdés időben történő megoldása érdekében.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /vi/java/onenote-notebook-operations/add-child-node/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Nút Con OneNote – Cách Thêm Onenote với Aspise.Note
 
 ## Introduction
@@ -145,10 +141,3 @@ Trong hướng dẫn này, chúng tôi đã trình bày cách **how to add oneno
 **Cập nhật lần cuối:** 2025-12-25  
 **Kiểm tra với:** Aspose.Note for Java 26.4  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

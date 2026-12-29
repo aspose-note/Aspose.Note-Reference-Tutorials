@@ -45,10 +45,6 @@ url: /tr/java/onenote-document-manipulation/using-document-visitor/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ziyaretçi deseni ile OneNote'u txt'ye nasıl dönüştürülür
 
 Bu öğreticide **OneNote'u txt'ye nasıl dönüştüreceğinizi** Java için Aspose.Note kütüphanesiyle **ziyaretçi desenini** uygulayarak öğreneceksiniz. Ziyaretçi deseni, bir OneNote belgesini düğüm‑düğüm dolaşmanıza, düz metin içeriğini toplamanıza ve bunu bir `.txt` dosyasına yazmanıza olanak tanır—belgenin özgün yapısını değiştirmeden. İster bir arama indeksi oluşturuyor, notları taşıyor, ister içerik çıkarımını otomatikleştiriyor olun, bu kılavuz herhangi bir Java projesine ekleyebileceğiniz temiz, yeniden kullanılabilir bir çözüm sunar.
@@ -190,10 +186,3 @@ Aspose.Note ile **visitor pattern java** uygulayarak artık **OneNote'u txt'ye d
 - [Document Visitor - Java kullanarak OneNote'u Metne Dönüştür ve Görselleri Çıkar](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [OneNote'ta Tüm Metni Çıkar - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
 - [OneNote Belge Geçişi için Visitor Pattern Java](/note/java/onenote-document-manipulation/using-document-visitor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /fr/net/loading-and-saving-operations/load-onenote-document/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment lire les documents OneNote avec Aspose.Note pour .NET
 
 ## Introduction
@@ -265,11 +261,3 @@ R : Vous pouvez demander une licence temporaire depuis la [page d’achat Aspo
 - [Charger des fichiers de carnet avec des options de chargement dans Aspose Note .NET](/note/net/notebook-operations/load-notebook-files-with-load-options/)
 - [Charger des documents protégés par mot de passe dans Aspose Note .NET](/note/net/notebook-operations/load-password-protected-documents/)
 - [Extraire du texte de OneNote avec Aspose.Note pour .NET](/note/net/loading-and-saving-operations/extract-content/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

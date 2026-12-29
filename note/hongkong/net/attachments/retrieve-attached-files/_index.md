@@ -12,10 +12,6 @@ url: /zh-hant/net/attachments/retrieve-attached-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 載入 OneNote 文件並擷取附件 – Aspose.Note
 
 ## 介紹
@@ -129,10 +125,3 @@ A: 您可向 Aspose 申請臨時授權，以在開發環境中評估 API 的完�
 **最後更新：** 2026-04-03  
 **測試環境：** Aspose.Note 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

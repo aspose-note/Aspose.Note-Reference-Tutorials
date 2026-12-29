@@ -69,10 +69,6 @@ url: /ar/java/onenote-document-loading/convert-page-range-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير نطاق صفحات OneNote إلى PDF باستخدام Java
 
 ## مقدمة
@@ -185,9 +181,3 @@ System.out.println("File saved: " + dataDir + "ConvertSpecificPageRangeToPdf_out
 - [تحويل OneNote إلى PDF باستخدام Aspose.Note و PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [حفظ صفحات PDF محددة في OneNote - Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [تحويل OneNote إلى PDF – تحويل دفتر الملاحظات إلى PDF باستخدام Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

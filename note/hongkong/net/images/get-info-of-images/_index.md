@@ -14,10 +14,6 @@ url: /zh-hant/net/images/get-info-of-images/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note for .NET 提取圖像中繼資料
 
 在本實作教學中，您將學習 **如何提取圖像中繼資料**——包括寬度、高度、原始大小、檔案名稱和修改時間——從 Microsoft OneNote 檔案中使用 Aspose.Note 程式庫（C#）進行提取。無論您是需要顯示圖像縮圖、驗證圖像尺寸，或是建立嵌入資產目錄，程式化提取此資訊都能為您節省大量手動步驟。
@@ -123,10 +119,3 @@ A: 請前往 Aspose.Note 論壇[此處](https://forum.aspose.com/c/note/28)取�
 **最後更新：** 2026-04-09  
 **測試環境：** Aspose.Note 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

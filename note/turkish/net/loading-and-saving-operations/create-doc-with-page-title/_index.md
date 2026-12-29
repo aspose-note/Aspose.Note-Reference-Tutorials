@@ -70,10 +70,6 @@ url: /tr/net/loading-and-saving-operations/create-doc-with-page-title/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote belgesinde sayfa başlığı nasıl ayarlanır Aspose.Note kullanarak
 
 ## Giriş
@@ -226,11 +222,3 @@ doc.Save(dataDir);
 - [Aspose.Note'ta Sayfa Başlığı Stilini Değiştir](/note/net/text-manipulation/change-page-title-style/)
 - [Aspose.Note'ta MS Stiliyle Başlık Oluştur](/note/net/text-manipulation/create-title-ms-style/)
 - [Aspose.Note'ta Varsayılan Paragraf Stilini Ayarla](/note/net/text-manipulation/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

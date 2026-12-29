@@ -7,10 +7,6 @@ weight: 15
 url: /nl/net/notebook-operations/convert-to-pdf-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer notitieboekjes naar PDF (afgevlakt) in Aspose Note .NET
 
 ## Invoering
@@ -97,9 +93,3 @@ A3: Absoluut! Aspose.Note biedt uitgebreide aanpassingsmogelijkheden tijdens het
 ### Vraag 5: Waar kan ik ondersteuning krijgen als ik problemen tegenkom?
 
  A5: U kunt ondersteuning zoeken bij de Aspose-gemeenschap op[Aspose.Note-forums](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

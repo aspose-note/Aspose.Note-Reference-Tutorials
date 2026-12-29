@@ -7,10 +7,6 @@ weight: 10
 url: /de/net/tag-management/add-image-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildknoten mit Tag in Aspose.Note hinzufügen
 
 ## Einführung
@@ -116,9 +112,3 @@ A4: Aspose.Note unterstützt in erster Linie das Hinzufügen von Bildern aus lok
 ### F5: Gibt es Einschränkungen hinsichtlich der Größe oder des Formats der Bilder, die hinzugefügt werden können?
 
 A5: Aspose.Note unterstützt eine Vielzahl von Bildformaten und legt keine strengen Beschränkungen für die Bildgröße fest, sodass Sie vielfältige visuelle Elemente in Ihre Dokumente integrieren können.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

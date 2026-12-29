@@ -64,10 +64,6 @@ url: /hu/java/onenote-document-saving/save-to-stream/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a OneNote-ot adatfolyamra – Aspose.Note
 
 ## Bevezetés
@@ -187,16 +183,8 @@ V: Igen, az Aspose.Note megőrzi a képeket, diagramokat és egyéb beágyazott 
 **Tested With:** Aspose.Note for Java 26.4 (latest)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan mentse a OneNote dokumentumokat az Aspose.Note for Java segítségével](/note/java/onenote-document-saving/)
 - [Hogyan mentse a OneNote dokumentumot OneSaveOptions használatával – Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [Hogyan mentse a OneNote jegyzetfüzetet adatfolyamra az Aspose.Note segítségével](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

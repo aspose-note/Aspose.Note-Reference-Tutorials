@@ -7,12 +7,7 @@ weight: 30
 url: /zh-hant/net/tag-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET 標籤管理教學課程
-
 
 ## 介紹
 
@@ -55,9 +50,3 @@ url: /zh-hant/net/tag-management/
 了解如何使用 Aspose.Note for .NET 以程式設計方式操作 Microsoft OneNote 檔案。有效地打開和關閉帶有標籤的項目。
 ### [在 Aspose.Note 中使用標籤進行報告](./reporting-tags/)
 了解如何使用 Aspose.Note for .NET 從數位文件產生富有洞察力的報告。提供逐步指南。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

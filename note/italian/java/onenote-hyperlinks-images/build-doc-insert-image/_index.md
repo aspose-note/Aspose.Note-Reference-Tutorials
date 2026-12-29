@@ -11,10 +11,6 @@ url: /it/java/onenote-hyperlinks-images/build-doc-insert-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere un'immagine a OneNote usando Java – Creare documento e inserire immagine
 
 ## Introduzione
@@ -160,10 +156,3 @@ A7: Sì, i file PNG con canali alfa sono pienamente supportati e mantengono la t
 **Ultimo aggiornamento:** 2025-12-20  
 **Testato con:** Aspose.Note per Java 26.4 (latest)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

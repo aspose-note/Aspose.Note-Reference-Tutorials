@@ -7,10 +7,6 @@ weight: 31
 url: /tr/net/loading-and-saving-operations/user-saving-callbacks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta Kullanıcıyı Kaydeden Geri Aramalar
 
 ## giriiş
@@ -124,9 +120,3 @@ Cevap4: Bu geri aramalar esneklik sunarken, özellikle büyük belgeler veya kay
 ### S5: Kullanıcı girişine veya diğer koşullara göre kaydetme davranışını dinamik olarak değiştirebilir miyim?
 
 C5: Evet, kaydetme davranışını çeşitli faktörlere göre dinamik olarak ayarlamak için geri çağırma yöntemlerine koşullu mantığı dahil edebilirsiniz.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

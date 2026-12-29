@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/note-manipulation/create-documents-root-sub-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قم بإنشاء المستندات ذات الصفحات الجذرية والفرعية باستخدام Aspose.Note
 
 ## مقدمة
@@ -136,9 +132,3 @@ doc.Save(dataDir);
 ### س5: هل يتوفر الدعم الفني لـ Aspose.Note؟
 
 ج5: نعم، توفر Aspose دعمًا فنيًا مخصصًا من خلال المنتدى الخاص بها حيث يمكنك طرح الأسئلة والحصول على المساعدة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/tag-management/add-image-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidejte uzel obrázku s tagem v Aspose.Note
 
 ## Úvod
@@ -116,9 +112,3 @@ A4: Aspose.Note primárně podporuje přidávání obrázků z místních adres�
 ### Otázka 5: Existují nějaká omezení velikosti nebo formátu obrázků, které lze přidat?
 
 A5: Aspose.Note podporuje širokou škálu obrazových formátů a neklade žádná přísná omezení na velikost obrazu, což vám umožňuje začlenit do vašich dokumentů různé vizuální prvky.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /hu/java/onenote-page-manipulation/set-page-background-color/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote oldal háttérszín módosítása – Aspose.Note for Java
 
 ## Bevezetés
@@ -187,11 +183,3 @@ Most már megtanulta, hogyan **változtassa meg a OneNote oldal háttérszínét
 - [Hogyan exportáljunk OneNote oldalt PNG képként Java-ban az Aspose.Note használatával](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Hogyan rendereljünk OneNote oldal képet (JPEG) a Save Format használatával az Aspose.Note for Java-val](/note/java/onenote-document-saving/save-to-jpeg-image-using-save-format/)
 - [Aspose Java oktatóanyag – Információk lekérése a OneNote oldalakról – Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

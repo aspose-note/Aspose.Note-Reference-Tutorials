@@ -64,10 +64,6 @@ url: /cs/java/onenote-notebook-operations/loading-notebook/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření OneNote dokumentu v Javě – Načtení sešitu pomocí Aspose.Note
 
 ## Úvod
@@ -204,11 +200,3 @@ Prošli jsme kompletním životním cyklem **vytváření OneNote dokumentů**, 
 - [Jak vytvořit OneNote sešit - Aspose.Note](/note/java/onenote-notebook-operations/create-notebook/)
 - [Vytvořit objekt Notebook a načíst OneNote soubor s možnostmi - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Okamžité načtení OneNote sešitu – Aspose.Note pro Java](/note/java/onenote-notebook-operations/load-notebook-instantly/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

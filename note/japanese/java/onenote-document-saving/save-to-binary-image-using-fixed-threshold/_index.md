@@ -61,10 +61,6 @@ url: /ja/java/onenote-document-saving/save-to-binary-image-using-fixed-threshold
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote を調整可能なしきい値で PNG に変換する方法
 
 ## はじめに
@@ -204,10 +200,3 @@ A: Aspose.Note Java ライブラリはプラットフォームに依存しない
 - [Java で Aspose.Note を使用して OneNote ページを PNG 画像にエクスポートする方法](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [OneNote を PNG に変換する方法 – Aspose.Note でノートブックを画像にフラット化](/note/java/onenote-notebook-operations/convert-notebook-to-flattened-image/)
 - [Aspose.Note で OneNote を保存する際に画像解像度を設定する方法](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

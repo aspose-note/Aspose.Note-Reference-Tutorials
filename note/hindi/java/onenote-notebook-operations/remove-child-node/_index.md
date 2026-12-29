@@ -57,10 +57,6 @@ url: /hi/java/onenote-notebook-operations/remove-child-node/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java delete onenote page – OneNote नोटबुक में चाइल्ड नोड हटाएँ
 
 ## परिचय
@@ -190,11 +186,6 @@ Aspose.Note **20+ इनपुट और आउटपुट फ़ॉर्म�
 - [Aspose.Note for Java के साथ OneNote पेज काउंट प्राप्त करें](/note/java/onenote-page-manipulation/get-page-count/)
 - [convert onenote to pdf – Aspose.Note के साथ नोटबुक को PDF में कन्वर्ट करें](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 import java.io.IOException;
 
@@ -222,6 +213,3 @@ for (INotebookChildNode child : new List<>(notebook)) {
 dataDir = dataDir + "RemoveChildNodeFromOneNoteNotebook_out.onetoc2";
 notebook.save(dataDir);
 ```
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

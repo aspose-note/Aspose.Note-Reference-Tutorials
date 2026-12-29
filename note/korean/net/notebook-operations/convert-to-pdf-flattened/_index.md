@@ -7,10 +7,6 @@ weight: 15
 url: /ko/net/notebook-operations/convert-to-pdf-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET에서 노트북을 PDF(평면화)로 변환
 
 ## 소개
@@ -97,9 +93,3 @@ A3: 물론이죠! Aspose.Note는 변환 프로세스 중 사용자 정의를 위
 ### Q5: 문제가 발생하면 어디서 지원을 받을 수 있나요?
 
  A5: Aspose 커뮤니티에서 지원을 요청할 수 있습니다.[Aspose.Note 포럼](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

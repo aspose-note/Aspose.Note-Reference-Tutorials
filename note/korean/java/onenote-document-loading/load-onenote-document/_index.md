@@ -46,10 +46,6 @@ url: /ko/java/onenote-document-loading/load-onenote-document/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Note를 사용하여 OneNote 파일 로드하는 방법
 
 이 튜토리얼에서는 Aspose.Note를 사용하여 Java 애플리케이션에서 **OneNote 로드 방법**을 배웁니다. 마이그레이션 유틸리티, 분석 파이프라인, 또는 콘텐츠‑import 서비스를 구축하든, 아래 단계들을 통해 서버에 Microsoft Office를 설치하지 않고도 `.one` 파일을 빠르게 읽을 수 있습니다.
@@ -142,10 +138,3 @@ A: 예, `Document` 생성자에 비밀번호를 제공하거나 비밀번호 문
 - [노트북 객체 생성 Java – 옵션으로 OneNote 파일 로드 - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [암호 보호된 OneNote 문서 로드 – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Aspose.Note로 OneNote를 스트림에 저장 – Java 가이드](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

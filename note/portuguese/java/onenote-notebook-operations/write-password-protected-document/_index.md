@@ -51,10 +51,6 @@ url: /pt/java/onenote-notebook-operations/write-password-protected-document/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger com senha o OneNote com Aspose.Note para Java
 
 ## Introdução
@@ -177,16 +173,8 @@ Agora você tem uma abordagem completa e pronta para produção para **proteger 
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Carregar documentos OneNote protegidos por senha – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Criar caderno OneNote – Operações com Aspose.Note para Java](/note/java/onenote-notebook-operations/)
 - [Como salvar documentos OneNote com Aspose.Note para Java](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

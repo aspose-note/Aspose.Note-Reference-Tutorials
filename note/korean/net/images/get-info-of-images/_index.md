@@ -15,10 +15,6 @@ url: /ko/net/images/get-info-of-images/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET을 사용한 이미지 메타데이터 추출
 
 이 실습 튜토리얼에서는 C#용 Aspose.Note 라이브러리를 사용하여 Microsoft OneNote 파일에서 **이미지 메타데이터를 추출하는 방법**—너비, 높이, 원본 크기, 파일 이름 및 수정 시간 등을 포함—을 배웁니다. 이미지 썸네일을 표시하거나, 이미지 크기를 검증하거나, 삽입된 자산 카탈로그를 구축해야 할 경우, 이 정보를 프로그래밍 방식으로 추출하면 수많은 수동 작업을 절감할 수 있습니다.
@@ -124,10 +120,3 @@ A: 팁, 샘플 코드 및 커뮤니티 답변을 위해 Aspose.Note 포럼을 [h
 **마지막 업데이트:** 2026-04-09  
 **테스트 대상:** Aspose.Note 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

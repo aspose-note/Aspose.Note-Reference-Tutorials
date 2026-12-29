@@ -68,10 +68,6 @@ url: /el/java/onenote-document-loading/load-password-protected-onenote/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άνοιγμα εγγράφων OneNote με προστασία κωδικού πρόσβασης χρησιμοποιώντας Java
 
 Σε αυτό το σεμινάριο θα μάθετε **πώς να ανοίγετε αρχεία OneNote με προστασία κωδικού πρόσβασης** με το Aspose.Note for Java. Είτε δημιουργείτε μια επιτραπέζια εφαρμογή, μια μικρο‑υπηρεσία ή μια διαδικτυακή αλυσίδα επεξεργασίας, η δυνατότητα ξεκλειδώματος κρυπτογραφημένων σημειωματάριων OneNote είναι ουσιώδης για ασφαλείς ροές εργασίας εγγράφων. Θα καλύψουμε επίσης πώς να **ανακτήσετε τη μορφή αρχείου OneNote** και πώς να **εξάγετε εικόνες από το OneNote** μετά το ξεκλείδωμα του σημειωματάριου.
@@ -189,11 +185,3 @@ A: Μόλις το έγγραφο φορτωθεί επιτυχώς, μπορε�
 - [Προστασία κωδικού OneNote με Aspose.Note for Java](/note/java/onenote-notebook-operations/write-password-protected-document/)
 - [Πώς να εντοπίσετε τη μορφή αρχείου OneNote με Aspose.Note – Java](/note/java/onenote-document-loading/get-file-format-info/)
 - [Μετατροπή OneNote σε κείμενο και εξαγωγή εικόνων χρησιμοποιώντας Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

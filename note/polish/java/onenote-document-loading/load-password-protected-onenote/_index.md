@@ -66,10 +66,6 @@ url: /pl/java/onenote-document-loading/load-password-protected-onenote/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otwieranie dokumentów OneNote chronionych hasłem przy użyciu Javy
 
 W tym samouczku dowiesz się **jak otworzyć pliki OneNote chronione hasłem** przy użyciu Aspose.Note dla Javy. Niezależnie od tego, czy tworzysz narzędzie desktopowe, mikro‑serwis, czy oparty na sieci proces przetwarzania, możliwość odblokowania zaszyfrowanych notatników OneNote jest niezbędna dla bezpiecznych przepływów dokumentów. Omówimy również, jak **pobrać format pliku OneNote** oraz jak **wyodrębnić obrazy z OneNote** po odblokowaniu notatnika.
@@ -189,11 +185,3 @@ Po pomyślnym otwarciu notatnika możesz przejść przez jego strony i wyciągn�
 - [Zabezpieczanie hasłem OneNote przy użyciu Aspose.Note dla Javy](/note/java/onenote-notebook-operations/write-password-protected-document/)
 - [Jak wykryć format pliku OneNote przy użyciu Aspose.Note – Java](/note/java/onenote-document-loading/get-file-format-info/)
 - [Konwertowanie OneNote na tekst i wyodrębnianie obrazów przy użyciu Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,10 +13,6 @@ weight: 17
 
 Let's write.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование OneNote в текст с помощью Aspose.Note
 
 ## Введение
@@ -147,10 +143,3 @@ for (Page p : pages) {
 **Последнее обновление:** 2026-03-08  
 **Тестировано с:** Aspose.Note for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

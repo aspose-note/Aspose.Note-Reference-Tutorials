@@ -48,10 +48,6 @@ url: /zh/java/onenote-tag-operations/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 向 OneNote 添加标签 – 创建带标签的 OneNote 文档
 
 ## 简介
@@ -165,15 +161,8 @@ weight: 33
 **测试环境：** Aspose.Note for Java（最新）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [在 OneNote 中添加标签 - Aspose.Note](/note/java/onenote-tag-operations/add-tag/)
 - [在 OneNote 中添加带标签的文本节点 - Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [使用 Aspose.Note 为 OneNote 图像添加标签 – Java](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

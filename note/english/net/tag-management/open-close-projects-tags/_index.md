@@ -7,10 +7,6 @@ weight: 15
 url: /net/tag-management/open-close-projects-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Open and Close Projects with Tags in Aspose.Note
 
 ## Introduction
@@ -118,10 +114,3 @@ A4: You can find the documentation [here](https://reference.aspose.com/note/net/
 ### Q5: Where can I get support for Aspose.Note?
 
 A5: For support, you can visit the Aspose.Note [forum](https://forum.aspose.com/c/note/28).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /vi/net/images/build-doc-insert-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu OneNote và chèn hình ảnh bằng Aspose.Note
 
 ## Giới thiệu
@@ -184,10 +180,3 @@ A5: Bạn có thể khám phá tài liệu Aspose.Note [here](https://reference.
 **Cập nhật lần cuối:** 2026-04-06  
 **Được kiểm tra với:** Aspose.Note 24.11 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

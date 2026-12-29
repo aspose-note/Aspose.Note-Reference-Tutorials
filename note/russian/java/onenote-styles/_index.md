@@ -40,10 +40,6 @@ url: /ru/java/onenote-styles/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как настроить стили OneNote с помощью Aspose.Note для Java
 
 В этом руководстве вы узнаете **как настроить OneNote** программно, используя Aspose.Note для Java. Мы пройдёмся по изменению цвета шрифта, настройке размера шрифта, применению выделения и установке стиля абзаца по умолчанию, чтобы ваши блокноты выглядели именно так, как вы хотите. Независимо от того, создаёте ли вы приложение для заметок или автоматизируете генерацию отчётов, эти техники дают вам тонкий контроль над содержимым OneNote.
@@ -162,8 +158,3 @@ A: Aspose.Note может обрабатывать блокноты с тыся�
 - [Установить стиль абзаца по умолчанию в OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [Изменить стиль текста в OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Установить стиль абзаца при создании документа OneNote в Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

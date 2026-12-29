@@ -51,10 +51,6 @@ url: /ko/java/onenote-notebook-operations/working-with-locales/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote에서 로케일 설정 방법 – Aspose.Note Java
 
 ## 소개
@@ -166,10 +162,3 @@ A: 물론입니다. 웹사이트에서 제공하는 무료 체험을 통해 Aspo
 - [OneNote 노트북 만들기 – Aspose.Note for Java 작업](/note/java/onenote-notebook-operations/)
 - [옵션으로 노트북 객체 생성 및 OneNote 파일 로드 - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [옵션으로 OneNote 노트북을 이미지로 변환 - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

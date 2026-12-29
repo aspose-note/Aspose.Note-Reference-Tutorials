@@ -59,10 +59,6 @@ url: /cs/net/loading-and-saving-operations/save-range-pages-as-pdf/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení konkrétních stránek PDF pomocí Aspose.Note
 
 ## Úvod
@@ -190,11 +186,3 @@ A5: Pro další podporu, dokumentaci a interakci s komunitou můžete navštívi
 - [Převést notebooky do PDF v Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Převést notebooky do PDF s možnostmi v Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Převést obrázek stránky OneNote pomocí Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

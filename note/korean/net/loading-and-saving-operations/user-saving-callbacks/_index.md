@@ -7,10 +7,6 @@ weight: 31
 url: /ko/net/loading-and-saving-operations/user-saving-callbacks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note의 사용자 저장 콜백
 
 ## 소개
@@ -124,9 +120,3 @@ A4: 이러한 콜백은 유연성을 제공하지만, 특히 대규모 문서나
 ### Q5: 사용자 입력이나 기타 조건에 따라 저장 동작을 동적으로 변경할 수 있습니까?
 
 A5: 예, 콜백 메서드 내에 조건부 논리를 통합하여 다양한 요인에 따라 저장 동작을 동적으로 조정할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

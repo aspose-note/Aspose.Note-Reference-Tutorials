@@ -10,10 +10,6 @@ url: /hu/java/onenote-text-manipulation/create-numbered-list/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote mentése PDF‑ként – Számozott lista létrehozása az Aspose.Note segítségével
 
 ## Bevezetés
@@ -148,13 +144,6 @@ A: Licencet vásárolhat [itt](https://purchase.aspose.com/buy).
 
 ## Következtetés
 Ebben az útmutatóban bemutattuk, hogyan **menthetjük a OneNote‑t PDF‑ként**, miközben tiszta, számozott listát hozunk létre az Aspose.Note for Java segítségével. Alapértelmezett szövegstílus beállításával, a számozási formátum testreszabásával és a lépésről‑lépésre útmutató követésével gyorsan és megbízhatóan generálhat professzionális PDF‑eket a OneNote‑oldalakból.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

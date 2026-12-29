@@ -12,10 +12,6 @@ keywords:
 - convert attachment to stream
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load OneNote Document & Retrieve Attachments – Aspose.Note
 
 ## Introduction
@@ -129,10 +125,3 @@ A: You can request a temporary license from Aspose to evaluate the API's full ca
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

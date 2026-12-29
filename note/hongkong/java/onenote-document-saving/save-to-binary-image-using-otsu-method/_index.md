@@ -56,10 +56,6 @@ url: /zh-hant/java/onenote-document-saving/save-to-binary-image-using-otsu-metho
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Otsu 方法的 OneNote 二值影像轉換（Java）
 
 在本教學中，您將學習如何使用 Aspose.Note for Java 套用 Otsu 閾值技術，將 OneNote 文件進行 **二值影像轉換**。將 OneNote 頁面轉換為黑白 PNG 可用於 OCR 前處理、減少儲存空間，或將影像輸入後續的電腦視覺流程。以下步驟將指導您載入 `.one` 檔案、設定二值化，並將結果儲存為輕量的二值影像。
@@ -177,11 +173,3 @@ oneFile.save(dataDir, options);
 - [使用 Aspose.Note for Java 以選項儲存 OneNote 為 PNG – 轉換筆記本為影像](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
 - [使用 Aspose.Note for Java 影像儲存選項將 OneNote 匯出為 BMP 影像](/note/java/onenote-document-saving/save-to-bmp-image-using-image-save-options/)
 - [學習提升 JPEG DPI – 使用 Aspose.Note 設定 OneNote 輸出影像解析度](/note/java/onenote-document-saving/set-output-image-resolution/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

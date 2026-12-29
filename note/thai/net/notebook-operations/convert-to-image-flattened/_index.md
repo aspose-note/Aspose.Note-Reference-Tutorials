@@ -7,10 +7,6 @@ weight: 12
 url: /th/net/notebook-operations/convert-to-image-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงโน้ตบุ๊กเป็นรูปภาพ (แบน) ใน Aspose Note .NET
 
 ## การแนะนำ
@@ -99,9 +95,3 @@ notebook.Save(dataDir, notebookSaveOptions);
 ### คำถามที่ 5: ฉันจะหาเอกสารสำหรับ Aspose.Note สำหรับ .NET ได้ที่ไหน
 
  A5: คุณสามารถค้นหาเอกสารประกอบได้[ที่นี่](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

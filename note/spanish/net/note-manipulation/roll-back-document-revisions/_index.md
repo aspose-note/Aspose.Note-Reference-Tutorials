@@ -7,10 +7,6 @@ weight: 18
 url: /es/net/note-manipulation/roll-back-document-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Revertir revisiones en documentos Aspose.Note
 
 ## Introducción
@@ -105,9 +101,3 @@ R4: Sí, puede integrar la funcionalidad de reversión en sus aplicaciones y aut
 ### P5: ¿Aspose.Note brinda soporte si encuentro algún problema durante el proceso de reversión?
 
  R5: Sí, Aspose brinda soporte dedicado a través de sus foros. Puedes visitar el[Foro Aspose.Note](https://forum.aspose.com/c/note/28) para asistencia.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

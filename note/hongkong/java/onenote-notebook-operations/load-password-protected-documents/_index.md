@@ -12,10 +12,6 @@ url: /zh-hant/java/onenote-notebook-operations/load-password-protected-documents
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 載入受密碼保護的 OneNote 文件
 
 ## 快速回答
@@ -104,10 +100,3 @@ notebook.loadChildDocument(dataDir + "Locked Pass2.one", documentLoadOptions2);
 **最後更新日期：** 2026-04-24  
 **測試環境：** Aspose.Note 26.4 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/note-manipulation/create-documents-root-sub-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสารด้วยรูทและเพจย่อยโดยใช้ Aspose.Note
 
 ## การแนะนำ
@@ -136,9 +132,3 @@ doc.Save(dataDir);
 ### คำถามที่ 5: Aspose.Note มีการสนับสนุนด้านเทคนิคหรือไม่
 
 A5: ใช่ Aspose ให้การสนับสนุนด้านเทคนิคโดยเฉพาะผ่านฟอรัม ซึ่งคุณสามารถถามคำถามและรับความช่วยเหลือได้
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

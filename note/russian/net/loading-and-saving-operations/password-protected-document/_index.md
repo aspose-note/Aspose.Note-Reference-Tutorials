@@ -64,10 +64,6 @@ url: /ru/net/loading-and-saving-operations/password-protected-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить документ, защищённый паролем, в Aspose.Note
 
 В этом руководстве вы узнаете **как загружать файлы документов, защищённые паролем**, используя Aspose.Note для .NET. Защита паролем добавляет дополнительный уровень безопасности, а Aspose.Note предоставляет простой API для открытия этих файлов без раскрытия пароля в коде.
@@ -167,11 +163,3 @@ Aspose.Note поддерживает **более 30 форматов ввода
 - [Создать документы, защищённые паролем, в Aspose Note .NET](/note/net/notebook-operations/create-password-protected-documents/)
 - [Записать документы, защищённые паролем, в Aspose Note .NET](/note/net/notebook-operations/write-password-protected-documents/)
 - [Загрузить файлы блокнотов с параметрами загрузки в Aspose Note .NET](/note/net/notebook-operations/load-notebook-files-with-load-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

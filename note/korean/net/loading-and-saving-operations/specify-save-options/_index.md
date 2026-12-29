@@ -7,10 +7,6 @@ weight: 30
 url: /ko/net/loading-and-saving-operations/specify-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note에서 저장 옵션 지정
 
 ## 소개
@@ -100,9 +96,3 @@ A4: Aspose.Note는 파일 크기에 큰 제한을 두지 않고 작은 노트부
 ### Q5: Aspose.Note는 문제가 발생한 개발자를 위한 지원을 제공합니까?
 
 A5: 예, 개발자는 포럼을 통해 Aspose.Note 지원 팀으로부터 도움과 도움을 구할 수 있으며, 문제나 쿼리를 적시에 해결하기 위해 Aspose에 직접 문의할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

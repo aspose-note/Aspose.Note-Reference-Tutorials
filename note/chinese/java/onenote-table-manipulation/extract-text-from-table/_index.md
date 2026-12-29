@@ -57,10 +57,6 @@ url: /zh/java/onenote-table-manipulation/extract-text-from-table/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 OneNote 表格提取文本 – extract text from onenote
 
 ## 介绍
@@ -195,11 +191,3 @@ A: 您可以直接在 Aspose 商店[此处](https://purchase.aspose.com/buy)购�
 - [从 OneNote 文档表格中提取行文本 - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [提取 OneNote 中的全部文本 - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
 - [从 OneNote 页面提取文本 - Aspose.Note](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

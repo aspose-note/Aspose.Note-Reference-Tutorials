@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/table-manipulation/compose-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เขียนตารางด้วย Aspose.Note
 
 ## การแนะนำ
@@ -176,9 +172,3 @@ A4: ได้ คุณสามารถเติมข้อมูลตาร
 ### คำถามที่ 5: มีการสนับสนุนทางเทคนิคสำหรับผู้ใช้ Aspose.Note หรือไม่
    
 A5: ใช่ Aspose ให้การสนับสนุนด้านเทคนิคอย่างครอบคลุมผ่านฟอรัมและช่องทางการสนับสนุนเฉพาะ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

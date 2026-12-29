@@ -79,10 +79,6 @@ url: /nl/java/onenote-text-manipulation/replace-text-on-all-pages/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote opslaan als PDF en tekst op alle pagina's vervangen – Aspose.Note
 
 ## Inleiding
@@ -218,11 +214,3 @@ A: Ja, u kunt Aspose.Note for Java kopen via de [Aspose.Note purchase page](http
 - [Gebruik Aspose.Note for Java om OneNote op te slaan als PDF met gespecificeerd lettertype‑subsystem](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [Specifieke pagina's opslaan als PDF in OneNote – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [OneNote converteren naar PDF met paginainstellingen met Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

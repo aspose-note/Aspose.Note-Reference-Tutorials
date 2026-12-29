@@ -66,10 +66,6 @@ url: /sv/net/loading-and-saving-operations/page-splitting/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera OneNote till PDF med sidodelning i Aspose.Note
 
 ## Introduktion
@@ -183,11 +179,3 @@ I denna handledning har du lärt dig hur du konverterar OneNote till PDF med sid
 - [Konvertera anteckningsböcker till PDF i Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Konvertera anteckningsböcker till PDF med alternativ i Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Konvertera anteckningsböcker till PDF (platt) i Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-flattened/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

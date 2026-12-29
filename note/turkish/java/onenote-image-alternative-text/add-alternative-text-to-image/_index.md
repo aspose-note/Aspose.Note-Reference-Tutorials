@@ -10,10 +10,6 @@ url: /tr/java/onenote-image-alternative-text/add-alternative-text-to-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote Belgesi Oluşturma ve Görüntülere Alt Metin Ekleme (Java)
 
 ## Giriş
@@ -172,10 +168,3 @@ Bu kılavuzu izleyerek artık Java kullanarak **OneNote belgesi oluşturmayı**,
 **Son Güncelleme:** 2025-12-23
 **Test Edildiği Sürüm:** Aspose.Note for Java 26.4
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

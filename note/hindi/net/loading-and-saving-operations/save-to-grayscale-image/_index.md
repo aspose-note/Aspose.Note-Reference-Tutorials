@@ -65,10 +65,6 @@ url: /hi/net/loading-and-saving-operations/save-to-grayscale-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote को PNG में बदलें और ग्रेस्केल छवि के रूप में सहेजें
 
 ## परिचय
@@ -181,10 +177,3 @@ A: Aspose लाइसेंसिंग पेज पर जाएँ, अस�
 - [Aspose.Note में छवि के रूप में सहेजें](/note/net/loading-and-saving-operations/save-to-image/)
 - [Aspose.Note के साथ OneNote पेज छवि बदलें](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Aspose Note .NET में नोटबुक को छवि में बदलें](/note/net/notebook-operations/convert-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

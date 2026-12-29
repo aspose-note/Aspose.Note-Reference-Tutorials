@@ -10,10 +10,6 @@ url: /de/java/onenote-notebook-operations/convert-notebook-to-flattened-pdf/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDF aus OneNote-Notizbuch flacht – Aspose.Note
 
 ## Einführung
@@ -132,10 +128,3 @@ A: In der Regel reduziert das Flachlegen die Dateigröße, da interaktive Objekt
 **Zuletzt aktualisiert:** 2026-03-24  
 **Getestet mit:** Aspose.Note for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

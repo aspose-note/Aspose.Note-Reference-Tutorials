@@ -10,11 +10,6 @@ url: /it/java/onenote-text-manipulation/get-list-properties/
 weight: 19
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come estrarre le proprietà delle liste in OneNote - Aspose.Note
 
 ## Introduzione
@@ -142,10 +137,3 @@ R: Puoi acquistare il prodotto **[qui](https://purchase.aspose.com/buy)** per sb
 **Ultimo aggiornamento:** 2026-03-08  
 **Testato con:** Aspose.Note per Java (ultima release)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

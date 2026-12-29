@@ -7,12 +7,7 @@ weight: 35
 url: /de/java/task-and-outlook-integration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aufgaben- und Outlook-Integration
-
 
 ## Einführung
 
@@ -44,9 +39,3 @@ Denken Sie bei Ihrer Reise mit Aspose.Note für Java daran, dass Effizienz und P
 ## Tutorials zur Aufgaben- und Outlook-Integration
 ### [Outlook-Aufgabe in OneNote abrufen – Aspose.Note](./get-outlook-task/)
 Entdecken Sie die Leistungsfähigkeit von Aspose.Note für Java beim mühelosen Extrahieren von Outlook-Aufgaben aus OneNote. Befolgen Sie unsere Schritt-für-Schritt-Anleitung und verbessern Sie Ihre Möglichkeiten zur Dokumentenverarbeitung.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

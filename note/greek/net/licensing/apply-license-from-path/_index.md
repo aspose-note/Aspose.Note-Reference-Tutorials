@@ -38,10 +38,6 @@ url: /el/net/licensing/apply-license-from-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εφαρμόσετε Άδεια από Διαδρομή με Aspose.Note για .NET
 
 ## Εισαγωγή
@@ -153,15 +149,8 @@ A: Απόλυτα – μια δωρεάν δοκιμαστική έκδοση ε
 **Δοκιμάστηκε Με:** Aspose.Note 24.10 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Κατάκτηση της Αδειοδότησης Aspose.Note για Ενσωμάτωση OneNote](/note/net/licensing/)
 - [Εφαρμογή Άδειας Aspose.Note από Ενσωματωμένο Πόρο](/note/net/licensing/apply-license-embedded-resource/)
 - [Εφαρμογή Άδειας Aspose.Note χρησιμοποιώντας FileStream](/note/net/licensing/apply-license-using-filestream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

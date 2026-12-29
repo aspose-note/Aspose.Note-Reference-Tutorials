@@ -53,10 +53,6 @@ url: /ru/java/onenote-table-manipulation/create-table-with-locked-columns/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить таблицу в OneNote с заблокированными столбцами – Aspose.Note Java
 
 ## Введение
@@ -196,11 +192,3 @@ A: Перейдите на страницу [temporary license page](https://pur
 - [Преобразовать таблицу в текст в OneNote с Aspose.Note (Java)](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [Вставить строку таблицы Java - Добавить узел таблицы с тегом в OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
 - [Aspose Note Java: Работа с документами OneNote](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

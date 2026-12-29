@@ -40,10 +40,6 @@ url: /ko/java/onenote-table-manipulation/extract-row-text-from-table/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for Java를 사용하여 OneNote 테이블에서 행 텍스트 추출 - extract row text onenote
 
 ## 소개
@@ -170,15 +166,8 @@ A: 이 라이브러리는 Java 8+ 런타임이 설치된 모든 OS에서 실�
 **테스트 환경:** Aspose.Note 24.11 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [OneNote 테이블에서 텍스트 추출 - Aspose.Note](/note/java/onenote-table-manipulation/extract-text-from-table/)
 - [Aspose.Note (Java)로 OneNote 테이블을 텍스트로 변환](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [OneNote에서 모든 텍스트 추출 - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

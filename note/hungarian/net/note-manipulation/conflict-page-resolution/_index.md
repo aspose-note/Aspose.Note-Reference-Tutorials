@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/note-manipulation/conflict-page-resolution/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldja fel az Aspose.Note dokumentumokban lévő ütközéseket
 
 ## Bevezetés
@@ -106,9 +102,3 @@ Az Aspose.Note dokumentumok konfliktusainak feloldása elengedhetetlen a dokumen
 ### 5. kérdés: Az Aspose.Note támogatja a valós idejű együttműködési funkciókat?
 
 5. válasz: Az Aspose.Note elsősorban a dokumentumkezelésre összpontosít, és nem kínál valós idejű együttműködési funkciókat.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

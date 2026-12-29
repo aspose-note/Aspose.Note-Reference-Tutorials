@@ -55,10 +55,6 @@ url: /el/java/onenote-document-saving/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός ανάλυσης εικόνας κατά την αποθήκευση OneNote με Aspose.Note
 
 ## Εισαγωγή
@@ -230,11 +226,3 @@ weight: 27
 - [Πώς να εξάγετε σελίδα OneNote σε εικόνα PNG σε Java χρησιμοποιώντας Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Πώς να ρυθμίσετε το κατώφλι κατά την αποθήκευση OneNote σε δυαδική εικόνα](/note/java/onenote-document-saving/save-to-binary-image-using-fixed-threshold/)
 - [Πώς να αποθηκεύσετε OneNote σε ροή – Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

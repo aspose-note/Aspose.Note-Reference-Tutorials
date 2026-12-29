@@ -7,10 +7,6 @@ weight: 24
 url: /nl/net/text-manipulation/set-default-paragraph-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel de standaard alineastijl in Aspose.Note in
 
 ## Invoering
@@ -86,9 +82,3 @@ Ja, u kunt binnen hetzelfde document meerdere overzichten of pagina's maken met 
 Ja, Aspose.Note wordt regelmatig bijgewerkt om compatibiliteit met de nieuwste .NET-frameworks te garanderen.
 ### Zijn er tijdelijke licenties beschikbaar voor Aspose.Note?
  Ja, u kunt een tijdelijke licentie voor Aspose.Note verkrijgen bij[hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

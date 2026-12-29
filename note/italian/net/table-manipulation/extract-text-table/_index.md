@@ -7,10 +7,6 @@ weight: 15
 url: /it/net/table-manipulation/extract-text-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai testo dalle tabelle in Aspose.Note
 
 ## introduzione
@@ -105,9 +101,3 @@ A4: Sì, Aspose.Note è disponibile per più piattaforme e linguaggi di programm
 ### Q5: Dove posso trovare più risorse e supporto per Aspose.Note?
 
  R5: È possibile trovare documentazione completa, tutorial e forum di supporto su[Forum Aspose.Note](https://forum.aspose.com/c/note/28), consentendoti di esplorare e risolvere eventuali domande o problemi riscontrati durante lo sviluppo.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

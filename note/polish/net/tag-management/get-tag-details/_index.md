@@ -7,10 +7,6 @@ weight: 14
 url: /pl/net/tag-management/get-tag-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzyskaj szczegóły znaczników w dokumentach Aspose.Note
 
 ## Wstęp
@@ -109,9 +105,3 @@ O4: Tak, Aspose.Note zapewnia szerokie opcje dostosowywania tagów, w tym kolor 
 ### P5: Gdzie mogę znaleźć więcej zasobów i wsparcia dla Aspose.Note?
 
 Odpowiedź 5: Możesz odwiedzić forum Aspose.Note lub zapoznać się z dokumentacją, aby uzyskać kompleksowe wskazówki i pomoc.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

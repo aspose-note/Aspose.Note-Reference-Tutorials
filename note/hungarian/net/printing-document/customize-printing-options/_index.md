@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/printing-document/customize-printing-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Testreszabhatja a nyomtatást az Aspose.Note nyomtatási beállításaival
 
 ## Bevezetés
@@ -101,9 +97,3 @@ A4: Az Aspose.Note a .NET keretrendszerrel kompatibilis nyomtatók széles kör�
 ### 5. kérdés: Automatizálhatom a nyomtatási feladatokat az Aspose.Note segítségével?
 
 5. válasz: Igen, az Aspose.Note lehetővé teszi a fejlesztők számára a nyomtatási feladatok automatizálását azáltal, hogy integrálja a nyomtatási beállításokat .NET-alkalmazásaikba.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

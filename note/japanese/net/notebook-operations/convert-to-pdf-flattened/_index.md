@@ -7,10 +7,6 @@ weight: 15
 url: /ja/net/notebook-operations/convert-to-pdf-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET でノートブックを PDF (フラット化) に変換する
 
 ## 導入
@@ -97,9 +93,3 @@ A3：もちろんです！ Aspose.Note には、変換プロセス中にカス�
 ### Q5: 問題が発生した場合はどこでサポートを受けられますか?
 
  A5: Aspose コミュニティからのサポートを求めることができます。[Aspose.Note フォーラム](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

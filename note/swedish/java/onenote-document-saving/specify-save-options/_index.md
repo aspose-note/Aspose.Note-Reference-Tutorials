@@ -78,10 +78,6 @@ url: /sv/java/onenote-document-saving/specify-save-options/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara specifika sidor pdf i OneNote – Aspose.Note
 
 ## Introduktion
@@ -227,11 +223,3 @@ A7: Ja, `PdfSaveOptions` stöder ytterligare inställningar såsom vattenstämpl
 - [Konvertera OneNote till PDF med sidinställningar med Aspose.Note för Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [konvertera onenote till pdf med alternativ - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [Exportera OneNote PDF med delningsalgoritm‑metod – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

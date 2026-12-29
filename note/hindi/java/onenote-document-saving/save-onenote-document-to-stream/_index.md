@@ -45,10 +45,6 @@ url: /hi/java/onenote-document-saving/save-onenote-document-to-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .one फ़ाइल को pdf में बदलें और Aspose.Note के साथ स्ट्रीम में सहेजें
 
 ## परिचय
@@ -172,11 +168,3 @@ A: हाँ—एक्सपोर्ट करने से पहले प�
 - [Java के साथ OneNote फ़ाइल लोड करें: Aspose.Note का उपयोग करके OneNote दस्तावेज़ लोड करें](/note/java/onenote-document-loading/load-onenote-document/)
 - [Aspose.Note के साथ PdfSaveOptions का उपयोग करके OneNote को PDF में बदलना सीखें](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Aspose.Note for Java के साथ पेज सेटिंग्स का उपयोग करके OneNote को PDF में बदलें](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

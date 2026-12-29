@@ -70,10 +70,6 @@ url: /ru/net/loading-and-saving-operations/create-doc-with-page-title/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как задать заголовок страницы в документе OneNote с помощью Aspose.Note
 
 ## Введение
@@ -228,11 +224,3 @@ doc.Save(dataDir);
 - [Change Page Title Style in Aspose.Note](/note/net/text-manipulation/change-page-title-style/)
 - [Create Title with MS Style in Aspose.Note](/note/net/text-manipulation/create-title-ms-style/)
 - [Set Default Paragraph Style in Aspose.Note](/note/net/text-manipulation/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

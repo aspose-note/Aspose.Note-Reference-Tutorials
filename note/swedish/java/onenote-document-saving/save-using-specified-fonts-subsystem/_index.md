@@ -71,10 +71,6 @@ url: /sv/java/onenote-document-saving/save-using-specified-fonts-subsystem/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara OneNote som PDF med standard‑PDF‑teckensnittssystemet
 
 ## Introduktion
@@ -262,11 +258,3 @@ I den här handledningen har vi lärt oss hur man **sparar OneNote som PDF** sam
 - [Konvertera OneNote till PDF med sidinställningar med Aspose.Note för Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Spara specifika sidor som PDF i OneNote – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [standard teckensnittsstorlek onenote – Ställ in standard styckeformat i OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

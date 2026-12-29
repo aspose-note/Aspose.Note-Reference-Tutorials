@@ -79,10 +79,6 @@ url: /tr/java/onenote-document-saving/specify-save-options/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'ta belirli sayfaları pdf olarak kaydet – Aspose.Note
 
 ## Giriş
@@ -228,11 +224,3 @@ C7: Evet, `PdfSaveOptions` sayfa seçimiyle birleştirilebilen filigranlar, şif
 - [Aspose.Note for Java ile Sayfa Ayarlarını Kullanarak OneNote'u PDF'ye Dönüştür](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Seçeneklerle OneNote'u PDF'ye Dönüştür - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [Bölme Algoritması Yöntemiyle OneNote PDF'yi Dışa Aktar – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

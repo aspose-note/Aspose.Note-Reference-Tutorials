@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/text-manipulation/create-title-ms-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tiêu đề với MS Style trong Aspose.Note
 
 ## Giới thiệu
@@ -86,9 +82,3 @@ Hoàn toàn có thể, bạn có thể tùy chỉnh trang hơn nữa bằng các
 Sử dụng các cơ chế xử lý ngoại lệ trong C# để nắm bắt và xử lý mọi lỗi tiềm ẩn có thể xảy ra trong quá trình tạo tài liệu.
 ### Tôi có thể tìm thêm ví dụ và tài liệu về Aspose.Note cho .NET ở đâu?
  Tham khảo đến[Aspose.Note dành cho tài liệu .NET](https://reference.aspose.com/note/net/)để biết ví dụ chi tiết và tài liệu toàn diện.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

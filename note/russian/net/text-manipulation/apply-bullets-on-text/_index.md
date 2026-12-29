@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение маркеров к тексту в Aspose.Note
 
 ## Введение
@@ -92,9 +88,3 @@ Aspose.Note поддерживает различные версии Microsoft O
  Да, вы можете скачать бесплатную пробную версию[здесь](https://releases.aspose.com/).
 ### Где я могу найти дополнительную поддержку и ресурсы?
  Вы можете посетить форум сообщества Aspose.Note.[здесь](https://forum.aspose.com/c/note/28) за поддержку и обсуждения.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

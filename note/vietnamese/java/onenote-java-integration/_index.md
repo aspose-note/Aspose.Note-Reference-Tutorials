@@ -50,10 +50,6 @@ url: /vi/java/onenote-java-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tích hợp OneNote Java
 
 ## Giới thiệu
@@ -136,8 +132,3 @@ A: Không, Aspose.Note hoạt động độc lập với ứng dụng OneNote; n
 - [Tạo sổ tay OneNote – Các thao tác với Aspose.Note cho Java](/note/java/onenote-notebook-operations/)
 - [Cách sử dụng Aspose để lấy tài liệu OneNote - Aspose.Note](/note/java/onenote-notebook-operations/retrieve-documents-from-onenote-notebook/)
 - [Cách lưu tài liệu OneNote với Aspose.Note cho Java](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

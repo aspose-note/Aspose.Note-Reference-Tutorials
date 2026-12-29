@@ -67,10 +67,6 @@ url: /pt/java/onenote-page-manipulation/get-page-count/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter contagem de páginas do OneNote usando a API Aspose.Note para Java
 
 ## Introdução
@@ -184,11 +180,3 @@ System.out.printf("Total Pages: %s", count);
 - [Tutorial Aspose Java - Obter informações sobre páginas no OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [Tutorial de revisões de página aspose.note – Obter revisões de página no OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [Exportar páginas do OneNote – Converter intervalo específico de páginas para PDF com Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

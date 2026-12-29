@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note में टेक्स्ट पर बुलेट्स लागू करें
 
 ## परिचय
@@ -92,9 +88,3 @@ Aspose.Note Microsoft OneNote के विभिन्न संस्करण
  हाँ, आप निःशुल्क परीक्षण डाउनलोड कर सकते हैं[यहाँ](https://releases.aspose.com/).
 ### मुझे अतिरिक्त सहायता और संसाधन कहां मिल सकते हैं?
  आप Aspose.Note सामुदायिक मंच पर जा सकते हैं[यहाँ](https://forum.aspose.com/c/note/28) समर्थन और चर्चा के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

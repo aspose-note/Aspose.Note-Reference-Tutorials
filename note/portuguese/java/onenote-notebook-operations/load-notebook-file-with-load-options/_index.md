@@ -10,10 +10,6 @@ url: /pt/java/onenote-notebook-operations/load-notebook-file-with-load-options/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar objeto Notebook Java – Carregar arquivo OneNote com opções
 
 ## Respostas rápidas
@@ -110,10 +106,3 @@ A5: Se você estiver avaliando o produto, pode obter uma licença temporária [a
 **Última atualização:** 2025-12-31  
 **Testado com:** Aspose.Note 26.4 for Java  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

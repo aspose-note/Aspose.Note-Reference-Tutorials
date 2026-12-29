@@ -7,10 +7,6 @@ weight: 13
 url: /ar/net/tag-management/generate-template-meeting-notes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قم بإنشاء قالب لملاحظات الاجتماع باستخدام Aspose.Note
 
 ## مقدمة
@@ -131,10 +127,3 @@ d.Save(Path.Combine(dataDir, "meetingNotes.one"));
 ### س5: هل تتوفر نسخة تجريبية مجانية من Aspose.Note لـ .NET؟
 
  ج5: نعم، يمكنك تنزيل نسخة تجريبية مجانية من[هذا الرابط](https://releases.aspose.com/).
-   
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

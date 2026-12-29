@@ -10,10 +10,6 @@ url: /id/java/onenote-text-manipulation/get-list-properties/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekstrak Properti Daftar di OneNote - Aspose.Note
 
 ## Pendahuluan
@@ -142,10 +138,3 @@ A: Anda dapat membeli produk **[here](https://purchase.aspose.com/buy)** untuk m
 **Terakhir Diperbarui:** 2026-03-08  
 **Diuji Dengan:** Aspose.Note untuk Java (rilis terbaru)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

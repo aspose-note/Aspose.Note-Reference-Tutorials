@@ -7,10 +7,6 @@ weight: 17
 url: /cs/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převeďte Poznámkový blok do PDF pomocí možností ve OneNotu – Aspose.Note
 
 ## Úvod
@@ -96,9 +92,3 @@ Odpověď 2: Aspose.Note podporuje Microsoft OneNote 2010 a novější verze.
 ### Q5: Jak mohu získat podporu pro Aspose.Note?
 
  A5: Pro jakoukoli technickou pomoc nebo dotazy můžete navštívit fórum podpory Aspose.Note[tady](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

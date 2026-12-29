@@ -38,14 +38,6 @@ schemas:
       Core, and .NET 5/6/7 applications.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
 # How to Load OneNote Documents with Aspose.Note for .NET
 
 ## Introduction
@@ -184,17 +176,8 @@ A: No. A single Aspose.Note for .NET license covers .NET Framework, .NET Core, a
 **Tested With:** Aspose.Note 24.12 for .NET  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [Load OneNote Document in Aspose.Note](/note/net/loading-and-saving-operations/load-onenote-document/)
 - [Save Document to OneNote Format in Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Convert Notebooks to PDF in Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

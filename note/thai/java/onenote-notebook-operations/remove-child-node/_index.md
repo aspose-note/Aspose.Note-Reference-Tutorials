@@ -55,10 +55,6 @@ url: /th/java/onenote-notebook-operations/remove-child-node/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java delete onenote page – ลบโหนดลูกใน OneNote Notebook
 
 ## บทนำ
@@ -192,11 +188,6 @@ A: ไม่ได้โดยตรง. ควรสำรองสมุดบ
 - [รับจำนวนหน้าของ OneNote ด้วย Aspose.Note for Java](/note/java/onenote-page-manipulation/get-page-count/)
 - [แปลง onenote เป็น pdf – แปลง Notebook เป็น PDF ด้วย Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 import java.io.IOException;
 
@@ -224,6 +215,3 @@ for (INotebookChildNode child : new List<>(notebook)) {
 dataDir = dataDir + "RemoveChildNodeFromOneNoteNotebook_out.onetoc2";
 notebook.save(dataDir);
 ```
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

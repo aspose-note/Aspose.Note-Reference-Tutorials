@@ -70,10 +70,6 @@ url: /vi/net/loading-and-saving-operations/save-to-binary-image/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi ghi chú sang png bằng Aspose.Note
 
 ## Giới thiệu
@@ -200,10 +196,3 @@ Bây giờ bạn đã có một phương pháp hoàn chỉnh, sẵn sàng cho s�
 - [Chuyển đổi hình ảnh trang OneNote với Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Chuyển đổi sổ ghi chú sang hình ảnh trong Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
 - [Chuyển đổi sổ ghi chú sang hình ảnh với tùy chọn trong Aspose Note .NET](/note/net/notebook-operations/convert-to-image-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /fr/java/onenote-notebook-operations/convert-notebook-to-flattened-pdf/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment aplatir un PDF à partir d'un carnet OneNote – Aspose.Note
 
 ## Introduction
@@ -134,10 +130,3 @@ Si vous avez besoin d'un PDF ordinaire (non aplati), il suffit de définir `setF
 **Dernière mise à jour :** 2026-03-24  
 **Testé avec :** Aspose.Note for Java 24.12  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

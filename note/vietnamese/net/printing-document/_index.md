@@ -7,10 +7,6 @@ weight: 28
 url: /vi/net/printing-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ việc in OneNote bằng Aspose.Note cho .NET
 
 ## Giới thiệu
@@ -55,9 +51,3 @@ Tóm lại, việc thành thạo việc in và tùy chỉnh tài liệu bằng A
 Tìm hiểu cách in tài liệu OneNote bằng Aspose.Note cho .NET. Hướng dẫn từng bước để tích hợp liền mạch vào các ứng dụng .NET của bạn.
 ### [Tùy chỉnh in bằng Aspose.Note Tùy chọn in](./customize-printing-options/)
 Tìm hiểu cách tùy chỉnh việc in tài liệu bằng Aspose.Note for .NET. Tinh chỉnh cài đặt để có bản in tối ưu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

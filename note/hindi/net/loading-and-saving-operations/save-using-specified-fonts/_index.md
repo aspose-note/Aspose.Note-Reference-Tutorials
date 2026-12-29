@@ -7,10 +7,6 @@ weight: 28
 url: /hi/net/loading-and-saving-operations/save-using-specified-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note में निर्दिष्ट फ़ॉन्ट का उपयोग करके सहेजें
 
 ## परिचय
@@ -137,9 +133,3 @@ A4: हां, Aspose.Note विभिन्न प्लेटफार्म�
 ### Q5: Aspose.Note के साथ मुझे और सहायता कहां मिल सकती है?
 
  A5: अधिक सहायता या तकनीकी सहायता के लिए, आप यहां जा सकते हैं[Aspose.नोट फोरम](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

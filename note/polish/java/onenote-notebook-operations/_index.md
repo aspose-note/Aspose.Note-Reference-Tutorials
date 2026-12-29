@@ -40,10 +40,6 @@ url: /pl/java/onenote-notebook-operations/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek Notatnika OneNote Aspose.Note
 
 ## Wprowadzenie
@@ -169,10 +165,3 @@ A: Każdy powiązany samouczek zawiera kompletny, uruchamialny przykład w Javie
 - [Jak czytać OneNote - Odczytaj rich text z notatnika OneNote - Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Utwórz chroniony hasłem OneNote – Ładuj i konwertuj (Java)](/note/java/onenote-document-loading/)
 - [Jak dodać węzeł potomny w notatniku OneNote - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

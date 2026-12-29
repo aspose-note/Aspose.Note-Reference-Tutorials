@@ -7,10 +7,6 @@ weight: 18
 url: /vi/net/notebook-operations/create-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu được bảo vệ bằng mật khẩu trong Aspose Note .NET
 
 ## Giới thiệu
@@ -82,9 +78,3 @@ Câu trả lời 4: Có, Aspose.Note for .NET hỗ trợ các thuật toán mã 
 ### Câu hỏi 5: Tôi có thể dễ dàng tích hợp tính năng tạo tài liệu được bảo vệ bằng mật khẩu vào ứng dụng .NET của mình không?
 
 A5: Chắc chắn rồi! Aspose.Note for .NET cung cấp API đơn giản và trực quan, cho phép tích hợp liền mạch việc tạo tài liệu được bảo vệ bằng mật khẩu vào các ứng dụng .NET của bạn.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

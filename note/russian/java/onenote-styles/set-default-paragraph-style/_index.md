@@ -52,10 +52,6 @@ url: /ru/java/onenote-styles/set-default-paragraph-style/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить размер шрифта по умолчанию в OneNote – Установить стиль абзаца по умолчанию в OneNote
 
 ## Введение
@@ -238,11 +234,3 @@ A: Да, вы можете получить бесплатную пробную 
 - [Изменить стиль текста в OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Установить стиль абзаца при создании документа OneNote на Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Установить локаль по умолчанию в OneNote – Aspose.Note Java](/note/java/onenote-notebook-operations/working-with-locales/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

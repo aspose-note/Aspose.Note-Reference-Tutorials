@@ -8,10 +8,6 @@ url: /zh/java/onenote-hyperlinks-images/extract-images/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract onenote images java – 如何使用 Java 提取 OneNote 文档中的图像
 
 ## 介绍
@@ -119,10 +115,3 @@ A: 可以，您同样可以使用类似的 API 提取文本、表格、嵌入文
 **最后更新：** 2025-12-21  
 **测试环境：** Aspose.Note for Java 26.4  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

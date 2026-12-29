@@ -7,10 +7,6 @@ weight: 19
 url: /it/net/note-manipulation/set-page-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta il colore di sfondo delle pagine in Aspose.Note
 
 ## introduzione
@@ -103,9 +99,3 @@ R3: Sì, puoi scaricare una versione di prova gratuita da[Qui](https://releases.
 ### Q5: Dove posso trovare ulteriore supporto o porre domande su Aspose.Note?
 
  A5: Puoi visitare il[Forum Aspose.Note](https://forum.aspose.com/c/note/28) per supporto e per connettersi con altri utenti.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

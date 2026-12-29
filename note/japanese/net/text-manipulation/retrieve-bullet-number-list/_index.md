@@ -7,10 +7,6 @@ weight: 23
 url: /ja/net/text-manipulation/retrieve-bullet-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note テキストの箇条書きまたは番号リストを取得する
 
 ## 導入
@@ -93,9 +89,3 @@ Aspose.Note は主に .NET をサポートしていますが、さまざまな�
 を探索して支援を求めることができます。[Aspose.Note フォーラム](https://forum.aspose.com/c/note/28)発生する可能性のある質問や問題については、
 ### Aspose.Note for .NET の無料試用版はありますか?
 はい、Aspose.Note for .NET の無料試用版にアクセスできます。[ここ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

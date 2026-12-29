@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/printing-document/customize-printing-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note Yazdırma Seçenekleri ile Yazdırmayı Özelleştirin
 
 ## giriiş
@@ -101,9 +97,3 @@ Cevap4: Aspose.Note, .NET çerçevesiyle uyumlu çok çeşitli yazıcılara yazd
 ### S5: Aspose.Note'u kullanarak yazdırma görevlerini otomatikleştirebilir miyim?
 
 Cevap5: Evet, Aspose.Note, geliştiricilerin yazdırma seçeneklerini .NET uygulamalarına entegre ederek yazdırma görevlerini otomatikleştirmelerine olanak tanır.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

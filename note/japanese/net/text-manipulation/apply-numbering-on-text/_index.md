@@ -7,10 +7,6 @@ weight: 12
 url: /ja/net/text-manipulation/apply-numbering-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note のテキストに番号付けを適用する
 
 ## 導入
@@ -87,9 +83,3 @@ Aspose.Note は、フォント スタイル、色などを含む幅広い書式�
 確かに！無料トライアルを試すことができます[ここ](https://releases.aspose.com/).
 ### 5. Aspose.Note のサポートはどこで入手できますか?
 サポートや質問がある場合は、次のサイトにアクセスしてください。[Aspose.Note フォーラム](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

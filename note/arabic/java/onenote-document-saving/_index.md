@@ -55,10 +55,6 @@ url: /ar/java/onenote-document-saving/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين دقة الصورة أثناء حفظ OneNote باستخدام Aspose.Note
 
 ## مقدمة
@@ -244,10 +240,3 @@ weight: 27
 - [كيفية تصدير صفحة OneNote إلى صورة PNG في Java باستخدام Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [كيفية ضبط العتبة عند حفظ OneNote كصورة ثنائية](/note/java/onenote-document-saving/save-to-binary-image-using-fixed-threshold/)
 - [كيفية حفظ OneNote إلى تدفق – Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

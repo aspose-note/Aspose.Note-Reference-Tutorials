@@ -56,10 +56,6 @@ url: /es/net/loading-and-saving-operations/create-doc-with-rich-text/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento de texto enriquecido con Aspose.Note para .NET
 
 ## Introducción  
@@ -326,11 +322,3 @@ R: Puedes explorar el [foro de Aspose.Note](https://forum.aspose.com/c/note/28) 
 - [Crear documento con título de página en Aspose.Note](/note/net/loading-and-saving-operations/create-doc-with-page-title/)
 - [Guardar documento en formato OneNote en Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Manipulación de texto en OneNote con Aspose.Note para .NET](/note/net/text-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

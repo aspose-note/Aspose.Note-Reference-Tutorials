@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/note-manipulation/create-documents-root-sub-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'u kullanarak Kök ve Alt Sayfaları Olan Belgeler Oluşturun
 
 ## giriiş
@@ -136,9 +132,3 @@ Cevap4: Aspose.Note öncelikle şirket içi geliştirmeye odaklanır, ancak bunu
 ### S5: Aspose.Note için teknik destek mevcut mu?
 
 C5: Evet, Aspose, soru sorabileceğiniz ve yardım alabileceğiniz forumları aracılığıyla özel teknik destek sağlıyor.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

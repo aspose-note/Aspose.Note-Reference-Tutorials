@@ -91,10 +91,6 @@ url: /hi/java/onenote-java-integration/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java का उपयोग करके पाथ द्वारा OneNote संलग्न कैसे करें
 
 ## परिचय
@@ -283,15 +279,8 @@ dataDir = dataDir + "AttachFileByPath_out.one";
 doc.save(dataDir);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [OneNote नोटबुक बनाएं – Operations with Aspose.Note for Java](/note/java/onenote-notebook-operations/)
 - [OneNote दस्तावेज़ Java बनाएं - फ़ाइल संलग्न करें और आइकन सेट करें](/note/java/onenote-java-integration/attach-file-and-set-icon/)
 - [Aspose.Note के साथ OneNote नोटबुक को स्ट्रीम में सहेजने का तरीका](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

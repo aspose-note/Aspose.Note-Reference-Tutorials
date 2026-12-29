@@ -38,10 +38,6 @@ url: /zh-hant/java/onenote-image-alternative-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使 OneNote 可存取的 Java – 圖像替代文字
 
 ## 介紹
@@ -132,15 +128,8 @@ Java 的多功能性與 Aspose.Note 的能力在本步驟指南中無縫結合�
 **測試環境：** Aspose.Note Java API (latest stable release)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [Create OneNote Document with Aspose.Note for Java – Comprehensive Tutorials](/note/java/)
 - [How to Save OneNote Documents with Aspose.Note for Java](/note/java/onenote-document-saving/)
 - [How to Save OneNote as PDF with Aspose.Note for Java](/note/java/onenote-document-loading/load-save-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

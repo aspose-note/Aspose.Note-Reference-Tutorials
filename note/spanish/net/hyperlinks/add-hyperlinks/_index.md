@@ -16,10 +16,6 @@ url: /es/net/hyperlinks/add-hyperlinks/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar hipervínculo en documentos Aspose.Note
 
 ## Introducción
@@ -168,10 +164,3 @@ doc.Save(outputFilePath);
 **Última actualización:** 2026-04-03  
 **Probado con:** Aspose.Note for .NET 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

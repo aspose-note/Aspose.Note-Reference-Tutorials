@@ -11,10 +11,6 @@ url: /es/java/onenote-table-manipulation/setting-cell-background-color/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato de tablas de OneNote: Configuración del color de fondo de la celda
 
 ## Introducción
@@ -125,10 +121,3 @@ R: Puedes adquirir la biblioteca [aquí](https://purchase.aspose.com/buy).
 **Última actualización:** 2026-03-05  
 **Probado con:** Aspose.Note para Java 24.11 (última disponible al momento de escribir)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

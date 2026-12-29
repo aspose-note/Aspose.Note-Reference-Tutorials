@@ -48,10 +48,6 @@ url: /fr/java/onenote-tag-operations/add-tag/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter une balise OneNote et créer une structure dans OneNote
 
 ## Introduction
@@ -204,11 +200,3 @@ R : Absolument. Appelez `richText.getTags().add()` plusieurs fois avec différ
 - [Ajouter des balises à OneNote – Créer un document OneNote balisé avec Aspose.Note](/note/java/onenote-tag-operations/)
 - [Comment créer un document OneNote - Ajouter un nœud de texte avec une balise en utilisant Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Générer un modèle de notes de réunion avec Aspose.Note for Java – Créer une structure dans OneNote](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

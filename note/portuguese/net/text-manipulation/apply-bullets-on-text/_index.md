@@ -7,10 +7,6 @@ weight: 10
 url: /pt/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar marcadores no texto em Aspose.Note
 
 ## Introdução
@@ -92,9 +88,3 @@ Aspose.Note oferece suporte a várias versões do Microsoft OneNote, garantindo 
  Sim, você pode baixar uma versão de teste gratuita[aqui](https://releases.aspose.com/).
 ### Onde posso encontrar suporte e recursos adicionais?
  Você pode visitar o fórum da comunidade Aspose.Note[aqui](https://forum.aspose.com/c/note/28) para apoio e discussões.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

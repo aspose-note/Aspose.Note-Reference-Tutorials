@@ -32,10 +32,6 @@ url: /vi/java/onenote-table-manipulation/compose-table/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Bảng vào OneNote bằng Aspose.Note cho Java
 
 ## Giới thiệu
@@ -161,11 +157,3 @@ A: Giấy phép tạm thời có thể được yêu cầu [here](https://purcha
 - [Thay đổi kiểu bảng trong OneNote - Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [Chuyển đổi bảng thành văn bản trong OneNote với Aspose.Note (Java)](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [Thêm nút bảng mới với thẻ trong OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

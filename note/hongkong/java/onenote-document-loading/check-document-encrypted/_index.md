@@ -47,10 +47,6 @@ url: /zh-hant/java/onenote-document-loading/check-document-encrypted/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 檢查 OneNote 文件是否已加密 – Java  
 
 ## 簡介  
@@ -185,18 +181,12 @@ A: 前往 **Aspose.Note 論壇** 取得社群協助：[Aspose.Note forum](https:
 **測試環境：** Aspose.Note 26.4 for Java  
 **作者：** Aspose  
 
-
-
 ## 相關教學
 
 - [建立 OneNote 文件 – 使用 Aspose.Note 載入筆記本](/note/java/onenote-notebook-operations/loading-notebook/)
 - [使用 Aspose.Note for Java 為 OneNote 加密保護](/note/java/onenote-notebook-operations/write-password-protected-document/)
 - [使用 Java 從 OneNote 取得 Aspose Note 檔案格式資訊](/note/java/onenote-document-loading/get-file-format-info/)
 
-
-
-
-
 ```java
 import com.aspose.note.Document;
 import com.aspose.note.LoadOptions;
@@ -212,10 +202,3 @@ import java.io.FileInputStream;
 import java.io.IOException;
 import java.nio.file.Paths;
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

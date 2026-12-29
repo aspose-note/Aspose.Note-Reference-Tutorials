@@ -36,10 +36,6 @@ url: /zh-hant/java/onenote-page-manipulation/working-with-page-revisions/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 OneNote 中使用頁面修訂 - Aspose.Note
 
 ## 介紹
@@ -143,8 +139,6 @@ oneNoteDoc.save("updated.one");
 **測試版本:** Aspose.Note for Java 24.12  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 pageRevisionInfo.setAuthorMostRecent("New Author");
 Calendar modifiedDate = Calendar.getInstance();
@@ -157,11 +151,6 @@ document.save(dataDir + "WorkingWithPageRevisions_out.one");
 - [aspose.note 頁面修訂教學 – 取得 OneNote 頁面修訂](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [如何使用 Aspose.Note 修改 OneNote 頁面歷史](/note/java/onenote-page-manipulation/modify-page-history/)
 - [使用 Aspose.Note for Java 取得 OneNote 頁面數量](/note/java/onenote-page-manipulation/get-page-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.note.Document;

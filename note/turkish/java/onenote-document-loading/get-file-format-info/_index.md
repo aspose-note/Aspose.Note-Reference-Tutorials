@@ -47,10 +47,6 @@ url: /tr/java/onenote-document-loading/get-file-format-info/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote formatını Aspose.Note for Java ile nasıl tespit ederiz
 
 ## Giriş
@@ -168,11 +164,3 @@ A: Evet, `Document` nesnesini oluştururken şifreyi sağlayarak korumalı bir d
 - [Java ile OneNote Dosyasını Yükle: OneNote Belgelerini Yüklemek için Aspose.Note Kullan](/note/java/onenote-document-loading/load-onenote-document/)
 - [Aspose.Note for Java ile OneNote Sayfa Sayısını Al](/note/java/onenote-page-manipulation/get-page-count/)
 - [Aspose Java Öğreticisi - OneNote Sayfaları Hakkında Bilgi Al - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

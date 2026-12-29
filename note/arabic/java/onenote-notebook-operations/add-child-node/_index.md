@@ -9,10 +9,6 @@ url: /ar/java/onenote-notebook-operations/add-child-node/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة عقدة فرعية في OneNote – كيفية إضافة OneNote باستخدام Aspose.Note
 
 ## المقدمة
@@ -145,10 +141,3 @@ Aspose.Note for Java يدعم إصدارات مختلفة من OneNote، مما 
 **آخر تحديث:** 2025-12-25  
 **تم الاختبار مع:** Aspose.Note for Java 26.4  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

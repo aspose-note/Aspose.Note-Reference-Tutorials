@@ -10,16 +10,6 @@ url: /vi/java/onenote-document-manipulation/
 weight: 21
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note Java – tạo onenote document java
 
 Aspose.Note for Java (thường được gọi là **aspose note java**) cung cấp cho các nhà phát triển một API mạnh mẽ, được quản lý hoàn toàn để tạo, chỉnh sửa và tự động hoá các tệp OneNote mà không cần đến ứng dụng desktop. **Trong hướng dẫn này, bạn sẽ học cách tạo onenote document java** bằng Aspose.Note, cho dù bạn cần tạo biên bản họp, xây dựng sổ tay đào tạo, hoặc xử lý hàng loạt các sổ tay hiện có.
@@ -72,13 +62,6 @@ Tìm hiểu cách tạo các tài liệu OneNote được định dạng phong p
 
 ### [Create OneNote Document with Simple Rich Text in Java](./create-onenote-document-simple-rich-text/)
 Tìm hiểu cách tạo các tài liệu OneNote với văn bản giàu định dạng đơn giản bằng Aspose.Note for Java. Tích hợp chức năng này một cách liền mạch vào các ứng dụng Java của bạn để quản lý tài liệu hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Frequently Asked Questions
 

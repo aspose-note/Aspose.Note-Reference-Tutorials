@@ -40,10 +40,6 @@ url: /hi/net/loading-and-saving-operations/
 weight: 25
 ---
 
-{{< blocks/products/products-backtop-button >}}
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET के साथ OneNote दस्तावेज़ कैसे लोड करें
 
 ## परिचय
@@ -185,15 +181,8 @@ Aspose.Note for .NET का उपयोग करके Microsoft OneNote द�
 **परीक्षित संस्करण:** Aspose.Note 24.12 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/pf/main-container >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [Aspose.Note में OneNote दस्तावेज़ लोड करें](/note/net/loading-and-saving-operations/load-onenote-document/)
 - [Aspose.Note में दस्तावेज़ को OneNote फ़ॉर्मैट में सहेजें](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Aspose Note .NET में नोटबुक को PDF में बदलें](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

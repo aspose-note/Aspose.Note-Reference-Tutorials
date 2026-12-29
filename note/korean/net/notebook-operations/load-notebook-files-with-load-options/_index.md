@@ -7,10 +7,6 @@ weight: 20
 url: /ko/net/notebook-operations/load-notebook-files-with-load-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET의 로드 옵션을 사용하여 노트북 파일 로드
 
 ## 소개
@@ -100,9 +96,3 @@ A2: 예, 다음에서 .NET용 Aspose.Note 무료 평가판을 이용할 수 있�
 ### Q5: Aspose.Note for .NET과 관련된 문제가 발생하거나 문의사항이 있는 경우 어디서 도움을 받을 수 있나요?
 
  A5: Aspose.Note 포럼을 방문할 수 있습니다.[여기](https://forum.aspose.com/c/note/28) 지원을 구하고, 질문하고, 동료 개발자 및 전문가와 소통할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

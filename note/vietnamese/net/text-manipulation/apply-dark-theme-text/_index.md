@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/text-manipulation/apply-dark-theme-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi chủ đề tối với Aspose.Note cho .NET
 
 ## Giới thiệu
@@ -73,9 +69,3 @@ Aspose.Note có thể xử lý các tài liệu có kích thước khác nhau v�
 Có, bạn có thể sửa đổi mã để chuyển giữa các chủ đề dựa trên sở thích của mình.
 ### Tôi có thể nhận hỗ trợ cho các truy vấn liên quan đến Aspose.Note ở đâu?
  Để được trợ giúp, hãy truy cập[Diễn đàn Aspose.Note](https://forum.aspose.com/c/note/28) hoặc khám phá[tài liệu](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

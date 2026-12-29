@@ -10,10 +10,6 @@ url: /hi/java/onenote-notebook-operations/load-notebook-file-with-load-options/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नोटबुक ऑब्जेक्ट जावा बनाएं – विकल्पों के साथ OneNote फ़ाइल लोड करें
 
 इस गाइड में आप सीखेंगे कि Aspose.Note for Java का उपयोग करके **create notebook object java** कैसे बनाया जाता है, कस्टम विकल्पों के साथ OneNote नोटबुक को लोड किया जाता है, और उसकी सामग्री पर इटरैट किया जाता है। चाहे आप माइग्रेशन टूल बना रहे हों, रिपोर्ट जनरेशन को स्वचालित कर रहे हों, या OneNote से डेटा निकाल रहे हों, ये चरण आपको किसी भी Java एप्लिकेशन में OneNote हैंडलिंग को एकीकृत करने के लिए एक ठोस आधार प्रदान करते हैं।
@@ -115,10 +111,3 @@ A5: यदि आप प्रोडक्ट का मूल्यांकन
 **लास्ट अपडेटेड:** 2025-12-31
 **टेस्टेड विद:** Aspose.Note 26.4 फॉर Java
 **ऑथर:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

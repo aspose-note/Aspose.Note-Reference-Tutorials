@@ -55,10 +55,6 @@ url: /nl/java/onenote-document-saving/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel afbeeldingsresolutie in bij het opslaan van OneNote met Aspose.Note
 
 ## Introductie
@@ -231,10 +227,3 @@ A: De streaming‑API van de bibliotheek, gecombineerd met `ImageSaveOptions` en
 - [Hoe OneNote‑pagina exporteren naar PNG‑beeld in Java met Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Hoe drempel aanpassen bij het opslaan van OneNote naar binair beeld](/note/java/onenote-document-saving/save-to-binary-image-using-fixed-threshold/)
 - [Hoe OneNote opslaan naar stream – Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /ar/java/onenote-hyperlinks-images/add-hyperlink/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احفظ OneNote كملف PDF وأضف رابطًا تشعبيًا في OneNote باستخدام Java
 
 ## مقدمة
@@ -241,10 +237,3 @@ import com.aspose.note.Title;
 - [كيفية حفظ OneNote كملف PDF باستخدام Aspose.Note for Java](/note/java/onenote-document-loading/load-save-format/)
 - [تحويل OneNote إلى PDF باستخدام Aspose.Note وPdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [إضافة ارتباط تشعبي إلى صورة في OneNote باستخدام Java](/note/java/onenote-hyperlinks-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

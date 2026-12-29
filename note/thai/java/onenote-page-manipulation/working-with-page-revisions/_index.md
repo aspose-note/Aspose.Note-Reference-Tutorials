@@ -37,10 +37,6 @@ url: /th/java/onenote-page-manipulation/working-with-page-revisions/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำงานกับการแก้ไขหน้าใน OneNote - Aspose.Note
 
 ## บทนำ
@@ -144,8 +140,6 @@ oneNoteDoc.save("updated.one");
 **ทดสอบด้วย:** Aspose.Note for Java 24.12  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 pageRevisionInfo.setAuthorMostRecent("New Author");
 Calendar modifiedDate = Calendar.getInstance();
@@ -158,11 +152,6 @@ document.save(dataDir + "WorkingWithPageRevisions_out.one");
 - [บทแนะนำการแก้ไขหน้าของ aspose.note – รับการแก้ไขหน้าใน OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [วิธีแก้ไขประวัติเพจของ onenote ด้วย Aspose.Note](/note/java/onenote-page-manipulation/modify-page-history/)
 - [รับจำนวนหน้า OneNote ด้วย Aspose.Note for Java](/note/java/onenote-page-manipulation/get-page-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.note.Document;

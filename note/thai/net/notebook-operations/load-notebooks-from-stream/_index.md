@@ -7,10 +7,6 @@ weight: 19
 url: /th/net/notebook-operations/load-notebooks-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดโน้ตบุ๊กจากสตรีมใน Aspose Note .NET
 
 ## การแนะนำ
@@ -98,9 +94,3 @@ notebook.LoadChildDocument(dataDir + "Sample1.one");
 ### คำถามที่ 5: มีตัวเลือกสำหรับการอนุญาตให้ใช้สิทธิ์ชั่วคราวหรือไม่
 
  A5: ได้ คุณสามารถขอรับใบอนุญาตชั่วคราวได้จาก[ที่นี่](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/note-manipulation/modify-page-history/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sửa đổi lịch sử trang trong Aspose.Note
 
 ## Giới thiệu
@@ -100,10 +96,3 @@ Câu trả lời 4: Có, nhà phát triển có thể tìm kiếm sự trợ gi�
 ### Câu hỏi 5: Tôi có thể dùng thử Aspose.Note cho .NET trước khi mua hàng không?
 
 Câu trả lời 5: Hoàn toàn có thể, các nhà phát triển có thể tận dụng phiên bản dùng thử miễn phí của Aspose.Note dành cho .NET để đánh giá các tính năng và tính phù hợp của nó cho các dự án của họ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

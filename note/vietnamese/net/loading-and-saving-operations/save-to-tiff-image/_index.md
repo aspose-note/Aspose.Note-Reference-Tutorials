@@ -7,10 +7,6 @@ weight: 27
 url: /vi/net/loading-and-saving-operations/save-to-tiff-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu vào hình ảnh TIFF trong Aspose.Note
 
 ## Giới thiệu
@@ -137,9 +133,3 @@ Câu trả lời 4: Có, bạn có thể tự động hóa quy trình chuyển �
 ### Câu hỏi 5: Có phiên bản dùng thử cho Aspose.Note không?
 
 Câu trả lời 5: Có, bạn có thể dùng thử miễn phí Aspose.Note từ[đây](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

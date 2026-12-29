@@ -55,10 +55,6 @@ url: /ja/net/loading-and-saving-operations/create-doc-with-rich-text/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET を使用したリッチテキストドキュメントの作成
 
 ## はじめに  
@@ -323,10 +319,3 @@ A: コミュニティサポートは [Aspose.Note forum](https://forum.aspose.co
 - [Aspose.Note でページタイトル付きドキュメントを作成](/note/net/loading-and-saving-operations/create-doc-with-page-title/)
 - [Aspose.Note でドキュメントを OneNote 形式で保存](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Aspose.Note for .NET を使用した OneNote のテキスト操作](/note/net/text-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

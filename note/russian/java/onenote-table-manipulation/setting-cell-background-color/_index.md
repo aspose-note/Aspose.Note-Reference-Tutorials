@@ -11,10 +11,6 @@ url: /ru/java/onenote-table-manipulation/setting-cell-background-color/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование таблиц OneNote: Установка фонового цвета ячейки
 
 ## Введение
@@ -125,10 +121,3 @@ cell11.setBackgroundColor(Color.BLACK);
 **Последнее обновление:** 2026-03-05  
 **Тестировано с:** Aspose.Note for Java 24.11 (на момент написания)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 23
 url: /es/net/text-manipulation/retrieve-bullet-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar lista de viñetas o números en texto Aspose.Note
 
 ## Introducción
@@ -93,9 +89,3 @@ Sí, Aspose.Note admite una amplia gama de formatos de OneNote, lo que garantiza
 Puede explorar y buscar ayuda en el[Foro Aspose.Note](https://forum.aspose.com/c/note/28) para cualquier consulta o problema que pueda surgir.
 ### ¿Existe una versión de prueba gratuita de Aspose.Note para .NET?
  Sí, puedes acceder a la versión de prueba gratuita de Aspose.Note para .NET[aquí](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

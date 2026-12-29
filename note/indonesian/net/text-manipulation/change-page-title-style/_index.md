@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/text-manipulation/change-page-title-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Gaya Judul Halaman di Aspose.Note
 
 ## Perkenalan
@@ -76,9 +72,3 @@ Selamat! Anda telah berhasil mempelajari cara mengubah gaya judul halaman di Asp
  Anda dapat membeli lisensi untuk Aspose.Note[Di Sini](https://purchase.aspose.com/buy).
 ### Apakah saya memerlukan lisensi sementara untuk tujuan pengujian?
  Ya, jika Anda menguji Aspose.Note, Anda bisa mendapatkan lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

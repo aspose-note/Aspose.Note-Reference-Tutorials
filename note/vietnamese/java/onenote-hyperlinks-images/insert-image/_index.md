@@ -9,10 +9,6 @@ url: /vi/java/onenote-hyperlinks-images/insert-image/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Hình Ảnh vào Tài liệu OneNote bằng Java
 
 ## Introduction
@@ -160,10 +156,3 @@ Bạn giờ đã có một ví dụ hoàn chỉnh, sẵn sàng cho môi trườn
 **Last Updated:** 2025-12-21  
 **Tested With:** Aspose.Note for Java 26.4  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

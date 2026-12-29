@@ -60,10 +60,6 @@ url: /ar/java/onenote-java-integration/attach-file-and-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند OneNote Java: إرفاق ملف وتعيين أيقونة
 
 OneNote هو أداة شائعة لتدوين الملاحظات وتنظيم المعلومات، ومع **Aspose.Note for Java** يمكنك **إنشاء مستند OneNote Java** برمجيًا. في هذا الدرس سنرشدك إلى إرفاق ملف وتعيين أيقونة مخصصة، بحيث تبدو ملاحظاتك مرتبة ويمكن التعرف عليها فورًا. بنهاية الدرس ستفهم لماذا يوفر هذا النهج الوقت وكيف يندمج بسلاسة في أي مشروع Java.
@@ -225,11 +221,3 @@ doc.save(dataDir);
 - [تعيين نمط الفقرة أثناء إنشاء مستند OneNote في Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [كيفية حفظ مستندات OneNote باستخدام Aspose.Note for Java](/note/java/onenote-document-saving/)
 - [كيفية إنشاء مستند OneNote Java – بناء المستند وإدراج صورة باستخدام Stream](/note/java/onenote-hyperlinks-images/build-doc-insert-image-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

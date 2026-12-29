@@ -65,10 +65,6 @@ url: /ko/java/onenote-page-manipulation/modify-page-history/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note를 사용하여 OneNote 페이지 기록 수정하는 방법
 
 이 튜토리얼에서는 Aspose.Note for Java API를 사용하여 **OneNote 페이지 기록을 수정하는 방법**을 단계별로 배웁니다. 오래된 개정을 삭제하거나, 과거 페이지의 이름을 바꾸거나, 새로운 항목을 삽입해야 할 경우, 이 가이드는 모든 OneNote 노트북에서 작동하는 프로덕션 준비 워크플로우를 안내합니다.
@@ -211,14 +207,8 @@ A: 예, 도움을 받거나 예제를 공유하려면 [Aspose.Note 포럼](https
 **테스트 환경:** Aspose.Note for Java 24.11 (latest at time of writing)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [aspose.note 페이지 개정 튜토리얼 – OneNote에서 페이지 개정 가져오기](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [OneNote 페이지 버전 저장 방법 – OneNote에서 현재 페이지 버전 푸시 - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [OneNote 변경 내용 추적 – Aspose.Note로 페이지 개정 관리](/note/java/onenote-page-manipulation/working-with-page-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

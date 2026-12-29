@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/note-manipulation/conflict-page-resolution/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επίλυση διενέξεων στα έγγραφα Aspose.Note
 
 ## Εισαγωγή
@@ -106,9 +102,3 @@ A4: Ναι, μπορείτε να αυτοματοποιήσετε την επί
 ### Ε5: Το Aspose.Note υποστηρίζει λειτουργίες συνεργασίας σε πραγματικό χρόνο;
 
 A5: Το Aspose.Note εστιάζει κυρίως στη χειραγώγηση εγγράφων και δεν προσφέρει δυνατότητες συνεργασίας σε πραγματικό χρόνο εκτός συσκευασίας.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

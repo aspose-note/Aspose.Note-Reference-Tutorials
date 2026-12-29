@@ -7,10 +7,6 @@ weight: 25
 url: /ko/net/text-manipulation/set-proofing-language-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note에서 텍스트 교정 언어 설정
 
 ## 소개
@@ -95,9 +91,3 @@ document.Save(Path.Combine("Your Document Directory", "SetProofingLanguageForTex
  틀림없이! .NET용 Aspose.Note 무료 평가판에 액세스할 수 있습니다.[여기](https://releases.aspose.com/).
 ### 문제가 있거나 도움이 필요하신가요?
  방문하다[Aspose.Note 지원 포럼](https://forum.aspose.com/c/note/28) 커뮤니티와 연결하고 전문가의 도움을 받으세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

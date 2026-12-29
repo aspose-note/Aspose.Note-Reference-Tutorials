@@ -71,10 +71,6 @@ url: /fr/net/loading-and-saving-operations/consequent-export-operations/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer OneNote au format PDF avec Aspose.Note
 
 ## Introduction
@@ -206,11 +202,3 @@ R : Consultez la [documentation](https://docs.aspose.com/note/net/) d’Aspose
 - [Enregistrer en PDF avec Aspose.Note](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [Enregistrer une plage de pages en PDF avec Aspose.Note](/note/net/loading-and-saving-operations/save-range-pages-as-pdf/)
 - [Convertir des carnets en PDF avec Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

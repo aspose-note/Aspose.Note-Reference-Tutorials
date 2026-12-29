@@ -7,10 +7,6 @@ weight: 28
 url: /sv/net/loading-and-saving-operations/save-using-specified-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara med angivna teckensnitt i Aspose.Note
 
 ## Introduktion
@@ -137,9 +133,3 @@ S4: Ja, Aspose.Note tillåter inbäddning av typsnitt för att säkerställa dok
 ### F5: Var kan jag få ytterligare hjälp med Aspose.Note?
 
  S5: För ytterligare hjälp eller teknisk support kan du besöka[Aspose.Note forum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /ko/java/onenote-notebook-operations/write-password-protected-document/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for Java를 사용한 OneNote 암호 보호
 
 ## 소개
@@ -174,16 +170,8 @@ A: Aspose.Note는 엄격한 제한을 두지 않지만, 매우 긴 비밀번호�
 **테스트 환경:** Aspose.Note 24.12 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [암호 보호된 OneNote 문서 로드 – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [OneNote 노트북 만들기 – Aspose.Note for Java를 사용한 작업](/note/java/onenote-notebook-operations/)
 - [Aspose.Note for Java로 OneNote 문서 저장하는 방법](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

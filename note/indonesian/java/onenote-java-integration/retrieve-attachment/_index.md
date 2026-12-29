@@ -9,10 +9,6 @@ url: /id/java/onenote-java-integration/retrieve-attachment/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara mengekstrak lampiran onenote menggunakan Java
 
 ## Introduction
@@ -156,10 +152,3 @@ A: Tentu—ubah variabel `outputFile` dan `outputPath` dalam loop agar sesuai de
 **Terakhir Diperbarui:** 2025-12-31
 **Diuji Dengan:** Aspose.Note for Java 26.4
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

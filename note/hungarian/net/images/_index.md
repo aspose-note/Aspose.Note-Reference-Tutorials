@@ -15,10 +15,6 @@ url: /hu/net/images/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép beszúrása a OneNote-ba – A OneNote képek kezelésének elsajátítása
 
 ## Bevezetés
@@ -97,10 +93,3 @@ Tanuld meg, hogyan szúrj be zökkenőmentesen képeket Aspose.Note dokumentumok
 **Legutóbb frissítve:** 2026-04-06  
 **Tesztelt verzió:** Aspose.Note for .NET (latest release)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

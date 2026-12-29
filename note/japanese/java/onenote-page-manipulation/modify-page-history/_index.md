@@ -64,10 +64,6 @@ url: /ja/java/onenote-page-manipulation/modify-page-history/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note を使用した OneNote ページ履歴の変更方法
 
 このチュートリアルでは、Aspose.Note for Java API を使用して **OneNote ページ履歴の変更方法** をステップバイステップで学びます。古いリビジョンを削除したり、履歴ページの名前を変更したり、新しいエントリを挿入したりする必要がある場合でも、このガイドは任意の OneNote ノートブックで動作する本番環境対応のワークフローを案内します。
@@ -213,14 +209,8 @@ A: はい、[Aspose.Note フォーラム](https://forum.aspose.com/c/note/28) �
 **テスト環境:** Aspose.Note for Java 24.11 (執筆時点での最新)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [aspose.note ページ改訂チュートリアル – OneNote のページ改訂を取得](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [OneNote ページ バージョンの保存方法 – 現在のページ バージョンを OneNote にプッシュ - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [OneNote の変更履歴の追跡 – Aspose.Note でページ改訂を管理](/note/java/onenote-page-manipulation/working-with-page-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

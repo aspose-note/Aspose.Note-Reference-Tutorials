@@ -9,10 +9,6 @@ url: /hi/java/onenote-notebook-operations/load-notebook-instantly/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote प्रदर्शन सुधारें – Aspose.Note for Java के साथ त्वरित लोडिंग नोटबुक
 
 ## परिचय
@@ -135,10 +131,3 @@ Instant loading I/O ऑपरेशनों की संख्या को �
 **अंतिम अपडेट:** 2025-12-31  
 **Tested With:** Aspose.Note for Java 26.4 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

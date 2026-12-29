@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/notebook-operations/add-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till underordnade noder i Aspose Note .NET
 
 ## Introduktion
@@ -95,9 +91,3 @@ Grattis! Du har framgångsrikt lärt dig hur du lägger till underordnade noder 
 ### F5: Kommer Aspose.Note för .NET med dokumentation?
 
  A5: Ja, du kan hitta detaljerad dokumentation[här](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

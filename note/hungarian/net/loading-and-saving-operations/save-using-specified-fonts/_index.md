@@ -7,10 +7,6 @@ weight: 28
 url: /hu/net/loading-and-saving-operations/save-using-specified-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentés megadott betűtípusokkal az Aspose.Note-ban
 
 ## Bevezetés
@@ -137,9 +133,3 @@ V1: Igen, bármilyen betűtípust megadhat a dokumentumok mentéséhez. Csak gy�
 ### 5. kérdés: Hol kaphatok további segítséget az Aspose.Note-tal kapcsolatban?
 
  5. válasz: További segítségért vagy technikai támogatásért keresse fel a[Aspose.Note fórum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

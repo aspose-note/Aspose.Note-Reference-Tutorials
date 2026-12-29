@@ -33,10 +33,6 @@ url: /vi/net/licensing/apply-license-embedded-resource/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhúng Giấy Phép – Áp Dụng Giấy Phép Aspose.Note Từ Tài Nguyên Nhúng
 
 ## Giới thiệu
@@ -138,18 +134,11 @@ A: Bạn có thể mua giấy phép Aspose.Note [tại đây](https://purchase.a
 **Đã kiểm tra với:** Aspose.Note 24.11 cho .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Áp dụng giấy phép Aspose.Note từ đường dẫn](/note/net/licensing/apply-license-from-path/)
 - [Áp dụng giấy phép Aspose.Note bằng FileStream](/note/net/licensing/apply-license-using-filestream/)
 - [Thành thạo cấp phép Aspose.Note cho tích hợp OneNote](/note/net/licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 license.SetLicense("Aspose.Note.lic");

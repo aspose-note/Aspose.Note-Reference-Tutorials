@@ -13,10 +13,6 @@ url: /th/java/onenote-page-manipulation/create-document-with-root-and-sub-pages/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก OneNote เป็น PDF และเพิ่มหน้าย่อย
 
 ## บทนำ
@@ -213,10 +209,3 @@ A: มี คุณสามารถดาวน์โหลดรุ่นท�
 **อัปเดตล่าสุด:** 2026-04-30  
 **ทดสอบกับ:** Aspose.Note for Java 24.11 (latest)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

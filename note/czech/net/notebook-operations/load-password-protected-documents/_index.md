@@ -7,10 +7,6 @@ weight: 22
 url: /cs/net/notebook-operations/load-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtěte dokumenty chráněné heslem v Aspose Note .NET
 
 ## Úvod
@@ -83,9 +79,3 @@ Odpověď 4: Ano, můžete nastavit různá hesla pro různé podřízené dokum
 ### Q5: Je k dispozici zkušební verze pro Aspose.Note pro .NET?
 
  A5: Ano, máte přístup k bezplatné zkušební verzi Aspose.Note pro .NET z[tady](https://releases.aspose.com/), což vám umožní prozkoumat jeho funkce před nákupem.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

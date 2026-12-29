@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Note 中的文字上套用項目符號
 
 ## 介紹
@@ -92,9 +88,3 @@ Aspose.Note支援各種版本的Microsoft OneNote，確保與舊版和新版本�
 是的，您可以下載免費試用版[這裡](https://releases.aspose.com/).
 ### 我可以在哪裡找到額外的支援和資源？
 您可以造訪 Aspose.Note 社群論壇[這裡](https://forum.aspose.com/c/note/28)以尋求支持和討論。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

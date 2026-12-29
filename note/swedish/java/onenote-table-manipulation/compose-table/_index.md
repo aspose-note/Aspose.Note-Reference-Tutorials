@@ -33,10 +33,6 @@ url: /sv/java/onenote-table-manipulation/compose-table/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till tabell i OneNote med Aspose.Note för Java
 
 ## Introduktion
@@ -160,10 +156,3 @@ A: En tillfällig licens kan begäras [här](https://purchase.aspose.com/tempora
 - [Ändra tabellstil i OneNote - Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [Konvertera tabell till text i OneNote med Aspose.Note (Java)](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [Lägg till ny tabellnod med tagg i OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

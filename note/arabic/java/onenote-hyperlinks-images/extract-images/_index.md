@@ -9,10 +9,6 @@ url: /ar/java/onenote-hyperlinks-images/extract-images/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج صور OneNote باستخدام Java – كيفية استخراج الصور من مستند OneNote باستخدام Java
 
 ## المقدمة
@@ -121,10 +117,3 @@ for (int i = 0; i < list.size(); i++) {
 **آخر تحديث:** 2025-12-21  
 **تم الاختبار مع:** Aspose.Note for Java 26.4  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

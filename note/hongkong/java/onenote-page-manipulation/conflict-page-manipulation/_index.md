@@ -12,10 +12,6 @@ url: /zh-hant/java/onenote-page-manipulation/conflict-page-manipulation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 頁面衝突解決策略 – Aspose.Note
 
 ## 簡介
@@ -155,10 +151,3 @@ A: 不會。變更衝突旗標僅影響儲存時頁面的處理方式，其他�
 **最後更新：** 2026-04-30  
 **測試環境：** Aspose.Note for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

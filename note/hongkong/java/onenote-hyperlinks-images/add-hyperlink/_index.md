@@ -49,10 +49,6 @@ url: /zh-hant/java/onenote-hyperlinks-images/add-hyperlink/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 將 OneNote 儲存為 PDF 並加入超連結
 
 ## 介紹
@@ -241,11 +237,3 @@ import com.aspose.note.Title;
 - [如何使用 Aspose.Note for Java 將 OneNote 儲存為 PDF](/note/java/onenote-document-loading/load-save-format/)
 - [使用 PdfSaveOptions 將 OneNote 轉換為 PDF](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [在 OneNote 中使用 Java 為圖像加入超連結](/note/java/onenote-hyperlinks-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

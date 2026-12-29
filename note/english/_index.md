@@ -36,10 +36,6 @@ schemas:
       objects to keep memory usage low.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Import PDF into OneNote with Aspose.Note
 
 Welcome to the Aspose.Note tutorial hub where we show you **how to import PDF into OneNote** and then take full advantage of OneNote’s rich feature set. Whether you’re building a .NET desktop app or a Java web service, these step‑by‑step guides will help you streamline document processing, from licensing and image handling to printing OneNote documents and managing tags. By the end of this walkthrough you’ll know exactly how to bring PDFs into OneNote, create hyperlinks, build tables, and even integrate Outlook tasks—all without leaving your development environment.
@@ -86,9 +82,8 @@ The `ImportPdf` method provides a straightforward way to bring a PDF into OneNot
 - **Outlook task integration onenote:** Convert tagged items into Outlook tasks for follow‑up.
 
 ## Aspose.Note for .NET Tutorials
-{{% alert color="primary" %}}
-Embark on a transformative journey with Aspose.Note for .NET, where comprehensive tutorials redefine your approach to OneNote document manipulation. From licensing intricacies to image handling brilliance, explore step‑by‑step guides that empower your .NET applications. Elevate your skills in attachments, hyperlinks, and text manipulation, unlocking the full potential of Aspose.Note for seamless document development. Unleash the power of precise table crafting, efficient PDF imports, and masterful tag management. Print your OneNote creations with customization options, and dive into loading, saving, and notebook operations effortlessly. With Aspose.Note, revolutionize your document manipulation experience, one tutorial at a time.
-{{% /alert %}}
+> [!NOTE]
+> Embark on a transformative journey with Aspose.Note for .NET, where comprehensive tutorials redefine your approach to OneNote document manipulation. From licensing intricacies to image handling brilliance, explore step‑by‑step guides that empower your .NET applications. Elevate your skills in attachments, hyperlinks, and text manipulation, unlocking the full potential of Aspose.Note for seamless document development. Unleash the power of precise table crafting, efficient PDF imports, and masterful tag management. Print your OneNote creations with customization options, and dive into loading, saving, and notebook operations effortlessly. With Aspose.Note, revolutionize your document manipulation experience, one tutorial at a time.
 
 These are links to some useful resources:
  
@@ -106,9 +101,8 @@ These are links to some useful resources:
 - [Text Manipulation](./net/text-manipulation/)
 
 ## Aspose.Note for Java Tutorials
-{{% alert color="primary" %}}
-Embark on a transformative journey with Aspose.Note for Java tutorials, designed to elevate your OneNote experience and streamline Java development. Dive into comprehensive guides covering Java integration, document manipulation, hyperlinks, images, licensing, performance optimization, document saving, notebook operations, page manipulation, printing, styles, table manipulation, tag operations, text manipulation, and Outlook integration. Unleash the full potential of Aspose.Note, enhancing your document processing capabilities and mastering the art of efficient Java development. 
-{{% /alert %}}
+> [!NOTE]
+> Embark on a transformative journey with Aspose.Note for Java tutorials, designed to elevate your OneNote experience and streamline Java development. Dive into comprehensive guides covering Java integration, document manipulation, hyperlinks, images, licensing, performance optimization, document saving, notebook operations, page manipulation, printing, styles, table manipulation, tag operations, text manipulation, and Outlook integration. Unleash the full potential of Aspose.Note, enhancing your document processing capabilities and mastering the art of efficient Java development. 
 
 These are links to some useful resources:
  
@@ -151,9 +145,3 @@ A: Process the PDF in chunks (e.g., one page at a time) and dispose of intermedi
 **Last Updated:** 2026-06-30  
 **Tested With:** Aspose.Note 26.4 for .NET & Java  
 **Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

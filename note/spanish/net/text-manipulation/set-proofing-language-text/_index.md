@@ -7,10 +7,6 @@ weight: 25
 url: /es/net/text-manipulation/set-proofing-language-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer idioma de revisión para texto en Aspose.Note
 
 ## Introducción
@@ -95,9 +91,3 @@ Sí, al utilizar Aspose.Note para .NET, puede configurar el idioma de revisión 
  ¡Ciertamente! Puedes acceder a una prueba gratuita de Aspose.Note para .NET[aquí](https://releases.aspose.com/).
 ### ¿Tiene problemas o necesita ayuda?
  Visita el[Foro de soporte de Aspose.Note](https://forum.aspose.com/c/note/28) para conectarse con la comunidad y obtener ayuda de expertos.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

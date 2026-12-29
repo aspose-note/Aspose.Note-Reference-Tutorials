@@ -7,12 +7,7 @@ weight: 31
 url: /th/net/text-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการข้อความใน OneNote ด้วย Aspose.Note สำหรับ .NET
-
 
 ## การแนะนำ
 
@@ -116,9 +111,3 @@ url: /th/net/text-manipulation/
 สำรวจพลังของ Aspose.Note สำหรับ .NET พร้อมคำแนะนำทีละขั้นตอนในการตั้งค่ารูปแบบย่อหน้าเริ่มต้น ยกระดับทักษะการจัดการเอกสารของคุณได้อย่างง่ายดาย
 ### [ตั้งค่าภาษาการพิสูจน์อักษรสำหรับข้อความใน Aspose.Note](./set-proofing-language-text/)
 ปลดล็อกการจัดการข้อความอันทรงพลังด้วย Aspose.Note สำหรับ .NET ตั้งค่าภาษาการพิสูจน์อักษรได้อย่างง่ายดายด้วยคำแนะนำทีละขั้นตอน ปรับปรุงโครงการ .NET ของคุณตอนนี้!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

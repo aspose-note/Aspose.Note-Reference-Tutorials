@@ -7,10 +7,6 @@ weight: 16
 url: /tr/net/tag-management/reporting-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta Etiketlerle Raporlama
 
 ## giriiş
@@ -139,9 +135,3 @@ C2: Evet, Aspose.Note for .NET'in ücretsiz deneme sürümüne şu adresten eri�
 ## S5: Aspose.Note for .NET'te raporlama kriterlerini özelleştirebilir miyim?
 
 C5: Evet, sağlanan API'leri ve örnekleri kullanarak raporlama kriterlerini özel gereksinimlerinize göre uyarlayabilirsiniz.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /pl/net/images/get-info-of-images/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie metadanych obrazu przy użyciu Aspose.Note dla .NET
 
 W tym praktycznym samouczku nauczysz się **jak wyodrębnić metadane obrazu** — w tym szerokości, wysokości, oryginalnego rozmiaru, nazwy pliku i czasu modyfikacji — z plików Microsoft OneNote przy użyciu biblioteki Aspose.Note dla C#. Niezależnie od tego, czy potrzebujesz wyświetlać miniatury obrazów, weryfikować rozmiary obrazów, czy tworzyć katalog osadzonych zasobów, wyodrębnianie tych informacji programowo oszczędza niezliczone ręczne kroki.
@@ -121,10 +117,3 @@ A: Odwiedź forum Aspose.Note [tutaj](https://forum.aspose.com/c/note/28), aby u
 **Ostatnia aktualizacja:** 2026-04-09  
 **Testowano z:** Aspose.Note 24.11 dla .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /tr/java/onenote-text-manipulation/extract-all-text/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'u Düz Metne Dönüştür – Tüm Metni Aspose.Note ile Çıkar
 
 ## Giriş
@@ -113,13 +109,6 @@ A: Aspose.Note for Java, büyük OneNote dosyalarını verimli bir şekilde işl
 
 ### Q: Ek destek veya topluluk tartışmalarını nerede bulabilirim?
 A: Destek ve tartışmalar için [Aspose.Note forumunu](https://forum.aspose.com/c/note/28) ziyaret edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

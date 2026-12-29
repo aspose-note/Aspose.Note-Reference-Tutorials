@@ -9,10 +9,6 @@ url: /hi/java/onenote-notebook-operations/convert-notebook-to-flattened-pdf/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote नोटबुक से PDF को फ्लैट करने का तरीका – Aspose.Note
 
 ## परिचय
@@ -129,10 +125,3 @@ A: आमतौर पर, फ्लैटिंग इंटरैक्टि�
 **अंतिम अपडेट:** 2026-03-24  
 **टेस्टेड विथ:** Aspose.Note for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

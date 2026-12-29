@@ -7,12 +7,7 @@ weight: 30
 url: /vi/net/tag-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note dành cho Hướng dẫn quản lý thẻ .NET
-
 
 ## Giới thiệu
 
@@ -55,9 +50,3 @@ Tìm hiểu cách truy xuất chi tiết thẻ từ tài liệu Aspose.Note bằ
 Tìm hiểu cách thao tác với các tệp Microsoft OneNote theo chương trình bằng Aspose.Note for .NET. Mở và đóng dự án bằng thẻ một cách hiệu quả.
 ### [Báo cáo bằng thẻ trong Aspose.Note](./reporting-tags/)
 Tìm hiểu cách tạo báo cáo chuyên sâu từ tài liệu kỹ thuật số bằng Aspose.Note for .NET. Hướng dẫn từng bước được cung cấp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /nl/net/images/get-info-of-images/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingsmetadata extraheren met Aspose.Note voor .NET
 
 In deze praktische tutorial leer je **hoe je afbeeldingsmetadata kunt extraheren**—inclusief breedte, hoogte, originele grootte, bestandsnaam en wijzigingstijd—van Microsoft OneNote‑bestanden met behulp van de Aspose.Note‑bibliotheek voor C#. Of je nu afbeeldingsminiaturen wilt weergeven, afbeeldingsgroottes wilt valideren, of een catalogus van ingebedde assets wilt bouwen, het programmatisch extraheren van deze informatie bespaart je talloze handmatige stappen.
@@ -121,10 +117,3 @@ A: Bezoek het Aspose.Note‑forum [hier](https://forum.aspose.com/c/note/28) voo
 **Laatste update:** 2026-04-09  
 **Getest met:** Aspose.Note 24.11 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

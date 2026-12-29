@@ -67,10 +67,6 @@ url: /tr/java/onenote-page-manipulation/get-information-about-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Not Sayfa Ayrıntıları – Java OneNote Öğreticisi
 
 ## Giriş
@@ -192,10 +188,3 @@ Artık Aspose.Note kullanarak OneNote dosyalarından ayrıntılı **aspose note 
 - [OneNote Sayfalarının Last Modified Time'ını Nasıl Alınır – Aspose.Note](/note/java/onenote-page-manipulation/get-revisions-of-pages/)
 - [Aspose.Note for Java ile OneNote Sayfa Sayısını Alın](/note/java/onenote-page-manipulation/get-page-count/)
 - [OneNote'ta Bir Sayfadan Metin Çıkarma - Aspose.Note](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

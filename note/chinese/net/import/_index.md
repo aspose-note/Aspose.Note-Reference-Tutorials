@@ -69,10 +69,6 @@ url: /zh/net/import/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 追加 PDF 文件 – 将其导入 OneNote 使用 Aspose.Note
 
 ## 介绍
@@ -158,9 +154,3 @@ Aspose.Note for .NET 是一个 .NET 库，可通过编程方式创建、操作�
 - [导入 PDF 文档到 Aspose.Note](/note/net/import/import-pdf-documents/)
 - [将笔记本转换为 PDF（Aspose Note .NET）](/note/net/notebook-operations/convert-to-pdf/)
 - [使用 Aspose.Note for .NET 操作 OneNote 文档](/note/net/loading-and-saving-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

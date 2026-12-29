@@ -7,10 +7,6 @@ weight: 15
 url: /ar/net/table-manipulation/extract-text-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الجداول في Aspose.Note
 
 ## مقدمة
@@ -105,9 +101,3 @@ foreach (Table table in nodes)
 ### س5: أين يمكنني العثور على المزيد من الموارد والدعم لـ Aspose.Note؟
 
  ج5: يمكنك العثور على وثائق شاملة وبرامج تعليمية ومنتديات دعم على موقع[منتدى Aspose.Note](https://forum.aspose.com/c/note/28)مما يتيح لك استكشاف وحل أي استفسارات أو مشكلات تواجهها أثناء التطوير.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

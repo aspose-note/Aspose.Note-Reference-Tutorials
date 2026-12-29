@@ -7,10 +7,6 @@ weight: 28
 url: /pl/net/loading-and-saving-operations/save-using-specified-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz, używając określonych czcionek w Aspose.Note
 
 ## Wstęp
@@ -137,9 +133,3 @@ O4: Tak, Aspose.Note umożliwia osadzanie czcionek, aby zapewnić przenośność
 ### P5: Gdzie mogę uzyskać dalszą pomoc dotyczącą Aspose.Note?
 
  O5: Aby uzyskać dalszą pomoc lub wsparcie techniczne, odwiedź stronę[Forum Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

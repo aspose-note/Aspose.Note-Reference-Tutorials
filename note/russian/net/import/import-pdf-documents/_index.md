@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/import/import-pdf-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Импортируйте PDF-документы в Aspose.Note.
 
 ## Введение
@@ -157,9 +153,3 @@ public static void ImportSetOfFiles_CustomMerge()
 ### Вопрос 5. Где я могу найти дополнительную поддержку или ресурсы?
 
  A5: Для получения дополнительной поддержки, документации или помощи сообщества посетите[Форум Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

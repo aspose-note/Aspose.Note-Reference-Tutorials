@@ -50,10 +50,6 @@ url: /hu/java/onenote-notebook-operations/retrieve-documents-from-onenote-notebo
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote oldalak programozott lekérése – Aspose.Note Java
 
 ## Bevezetés
@@ -171,12 +167,3 @@ A: Az Aspose.Note dokumentációban és a hivatalos minta repóban mélyebb pél
 - [Aspose Java oktatóanyag – Információk lekérése a OneNote oldalakról – Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [Hogyan exportáljunk OneNote oldalt PNG képre Java-ban az Aspose.Note használatával](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Speciális oldalak PDF-be mentése OneNote-ban – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

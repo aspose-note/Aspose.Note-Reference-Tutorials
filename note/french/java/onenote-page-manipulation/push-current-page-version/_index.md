@@ -71,10 +71,6 @@ url: /fr/java/onenote-page-manipulation/push-current-page-version/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer une version de page OneNote – pousser la version actuelle de la page dans OneNote
 
 ## Réponses rapides
@@ -191,10 +187,3 @@ R : Consultez le [forum Aspose.Note](https://forum.aspose.com/c/note/28) pour 
 - [Comment modifier l'historique des pages OneNote avec Aspose.Note](/note/java/onenote-page-manipulation/modify-page-history/)
 - [Modifier l'arrière‑plan d'une page OneNote – Aspose.Note pour Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Aspose Note Java : Manipulation de documents OneNote](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

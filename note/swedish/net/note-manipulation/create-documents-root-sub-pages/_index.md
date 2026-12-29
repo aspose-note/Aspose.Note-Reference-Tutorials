@@ -7,10 +7,6 @@ weight: 11
 url: /sv/net/note-manipulation/create-documents-root-sub-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa dokument med rot- och undersidor med Aspose.Note
 
 ## Introduktion
@@ -136,9 +132,3 @@ S4: Aspose.Note fokuserar i första hand på lokal utveckling, men du kan använ
 ### F5: Finns teknisk support tillgänglig för Aspose.Note?
 
 S5: Ja, Aspose tillhandahåller dedikerad teknisk support genom deras forum där du kan ställa frågor och få hjälp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

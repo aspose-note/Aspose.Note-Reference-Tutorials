@@ -13,10 +13,6 @@ url: /ru/java/task-and-outlook-integration/get-outlook-task/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить задачи Outlook в OneNote - Aspose.Note
 
 ## Введение
@@ -131,10 +127,3 @@ for (RichText richText : nodes) {
 **Последнее обновление:** 2026-04-01  
 **Тестировано с:** Aspose.Note for Java 24.12 (latest at time of writing)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /sv/java/onenote-table-manipulation/setting-cell-background-color/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Onenote‑tabellformatering: Ställa in cellbakgrundsfärg
 
 ## Introduction
@@ -124,10 +120,3 @@ Grattis! Du har nu lärt dig hur du utför **onenote‑tabellformatering** genom
 **Last Updated:** 2026-03-05  
 **Tested With:** Aspose.Note för Java 24.11 (senaste vid skrivtillfället)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

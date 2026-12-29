@@ -39,10 +39,6 @@ url: /vi/java/onenote-image-alternative-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo OneNote Truy cập được bằng Java – Văn bản Thay thế cho Hình ảnh
 
 ## Giới thiệu
@@ -132,15 +128,8 @@ Tìm hiểu cách thêm văn bản thay thế cho hình ảnh trong tài liệu 
 **Tested With:** Aspose.Note Java API (latest stable release)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Tạo tài liệu OneNote với Aspose.Note cho Java – Hướng dẫn toàn diện](/note/java/)
 - [Cách lưu tài liệu OneNote với Aspose.Note cho Java](/note/java/onenote-document-saving/)
 - [Cách lưu OneNote dưới dạng PDF với Aspose.Note cho Java](/note/java/onenote-document-loading/load-save-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

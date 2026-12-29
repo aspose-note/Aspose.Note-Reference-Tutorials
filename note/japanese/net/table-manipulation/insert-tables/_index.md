@@ -7,10 +7,6 @@ weight: 16
 url: /ja/net/table-manipulation/insert-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note ドキュメントへのテーブルの挿入
 
 ## 導入
@@ -137,9 +133,3 @@ A4: 統合は簡単です。 Aspose.Note DLL 参照をプロジェクトに追�
 ### Q5: Aspose.Note はさまざまなファイル形式をサポートしていますか?
 
 A5: はい、Aspose.Note は、ドキュメントのエクスポートおよびインポート用に、OneNote (ONE)、PDF、HTML、画像形式などのさまざまなファイル形式をサポートしています。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

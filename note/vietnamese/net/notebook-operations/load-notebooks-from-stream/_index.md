@@ -7,10 +7,6 @@ weight: 19
 url: /vi/net/notebook-operations/load-notebooks-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải sổ ghi chép từ luồng trong Aspose Note .NET
 
 ## Giới thiệu
@@ -98,9 +94,3 @@ Câu trả lời 1: Có, Aspose.Note for .NET hỗ trợ nhiều phiên bản kh
 ### Câu hỏi 5: Có lựa chọn cấp phép tạm thời không?
 
  Câu trả lời 5: Có, bạn có thể xin giấy phép tạm thời từ[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

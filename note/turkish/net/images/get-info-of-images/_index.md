@@ -16,10 +16,6 @@ url: /tr/net/images/get-info-of-images/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET ile Görüntü Üst Verilerini Çıkarma
 
 Bu uygulamalı öğreticide, Aspose.Note kütüphanesini C# için kullanarak Microsoft OneNote dosyalarından genişlik, yükseklik, orijinal boyut, dosya adı ve değiştirilme zamanı dahil olmak üzere **görüntü üst verilerini nasıl çıkaracağınızı** öğreneceksiniz. Görüntü küçük resimlerini göstermeniz, görüntü boyutlarını doğrulamanız veya gömülü varlıkların bir kataloğunu oluşturmanız gerekse, bu bilgileri programlı olarak çıkarmak sayısız manuel adımı tasarruf ettirir.
@@ -125,10 +121,3 @@ A: İpuçları, örnek kod ve topluluktan yanıtlar için Aspose.Note forumunu [
 **Son Güncelleme:** 2026-04-09  
 **Test Edilen:** Aspose.Note 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

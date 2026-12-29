@@ -10,10 +10,6 @@ url: /vi/java/onenote-hyperlinks-images/build-doc-insert-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm hình ảnh vào OneNote bằng Java – Tạo tài liệu và chèn hình ảnh
 
 ## Giới thiệu
@@ -159,10 +155,3 @@ A7: Có, các tệp PNG có kênh alpha được hỗ trợ đầy đủ và gi�
 **Cập nhật lần cuối:** 2025-12-20
 **Kiểm tra với:** Aspose.Note for Java 26.4 (mới nhất)
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

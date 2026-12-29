@@ -7,10 +7,6 @@ weight: 20
 url: /ja/net/note-manipulation/working-with-page-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote ドキュメントのページ改訂をマスターする
 
 ## 導入
@@ -118,9 +114,3 @@ A4: Aspose.Note は、多数のリビジョンを効率的に処理できるよ�
 ### Q5: Aspose.Note を使用してページ リビジョンを管理するプロセスを自動化できますか?
 
 A5: はい、Aspose.Note は、開発者がページ リビジョンに関連するタスクを自動化し、ワークフロー プロセスを合理化できるようにする包括的な API を提供します。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ url: /ar/net/licensing/apply-license-embedded-resource/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الترخيص – تطبيق ترخيص Aspose.Note من مورد مضمّن
 
 ## مقدمة
@@ -136,17 +132,11 @@ Aspose.Note.License license = new Aspose.Note.License();
 **تم الاختبار مع:** Aspose.Note 24.11 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تطبيق ترخيص Aspose.Note من المسار](/note/net/licensing/apply-license-from-path/)
 - [تطبيق ترخيص Aspose.Note باستخدام FileStream](/note/net/licensing/apply-license-using-filestream/)
 - [إتقان تراخيص Aspose.Note لتكامل OneNote](/note/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 license.SetLicense("Aspose.Note.lic");

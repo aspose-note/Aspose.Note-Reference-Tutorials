@@ -15,10 +15,6 @@ url: /vi/net/images/insert-image-hyperlink/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Siêu Liên Kết vào Hình Ảnh trong Aspose.Note
 
 ## Giới thiệu
@@ -131,10 +127,3 @@ Trong hướng dẫn này, chúng tôi đã trình bày **cách thêm siêu liê
 **Cập nhật lần cuối:** 2026-04-09  
 **Kiểm tra với:** Aspose.Note 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

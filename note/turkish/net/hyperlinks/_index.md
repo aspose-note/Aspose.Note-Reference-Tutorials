@@ -52,10 +52,6 @@ url: /tr/net/hyperlinks/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET'te Bağlantı (Hyperlink) Nasıl Eklenir
 
 Bu öğreticide .NET API'sini kullanarak Aspose.Note belgelerine **bağlantı ekleme** yöntemini keşfedecek, okuyucuları dış kaynaklara, ilgili sayfalara veya OneNote bölümlerine yönlendiren **etkileşimli not** deneyimleri oluşturabileceksiniz. Kavramı, pratik adımları ve en iyi uygulamaları adım adım inceleyecek, böylece dakikalar içinde belge etkileşimini artırabileceksiniz.
@@ -136,10 +132,3 @@ Bu adımları izleyerek **Aspose.Note for .NET belgelerine nasıl bağlantı ekl
 - [Aspose.Note Belgelerinde Bağlantı (Hyperlink) Ekleme](/note/net/hyperlinks/add-hyperlinks/)
 - [Aspose.Note'ta Bağlantılı Görseller Ekleme](/note/net/images/insert-image-hyperlink/)
 - [Aspose.Note'ta Zengin Metinli Belge Oluşturma](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

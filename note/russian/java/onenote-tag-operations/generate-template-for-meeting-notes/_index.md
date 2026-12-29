@@ -52,10 +52,6 @@ url: /ru/java/onenote-tag-operations/generate-template-for-meeting-notes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить флажки в OneNote и создать шаблон заметок на Java
 
 ## Введение
@@ -250,10 +246,3 @@ Aspose.Note работает совместно с другими продукт
 - [Добавить теги в OneNote – Создать документ OneNote с тегами с помощью Aspose.Note](/note/java/onenote-tag-operations/)
 - [Как настроить стили OneNote с помощью Aspose.Note для Java](/note/java/onenote-styles/)
 - [Создать документ OneNote на Java – Руководство Aspose Note Java](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

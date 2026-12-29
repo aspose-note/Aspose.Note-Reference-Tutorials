@@ -33,10 +33,6 @@ url: /ko/net/licensing/apply-license-embedded-resource/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 라이선스 삽입 방법 – 임베디드 리소스에서 Aspose.Note 라이선스 적용
 
 ## 소개
@@ -138,17 +134,11 @@ A: Aspose.Note 라이선스는 [여기](https://purchase.aspose.com/buy)에서 �
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Path에서 Aspose.Note 라이선스 적용](/note/net/licensing/apply-license-from-path/)
 - [FileStream을 사용하여 Aspose.Note 라이선스 적용](/note/net/licensing/apply-license-using-filestream/)
 - [OneNote 통합을 위한 Aspose.Note 라이선스 마스터링](/note/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 license.SetLicense("Aspose.Note.lic");

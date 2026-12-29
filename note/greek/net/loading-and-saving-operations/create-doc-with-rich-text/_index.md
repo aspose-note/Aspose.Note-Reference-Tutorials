@@ -56,10 +56,6 @@ url: /el/net/loading-and-saving-operations/create-doc-with-rich-text/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου Πλούσιου Κειμένου με Aspose.Note για .NET
 
 ## Εισαγωγή  
@@ -324,11 +320,3 @@ doc.Save(dataDir);
 - [Δημιουργία Εγγράφου με Τίτλο Σελίδας στο Aspose.Note](/note/net/loading-and-saving-operations/create-doc-with-page-title/)
 - [Αποθήκευση Εγγράφου σε Μορφή OneNote στο Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Διαχείριση Κειμένου στο OneNote με Aspose.Note για .NET](/note/net/text-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

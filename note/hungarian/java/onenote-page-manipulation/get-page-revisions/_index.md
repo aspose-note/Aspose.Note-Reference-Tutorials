@@ -66,10 +66,6 @@ url: /hu/java/onenote-page-manipulation/get-page-revisions/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Változások nyomon követése a OneNote-ban – oldalrevíziók az Aspose.Note segítségével
 
 Ebben a bemutatóban megtanulja, hogyan **követheti nyomon a változásokat a OneNote-ban** egy oldal teljes revíziótörténetének kinyerésével az Aspose.Note Java API használatával. Mindent lefedünk a fejlesztői környezet beállításától a revíziók szerzőjének, időbélyegének és címének kiírásáig, így megbízható audit‑trail funkciókat építhet bármely OneNote‑alapú megoldáshoz.
@@ -179,14 +175,8 @@ A5: Igen, letölthet egy ingyenes próbát a [website](https://releases.aspose.c
 **Tesztelve a következővel:** Aspose.Note for Java (latest release)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó bemutatók
 
 - [követés változások OneNote – Oldalrevíziók kezelése az Aspose.Note segítségével](/note/java/onenote-page-manipulation/working-with-page-revisions/)
 - [Aspose Java bemutató – Információk lekérése a OneNote oldalakról – Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [OneNote oldal háttér módosítása – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

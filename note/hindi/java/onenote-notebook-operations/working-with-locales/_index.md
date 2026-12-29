@@ -54,10 +54,6 @@ url: /hi/java/onenote-notebook-operations/working-with-locales/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote में लोकेल सेट कैसे करें – Aspose.Note Java
 
 ## परिचय
@@ -171,11 +167,3 @@ oneFile.save("sample.png");
 - [OneNote नोटबुक बनाएं – Aspose.Note for Java के साथ ऑपरेशन](/note/java/onenote-notebook-operations/)
 - [नोटबुक ऑब्जेक्ट बनाएं और विकल्पों के साथ OneNote फ़ाइल लोड करें - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [OneNote में विकल्पों के साथ नोटबुक को इमेज में बदलें - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 23
 url: /el/net/text-manipulation/retrieve-bullet-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση κουκκίδων ή λίστας αριθμών στο κείμενο Aspose.Note
 
 ## Εισαγωγή
@@ -93,9 +89,3 @@ Console.WriteLine();
 Μπορείτε να εξερευνήσετε και να αναζητήσετε βοήθεια στο[Aspose.Note φόρουμ](https://forum.aspose.com/c/note/28) για τυχόν απορίες ή προβλήματα που μπορεί να αντιμετωπίσετε.
 ### Υπάρχει δωρεάν δοκιμαστική έκδοση του Aspose.Note για .NET;
  Ναι, μπορείτε να αποκτήσετε πρόσβαση στη δωρεάν δοκιμαστική έκδοση του Aspose.Note για .NET[εδώ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

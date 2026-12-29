@@ -7,10 +7,6 @@ weight: 30
 url: /ru/net/loading-and-saving-operations/specify-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Укажите параметры сохранения в Aspose.Note
 
 ## Введение
@@ -100,9 +96,3 @@ A4: Aspose.Note предназначен для обработки докуме�
 ### Вопрос 5: Предлагает ли Aspose.Note поддержку и помощь разработчикам, столкнувшимся с проблемами?
 
 О5: Да, разработчики могут обратиться за помощью и помощью в службу поддержки Aspose.Note через форум или напрямую связавшись с Aspose для своевременного решения любых проблем или вопросов.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

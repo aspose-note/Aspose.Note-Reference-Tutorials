@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/text-manipulation/change-text-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Gaya Teks di Aspose.Note
 
 ## Perkenalan
@@ -69,9 +65,3 @@ Sangat! Aspose.Note untuk .NET menyediakan antarmuka yang ramah pengguna, sehing
  Dapatkan lisensi sementara Anda[Di Sini](https://purchase.aspose.com/temporary-license/).
 ### Di mana saya dapat membeli Aspose.Note untuk .NET?
  Anda dapat membeli Aspose.Note untuk .NET[Di Sini](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /el/net/table-manipulation/set-cell-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός χρώματος φόντου κελιού στους πίνακες Aspose.Note
 
 ## Εισαγωγή
@@ -128,9 +124,3 @@ A4: Το Aspose.Note για .NET στοχεύει συγκεκριμένα τι�
 ### Ε5: Πού μπορώ να βρω περισσότερους πόρους και υποστήριξη για το Aspose.Note για .NET;
 
  A5: Μπορείτε να εξερευνήσετε το[Aspose.Note τεκμηρίωση](https://reference.aspose.com/note/net/) για λεπτομερείς αναφορές και παραδείγματα API. Επιπλέον, μπορείτε να ζητήσετε βοήθεια από την κοινότητα Aspose στο[Aspose.Note φόρουμ](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

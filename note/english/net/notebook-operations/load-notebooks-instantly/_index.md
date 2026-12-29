@@ -7,10 +7,6 @@ weight: 21
 url: /net/notebook-operations/load-notebooks-instantly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load Notebooks Instantly in Aspose Note .NET
 
 ## Introduction
@@ -90,10 +86,3 @@ A4: Yes, you can obtain temporary licenses for testing and evaluation purposes f
 ### Q5: Where can I purchase a full license for Aspose.Note for .NET?
 
 A5: You can purchase a full license for Aspose.Note for .NET from [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

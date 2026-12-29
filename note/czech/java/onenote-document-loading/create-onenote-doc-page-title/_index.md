@@ -81,10 +81,6 @@ url: /cs/java/onenote-document-loading/create-onenote-doc-page-title/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit název stránky OneNote v Javě
 
 ## Úvod
@@ -253,9 +249,3 @@ A: Navštivte [Aspose.Note fórum](https://forum.aspose.com/c/note/28) pro pomoc
 - [Nastavení názvu stránky ve stylu Microsoft OneNote - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
 - [Jak vytvořit stránku OneNote s názvem - Java](/note/java/onenote-document-loading/create-onenote-doc-page-title/)
 - [Změna pozadí stránky OneNote – Aspose.Note pro Java](/note/java/onenote-page-manipulation/set-page-background-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

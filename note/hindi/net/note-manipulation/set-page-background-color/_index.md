@@ -7,10 +7,6 @@ weight: 19
 url: /hi/net/note-manipulation/set-page-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note में पृष्ठों का पृष्ठभूमि रंग सेट करें
 
 ## परिचय
@@ -103,9 +99,3 @@ A2: Aspose.Note मुख्य रूप से OneNote दस्तावे�
 ### Q5: मुझे Aspose.Note के बारे में अतिरिक्त सहायता कहां मिल सकती है या प्रश्न पूछ सकते हैं?
 
  A5: आप यहां जा सकते हैं[Aspose.नोट फोरम](https://forum.aspose.com/c/note/28) समर्थन के लिए और अन्य उपयोगकर्ताओं से जुड़ने के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

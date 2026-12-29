@@ -15,10 +15,6 @@ url: /tr/net/images/insert-image-hyperlink/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta Görsellere Köprü Ekleme
 
 ## Giriş
@@ -134,10 +130,3 @@ Bu öğreticide, Aspose.Note for .NET kullanarak bir görsele **köprü ekleme**
 **Son Güncelleme:** 2026-04-09  
 **Test Edilen Sürüm:** Aspose.Note 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

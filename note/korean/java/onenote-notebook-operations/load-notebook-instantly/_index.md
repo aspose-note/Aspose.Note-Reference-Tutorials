@@ -9,10 +9,6 @@ url: /ko/java/onenote-notebook-operations/load-notebook-instantly/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 성능 향상 – Aspose.Note for Java를 사용한 즉시 로딩 노트북
 
 ## Introduction
@@ -135,10 +131,3 @@ A7: 즉시 로딩은 전체 노트북을 메모리에 보관합니다. 몇 백 �
 **마지막 업데이트:** 2025-12-31  
 **테스트 환경:** Aspose.Note for Java 26.4 (latest)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

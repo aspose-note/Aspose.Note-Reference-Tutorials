@@ -7,10 +7,6 @@ weight: 17
 url: /tr/net/notebook-operations/create-notebooks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET'te Not Defterleri Oluşturun
 
 ## giriiş
@@ -103,12 +99,3 @@ Cevap4: Evet, Aspose web sitesinden geçici bir lisans alabilirsiniz:[Geçici Li
 ### S5: Aspose.Note for .NET'in kapsamlı belgelerini nerede bulabilirim?
 
  C5: Şu adreste bulunan belgelere başvurabilirsiniz:[Dokümantasyon](https://reference.aspose.com/note/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

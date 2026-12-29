@@ -13,10 +13,6 @@ url: /sv/net/attachments/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa OneNote-dokument & bifoga fil via sökväg med Aspose.Note
 
 ## Introduktion
@@ -179,10 +175,3 @@ A5: Du kan söka support i Aspose.Note‑gemenskapsforumet [here](https://forum.
 **Senast uppdaterad:** 2026-04-01  
 **Testat med:** Aspose.Note 24.11 for .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

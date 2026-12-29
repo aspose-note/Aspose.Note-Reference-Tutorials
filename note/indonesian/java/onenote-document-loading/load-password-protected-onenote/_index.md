@@ -66,10 +66,6 @@ url: /id/java/onenote-document-loading/load-password-protected-onenote/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuka dokumen OneNote yang dilindungi kata sandi menggunakan Java
 
 Dalam tutorial ini Anda akan belajar **cara membuka file OneNote yang dilindungi kata sandi** dengan Aspose.Note untuk Java. Baik Anda membangun utilitas desktop, mikro‑layanan, atau pipeline pemrosesan berbasis web, kemampuan membuka notebook OneNote yang terenkripsi sangat penting untuk alur kerja dokumen yang aman. Kami juga akan membahas **cara mengambil format file OneNote** dan **mengekstrak gambar dari OneNote** setelah notebook dibuka.
@@ -189,11 +185,3 @@ A: Setelah dokumen berhasil dimuat, Anda dapat menelusuri halamannya dan mengeks
 - [Melindungi onenote dengan kata sandi menggunakan Aspose.Note untuk Java](/note/java/onenote-notebook-operations/write-password-protected-document/)
 - [Cara Mendeteksi Format File OneNote dengan Aspose.Note – Java](/note/java/onenote-document-loading/get-file-format-info/)
 - [Mengonversi OneNote ke Teks dan Mengekstrak Gambar menggunakan Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

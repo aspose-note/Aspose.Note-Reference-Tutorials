@@ -7,10 +7,6 @@ weight: 28
 url: /id/net/loading-and-saving-operations/save-using-specified-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Menggunakan Font Tertentu di Aspose.Note
 
 ## Perkenalan
@@ -137,9 +133,3 @@ A4: Ya, Aspose.Note memungkinkan penyematan font untuk memastikan portabilitas d
 ### Q5: Di mana saya bisa mendapatkan bantuan lebih lanjut dengan Aspose.Note?
 
  A5: Untuk bantuan atau dukungan teknis lebih lanjut, Anda dapat mengunjungi[Aspose.Catatan forum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

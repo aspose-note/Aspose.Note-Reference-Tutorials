@@ -55,10 +55,6 @@ url: /zh/java/onenote-notebook-operations/remove-child-node/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java 删除 onenote 页面 – 在 OneNote 笔记本中移除子节点
 
 ## 介绍
@@ -186,11 +182,6 @@ A: 不能直接撤销。如果需要以后恢复，请在删除前备份笔记�
 - [使用 Aspose.Note for Java 获取 OneNote 页面计数](/note/java/onenote-page-manipulation/get-page-count/)
 - [convert onenote to pdf – 使用 Aspose.Note 将笔记本转换为 PDF](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 import java.io.IOException;
 
@@ -218,6 +209,3 @@ for (INotebookChildNode child : new List<>(notebook)) {
 dataDir = dataDir + "RemoveChildNodeFromOneNoteNotebook_out.onetoc2";
 notebook.save(dataDir);
 ```
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

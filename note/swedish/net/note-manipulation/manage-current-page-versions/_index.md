@@ -7,10 +7,6 @@ weight: 17
 url: /sv/net/note-manipulation/manage-current-page-versions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tryck och hantera aktuella sidversioner i Aspose.Note
 
 ## Introduktion
@@ -96,9 +92,3 @@ S4: Ja, Aspose.Note för .NET tillhandahåller omfattande API:er för hantering 
 ### F5: Kan jag automatisera processen att skicka sidversioner med Aspose.Note för .NET?
 
 A5: Absolut! Aspose.Note för .NET erbjuder robusta automationsfunktioner, så att du kan integrera versionskontroll sömlöst i dina applikationer.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

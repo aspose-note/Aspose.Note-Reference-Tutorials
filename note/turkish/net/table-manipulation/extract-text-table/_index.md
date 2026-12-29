@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/table-manipulation/extract-text-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'taki Tablolardan Metin Çıkarma
 
 ## giriiş
@@ -105,9 +101,3 @@ Cevap4: Evet, Aspose.Note, Java ve Python da dahil olmak üzere birden fazla pla
 ### S5: Aspose.Note için daha fazla kaynağı ve desteği nerede bulabilirim?
 
  Cevap5: Kapsamlı belgeleri, eğitimleri ve destek forumlarını şu adreste bulabilirsiniz:[Aspose.Note forumu](https://forum.aspose.com/c/note/28)Geliştirme sırasında karşılaştığınız tüm soruları veya sorunları keşfetmenize ve çözmenize olanak tanır.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

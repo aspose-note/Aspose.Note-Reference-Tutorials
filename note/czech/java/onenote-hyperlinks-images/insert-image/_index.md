@@ -9,10 +9,6 @@ url: /cs/java/onenote-hyperlinks-images/insert-image/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení obrázku do dokumentu OneNote pomocí Javy
 
 ## Úvod
@@ -160,10 +156,3 @@ Nyní máte kompletní, připravený příklad, který ukazuje **jak přidat obr
 **Poslední aktualizace:** 2025-12-21  
 **Testováno s:** Aspose.Note for Java 26.4  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

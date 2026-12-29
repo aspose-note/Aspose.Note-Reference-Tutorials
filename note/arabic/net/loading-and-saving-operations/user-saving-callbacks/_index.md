@@ -7,10 +7,6 @@ weight: 31
 url: /ar/net/loading-and-saving-operations/user-saving-callbacks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عمليات الاسترجاعات لحفظ المستخدم في Aspose.Note
 
 ## مقدمة
@@ -124,9 +120,3 @@ public void ImageSaving(ImageSavingArgs args)
 ### س5: هل يمكنني تغيير سلوك الحفظ ديناميكيًا استنادًا إلى إدخال المستخدم أو شروط أخرى؟
 
 ج5: نعم، يمكنك دمج المنطق الشرطي ضمن أساليب رد الاتصال لضبط سلوك الحفظ ديناميكيًا استنادًا إلى عوامل مختلفة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

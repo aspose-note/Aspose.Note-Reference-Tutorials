@@ -18,10 +18,6 @@ url: /es/java/onenote-notebook-operations/read-rich-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto onenote – Leer texto enriquecido de un cuaderno OneNote usando Aspose.Note
 
 ## Introducción
@@ -137,10 +133,3 @@ R5: Puedes encontrar soporte y asistencia en el [Aspose.Note forum](https://foru
 **Última actualización:** 2026-04-24  
 **Probado con:** Aspose.Note for Java 26.4  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

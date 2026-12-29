@@ -53,10 +53,6 @@ url: /ar/java/onenote-notebook-operations/working-with-locales/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين اللغة في OneNote – Aspose.Note Java
 
 ## المقدمة
@@ -165,10 +161,3 @@ oneFile.save("sample.png");
 - [إنشاء دفتر OneNote – عمليات مع Aspose.Note for Java](/note/java/onenote-notebook-operations/)
 - [إنشاء كائن دفتر وتحميل ملف OneNote مع الخيارات - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [تحويل دفتر إلى صورة مع الخيارات في OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

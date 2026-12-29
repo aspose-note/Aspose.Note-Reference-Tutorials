@@ -38,10 +38,6 @@ url: /vi/java/onenote-table-manipulation/get-cell-text-from-row/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Bảng Thành Bảng Văn Bản Thuần trong OneNote (Java)
 
 ## Giới thiệu
@@ -167,12 +163,3 @@ for (Table table : nodes) {
 - [Trích xuất văn bản hàng từ bảng trong tài liệu OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Trích xuất văn bản từ bảng trong OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-text-from-table/)
 - [Trích xuất toàn bộ văn bản trong OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

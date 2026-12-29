@@ -65,10 +65,6 @@ url: /hu/net/loading-and-saving-operations/save-to-grayscale-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljuk a OneNote-ot PNG-re, és mentjük szürkeárnyalatos képként
 
 ## Bevezetés
@@ -181,11 +177,3 @@ Ebben az útmutatóban megtanulta, hogyan **konvertálja a OneNote-ot PNG-re**, 
 - [Mentés képként az Aspose.Note-ban](/note/net/loading-and-saving-operations/save-to-image/)
 - [OneNote oldal kép konvertálása az Aspose.Note segítségével](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Jegyzetfüzetek konvertálása képpé az Aspose Note .NET-ben](/note/net/notebook-operations/convert-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

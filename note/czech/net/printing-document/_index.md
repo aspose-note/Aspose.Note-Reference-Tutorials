@@ -7,10 +7,6 @@ weight: 28
 url: /cs/net/printing-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí tisku OneNote pomocí Aspose.Note pro .NET
 
 ## Úvod
@@ -55,9 +51,3 @@ Závěrem lze říci, že zvládnutí tisku dokumentů a přizpůsobení pomocí
 Naučte se tisknout dokumenty OneNote pomocí Aspose.Note pro .NET. Podrobný průvodce pro bezproblémovou integraci do vašich aplikací .NET.
 ### [Přizpůsobte si tisk pomocí Aspose.Note Print Options](./customize-printing-options/)
 Naučte se, jak přizpůsobit tisk dokumentů pomocí Aspose.Note pro .NET. Dolaďte nastavení pro optimální tisk.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

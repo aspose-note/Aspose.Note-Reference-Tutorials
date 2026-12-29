@@ -7,10 +7,6 @@ weight: 24
 url: /th/net/notebook-operations/remove-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบโหนดลูกใน Aspose Note .NET
 
 ## การแนะนำ
@@ -98,9 +94,3 @@ A4: แน่นอน! Aspose.Note นำเสนอฟีเจอร์ท�
 ### คำถามที่ 5: ฉันจะรับการสนับสนุนเพิ่มเติมสำหรับ Aspose.Note ได้ที่ไหน
 
  A5: หากต้องการความช่วยเหลือหรือสอบถามข้อมูลเพิ่มเติม คุณสามารถไปที่[ฟอรั่ม Aspose.Note](https://forum.aspose.com/c/note/28) โดยมีผู้เชี่ยวชาญและนักพัฒนาคนอื่นๆ พร้อมให้ความช่วยเหลือ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

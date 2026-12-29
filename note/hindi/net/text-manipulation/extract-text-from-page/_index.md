@@ -7,10 +7,6 @@ weight: 17
 url: /hi/net/text-manipulation/extract-text-from-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note में किसी पृष्ठ से टेक्स्ट निकालें
 
 ## परिचय
@@ -67,9 +63,3 @@ if (page != null)
 उत्तर: हां, Aspose.Note व्यापक संपादन क्षमताएं प्रदान करता है, जो आपको पाठ निष्कर्षण के बाद दस्तावेज़ को संशोधित करने और सहेजने की अनुमति देता है।
 ### प्रश्न: मैं अतिरिक्त सहायता या सहायता कहां मांग सकता हूं?
  ए: पर जाएँ[Aspose.नोट फोरम](https://forum.aspose.com/c/note/28) समुदाय-संचालित समर्थन और चर्चाओं के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

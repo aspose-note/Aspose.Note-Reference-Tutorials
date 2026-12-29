@@ -81,10 +81,6 @@ url: /fr/java/onenote-performance-optimization/optimize-export-performance/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter OneNote avec Java – Optimiser les performances d'exportation
 
 ## Introduction
@@ -264,15 +260,8 @@ A5 : Aspose propose un support technique dédié avec un temps de réponse inf
 **Testé avec :** Aspose.Note for Java 24.11 (latest at time of writing)  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment exporter OneNote – Guide d'optimisation des performances](/note/java/onenote-performance-optimization/)
 - [Exporter les pages OneNote – Convertir une plage de pages spécifique en PDF avec Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [Comment exporter une page OneNote en image avec Java](/note/java/onenote-document-loading/convert-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -44,10 +44,6 @@ url: /zh/java/onenote-tag-operations/get-node-tags/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note 从 OneNote 提取标签
 
 ## 介绍
@@ -193,11 +189,3 @@ Aspose.Note 支持多种 OneNote 文件格式，确保在不同版本之间的�
 - [创建笔记本对象 Java – 使用选项加载 OneNote 文件 - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [将 OneNote 转换为纯文本 – 使用 Aspose.Note for Java 提取所有文本](/note/java/onenote-text-manipulation/extract-all-text/)
 - [使用 Aspose.Note for Java 检索 OneNote 附件](/note/java/onenote-java-integration/retrieve-attachment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

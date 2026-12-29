@@ -7,10 +7,6 @@ weight: 26
 url: /vi/net/loading-and-saving-operations/save-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu vào PDF trong Aspose.Note
 
 ## Giới thiệu
@@ -39,7 +35,6 @@ using Aspose.Note.Saving;
 Bây giờ chúng ta đã có các điều kiện tiên quyết và các không gian tên đã được nhập, hãy tiếp tục lưu tài liệu sang PDF ở các bố cục trang khác nhau.
 
 ## Bước 1: Lưu vào PDF bằng Cài đặt trang thư
-
 
 ```csharp
 public static void SaveToPdfUsingLetterPageSettings()
@@ -116,9 +111,3 @@ Trả lời 1: Có, Aspose.Note hỗ trợ nhiều tính năng và chức năng 
 ### Câu 5: Cần hỗ trợ thêm?
 
  Câu trả lời 5: Vui lòng đặt bất kỳ câu hỏi nào hoặc tìm kiếm sự hỗ trợ trên diễn đàn Aspose.Note[đây](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

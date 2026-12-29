@@ -49,10 +49,6 @@ url: /ar/java/onenote-document-loading/check-document-encrypted/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحقق مما إذا كان مستند OneNote مشفرًا – Java  
 
 ## مقدمة  
@@ -187,18 +183,12 @@ public static void CheckIfDocumentFromFileIsEncrypted() throws IOException {
 **تم الاختبار مع:** Aspose.Note 26.4 for Java  
 **المؤلف:** Aspose  
 
-
-
 ## دروس ذات صلة
 
 - [إنشاء مستند OneNote – تحميل دفتر الملاحظات باستخدام Aspose.Note](/note/java/onenote-notebook-operations/loading-notebook/)
 - [حماية OneNote بكلمة مرور باستخدام Aspose.Note for Java](/note/java/onenote-notebook-operations/write-password-protected-document/)
 - [الحصول على معلومات تنسيق ملف Aspose Note من OneNote باستخدام Java](/note/java/onenote-document-loading/get-file-format-info/)
 
-
-
-
-
 ```java
 import com.aspose.note.Document;
 import com.aspose.note.LoadOptions;
@@ -214,10 +204,3 @@ import java.io.FileInputStream;
 import java.io.IOException;
 import java.nio.file.Paths;
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

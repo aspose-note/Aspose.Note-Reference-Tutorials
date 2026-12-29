@@ -48,10 +48,6 @@ url: /vi/java/onenote-document-saving/use-splitting-algorithm-method/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất OneNote sang PDF với thuật toán chia trang Aspose.Note
 
 ## Giới thiệu
@@ -180,11 +176,3 @@ A: Bạn có thể yêu cầu một [temporary license](https://purchase.aspose.
 - [Chuyển đổi OneNote sang PDF bằng Cài đặt Trang với Aspose.Note cho Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Cách xuất OneNote sang PDF với Aspose.Note – Hướng dẫn Tối ưu Hiệu năng](/note/java/onenote-performance-optimization/)
 - [chuyển đổi onenote sang pdf với tùy chọn - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

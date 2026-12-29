@@ -9,10 +9,6 @@ url: /ko/java/onenote-hyperlinks-images/build-doc-insert-image-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # onenote 문서(java) 생성 방법 – 스트림으로 문서 빌드 및 이미지 삽입
 
 ## 소개
@@ -219,10 +215,3 @@ A5: 네, Aspose 릴리스 페이지에서 무료 체험판을 다운로드해 �
 **최종 업데이트:** 2025-12-21  
 **테스트 환경:** Aspose.Note for Java 26.4 (작성 시 최신 버전)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

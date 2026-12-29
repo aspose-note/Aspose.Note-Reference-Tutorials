@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/tag-management/add-table-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note में टैग के साथ तालिका नोड जोड़ें
 
 ## परिचय
@@ -143,9 +139,3 @@ A4: हाँ, Aspose.Note डेटा सुरक्षा सुनिश्
 ### Q5: क्या Aspose.Note उपयोगकर्ताओं के लिए तकनीकी सहायता उपलब्ध है?
 
  A5: हां, Aspose मंचों के माध्यम से तकनीकी सहायता प्रदान की जाती है[यहाँ](https://forum.aspose.com/c/note/28), जहां आप विशेषज्ञों से सहायता ले सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

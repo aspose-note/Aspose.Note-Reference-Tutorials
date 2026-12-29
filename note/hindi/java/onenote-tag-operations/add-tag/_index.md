@@ -48,10 +48,6 @@ url: /hi/java/onenote-tag-operations/add-tag/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote में टैग जोड़ने और रूपरेखा बनाने का तरीका
 
 ## परिचय
@@ -204,11 +200,3 @@ A: बिल्कुल। विभिन्न `NoteTag` इंस्टे�
 - [OneNote में टैग जोड़ें – Aspose.Note के साथ टैग्ड OneNote दस्तावेज़ बनाएं](/note/java/onenote-tag-operations/)
 - [OneNote दस्तावेज़ कैसे बनाएं - Aspose.Note का उपयोग करके टैग के साथ टेक्स्ट नोड जोड़ें](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Aspose.Note for Java के साथ मीटिंग नोट्स टेम्पलेट बनाएं – OneNote में रूपरेखा बनाएं](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

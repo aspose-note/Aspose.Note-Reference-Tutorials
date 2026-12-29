@@ -10,10 +10,6 @@ url: /el/java/onenote-table-manipulation/setting-cell-background-color/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση Πίνακα OneNote: Ορισμός Χρώματος Φόντου Κελιού
 
 ## Εισαγωγή
@@ -124,10 +120,3 @@ cell11.setBackgroundColor(Color.BLACK);
 **Τελευταία ενημέρωση:** 2026-03-05  
 **Δοκιμασμένο με:** Aspose.Note for Java 24.11 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

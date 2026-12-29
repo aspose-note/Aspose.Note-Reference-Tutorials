@@ -7,10 +7,6 @@ weight: 30
 url: /sv/net/loading-and-saving-operations/specify-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange Spara alternativ i Aspose.Note
 
 ## Introduktion
@@ -100,9 +96,3 @@ S4: Aspose.Note är utformad för att hantera OneNote-dokument av olika storleka
 ### F5: Erbjuder Aspose.Note stöd och hjälp för utvecklare som stöter på problem?
 
 S5: Ja, utvecklare kan söka hjälp och hjälp från Aspose.Notes supportteam via forumet eller genom att kontakta Aspose direkt för snabb lösning av eventuella problem eller frågor.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

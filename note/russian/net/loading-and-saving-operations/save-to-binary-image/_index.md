@@ -71,10 +71,6 @@ url: /ru/net/loading-and-saving-operations/save-to-binary-image/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать заметку в png с помощью Aspose.Note
 
 ## Введение
@@ -205,11 +201,3 @@ oneFile.Save(outputFilePath, saveOptions);
 - [Конвертировать изображение страницы OneNote с помощью Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Конвертировать блокноты в изображение в Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
 - [Конвертировать блокноты в изображение с параметрами в Aspose Note .NET](/note/net/notebook-operations/convert-to-image-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

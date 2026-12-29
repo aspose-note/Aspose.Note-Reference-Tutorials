@@ -46,10 +46,6 @@ url: /zh-hant/java/onenote-notebook-operations/retrieve-documents-from-onenote-n
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以程式方式檢索 OneNote 頁面 – Aspose.Note Java
 
 ## 簡介
@@ -167,12 +163,3 @@ A: Aspose.Note 文件與官方範例倉庫中提供更深入的情境，例如�
 - [Aspose Java 教學 - 取得 OneNote 頁面資訊 - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [如何在 Java 中使用 Aspose.Note 將 OneNote 頁面匯出為 PNG 圖像](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [在 OneNote 中儲存特定頁面的 PDF - Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

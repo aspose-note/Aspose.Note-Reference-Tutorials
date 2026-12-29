@@ -7,10 +7,6 @@ weight: 20
 url: /el/net/text-manipulation/insert-chinese-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγάγετε τη λίστα κινεζικών αριθμών στο κείμενο Aspose.Note
 
 ## Εισαγωγή
@@ -97,9 +93,3 @@ Console.WriteLine("\nChinese number list inserted successfully.\nFile saved at "
  Α: Λάβετε μια προσωρινή άδεια[εδώ](https://purchase.aspose.com/temporary-license/).
 ### Ε: Πού μπορώ να αναζητήσω βοήθεια ή να συζητήσω ερωτήματα σχετικά με το Aspose.Note;
  Α: Επισκεφθείτε το[Φόρουμ υποστήριξης Aspose.Note](https://forum.aspose.com/c/note/28) για κοινοτική υποστήριξη.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

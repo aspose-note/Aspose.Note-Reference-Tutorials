@@ -14,10 +14,6 @@ url: /hu/net/attachments/retrieve-attached-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote dokumentum betöltése és mellékletek lekérése – Aspose.Note
 
 ## Bevezetés
@@ -131,10 +127,3 @@ A: Ideiglenes licencet kérhet az Aspose-tól, hogy a fejlesztői környezetben 
 **Utoljára frissítve:** 2026-04-03  
 **Tesztelve ezzel:** Aspose.Note 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

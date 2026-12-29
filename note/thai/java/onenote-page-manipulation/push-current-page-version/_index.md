@@ -69,10 +69,6 @@ url: /th/java/onenote-page-manipulation/push-current-page-version/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกเวอร์ชันของหน้า OneNote – ผลักดันเวอร์ชันหน้าปัจจุบันใน OneNote
 
 ในบทเรียนนี้คุณจะได้เรียนรู้ **วิธีบันทึกเวอร์ชันของหน้า OneNote** โดยการผลักดันเวอร์ชันหน้าปัจจุบันโดยใช้ Aspose.Note for Java ไม่ว่าคุณจะต้องการเส้นทางการตรวจสอบเพื่อการปฏิบัติตามกฎระเบียบ, ประวัติการแก้ไขแบบร่วมมือ, หรือกลยุทธ์การสำรองข้อมูลที่เชื่อถือได้ ขั้นตอนต่อไปนี้จะพาคุณผ่านการโหลดไฟล์ OneNote, การเพิ่มรายการประวัติ, การทำสำเนาหน้า, และการบันทึกเวอร์ชันที่อัปเดตโดยโปรแกรม
@@ -190,11 +186,3 @@ A: Visit the [Aspose.Note forum](https://forum.aspose.com/c/note/28) for communi
 - [วิธีแก้ไขประวัติหน้าของ OneNote ด้วย Aspose.Note](/note/java/onenote-page-manipulation/modify-page-history/)
 - [เปลี่ยนพื้นหลังหน้าของ OneNote – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Aspose Note Java: การจัดการเอกสาร OneNote](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

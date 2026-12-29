@@ -7,10 +7,6 @@ weight: 24
 url: /pt/net/text-manipulation/set-default-paragraph-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir estilo de parágrafo padrão em Aspose.Note
 
 ## Introdução
@@ -86,9 +82,3 @@ Sim, você pode criar vários contornos ou páginas com estilos de parágrafo pa
 Sim, o Aspose.Note é atualizado regularmente para garantir compatibilidade com os frameworks .NET mais recentes.
 ### As licenças temporárias estão disponíveis para Aspose.Note?
  Sim, você pode obter uma licença temporária para Aspose.Note em[aqui](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

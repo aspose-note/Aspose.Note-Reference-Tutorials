@@ -65,10 +65,6 @@ url: /ja/net/loading-and-saving-operations/page-splitting/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note でページ分割を使用して OneNote を PDF に変換する
 
 ## はじめに
@@ -182,11 +178,3 @@ A: [Aspose.Note コミュニティフォーラム](https://forum.aspose.com/c/no
 - [Aspose Note .NET でノートブックを PDF に変換する](/note/net/notebook-operations/convert-to-pdf/)
 - [Aspose Note .NET でオプション付きノートブックを PDF に変換する](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Aspose Note .NET でノートブックを PDF (フラット化) に変換する](/note/net/notebook-operations/convert-to-pdf-flattened/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

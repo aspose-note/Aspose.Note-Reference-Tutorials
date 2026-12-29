@@ -108,10 +108,6 @@ url: /ru/java/licensing-java/manage-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить OneNote в PDF с метерной лицензией в Java
 
 ## Введение
@@ -254,10 +250,3 @@ A: Задавайте вопросы на форумах сообщества As
 - [Лицензирование Aspose.Note с Java — Как отслеживать кредиты](/note/java/licensing-java/)
 - [конвертировать onenote в pdf — Конвертировать блокнот в PDF с Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 - [Конвертировать блокнот в PDF с опциями в OneNote — Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

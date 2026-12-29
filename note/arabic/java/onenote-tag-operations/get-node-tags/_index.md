@@ -46,10 +46,6 @@ url: /ar/java/onenote-tag-operations/get-node-tags/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج العلامات من OneNote باستخدام Aspose.Note
 
 ## مقدمة
@@ -194,11 +190,3 @@ for (ITag tag : richText.getTags()) {
 - [إنشاء كائن دفتر ملاحظات Java – تحميل ملف OneNote مع الخيارات - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [تحويل OneNote إلى نص عادي – استخراج كل النص باستخدام Aspose.Note for Java](/note/java/onenote-text-manipulation/extract-all-text/)
 - [استرجاع مرفقات OneNote باستخدام Aspose.Note for Java](/note/java/onenote-java-integration/retrieve-attachment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

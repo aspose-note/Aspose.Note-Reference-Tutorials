@@ -7,10 +7,6 @@ weight: 23
 url: /id/net/notebook-operations/read-rich-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baca Teks Kaya di Aspose Note .NET
 
 ## Perkenalan
@@ -103,9 +99,3 @@ A1: Ya, Aspose.Note untuk .NET memungkinkan Anda membuat, mengedit, dan memanipu
 ### Q5: Di mana saya dapat menemukan dokumentasi terperinci untuk Aspose.Note untuk .NET?
 
  A5: Anda dapat menemukan dokumentasi komprehensif untuk Aspose.Note untuk .NET di[halaman referensi](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

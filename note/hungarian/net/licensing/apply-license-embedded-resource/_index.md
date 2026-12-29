@@ -34,10 +34,6 @@ url: /hu/net/licensing/apply-license-embedded-resource/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzuk be a licencet – Aspose.Note licenc alkalmazása beágyazott erőforrásból
 
 ## Bevezetés
@@ -139,17 +135,11 @@ A: Aspose.Note licenceket [itt](https://purchase.aspose.com/buy) vásárolhat.
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Aspose.Note licenc alkalmazása útvonalról](/note/net/licensing/apply-license-from-path/)
 - [Aspose.Note licenc alkalmazása FileStream használatával](/note/net/licensing/apply-license-using-filestream/)
 - [Az Aspose.Note licencelés mestersége OneNote integrációhoz](/note/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 license.SetLicense("Aspose.Note.lic");

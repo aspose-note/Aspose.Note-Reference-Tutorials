@@ -7,10 +7,6 @@ weight: 27
 url: /ru/net/loading-and-saving-operations/save-to-tiff-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить в изображение TIFF в Aspose.Note
 
 ## Введение
@@ -137,9 +133,3 @@ A3: Aspose.Note может обрабатывать большие докуме�
 ### Вопрос 5: Доступна ли пробная версия для Aspose.Note?
 
 О5: Да, вы можете получить бесплатную пробную версию Aspose. Примечание от[здесь](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

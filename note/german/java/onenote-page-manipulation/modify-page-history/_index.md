@@ -65,10 +65,6 @@ url: /de/java/onenote-page-manipulation/modify-page-history/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die OneNote‑Seitenhistorie mit Aspose.Note ändert
 
 In diesem Tutorial lernen Sie **wie man die OneNote‑Seitenhistorie** Schritt‑für‑Schritt mit der Aspose.Note für Java API zu bearbeiten. Egal, ob Sie alte Revisionen löschen, eine historische Seite umbenennen oder einen neuen Eintrag einfügen müssen, führt Sie die Anleitung durch einen produktionsbereiten Workflow, der mit jedem OneNote‑Notizbuch funktioniert.
@@ -211,14 +207,8 @@ A: Ja, Sie können das [Aspose.Note‑Forum](https://forum.aspose.com/c/note/28)
 **Getestet mit:** Aspose.Note für Java 24.11 (zum Zeitpunkt des Schreibens neueste Version)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [aspose.note Seitenrevisionen Tutorial – Seitenrevisionen in OneNote abrufen](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [Wie man OneNote‑Seitenversion speichert – Aktuelle Seitenversion in OneNote pushen - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [Änderungen nachverfolgen OneNote – Seitenrevisionen mit Aspose.Note verwalten](/note/java/onenote-page-manipulation/working-with-page-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

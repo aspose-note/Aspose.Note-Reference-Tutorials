@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/tag-management/add-table-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm nút bảng có thẻ trong Aspose.Note
 
 ## Giới thiệu
@@ -143,9 +139,3 @@ Trả lời4: Có, Aspose.Note cung cấp hỗ trợ mã hóa tài liệu OneNot
 ### Câu hỏi 5: Người dùng Aspose.Note có được hỗ trợ kỹ thuật không?
 
  Câu trả lời 5: Có, hỗ trợ kỹ thuật được cung cấp qua diễn đàn Aspose[đây](https://forum.aspose.com/c/note/28), nơi bạn có thể tìm kiếm sự trợ giúp từ các chuyên gia.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

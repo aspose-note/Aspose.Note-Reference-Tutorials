@@ -7,10 +7,6 @@ weight: 24
 url: /tr/net/text-manipulation/set-default-paragraph-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta Varsayılan Paragraf Stilini Ayarlama
 
 ## giriiş
@@ -86,9 +82,3 @@ Evet, aynı belgede farklı varsayılan paragraf stillerine sahip birden çok ta
 Evet, Aspose.Note en son .NET çerçeveleriyle uyumluluğun sağlanması amacıyla düzenli olarak güncellenmektedir.
 ### Aspose.Note için geçici lisanslar mevcut mu?
  Evet, Aspose.Note için geçici lisansı şu adresten edinebilirsiniz:[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

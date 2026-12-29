@@ -64,10 +64,6 @@ url: /ko/java/onenote-page-manipulation/get-page-count/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for Java API를 사용하여 OneNote 페이지 수 가져오기
 
 ## 소개
@@ -181,10 +177,3 @@ A: 예, `doc.getChildNodes(Page.class)` 를 순회하면서 각 페이지에 대
 - [Aspose Java 튜토리얼 - OneNote 페이지 정보 가져오기 - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [aspose.note 페이지 리비전 튜토리얼 – OneNote에서 페이지 리비전 가져오기](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [OneNote 페이지 내보내기 – Java로 특정 페이지 범위를 PDF로 변환](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

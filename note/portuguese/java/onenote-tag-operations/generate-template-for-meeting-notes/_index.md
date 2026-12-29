@@ -52,10 +52,6 @@ url: /pt/java/onenote-tag-operations/generate-template-for-meeting-notes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar caixas de seleção onenote e criar modelo de notas em Java
 
 ## Introdução
@@ -250,11 +246,3 @@ A: Você pode definir o estado da caixa marcando a propriedade `Checked` como `t
 - [Add Tags to OneNote – Create Tagged OneNote Document with Aspose.Note](/note/java/onenote-tag-operations/)
 - [How to Customize OneNote Styles with Aspose.Note for Java](/note/java/onenote-styles/)
 - [Create OneNote Document Java – Aspose Note Java Tutorial](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

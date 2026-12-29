@@ -7,10 +7,6 @@ weight: 15
 url: /ru/net/notebook-operations/convert-to-pdf-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование блокнотов в PDF (сведенный) в Aspose Note .NET
 
 ## Введение
@@ -97,9 +93,3 @@ A1: Aspose.Note выравнивает содержимое, включая ин
 ### В5: Где я могу получить поддержку, если у меня возникнут какие-либо проблемы?
 
  О5: Вы можете обратиться за поддержкой к сообществу Aspose по адресу[Форумы Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

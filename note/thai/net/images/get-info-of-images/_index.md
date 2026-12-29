@@ -15,10 +15,6 @@ url: /th/net/images/get-info-of-images/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อมูลเมตาดาต้าภาพด้วย Aspose.Note สำหรับ .NET
 
 ในบทเรียนเชิงปฏิบัตินี้คุณจะได้เรียนรู้ **วิธีดึงข้อมูลเมตาดาต้าภาพ** — รวมถึงความกว้าง, ความสูง, ขนาดต้นฉบับ, ชื่อไฟล์, และเวลาการแก้ไข — จากไฟล์ Microsoft OneNote โดยใช้ไลบรารี Aspose.Note สำหรับ C#. ไม่ว่าคุณจะต้องการแสดงภาพย่อ, ตรวจสอบขนาดภาพ, หรือสร้างแคตาล็อกของทรัพยากรที่ฝังอยู่ การดึงข้อมูลนี้โดยอัตโนมัติจะช่วยประหยัดขั้นตอนการทำงานด้วยมือจำนวนมาก
@@ -124,10 +120,3 @@ A: เยี่ยมชมฟอรั่ม Aspose.Note [here](https://forum.a
 **Last Updated:** 2026-04-09  
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

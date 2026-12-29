@@ -8,10 +8,6 @@ url: /zh/java/onenote-text-manipulation/extract-text/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 将 OneNote 转换为文本
 
 ## 介绍
@@ -142,10 +138,3 @@ A: 您可以在拼接前使用 `getStyle()` 方法按样式或层级过滤 `Rich
 **Last Updated:** 2026-03-08  
 **Tested With:** Aspose.Note for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

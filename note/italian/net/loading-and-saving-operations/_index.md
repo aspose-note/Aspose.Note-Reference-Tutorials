@@ -40,10 +40,6 @@ url: /it/net/loading-and-saving-operations/
 weight: 25
 ---
 
-{{< blocks/products/products-backtop-button >}}
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come caricare documenti OneNote con Aspose.Note per .NET
 
 ## Introduzione
@@ -182,15 +178,8 @@ Personalizza il salvataggio di font, CSS e immagini. Istruzioni dettagliate sono
 **Tested With:** Aspose.Note 24.12 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/pf/main-container >}}
-
 ## Tutorial correlati
 
 - [Carica documento OneNote in Aspose.Note](/note/net/loading-and-saving-operations/load-onenote-document/)
 - [Salva documento in formato OneNote in Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Converti notebook in PDF in Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

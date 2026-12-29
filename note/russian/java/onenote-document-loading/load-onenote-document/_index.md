@@ -47,10 +47,6 @@ url: /ru/java/onenote-document-loading/load-onenote-document/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить файлы OneNote с помощью Java, используя Aspose.Note
 
 В этом руководстве вы узнаете **как загружать документы OneNote** в Java‑приложении с помощью Aspose.Note. Независимо от того, создаёте ли вы утилиту миграции, аналитический конвейер или сервис импорта контента, приведённые ниже шаги позволяют быстро читать файлы `.one` без необходимости установки Microsoft Office на сервере.
@@ -154,11 +150,3 @@ A: Да, передайте пароль в конструктор `Document` и
 - [Создать объект Notebook Java – загрузить файл OneNote с параметрами - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Загрузка защищённых паролем документов OneNote – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Сохранить OneNote в поток с Aspose.Note – руководство Java](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

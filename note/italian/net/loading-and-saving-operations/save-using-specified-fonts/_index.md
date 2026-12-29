@@ -7,10 +7,6 @@ weight: 28
 url: /it/net/loading-and-saving-operations/save-using-specified-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva utilizzando i caratteri specificati in Aspose.Note
 
 ## introduzione
@@ -137,9 +133,3 @@ A4: Sì, Aspose.Note consente di incorporare caratteri per garantire la portabil
 ### Q5: Dove posso ottenere ulteriore assistenza con Aspose.Note?
 
  R5: Per ulteriore assistenza o supporto tecnico, è possibile visitare il[Forum Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /hi/java/onenote-document-loading/create-password-protected-onenote/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java का उपयोग करके OneNote दस्तावेज़ को पासवर्ड से सुरक्षित कैसे करें
 
 ## त्वरित उत्तर
@@ -147,11 +143,3 @@ document.save(dataDir + "CreatePasswordProtected_out.one", saveOptions);
 - [पासवर्ड‑सुरक्षित OneNote दस्तावेज़ लोड करें – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [नोटबुक ऑब्जेक्ट जावा बनाएं – विकल्पों के साथ OneNote फ़ाइल लोड करें - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [OneNote नोटबुक बनाएं – Aspose.Note for Java के साथ ऑपरेशन्स](/note/java/onenote-notebook-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

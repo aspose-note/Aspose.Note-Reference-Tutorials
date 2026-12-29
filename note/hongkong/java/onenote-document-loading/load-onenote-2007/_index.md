@@ -62,10 +62,6 @@ url: /zh-hant/java/onenote-document-loading/load-onenote-2007/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中載入 OneNote 2007 文件
 
 ## 簡介
@@ -198,10 +194,3 @@ A: 臨時授權可透過官方網站的 Aspose 臨時授權頁面取得：[tempo
 - [使用 Document Visitor 將 OneNote 轉換為文字並擷取影像 - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [如何在 Java 中使用 Aspose.Note 將 OneNote 頁面匯出為 PNG 影像](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [建立 Notebook 物件 Java – 使用選項載入 OneNote 檔案 - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

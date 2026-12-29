@@ -49,10 +49,6 @@ url: /zh/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用页面标题自动创建 OneNote 页面
 
 ## 介绍
@@ -190,10 +186,3 @@ A: 您可以在将 `RichText` 对象分配给标题之前，调整其 `LanguageI
 - [创建 OneNote 文档 Java – Aspose Note Java 教程](/note/java/onenote-document-manipulation/)
 - [使用 Aspose.Note for Java 向 OneNote 添加表格](/note/java/onenote-table-manipulation/compose-table/)
 - [使用 Aspose.Note for Java 的页面设置将 OneNote 转换为 PDF](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /vi/java/onenote-image-alternative-text/add-alternative-text-to-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu OneNote & Thêm văn bản thay thế cho hình ảnh trong Java
 
 ## Giới thiệu
@@ -172,10 +168,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết **cách tạo tài
 **Cập nhật lần cuối:** 2025-12-23  
 **Được kiểm tra với:** Aspose.Note for Java 26.4  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /zh-hant/net/note-manipulation/roll-back-document-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 回滾 Aspose.Note 文件中的修訂
 
 ## 介紹
@@ -105,9 +101,3 @@ A4：是的，您可以將回滾功能整合到您的應用程式中，並根據
 ### Q5：如果我在回滾過程中遇到任何問題，Aspose.Note 是否提供支援？
 
  A5：是的，Aspose 透過其論壇提供專門支援。您可以訪問[Aspose.Note 論壇](https://forum.aspose.com/c/note/28)尋求幫助。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

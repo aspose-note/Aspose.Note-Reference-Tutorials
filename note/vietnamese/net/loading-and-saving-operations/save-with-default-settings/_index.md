@@ -7,10 +7,6 @@ weight: 29
 url: /vi/net/loading-and-saving-operations/save-with-default-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu với cài đặt mặc định trong Aspose.Note
 
 ## Giới thiệu
@@ -92,9 +88,3 @@ A3: Chắc chắn rồi! Aspose.Note cung cấp các tính năng và hiệu su�
 ### Câu hỏi 5: Tôi có thể dùng thử Aspose.Note trước khi mua không?
 
  Câu trả lời 5: Có, bạn có thể tải xuống bản dùng thử miễn phí từ[trang mạng](https://releases.aspose.com/) để khám phá các tính năng của Aspose.Note trước khi mua hàng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

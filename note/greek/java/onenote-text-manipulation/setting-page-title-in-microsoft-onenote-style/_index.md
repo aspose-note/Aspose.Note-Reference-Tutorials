@@ -53,10 +53,6 @@ url: /el/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αυτοματοποιήσετε τη δημιουργία σελίδας OneNote με τίτλο σελίδας
 
 ## Εισαγωγή
@@ -194,11 +190,3 @@ doc.appendChildLast(page);
 - [Δημιουργία εγγράφου OneNote Java – Εγχειρίδιο Aspose Note Java](/note/java/onenote-document-manipulation/)
 - [Προσθήκη πίνακα στο OneNote με Aspose.Note for Java](/note/java/onenote-table-manipulation/compose-table/)
 - [Μετατροπή OneNote σε PDF χρησιμοποιώντας ρυθμίσεις σελίδας με Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

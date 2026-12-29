@@ -49,10 +49,6 @@ url: /vi/java/onenote-text-manipulation/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất toàn bộ văn bản OneNote và thao tác văn bản OneNote
 
 ## Giới thiệu
@@ -199,10 +195,3 @@ A: Không. Cùng một file JAR Aspose.Note hoạt động với Java 8, 11,
 - [Cách Trích xuất Văn bản OneNote từ một Trang – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [Trích xuất Văn bản OneNote – Đọc Văn bản Định dạng Đậm từ Sổ ghi chú OneNote bằng Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Trích xuất Văn bản Hàng từ Bảng OneNote bằng Aspose.Note cho Java - extract row text onenote](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

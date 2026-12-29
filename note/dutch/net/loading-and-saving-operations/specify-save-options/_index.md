@@ -7,10 +7,6 @@ weight: 30
 url: /nl/net/loading-and-saving-operations/specify-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geef opslagopties op in Aspose.Note
 
 ## Invoering
@@ -100,9 +96,3 @@ A4: Aspose.Note is ontworpen voor het verwerken van OneNote-documenten van versc
 ### V5: Biedt Aspose.Note ondersteuning en assistentie voor ontwikkelaars die problemen ondervinden?
 
 A5: Ja, ontwikkelaars kunnen hulp en assistentie zoeken bij het Aspose.Note-ondersteuningsteam via het forum of door rechtstreeks contact op te nemen met Aspose voor een tijdige oplossing van eventuele problemen of vragen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

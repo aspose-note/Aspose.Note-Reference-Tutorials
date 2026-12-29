@@ -7,10 +7,6 @@ weight: 12
 url: /ru/net/notebook-operations/convert-to-image-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование блокнотов в изображение (сведенное) в Aspose Note .NET
 
 ## Введение
@@ -99,9 +95,3 @@ notebook.Save(dataDir, notebookSaveOptions);
 ### Вопрос 5: Где я могу найти документацию по Aspose.Note для .NET?
 
  A5: Вы можете найти документацию[здесь](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

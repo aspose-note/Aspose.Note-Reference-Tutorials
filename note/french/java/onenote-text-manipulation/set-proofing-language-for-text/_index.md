@@ -69,10 +69,6 @@ url: /fr/java/onenote-text-manipulation/set-proofing-language-for-text/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir la langue onenote dans un document OneNote – Aspose.Note
 
 ## Introduction
@@ -184,11 +180,3 @@ document.save(Paths.get(dataDir, "SetProofingLanguageForText.one").toString());
 - [Charger un fichier OneNote avec Java : Utiliser Aspose.Note pour charger des documents OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [Convertir OneNote en texte brut – Extraire tout le texte avec Aspose.Note for Java](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Convertir OneNote en PDF en utilisant les paramètres de page avec Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

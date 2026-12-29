@@ -50,10 +50,6 @@ url: /sv/net/licensing/apply-license-using-filestream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Initiera Aspose.Note-licensobjekt med FileStream
 
 ## Introduktion
@@ -157,14 +153,8 @@ A: Ja, tillfälliga licenser är tillgängliga [här](https://purchase.aspose.co
 **Testad med:** Aspose.Note 24.11 for .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Applicera Aspose.Note-licens från inbäddad resurs](/note/net/licensing/apply-license-embedded-resource/)
 - [Behärska Aspose.Note-licensiering för OneNote-integration](/note/net/licensing/)
 - [Mätbaserad licensiering med Aspose.Note](/note/net/licensing/metered-licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

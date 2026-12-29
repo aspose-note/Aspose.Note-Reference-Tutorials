@@ -13,10 +13,6 @@ url: /th/net/licensing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเชี่ยวชาญการให้สิทธิ์ Aspose.Note สำหรับการบูรณาการ OneNote
 
 ## บทนำ
@@ -97,10 +93,3 @@ A: เรียก `License.SetMeteredLicenseUsage(0)` หลังจากต�
 **อัปเดตล่าสุด:** 2026-05-05  
 **ทดสอบด้วย:** Aspose.Note 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

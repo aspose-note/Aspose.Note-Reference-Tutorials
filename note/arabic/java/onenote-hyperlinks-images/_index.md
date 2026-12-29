@@ -41,10 +41,6 @@ url: /ar/java/onenote-hyperlinks-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # روابط OneNote والصور
 
 ## مقدمة
@@ -144,13 +140,7 @@ A: يمكن لصورة واحدة أن تحمل رابطًا تشعبيًا وا
 **تم الاختبار باستخدام:** Aspose.Note for Java 26.4  
 **المؤلف:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 - [حفظ OneNote كملف PDF وإضافة رابط تشعبي في OneNote باستخدام Java](/note/java/onenote-hyperlinks-images/add-hyperlink/)
 - [كيفية إضافة صورة إلى OneNote باستخدام Java – بناء مستند وإدراج صورة](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [استخراج الصور من OneNote باستخدام Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

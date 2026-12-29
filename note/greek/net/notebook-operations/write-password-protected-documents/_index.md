@@ -7,10 +7,6 @@ weight: 26
 url: /el/net/notebook-operations/write-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γράψτε έγγραφα που προστατεύονται με κωδικό πρόσβασης στο Aspose Note .NET
 
 ## Εισαγωγή
@@ -96,9 +92,3 @@ A4: Ναι, το Aspose.Note για .NET χρησιμοποιεί ισχυρού
 ### Ε5: Διατίθεται τεχνική υποστήριξη για το Aspose.Note για .NET;
 
  A5: Ναι, η τεχνική υποστήριξη είναι διαθέσιμη μέσω του[Aspose.Note φόρουμ](https://forum.aspose.com/c/note/28), όπου μπορείτε να ζητήσετε βοήθεια και καθοδήγηση από ειδικούς.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

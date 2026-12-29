@@ -7,10 +7,6 @@ weight: 23
 url: /nl/net/text-manipulation/retrieve-bullet-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Haal de lijst met opsommingstekens of cijfers op in Aspose.Note-tekst
 
 ## Invoering
@@ -93,9 +89,3 @@ Ja, Aspose.Note ondersteunt een breed scala aan OneNote-indelingen, waardoor com
  kunt de omgeving verkennen en hulp zoeken[Aspose.Note-forum](https://forum.aspose.com/c/note/28) voor eventuele vragen of problemen die u tegenkomt.
 ### Bestaat er een gratis proefversie van Aspose.Note voor .NET?
  Ja, u heeft toegang tot de gratis proefversie van Aspose.Note voor .NET[hier](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

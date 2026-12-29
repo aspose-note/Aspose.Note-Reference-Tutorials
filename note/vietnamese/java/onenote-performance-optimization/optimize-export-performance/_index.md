@@ -80,10 +80,6 @@ url: /vi/java/onenote-performance-optimization/optimize-export-performance/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất OneNote bằng Java – Tối ưu hiệu suất xuất
 
 ## Giới thiệu
@@ -262,15 +258,8 @@ A5: Aspose cung cấp hỗ trợ kỹ thuật chuyên dụng với thời gian p
 **Kiểm tra với:** Aspose.Note for Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách xuất OneNote – Hướng dẫn tối ưu hiệu suất](/note/java/onenote-performance-optimization/)
 - [Xuất các trang OneNote – Chuyển đổi phạm vi trang cụ thể sang PDF bằng Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [Cách xuất trang OneNote sang hình ảnh bằng Java](/note/java/onenote-document-loading/convert-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

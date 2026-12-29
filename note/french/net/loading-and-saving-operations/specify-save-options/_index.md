@@ -7,10 +7,6 @@ weight: 30
 url: /fr/net/loading-and-saving-operations/specify-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spécifier les options d'enregistrement dans Aspose.Note
 
 ## Introduction
@@ -100,9 +96,3 @@ R4 : Aspose.Note est conçu pour gérer des documents OneNote de différentes t
 ### Q5 : Aspose.Note offre-t-il un support et une assistance aux développeurs rencontrant des problèmes ?
 
 A5 : Oui, les développeurs peuvent demander de l'aide et de l'assistance à l'équipe d'assistance Aspose.Note via le forum ou en contactant directement Aspose pour une résolution rapide de tout problème ou requête.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

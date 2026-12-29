@@ -64,10 +64,6 @@ url: /ko/net/loading-and-saving-operations/password-protected-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note에서 비밀번호로 보호된 문서 로드하는 방법
 
 ## 빠른 답변
@@ -163,11 +159,3 @@ Aspose.Note for .NET에서 비밀번호로 보호된 문서를 처리하는 것�
 - [Create Password-Protected Documents in Aspose Note .NET](/note/net/notebook-operations/create-password-protected-documents/)
 - [Write Password-Protected Documents in Aspose Note .NET](/note/net/notebook-operations/write-password-protected-documents/)
 - [Load Notebook Files with Load Options in Aspose Note .NET](/note/net/notebook-operations/load-notebook-files-with-load-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

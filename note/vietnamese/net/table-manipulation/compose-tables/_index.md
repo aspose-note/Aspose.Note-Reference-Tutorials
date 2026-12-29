@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/table-manipulation/compose-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Soạn bảng với Aspose.Note
 
 ## Giới thiệu
@@ -176,9 +172,3 @@ Câu trả lời 4: Có, bạn có thể tự động điền bảng bằng các
 ### Câu hỏi 5: Người dùng Aspose.Note có được hỗ trợ kỹ thuật không?
    
 Câu trả lời 5: Có, Aspose cung cấp hỗ trợ kỹ thuật toàn diện thông qua các diễn đàn và các kênh hỗ trợ riêng của họ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

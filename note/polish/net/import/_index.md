@@ -70,10 +70,6 @@ url: /pl/net/import/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dołączanie plików PDF – Import do OneNote przy użyciu Aspose.Note
 
 ## Wprowadzenie
@@ -162,9 +158,3 @@ A: Tak, wygenerowane pliki .one są w pełni kompatybilne zarówno z klientem de
 - [Importowanie dokumentów PDF do Aspose.Note](/note/net/import/import-pdf-documents/)
 - [Konwertowanie notatników do PDF w Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Manipulacja dokumentami OneNote przy użyciu Aspose.Note dla .NET](/note/net/loading-and-saving-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

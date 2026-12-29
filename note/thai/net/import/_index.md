@@ -70,10 +70,6 @@ url: /th/net/import/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มไฟล์ PDF – นำเข้าไปยัง OneNote ด้วย Aspose.Note
 
 ## บทนำ
@@ -160,9 +156,3 @@ A: ใช่, ไฟล์ .one ที่สร้างขึ้นจะเข
 - [นำเข้าเอกสาร PDF ไปยัง Aspose.Note](/note/net/import/import-pdf-documents/)
 - [แปลงโน้ตบุ๊กเป็น PDF ใน Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [การจัดการเอกสาร OneNote ด้วย Aspose.Note for .NET](/note/net/loading-and-saving-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -10,10 +10,6 @@ url: /el/java/onenote-hyperlinks-images/extract-images/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # εξαγωγή εικόνων onenote java – Πώς να εξάγετε εικόνες από έγγραφο OneNote χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -122,10 +118,3 @@ A: Ναι, μπορείτε επίσης να εξάγετε κείμενο, π�
 **Τελευταία ενημέρωση:** 2025-12-21  
 **Δοκιμή με:** Aspose.Note for Java 26.4  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

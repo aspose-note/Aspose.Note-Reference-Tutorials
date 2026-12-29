@@ -66,10 +66,6 @@ url: /th/net/loading-and-saving-operations/page-splitting/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง OneNote เป็น PDF พร้อมการแยกหน้าใน Aspose.Note
 
 ## บทนำ
@@ -182,10 +178,3 @@ A: You can seek assistance from the [Aspose.Note community forum](https://forum.
 - [แปลงสมุดโน้ตเป็น PDF ใน Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [แปลงสมุดโน้ตเป็น PDF พร้อมตัวเลือกใน Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [แปลงสมุดโน้ตเป็น PDF (Flattened) ใน Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-flattened/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

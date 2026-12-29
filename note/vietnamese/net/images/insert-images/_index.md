@@ -14,10 +14,6 @@ url: /vi/net/images/insert-images/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chèn hình ảnh vào tài liệu Aspose.Note bằng .NET
 
 ## Giới thiệu
@@ -149,9 +145,3 @@ A: Đảm bảo hình ảnh nguồn có độ phân giải đủ và tránh phó
 **Last Updated:** 2026-05-05  
 **Tested With:** Aspose.Note 23.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /th/java/onenote-page-manipulation/insert-pages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มหน้าใน OneNote - Aspose.Note
 
 ## บทนำ
@@ -236,14 +232,7 @@ A: Yes. You can set page margins, background colors, default fonts, and even app
 **ทดสอบด้วย:** Aspose.Note for Java 24.11  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [ตั้งค่าชื่อหน้าในสไตล์ Microsoft OneNote - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
 - [Aspose Java Tutorial - รับข้อมูลเกี่ยวกับหน้าใน OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

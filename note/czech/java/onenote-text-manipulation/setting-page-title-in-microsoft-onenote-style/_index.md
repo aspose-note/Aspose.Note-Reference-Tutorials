@@ -53,10 +53,6 @@ url: /cs/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak automatizovat vytváření stránek OneNote s názvem stránky
 
 ## Úvod
@@ -194,11 +190,3 @@ A: Můžete nastavit jazyk úpravou vlastnosti `LanguageId` objektu `RichText` p
 - [Vytvořit OneNote dokument v Java – Aspose Note Java tutoriál](/note/java/onenote-document-manipulation/)
 - [Přidat tabulku do OneNote s Aspose.Note pro Java](/note/java/onenote-table-manipulation/compose-table/)
 - [Převést OneNote na PDF pomocí nastavení stránky s Aspose.Note pro Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ url: /th/java/onenote-table-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างตาราง OneNote อย่างโปรแกรมเมติก – การจัดการตาราง OneNote
 
 ## บทนำ
@@ -138,14 +134,8 @@ A: มี, บทแนะนำ “Create Table with Locked Columns” มี�
 **ทดสอบด้วย:** Aspose.Note for Java 24.11  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้างตารางใน OneNote - Aspose.Note](/note/java/onenote-table-manipulation/compose-table/)
 - [เปลี่ยนสไตล์ตารางใน OneNote - Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [สร้างตารางพร้อมคอลัมน์ล็อกใน OneNote - Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

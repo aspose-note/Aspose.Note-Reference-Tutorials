@@ -7,10 +7,6 @@ weight: 28
 url: /vi/net/loading-and-saving-operations/save-using-specified-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu bằng cách sử dụng phông chữ được chỉ định trong Aspose.Note
 
 ## Giới thiệu
@@ -137,9 +133,3 @@ Câu trả lời 4: Có, Aspose.Note cho phép nhúng phông chữ để đảm 
 ### Câu hỏi 5: Tôi có thể nhận thêm hỗ trợ với Aspose.Note ở đâu?
 
  Câu trả lời 5: Để được hỗ trợ thêm hoặc hỗ trợ kỹ thuật, bạn có thể truy cập[Diễn đàn Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

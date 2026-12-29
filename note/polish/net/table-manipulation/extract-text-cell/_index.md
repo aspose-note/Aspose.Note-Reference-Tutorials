@@ -7,10 +7,6 @@ weight: 13
 url: /pl/net/table-manipulation/extract-text-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij tekst z komórek tabeli w Aspose.Note
 
 ## Wstęp
@@ -101,9 +97,3 @@ Odpowiedź 4: Tak, możesz dostosować proces wyodrębniania w oparciu o swoje w
 ### P5: Czy Aspose.Note nadaje się zarówno do użytku osobistego, jak i komercyjnego?
 
 Odpowiedź 5: Tak, Aspose.Note oferuje opcje licencjonowania odpowiednie zarówno do użytku osobistego, jak i komercyjnego, zapewniając elastyczność i skalowalność.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,10 +12,6 @@ url: /zh-hant/net/licensing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 Aspose.Note 授權以整合 OneNote
 
 ## 簡介
@@ -96,10 +92,3 @@ A: 在驗證計費週期後呼叫 `License.SetMeteredLicenseUsage(0)`，或向 A
 **最後更新：** 2026-05-05  
 **測試版本：** Aspose.Note 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

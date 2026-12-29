@@ -80,10 +80,6 @@ url: /pt/java/onenote-text-manipulation/replace-text-on-all-pages/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar OneNote como PDF e substituir texto em todas as páginas – Aspose.Note
 
 ## Introdução
@@ -219,11 +215,3 @@ A: Sim, você pode adquirir Aspose.Note for Java na [Aspose.Note purchase page](
 - [Usar Aspose.Note for Java para salvar OneNote como PDF com subsistema de fontes especificadas](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [Salvar PDF de páginas específicas no OneNote – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [Converter OneNote para PDF usando configurações de página com Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

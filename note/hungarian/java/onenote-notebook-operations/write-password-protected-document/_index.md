@@ -51,10 +51,6 @@ url: /hu/java/onenote-notebook-operations/write-password-protected-document/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelszóval védett OneNote az Aspose.Note for Java segítségével
 
 ## Bevezetés
@@ -177,16 +173,8 @@ Most már rendelkezik egy teljes, termelésre kész megoldással a **jelszóval 
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Jelszóval védett OneNote dokumentumok betöltése – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [OneNote jegyzetfüzet létrehozása – Műveletek az Aspose.Note for Java-val](/note/java/onenote-notebook-operations/)
 - [Hogyan mentse a OneNote dokumentumokat az Aspose.Note for Java-val](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

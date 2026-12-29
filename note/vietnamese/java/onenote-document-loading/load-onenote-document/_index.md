@@ -46,10 +46,6 @@ url: /vi/java/onenote-document-loading/load-onenote-document/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải tệp OneNote bằng Java sử dụng Aspose.Note
 
 Trong hướng dẫn này bạn sẽ học **cách tải tài liệu OneNote** trong một ứng dụng Java bằng Aspose.Note. Dù bạn đang xây dựng công cụ di chuyển, quy trình phân tích, hay dịch vụ nhập nội dung, các bước dưới đây cho phép bạn đọc các tệp `.one` nhanh chóng, mà không cần cài đặt Microsoft Office trên máy chủ.
@@ -152,11 +148,3 @@ A: Có, cung cấp mật khẩu cho hàm khởi tạo `Document` hoặc sử d�
 - [Tạo đối tượng Notebook Java – Tải tệp OneNote với tùy chọn - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Tải tài liệu OneNote được bảo vệ bằng mật khẩu – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Lưu OneNote vào Stream với Aspose.Note – Hướng dẫn Java](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

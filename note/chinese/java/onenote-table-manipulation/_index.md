@@ -36,10 +36,6 @@ url: /zh/java/onenote-table-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 程序化创建 OneNote 表格 – OneNote 表格操作
 
 ## 介绍
@@ -143,14 +139,8 @@ A: 有，“在 OneNote 中创建带锁定列的表格”教程中包含了演�
 **测试环境:** Aspose.Note for Java 24.11  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [在 OneNote 中创建表格 - Aspose.Note](/note/java/onenote-table-manipulation/compose-table/)
 - [更改 OneNote 表格样式 - Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [在 OneNote 中创建带锁定列的表格 - Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

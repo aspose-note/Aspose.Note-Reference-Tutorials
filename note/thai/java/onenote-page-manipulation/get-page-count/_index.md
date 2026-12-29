@@ -65,10 +65,6 @@ url: /th/java/onenote-page-manipulation/get-page-count/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับจำนวนหน้าของ OneNote ด้วย Aspose.Note สำหรับ Java API
 
 ## บทนำ
@@ -180,10 +176,3 @@ A: มี, ทำการวนลูปผ่าน `doc.getChildNodes(Page.cl
 - [บทแนะนำ Aspose Java - รับข้อมูลเกี่ยวกับหน้าใน OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [บทแนะนำการแก้ไขหน้า aspose.note – รับการแก้ไขหน้าใน OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [ส่งออกหน้าของ OneNote – แปลงช่วงหน้าที่ระบุเป็น PDF ด้วย Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

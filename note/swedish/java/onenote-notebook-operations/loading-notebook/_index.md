@@ -64,10 +64,6 @@ url: /sv/java/onenote-notebook-operations/loading-notebook/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa OneNote-dokument Java – Ladda anteckningsbok med Aspose.Note
 
 ## Introduktion
@@ -204,11 +200,3 @@ Vi har gått igenom hela livscykeln för **att skapa OneNote-dokument**, **ladda
 - [Hur man skapar OneNote-anteckningsbok - Aspose.Note](/note/java/onenote-notebook-operations/create-notebook/)
 - [Skapa Notebook‑objekt och ladda OneNote‑fil med alternativ - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Omedelbar inläsning av OneNote‑anteckningsbok – Aspose.Note för Java](/note/java/onenote-notebook-operations/load-notebook-instantly/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

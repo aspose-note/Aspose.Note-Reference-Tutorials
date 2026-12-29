@@ -70,10 +70,6 @@ url: /vi/net/loading-and-saving-operations/consequent-export-operations/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu OneNote dưới dạng PDF với Aspose.Note
 
 ## Giới thiệu
@@ -205,11 +201,3 @@ doc.Save(dataDir + "ConsequentExportOperations_out.bmp");
 - [Lưu dưới dạng PDF trong Aspose.Note](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [Lưu một dải trang dưới dạng PDF trong Aspose.Note](/note/net/loading-and-saving-operations/save-range-pages-as-pdf/)
 - [Chuyển đổi sổ tay sang PDF trong Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

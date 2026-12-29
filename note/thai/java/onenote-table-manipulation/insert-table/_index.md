@@ -37,10 +37,6 @@ url: /th/java/onenote-table-manipulation/insert-table/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มตารางใน OneNote ด้วย Aspose.Note
 
 ## บทนำ
@@ -125,8 +121,6 @@ A: รับไลเซนส์ประเมินผลชั่วคร�
 **ทดสอบกับ:** Aspose.Note for Java 24.12  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 import com.aspose.note.*;
 import java.awt.*;
@@ -205,8 +199,3 @@ public static OutlineElement GetOutlineElementWithText(String text)
 - [สร้างตารางที่มีคอลัมน์ล็อกใน OneNote - Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
 - [แปลงตารางเป็นข้อความใน OneNote ด้วย Aspose.Note (Java)](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [เพิ่มโหนดตารางใหม่พร้อมแท็กใน OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

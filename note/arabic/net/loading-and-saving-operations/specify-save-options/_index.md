@@ -7,10 +7,6 @@ weight: 30
 url: /ar/net/loading-and-saving-operations/specify-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حدد خيارات الحفظ في Aspose.Note
 
 ## مقدمة
@@ -100,9 +96,3 @@ doc.Save(dataDir, opts);
 ### س5: هل يقدم Aspose.Note الدعم والمساعدة للمطورين الذين يواجهون مشكلات؟
 
 ج5: نعم، يمكن للمطورين طلب المساعدة والمساعدة من فريق دعم Aspose.Note من خلال المنتدى أو عن طريق الاتصال بـ Aspose مباشرة لحل أي مشكلات أو استفسارات في الوقت المناسب.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

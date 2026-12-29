@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/notebook-operations/convert-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jegyzetfüzetek konvertálása képpé az Aspose Note .NET-ben
 
 ## Bevezetés
@@ -87,9 +83,3 @@ Ebben az oktatóanyagban megtanultuk, hogyan konvertálhat OneNote-jegyzetfüzet
 ### 5. kérdés: Használhatom az Aspose.Note-ot .NET-hez kereskedelmi projektekben?
 
  V5: Igen, vásárolhat licencet a következőtől[itt](https://purchase.aspose.com/buy) az Aspose.Note for .NET használatához kereskedelmi projektekben.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

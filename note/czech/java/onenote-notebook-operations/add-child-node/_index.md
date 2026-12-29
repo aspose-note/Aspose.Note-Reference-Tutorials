@@ -9,10 +9,6 @@ url: /cs/java/onenote-notebook-operations/add-child-node/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat podřízený uzel OneNote – Jak přidat Onenote s Aspise.Note
 
 ## Úvod
@@ -143,10 +139,3 @@ V tomto tutoriálu jsme pokryli **how to add onenote** podřízené uzly pomocí
 **Last Updated:** 2025-12-25  
 **Tested With:** Aspose.Note for Java 26.4  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

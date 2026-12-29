@@ -7,10 +7,6 @@ weight: 11
 url: /fr/net/table-manipulation/compose-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Composer des tableaux avec Aspose.Note
 
 ## Introduction
@@ -176,9 +172,3 @@ A4 : Oui, vous pouvez remplir dynamiquement des tables en récupérant des donn
 ### Q5 : Le support technique est-il disponible pour les utilisateurs d'Aspose.Note ?
    
 A5 : Oui, Aspose fournit une assistance technique complète via ses forums et ses canaux d'assistance dédiés.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

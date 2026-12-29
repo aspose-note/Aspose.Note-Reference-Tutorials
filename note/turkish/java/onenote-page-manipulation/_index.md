@@ -52,10 +52,6 @@ url: /tr/java/onenote-page-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote Sayfa Manipülasyonu
 
 ## Giriş
@@ -169,14 +165,8 @@ Aspose.Note for Java kullanarak OneNote belgelerinde sayfa revizyonlarını nas�
 **Test Edilen:** Aspose.Note for Java (latest)  
 **Yazar:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [OneNote Sayfaları için Çakışma Çözüm Stratejisi – Aspose.Note](/note/java/onenote-page-manipulation/conflict-page-manipulation/)
 - [OneNote Sayfa Arka Planını Değiştir – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Aspose Java Öğreticisi - OneNote'da Sayfalar Hakkında Bilgi Almak - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

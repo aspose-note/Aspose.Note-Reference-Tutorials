@@ -7,10 +7,6 @@ weight: 17
 url: /zh-hant/net/note-manipulation/manage-current-page-versions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在Aspose.Note中推送和管理當前頁面版本
 
 ## 介紹
@@ -96,9 +92,3 @@ A4：是的，Aspose.Note for .NET 提供了全面的 API，用於管理 OneNote
 ### Q5：我可以使用 Aspose.Note for .NET 自動化推播頁面版本的流程嗎？
 
 A5：當然！ Aspose.Note for .NET 提供強大的自動化功能，可讓您將版本控制無縫整合到您的應用程式中。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

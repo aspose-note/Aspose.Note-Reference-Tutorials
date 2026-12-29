@@ -7,10 +7,6 @@ weight: 22
 url: /pt/net/notebook-operations/load-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carregar documentos protegidos por senha no Aspose Note .NET
 
 ## Introdução
@@ -83,9 +79,3 @@ A4: Sim, você pode definir senhas diferentes para diferentes documentos filhos 
 ### Q5: Existe uma versão de teste disponível para Aspose.Note for .NET?
 
  A5: Sim, você pode acessar uma versão de avaliação gratuita do Aspose.Note for .NET em[aqui](https://releases.aspose.com/), permitindo que você explore seus recursos antes de fazer uma compra.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

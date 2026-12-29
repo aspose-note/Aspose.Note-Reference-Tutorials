@@ -53,10 +53,6 @@ url: /tr/java/onenote-notebook-operations/working-with-locales/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote’da Yerel Ayarı Nasıl Belirlenir – Aspose.Note Java
 
 ## Giriş
@@ -169,10 +165,3 @@ Bu adımları izleyerek **yerel ayarı nasıl belirleyeceğinizi**, **OneNote be
 - [OneNote Defteri Oluştur – Aspose.Note for Java ile İşlemler](/note/java/onenote-notebook-operations/)
 - [Notebook Nesnesi Oluştur ve Seçeneklerle OneNote Dosyasını Yükle - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [OneNote’da Seçeneklerle Notebook’u Görüntüye Dönüştür - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

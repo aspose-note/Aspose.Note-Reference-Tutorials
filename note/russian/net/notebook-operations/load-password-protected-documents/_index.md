@@ -7,10 +7,6 @@ weight: 22
 url: /ru/net/notebook-operations/load-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка документов, защищенных паролем, в Aspose Note .NET
 
 ## Введение
@@ -83,9 +79,3 @@ A1: Да, вы можете загрузить несколько докумен
 ### Вопрос 5: Доступна ли пробная версия Aspose.Note для .NET?
 
  О5: Да, вы можете получить доступ к бесплатной пробной версии Aspose.Note для .NET на сайте[здесь](https://releases.aspose.com/), что позволит вам изучить его возможности перед совершением покупки.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /ru/java/onenote-notebook-operations/loading-notebook/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать документ OneNote Java – загрузить блокнот с Aspose.Note
 
 ## Введение
@@ -204,11 +200,3 @@ A: Абсолютно. После загрузки `Document` переберит
 - [Как создать блокнот OneNote - Aspose.Note](/note/java/onenote-notebook-operations/create-notebook/)
 - [Создать объект блокнота и загрузить файл OneNote с параметрами - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Мгновенная загрузка блокнота OneNote – Aspose.Note для Java](/note/java/onenote-notebook-operations/load-notebook-instantly/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

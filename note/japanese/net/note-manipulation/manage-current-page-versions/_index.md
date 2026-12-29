@@ -7,10 +7,6 @@ weight: 17
 url: /ja/net/note-manipulation/manage-current-page-versions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note で現在のページのバージョンをプッシュおよび管理する
 
 ## 導入
@@ -96,9 +92,3 @@ A4: はい、Aspose.Note for .NET は、OneNote ドキュメントのセクシ�
 ### Q5: Aspose.Note for .NET を使用してページ バージョンをプッシュするプロセスを自動化できますか?
 
 A5：もちろんです！ Aspose.Note for .NET は堅牢な自動化機能を提供し、バージョン管理をアプリケーションにシームレスに統合できます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /th/net/text-manipulation/highlight-recent-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เน้นการเปลี่ยนแปลงล่าสุดทั้งหมดในข้อความ Aspose.Note
 
 ## การแนะนำ
@@ -76,9 +72,3 @@ Aspose.Note อัปเดตไลบรารีเป็นประจำ�
 อย่างแน่นอน! Aspose.Note มีคุณสมบัติมากมายสำหรับการจัดรูปแบบข้อความ รวมถึงลักษณะแบบอักษร ขนาด และอื่นๆ
 ### ฉันสามารถรวมโซลูชันนี้เข้ากับเว็บแอปพลิเคชันได้หรือไม่
 ได้ คุณสามารถรวม Aspose.Note สำหรับ .NET เข้ากับเว็บแอปพลิเคชันเพื่อเพิ่มความสามารถในการประมวลผลเอกสารได้
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

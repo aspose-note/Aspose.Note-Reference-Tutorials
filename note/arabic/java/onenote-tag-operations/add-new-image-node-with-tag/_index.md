@@ -78,10 +78,6 @@ url: /ar/java/onenote-tag-operations/add-new-image-node-with-tag/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج صورة في OneNote وإضافة علامة باستخدام Aspose.Note – Java
 
 ## مقدمة
@@ -261,11 +257,3 @@ doc.save(dataDir + "AddNewImageNodeWithTag_out.pdf", SaveFormat.Pdf);
 - [كيفية إضافة صورة إلى OneNote باستخدام Java – إنشاء مستند وإدراج صورة](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [كيفية حفظ OneNote كملف PDF باستخدام Aspose.Note لـ Java](/note/java/onenote-document-loading/load-save-format/)
 - [إدراج صف جدول Java - إضافة عقدة جدول مع علامة في OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

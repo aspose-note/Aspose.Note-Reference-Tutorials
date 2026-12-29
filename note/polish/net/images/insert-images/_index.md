@@ -14,10 +14,6 @@ url: /pl/net/images/insert-images/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wstawić obraz do dokumentów Aspose.Note przy użyciu .NET
 
 ## Wprowadzenie
@@ -149,9 +145,3 @@ A: Upewnij się, że źródłowy obraz ma wystarczającą rozdzielczość i unik
 **Ostatnia aktualizacja:** 2026-05-05  
 **Testowano z:** Aspose.Note 23.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 23
 url: /cs/net/text-manipulation/retrieve-bullet-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst seznam odrážek nebo čísel v textu Aspose.Note
 
 ## Úvod
@@ -93,9 +89,3 @@ Ano, Aspose.Note podporuje širokou škálu formátů OneNote, což zajišťuje 
 Můžete prozkoumat a vyhledat pomoc v[Aspose.Note fórum](https://forum.aspose.com/c/note/28) pro jakékoli dotazy nebo problémy, se kterými se můžete setkat.
 ### Existuje bezplatná zkušební verze Aspose.Note pro .NET?
  Ano, máte přístup k bezplatné zkušební verzi Aspose.Note pro .NET[tady](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/table-manipulation/extract-text-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ các ô bảng trong Aspose.Note
 
 ## Giới thiệu
@@ -101,9 +97,3 @@ Câu trả lời 4: Có, bạn có thể tùy chỉnh quy trình trích xuất d
 ### Câu hỏi 5: Aspose.Note có phù hợp cho cả mục đích sử dụng cá nhân và thương mại không?
 
 Câu trả lời 5: Có, Aspose.Note cung cấp các tùy chọn cấp phép phù hợp cho cả mục đích sử dụng cá nhân và thương mại, mang lại tính linh hoạt và khả năng mở rộng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

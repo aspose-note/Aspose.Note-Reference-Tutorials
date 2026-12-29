@@ -9,10 +9,6 @@ url: /th/java/onenote-notebook-operations/load-notebook-instantly/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับปรุงประสิทธิภาพ OneNote – การโหลดสมุดบันทึกแบบทันทีด้วย Aspose.Note for Java
 
 ## บทนำ
@@ -135,10 +131,3 @@ A7: การโหลดแบบทันทีทำให้สมุดบ�
 **อัปเดตล่าสุด:** 2025-12-31  
 **ทดสอบกับ:** Aspose.Note for Java 26.4 (ล่าสุด)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /ja/java/onenote-styles/set-default-paragraph-style/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # デフォルトフォントサイズ onenote の設定 – OneNote のデフォルト段落スタイルの設定
 
 ## はじめに
@@ -232,10 +228,3 @@ A: はい、[website](https://releases.aspose.com/) から Aspose.Note の無料
 - [OneNote でテキストスタイルを変更 - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Java で OneNote ドキュメントを作成中に段落スタイルを設定](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [OneNote のデフォルトロケールを設定 – Aspose.Note Java](/note/java/onenote-notebook-operations/working-with-locales/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

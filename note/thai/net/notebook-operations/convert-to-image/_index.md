@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/notebook-operations/convert-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงโน้ตบุ๊กเป็นรูปภาพใน Aspose Note .NET
 
 ## การแนะนำ
@@ -87,9 +83,3 @@ A3: ได้ คุณสามารถดาวน์โหลดเวอร
 ### คำถามที่ 5: ฉันสามารถใช้ Aspose.Note สำหรับ .NET ในโครงการเชิงพาณิชย์ได้หรือไม่
 
  A5: ได้ คุณสามารถซื้อใบอนุญาตได้จาก[ที่นี่](https://purchase.aspose.com/buy) เพื่อใช้ Aspose.Note สำหรับ .NET ในโครงการเชิงพาณิชย์
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

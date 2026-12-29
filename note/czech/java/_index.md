@@ -72,10 +72,6 @@ url: /cs/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit OneNote pomocí Javy – komplexní tutoriál
 
 ## Úvod
@@ -216,15 +212,8 @@ A: Aktivujte měřené licencování, opakovaně používejte instanci `Document
 **Testováno s:** Aspose.Note for Java latest release  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak uložit OneNote dokumenty pomocí Aspose.Note pro Javu](/note/java/onenote-document-saving/)
 - [Vytvořit OneNote notebook – operace s Aspose.Note pro Javu](/note/java/onenote-notebook-operations/)
 - [Jak přidat alternativní text k obrázku v OneNote pomocí Javy](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/import/import-pdf-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استيراد مستندات PDF إلى Aspose.Note
 
 ## مقدمة
@@ -157,9 +153,3 @@ public static void ImportSetOfFiles_CustomMerge()
 ### س5: أين يمكنني العثور على دعم أو موارد إضافية؟
 
  ج5: للحصول على دعم إضافي أو وثائق أو مساعدة مجتمعية، قم بزيارة[منتدى Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

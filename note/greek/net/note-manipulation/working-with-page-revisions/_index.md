@@ -7,10 +7,6 @@ weight: 20
 url: /el/net/note-manipulation/working-with-page-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κύρια αναθεωρήσεις σελίδας σε έγγραφα OneNote
 
 ## Εισαγωγή
@@ -118,9 +114,3 @@ A4: Το Aspose.Note έχει σχεδιαστεί για να χειρίζετ�
 ### Ε5: Μπορώ να αυτοματοποιήσω τη διαδικασία διαχείρισης αναθεωρήσεων σελίδων χρησιμοποιώντας το Aspose.Note;
 
 A5: Ναι, το Aspose.Note προσφέρει ολοκληρωμένα API που επιτρέπουν στους προγραμματιστές να αυτοματοποιούν εργασίες που σχετίζονται με αναθεωρήσεις σελίδων, βελτιστοποιώντας τις διαδικασίες ροής εργασιών.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

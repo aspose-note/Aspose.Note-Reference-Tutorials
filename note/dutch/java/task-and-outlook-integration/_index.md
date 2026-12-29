@@ -7,12 +7,7 @@ weight: 35
 url: /nl/java/task-and-outlook-integration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Taak- en Outlook-integratie
-
 
 ## Invoering
 
@@ -44,9 +39,3 @@ Wanneer u aan deze reis met Aspose.Note voor Java begint, onthoud dan dat effici
 ## Tutorials voor taak- en Outlook-integratie
 ### [Outlook-taak ophalen in OneNote - Aspose.Note](./get-outlook-task/)
 Ontdek de kracht van Aspose.Note voor Java bij het moeiteloos extraheren van Outlook-taken uit OneNote. Volg onze stapsgewijze handleiding en verbeter uw documentverwerkingsmogelijkheden.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

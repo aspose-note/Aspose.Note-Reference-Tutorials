@@ -16,10 +16,6 @@ url: /tr/net/images/build-doc-insert-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote Belgesi Oluşturma ve Aspose.Note Kullanarak Resim Ekleme
 
 ## Giriş
@@ -184,10 +180,3 @@ C5: Aspose.Note belgelerini [buradan](https://reference.aspose.com/note/net/) in
 **Son Güncelleme:** 2026-04-06  
 **Test Edilen Sürüm:** Aspose.Note 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

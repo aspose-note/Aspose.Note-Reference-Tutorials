@@ -69,10 +69,6 @@ url: /tr/java/onenote-page-manipulation/push-current-page-version/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote sayfa sürümünü kaydetme – mevcut sayfa sürümünü OneNote'ta itme
 
 Bu öğreticide **OneNote sayfa sürümünü nasıl kaydedeceğinizi** Aspose.Note for Java kullanarak mevcut sayfa sürümünü iterek öğreneceksiniz. Uyumluluk için denetim izine, işbirliği düzenleme geçmişine veya güvenilir bir yedekleme stratejisine ihtiyacınız olsun, aşağıdaki adımlar bir OneNote dosyasını yükleme, geçmiş girişleri ekleme, sayfayı klonlama ve güncellenmiş sürümü programlı olarak kalıcı hâle getirme sürecini adım adım gösterir.
@@ -191,11 +187,3 @@ C: Topluluk desteği için [Aspose.Note forumunu](https://forum.aspose.com/c/not
 - [OneNote sayfa geçmişini Aspose.Note ile nasıl değiştirilir](/note/java/onenote-page-manipulation/modify-page-history/)
 - [OneNote Sayfa Arka Planını Değiştir – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Aspose Note Java: OneNote Belge Manipülasyonu](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/note-manipulation/conflict-page-resolution/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حل التعارضات في مستندات Aspose.Note
 
 ## مقدمة
@@ -106,9 +102,3 @@ doc.Save(dataDir + "ConflictPageManipulation_out.one", SaveFormat.One);
 ### س5: هل يدعم Aspose.Note ميزات التعاون في الوقت الفعلي؟
 
 ج5: يركز Aspose.Note بشكل أساسي على معالجة المستندات ولا يقدم ميزات التعاون في الوقت الحقيقي بشكل جاهز.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

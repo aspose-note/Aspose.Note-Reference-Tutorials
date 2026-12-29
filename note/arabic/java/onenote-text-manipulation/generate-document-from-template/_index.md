@@ -9,11 +9,6 @@ url: /ar/java/onenote-text-manipulation/generate-document-from-template/
 weight: 18
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند من قالب في OneNote - Aspose.Note
 
 ## المقدمة
@@ -138,10 +133,3 @@ Aspose.Note يدعم أساساً Java، ولكن هناك إصدارات متا
 **آخر تحديث:** 2026-03-08  
 **تم الاختبار مع:** Aspose.Note for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

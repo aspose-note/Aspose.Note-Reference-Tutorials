@@ -89,10 +89,6 @@ url: /ar/java/onenote-java-integration/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إرفاق OneNote بالمسار باستخدام Java
 
 ## مقدمة
@@ -283,14 +279,8 @@ dataDir = dataDir + "AttachFileByPath_out.one";
 doc.save(dataDir);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء دفتر OneNote – عمليات مع Aspose.Note for Java](/note/java/onenote-notebook-operations/)
 - [إنشاء مستند OneNote Java - إرفاق ملف وتعيين أيقونة](/note/java/onenote-java-integration/attach-file-and-set-icon/)
 - [كيفية حفظ دفتر OneNote إلى تدفق باستخدام Aspose.Note](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

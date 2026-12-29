@@ -68,10 +68,6 @@ url: /nl/java/onenote-document-saving/save-to-tiff-image-using-image-save-option
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe TIFF-bestandsgrootte te verkleinen bij het converteren van OneNote in Java
 
 ## Inleiding
@@ -265,10 +261,3 @@ Je hebt nu een complete **Java TIFF-conversietoolkit** die je in staat stelt **T
 - [Hoe OneNote-pagina-afbeelding (JPEG) te renderen met Save Format met Aspose.Note for Java](/note/java/onenote-document-saving/save-to-jpeg-image-using-save-format/)
 - [Aspose.Note for Java gebruiken om OneNote op te slaan als PNG met opties – Notitieboek converteren naar afbeelding](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
 - [Hoe OneNote exporteren als grijswaardenafbeelding – Aspose.Note](/note/java/onenote-document-saving/save-to-grayscale-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /vi/net/import/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm tệp PDF – Nhập vào OneNote với Aspose.Note
 
 ## Giới thiệu
@@ -160,8 +156,3 @@ A: Có, các tệp .one được tạo hoàn toàn tương thích với cả kh�
 - [Nhập tài liệu PDF vào Aspose.Note](/note/net/import/import-pdf-documents/)
 - [Chuyển đổi sổ tay sang PDF trong Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Thao tác tài liệu OneNote với Aspose.Note cho .NET](/note/net/loading-and-saving-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

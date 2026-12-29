@@ -88,10 +88,6 @@ url: /nl/java/onenote-document-manipulation/create-onenote-document-simple-rich-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paragraafstijl instellen bij het maken van een OneNote-document in Java
 
 ## Inleiding
@@ -296,11 +292,3 @@ Je hebt nu gezien hoe je **set paragraph style**, **outline‑element toevoegen*
 - [Hoe OneNote opslaan als PDF met Aspose.Note voor Java](/note/java/onenote-document-loading/load-save-format/)
 - [Leer OneNote converteren naar PDF met Aspose.Note met PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Standaard paragraafstijl instellen in OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ url: /de/java/onenote-notebook-operations/remove-child-node/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java delete onenote page – Kindknoten in OneNote-Notizbuch entfernen
 
 ## Einführung
@@ -194,11 +190,6 @@ In diesem Tutorial haben wir **how to java delete onenote page** — insbeso
 - [OneNote-Seitenanzahl mit Aspose.Note für Java ermitteln](/note/java/onenote-page-manipulation/get-page-count/)
 - [onenote zu pdf konvertieren – Notizbuch mit Aspose.Note zu PDF konvertieren](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 import java.io.IOException;
 
@@ -226,6 +217,3 @@ for (INotebookChildNode child : new List<>(notebook)) {
 dataDir = dataDir + "RemoveChildNodeFromOneNoteNotebook_out.onetoc2";
 notebook.save(dataDir);
 ```
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

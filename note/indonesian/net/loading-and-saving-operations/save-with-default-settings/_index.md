@@ -7,10 +7,6 @@ weight: 29
 url: /id/net/loading-and-saving-operations/save-with-default-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan dengan Pengaturan Default di Aspose.Note
 
 ## Perkenalan
@@ -92,9 +88,3 @@ A3: Tentu saja! Aspose.Note menawarkan fitur dan kinerja yang tangguh, sehingga 
 ### Q5: Dapatkah saya mencoba Aspose.Note sebelum membeli?
 
  A5: Ya, Anda dapat mengunduh uji coba gratis dari[situs web](https://releases.aspose.com/) untuk menjelajahi fitur Aspose.Note sebelum melakukan pembelian.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

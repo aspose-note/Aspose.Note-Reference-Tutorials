@@ -7,12 +7,7 @@ weight: 35
 url: /el/java/task-and-outlook-integration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενοποίηση εργασιών και Outlook
-
 
 ## Εισαγωγή
 
@@ -44,9 +39,3 @@ url: /el/java/task-and-outlook-integration/
 ## Οδηγίες ενοποίησης εργασιών και Outlook
 ### [Λάβετε το Outlook Task στο OneNote - Aspose.Note](./get-outlook-task/)
 Εξερευνήστε τη δύναμη του Aspose.Note για Java στην εξαγωγή εργασιών του Outlook από το OneNote χωρίς κόπο. Ακολουθήστε τον βήμα προς βήμα οδηγό μας και βελτιώστε τις δυνατότητες επεξεργασίας εγγράφων σας.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

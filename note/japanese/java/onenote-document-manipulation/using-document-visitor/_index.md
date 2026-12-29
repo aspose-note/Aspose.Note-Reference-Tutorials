@@ -44,10 +44,6 @@ url: /ja/java/onenote-document-manipulation/using-document-visitor/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java のビジターパターンで OneNote を txt に変換する方法
 
 ## クイック回答
@@ -181,10 +177,3 @@ Aspose.Note と **ビジターパターン（Java）** を適用することで�
 - [Document Visitor を使用して OneNote をテキストに変換し画像を抽出する - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [OneNote のすべてのテキストを抽出 - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
 - [OneNote ドキュメント走査のためのビジターパターン Java](/note/java/onenote-document-manipulation/using-document-visitor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

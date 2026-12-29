@@ -67,10 +67,6 @@ url: /pl/java/onenote-page-manipulation/get-information-about-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szczegóły strony Aspose Note – Samouczek Java dla OneNote
 
 ## Wprowadzenie
@@ -190,10 +186,3 @@ Ukończyłeś **aspose java tutorial**, który wyodrębnia szczegółowe **aspos
 - [Jak uzyskać czas ostatniej modyfikacji stron OneNote – Aspose.Note](/note/java/onenote-page-manipulation/get-revisions-of-pages/)
 - [Uzyskaj liczbę stron OneNote przy użyciu Aspose.Note dla Javy](/note/java/onenote-page-manipulation/get-page-count/)
 - [Wyodrębnij tekst ze strony w OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /th/java/onenote-document-manipulation/create-onenote-document-formatted-ri
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก onenote เป็น pdf ใน Java ด้วย Aspose.Note
 
 ## บทนำ
@@ -241,10 +237,3 @@ A: รองรับ PDF, HTML, PNG, JPEG, และรูปแบบการ
 - [เรียนรู้การแปลง OneNote เป็น PDF ด้วย Aspose.Note โดยใช้ PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [บันทึก OneNote PDF ไปยัง Stream - Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
 - [บันทึก PDF ของหน้าที่ระบุใน OneNote - Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,10 +12,6 @@ keywords:
   - Outlook task extraction
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Outlook Task in OneNote - Aspose.Note
 
 ## Introduction
@@ -130,10 +126,3 @@ A: You can find sample OneNote documents in the Aspose.Note documentation [htt
 **Last Updated:** 2026-04-01  
 **Tested With:** Aspose.Note for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

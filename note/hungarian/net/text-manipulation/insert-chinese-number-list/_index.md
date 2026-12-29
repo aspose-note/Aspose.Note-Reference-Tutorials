@@ -7,10 +7,6 @@ weight: 20
 url: /hu/net/text-manipulation/insert-chinese-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szúrja be a kínai számlistát az Aspose.Note szövegbe
 
 ## Bevezetés
@@ -97,9 +93,3 @@ V: Fedezze fel az átfogó[Aspose.Note dokumentáció](https://reference.aspose.
  V: Szerezzen ideiglenes engedélyt[itt](https://purchase.aspose.com/temporary-license/).
 ### K: Hol kérhetek segítséget vagy vitathatom meg az Aspose.Note-tal kapcsolatos kérdéseket?
  V: Látogassa meg a[Aspose.Note támogatási fórum](https://forum.aspose.com/c/note/28) közösségi támogatásért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

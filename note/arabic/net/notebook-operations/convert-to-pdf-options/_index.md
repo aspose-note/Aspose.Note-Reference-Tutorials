@@ -7,10 +7,6 @@ weight: 16
 url: /ar/net/notebook-operations/convert-to-pdf-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قم بتحويل دفاتر الملاحظات إلى PDF باستخدام الخيارات الموجودة في Aspose Note .NET
 
 ## مقدمة
@@ -108,9 +104,3 @@ Console.WriteLine("\nNoteBook document converted to pdf successfully with save o
 ### س5: كيف يمكنني الحصول على الدعم الفني لـ Aspose.Note لـ .NET؟
 
  ج5: يمكنك الحصول على الدعم الفني لـ Aspose.Note لـ .NET من خلال زيارة الموقع[منتدى Aspose.Note](https://forum.aspose.com/c/note/28) أو الاتصال بفريق دعم Aspose مباشرة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /ru/net/tag-management/reporting-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отчетность с помощью тегов в Aspose.Note
 
 ## Введение
@@ -139,9 +135,3 @@ public static void GenerateReport_ItemsRelatedToSpecifiedProject()
 ## Вопрос 5: Могу ли я настроить критерии отчетности в Aspose.Note для .NET?
 
 О5: Да, вы можете адаптировать критерии отчетности в соответствии с вашими конкретными требованиями, используя предоставленные API и примеры.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

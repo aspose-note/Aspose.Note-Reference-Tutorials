@@ -65,10 +65,6 @@ url: /hu/net/loading-and-saving-operations/create-onenote-doc-save-to-html/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote mentése HTML-ként az Aspose.Note segítségével
 
 ## Bevezetés
@@ -313,11 +309,3 @@ public static void SaveAsHTMLToMemoryStreamWithCallBacksToSaveResources()
 - [OneNote dokumentum betöltése az Aspose.Note-ban](/note/net/loading-and-saving-operations/load-onenote-document/)
 - [Jegyzetfüzetek konvertálása PDF‑be az Aspose Note .NET-ben](/note/net/notebook-operations/convert-to-pdf/)
 - [Aspose.Note for .NET hiperhivatkozás és OneNote integráció](/note/net/hyperlinks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

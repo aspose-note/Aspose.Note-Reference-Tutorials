@@ -7,10 +7,6 @@ weight: 31
 url: /es/net/loading-and-saving-operations/user-saving-callbacks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Devoluciones de llamada para guardar al usuario en Aspose.Note
 
 ## Introducción
@@ -124,9 +120,3 @@ R4: Si bien estas devoluciones de llamada ofrecen flexibilidad, asegúrese de qu
 ### P5: ¿Puedo cambiar dinámicamente el comportamiento de guardado según la entrada del usuario u otras condiciones?
 
 R5: Sí, puede incorporar lógica condicional dentro de los métodos de devolución de llamada para ajustar el comportamiento de guardado dinámicamente en función de varios factores.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

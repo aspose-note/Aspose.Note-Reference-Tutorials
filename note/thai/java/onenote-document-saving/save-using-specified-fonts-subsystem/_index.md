@@ -70,10 +70,6 @@ url: /th/java/onenote-document-saving/save-using-specified-fonts-subsystem/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก OneNote เป็น PDF ด้วยระบบฟอนต์ PDF เริ่มต้น
 
 ## บทนำ
@@ -264,10 +260,3 @@ A: ใช่, คุณสามารถดาวน์โหลดเวอร
 - [แปลง OneNote เป็น PDF ด้วยการตั้งค่าหน้าใน Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [บันทึก PDF ของหน้าที่ระบุใน OneNote – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [ขนาดฟอนต์เริ่มต้น onenote – ตั้งค่าสไตล์ย่อหน้าเริ่มต้นใน OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

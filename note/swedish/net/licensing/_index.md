@@ -14,10 +14,6 @@ url: /sv/net/licensing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Behärska Aspose.Note-licensiering för OneNote-integration
 
 ## Introduktion
@@ -98,10 +94,3 @@ A: Anropa `License.SetMeteredLicenseUsage(0)` efter att ha validerat din fakture
 **Senast uppdaterad:** 2026-05-05  
 **Testat med:** Aspose.Note 24.11 for .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

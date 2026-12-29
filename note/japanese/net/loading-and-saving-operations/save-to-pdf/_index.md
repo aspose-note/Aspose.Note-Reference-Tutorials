@@ -7,10 +7,6 @@ weight: 26
 url: /ja/net/loading-and-saving-operations/save-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note で PDF に保存
 
 ## 導入
@@ -39,7 +35,6 @@ using Aspose.Note.Saving;
 前提条件を満たし、名前空間をインポートしたので、さまざまなページ レイアウトでドキュメントを PDF に保存してみましょう。
 
 ## ステップ 1: レターページ設定を使用して PDF に保存する
-
 
 ```csharp
 public static void SaveToPdfUsingLetterPageSettings()
@@ -116,9 +111,3 @@ A3: はい、無料トライアルを利用して Aspose.Note を探索できま
 ### Q5: さらにサポートが必要ですか?
 
  A5: お気軽に質問したり、Aspose.Note フォーラムでサポートを求めたりしてください。[ここ](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

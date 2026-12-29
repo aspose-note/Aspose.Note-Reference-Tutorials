@@ -65,10 +65,6 @@ url: /id/java/onenote-document-loading/load-onenote-2007/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memuat dokumen OneNote 2007 di Java
 
 ## Pendahuluan
@@ -201,10 +197,3 @@ A: Lisensi sementara disediakan melalui halaman lisensi sementara Aspose di situ
 - [Konversi OneNote ke Teks dan Ekstrak Gambar menggunakan Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [Cara Mengekspor Halaman OneNote ke Gambar PNG di Java menggunakan Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Buat Objek Notebook Java – Muat File OneNote dengan Opsi - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

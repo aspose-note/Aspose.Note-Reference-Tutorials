@@ -10,10 +10,6 @@ url: /pl/java/onenote-text-manipulation/get-list-properties/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić właściwości listy w OneNote - Aspose.Note
 
 ## Introduction
@@ -142,10 +138,3 @@ O: Produkt możesz zakupić **[tutaj](https://purchase.aspose.com/buy)**, aby od
 **Ostatnia aktualizacja:** 2026-03-08  
 **Testowano z:** Aspose.Note for Java (najnowsze wydanie)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

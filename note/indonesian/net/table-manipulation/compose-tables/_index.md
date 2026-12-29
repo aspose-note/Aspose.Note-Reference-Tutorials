@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/table-manipulation/compose-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Tabel dengan Aspose.Note
 
 ## Perkenalan
@@ -176,9 +172,3 @@ A4: Ya, Anda dapat mengisi tabel secara dinamis dengan mengambil data dari datab
 ### Q5: Apakah dukungan teknis tersedia untuk pengguna Aspose.Note?
    
 A5: Ya, Aspose menyediakan dukungan teknis yang komprehensif melalui forum dan saluran dukungan khusus mereka.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /nl/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF importeren in OneNote met Aspose.Note
 
 Welkom bij het Aspose.Note tutorialhub waar we je laten zien **hoe je PDF in OneNote kunt importeren** en vervolgens volledig gebruik kunt maken van de rijke functionaliteit van OneNote. Of je nu een .NET desktopapplicatie of een Java webservice bouwt, deze stap‑voor‑stap‑gidsen helpen je bij het stroomlijnen van documentverwerking, van licenties en beeldverwerking tot het afdrukken van OneNote‑documenten en het beheren van tags. Aan het einde van deze walkthrough weet je precies hoe je PDF's in OneNote kunt brengen, hyperlinks kunt maken, tabellen kunt bouwen en zelfs Outlook‑taken kunt integreren — zonder je ontwikkelomgeving te verlaten.
@@ -88,9 +84,8 @@ De `ImportPdf`‑methode biedt een eenvoudige manier om een PDF in OneNote te br
 - **Outlook‑taakintegratie in OneNote:** Converteer getagde items naar Outlook‑taken voor opvolging.
 
 ## Aspose.Note voor .NET‑tutorials
-{{% alert color="primary" %}}
-Begin aan een transformatieve reis met Aspose.Note voor .NET, waar uitgebreide tutorials je benadering van OneNote‑documentmanipulatie opnieuw definiëren. Van licentie‑intriciteiten tot briljante beeldverwerking, verken stap‑voor‑stap‑gidsen die je .NET‑applicaties versterken. Verhoog je vaardigheden in bijlagen, hyperlinks en tekstmanipulatie, en ontgrendel het volledige potentieel van Aspose.Note voor naadloze documentontwikkeling. Ontketen de kracht van precieze tabelcreatie, efficiënte PDF‑importen en meesterlijke tag‑beheer. Print je OneNote‑creaties met aanpassingsopties, en duik moeiteloos in laden, opslaan en notitieblok‑bewerkingen. Met Aspose.Note revolutioneer je je documentmanipulatie‑ervaring, één tutorial tegelijk.
-{{% /alert %}}
+> [!NOTE]
+> Begin aan een transformatieve reis met Aspose.Note voor .NET, waar uitgebreide tutorials je benadering van OneNote‑documentmanipulatie opnieuw definiëren. Van licentie‑intriciteiten tot briljante beeldverwerking, verken stap‑voor‑stap‑gidsen die je .NET‑applicaties versterken. Verhoog je vaardigheden in bijlagen, hyperlinks en tekstmanipulatie, en ontgrendel het volledige potentieel van Aspose.Note voor naadloze documentontwikkeling. Ontketen de kracht van precieze tabelcreatie, efficiënte PDF‑importen en meesterlijke tag‑beheer. Print je OneNote‑creaties met aanpassingsopties, en duik moeiteloos in laden, opslaan en notitieblok‑bewerkingen. Met Aspose.Note revolutioneer je je documentmanipulatie‑ervaring, één tutorial tegelijk.
 
 Dit zijn links naar enkele nuttige bronnen:
  
@@ -108,9 +103,8 @@ Dit zijn links naar enkele nuttige bronnen:
 - [Tekst manipulatie](./net/text-manipulation/)
 
 ## Aspose.Note voor Java‑tutorials
-{{% alert color="primary" %}}
-Begin aan een transformatieve reis met Aspose.Note voor Java‑tutorials, ontworpen om je OneNote‑ervaring te verbeteren en Java‑ontwikkeling te stroomlijnen. Duik in uitgebreide gidsen die Java‑integratie, documentmanipulatie, hyperlinks, afbeeldingen, licenties, prestatie‑optimalisatie, documentopslag, notitieblok‑bewerkingen, paginamanipulatie, afdrukken, stijlen, tabelmanipulatie, tag‑bewerkingen, tekstmanipulatie en Outlook‑integratie behandelen. Ontketen het volledige potentieel van Aspose.Note, verbeter je documentverwerkingsmogelijkheden en beheer de kunst van efficiënte Java‑ontwikkeling. 
-{{% /alert %}}
+> [!NOTE]
+> Begin aan een transformatieve reis met Aspose.Note voor Java‑tutorials, ontworpen om je OneNote‑ervaring te verbeteren en Java‑ontwikkeling te stroomlijnen. Duik in uitgebreide gidsen die Java‑integratie, documentmanipulatie, hyperlinks, afbeeldingen, licenties, prestatie‑optimalisatie, documentopslag, notitieblok‑bewerkingen, paginamanipulatie, afdrukken, stijlen, tabelmanipulatie, tag‑bewerkingen, tekstmanipulatie en Outlook‑integratie behandelen. Ontketen het volledige potentieel van Aspose.Note, verbeter je documentverwerkingsmogelijkheden en beheer de kunst van efficiënte Java‑ontwikkeling. 
 
 Dit zijn links naar enkele nuttige bronnen:
  
@@ -153,9 +147,3 @@ A: Verwerk de PDF in delen (bijv. één pagina per keer) en maak tussenliggende 
 **Last Updated:** 2026-06-30  
 **Tested With:** Aspose.Note 26.4 for .NET & Java  
 **Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

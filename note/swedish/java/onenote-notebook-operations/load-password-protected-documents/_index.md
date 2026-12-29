@@ -13,10 +13,6 @@ url: /sv/java/onenote-notebook-operations/load-password-protected-documents/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs in lösenordsskyddade OneNote-dokument
 
 I den här handledningen kommer du att upptäcka **hur man läser in lösenordsskyddade onenote**-filer programatiskt med Aspose.Note för Java. Oavsett om du bygger ett migrationsverktyg, en rapporteringsmotor eller en säker dokumentvisare, gör möjligheten att öppna krypterade OneNote‑sektioner att du kan hålla data konfidentiell samtidigt som du får full åtkomst till blockbokens innehåll.
@@ -108,10 +104,3 @@ Genom att följa stegen ovan har du nu en solid grund för att läsa in lösenor
 **Senast uppdaterad:** 2026-04-24  
 **Testat med:** Aspose.Note 26.4 for Java  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

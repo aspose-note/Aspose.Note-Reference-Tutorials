@@ -15,10 +15,6 @@ url: /hu/net/attachments/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote dokumentum létrehozása és fájl csatolása útvonal alapján az Aspose.Note segítségével
 
 ## Bevezetés
@@ -181,10 +177,3 @@ A5: Támogatást az Aspose.Note közösségi fórumokon kaphat [itt](https://for
 **Utolsó frissítés:** 2026-04-01  
 **Tesztelt verzió:** Aspose.Note 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

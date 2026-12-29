@@ -14,10 +14,6 @@ url: /de/net/images/image-alternative-text/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Alt-Text zu Bildern in Aspose.Note hinzufügt
 
 ## Einführung
@@ -153,10 +149,3 @@ Das Hinzufügen von Alt-Text zu Bildern ist ein kleiner Schritt, der einen groß
 **Zuletzt aktualisiert:** 2026-04-09  
 **Getestet mit:** Aspose.Note 24.11 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

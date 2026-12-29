@@ -40,10 +40,6 @@ url: /vi/java/onenote-styles/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tùy Chỉnh Kiểu Dáng OneNote với Aspose.Note cho Java
 
 Trong hướng dẫn này, bạn sẽ khám phá **cách tùy chỉnh OneNote** một cách lập trình bằng Aspose.Note cho Java. Chúng tôi sẽ hướng dẫn cách thay đổi màu phông chữ, điều chỉnh kích thước phông chữ, áp dụng tô sáng và đặt kiểu đoạn mặc định để sổ ghi chú của bạn trông chính xác như mong muốn. Dù bạn đang xây dựng một ứng dụng ghi chú hay tự động tạo báo cáo, những kỹ thuật này cho phép bạn kiểm soát chi tiết nội dung OneNote.
@@ -162,8 +158,3 @@ Bạn đã có một hướng dẫn hoàn chỉnh, sẵn sàng cho môi trườn
 - [Đặt Kiểu Đoạn Mặc Định trong OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [Thay đổi Kiểu Văn bản trong OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Đặt Kiểu Đoạn Khi Tạo Tài liệu OneNote trong Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

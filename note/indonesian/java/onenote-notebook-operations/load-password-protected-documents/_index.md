@@ -14,10 +14,6 @@ url: /id/java/onenote-notebook-operations/load-password-protected-documents/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat Dokumen OneNote yang Dilindungi Kata Sandi
 
 Dalam tutorial ini Anda akan menemukan **cara memuat file onenote yang dilindungi kata sandi** secara programatis dengan Aspose.Note untuk Java. Baik Anda sedang membangun alat migrasi, mesin pelaporan, atau penampil dokumen yang aman, kemampuan membuka bagian OneNote yang terenkripsi memungkinkan Anda menjaga kerahasiaan data sekaligus memberikan akses penuh ke konten notebook.
@@ -108,10 +104,3 @@ Dengan mengikuti langkah-langkah di atas, Anda kini memiliki dasar yang kuat unt
 **Terakhir Diperbarui:** 2026-04-24  
 **Diuji Dengan:** Aspose.Note 26.4 untuk Java  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

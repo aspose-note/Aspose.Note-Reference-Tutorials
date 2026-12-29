@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/import/import-pdf-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note में PDF दस्तावेज़ आयात करें
 
 ## परिचय
@@ -157,9 +153,3 @@ A4: हाँ, Aspose.Note .NET कोर के साथ संगत है, 
 ### Q5: मुझे अतिरिक्त सहायता या संसाधन कहां मिल सकते हैं?
 
  A5: अतिरिक्त सहायता, दस्तावेज़ीकरण, या सामुदायिक सहायता के लिए, पर जाएँ[Aspose.नोट फोरम](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

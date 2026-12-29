@@ -15,10 +15,6 @@ url: /hi/net/images/insert-image-hyperlink/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note में छवियों में हाइपरलिंक कैसे जोड़ें
 
 ## परिचय
@@ -134,10 +130,3 @@ A: आप Aspose.Note for .NET के लिए समर्थन [Aspose.Note 
 **अंतिम अपडेट:** 2026-04-09  
 **परीक्षित संस्करण:** Aspose.Note 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

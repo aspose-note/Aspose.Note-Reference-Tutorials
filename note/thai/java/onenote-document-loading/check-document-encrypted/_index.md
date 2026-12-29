@@ -49,10 +49,6 @@ url: /th/java/onenote-document-loading/check-document-encrypted/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบว่าเอกสาร OneNote ถูกเข้ารหัสหรือไม่ – Java  
 
 ## บทนำ  
@@ -187,18 +183,12 @@ public static void CheckIfDocumentFromFileIsEncrypted() throws IOException {
 **ทดสอบกับ:** Aspose.Note 26.4 for Java  
 **ผู้เขียน:** Aspose  
 
-
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้างเอกสาร OneNote – โหลดโน้ตบุ๊กด้วย Aspose.Note](/note/java/onenote-notebook-operations/loading-notebook/)
 - [ป้องกันรหัสผ่าน onenote ด้วย Aspose.Note for Java](/note/java/onenote-notebook-operations/write-password-protected-document/)
 - [รับข้อมูลรูปแบบไฟล์ Aspose Note จาก OneNote ด้วย Java](/note/java/onenote-document-loading/get-file-format-info/)
 
-
-
-
-
 ```java
 import com.aspose.note.Document;
 import com.aspose.note.LoadOptions;
@@ -214,10 +204,3 @@ import java.io.FileInputStream;
 import java.io.IOException;
 import java.nio.file.Paths;
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

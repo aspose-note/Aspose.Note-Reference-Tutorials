@@ -70,10 +70,6 @@ url: /hu/java/onenote-document-loading/load-pdf-save-options/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote konvertálása PDF-be az Aspose.Note és a PdfSaveOptions használatával
 
 ## Bevezetés
@@ -196,10 +192,3 @@ A: Az Aspose közösségi fórum nagyszerű hely kérdések feltevésére: [Aspo
 - [OneNote konvertálása PDF-be oldalbeállítások használatával az Aspose.Note for Java segítségével](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [OneNote konvertálása PDF-be opciókkal – Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [Aspose.Note for Java használata OneNote PNG‑ként mentéséhez opciókkal – Jegyzetfüzet konvertálása képpé](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

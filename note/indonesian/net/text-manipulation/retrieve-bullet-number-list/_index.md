@@ -7,10 +7,6 @@ weight: 23
 url: /id/net/text-manipulation/retrieve-bullet-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ambil Daftar Poin atau Nomor di Teks Aspose.Note
 
 ## Perkenalan
@@ -93,9 +89,3 @@ Ya, Aspose.Note mendukung berbagai format OneNote, memastikan kompatibilitas den
 Anda dapat menjelajahi dan mencari bantuan di[Aspose.Catatan forum](https://forum.aspose.com/c/note/28) untuk pertanyaan atau masalah apa pun yang mungkin Anda temui.
 ### Apakah ada versi uji coba gratis Aspose.Note untuk .NET?
  Ya, Anda dapat mengakses Aspose.Note versi uji coba gratis untuk .NET[Di Sini](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

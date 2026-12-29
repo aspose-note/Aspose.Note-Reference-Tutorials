@@ -62,10 +62,6 @@ url: /nl/net/loading-and-saving-operations/save-doc-to-onenote-format/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een OneNote-bestand programmatisch met Aspose.Note
 
 ## Introductie
@@ -169,11 +165,3 @@ doc.Save(dataDir + outputFile);
 - [Rich Text-document maken met Aspose.Note voor .NET](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
 - [OneNote-document maken & bestand bijvoegen via pad met Aspose.Note API](/note/net/attachments/attach-file-by-path/)
 - [OneNote-document maken en afbeelding invoegen met Aspose.Note](/note/net/images/build-doc-insert-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

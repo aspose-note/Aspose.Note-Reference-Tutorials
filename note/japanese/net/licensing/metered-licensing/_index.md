@@ -49,10 +49,6 @@ url: /ja/net/licensing/metered-licensing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note でメーター制ライセンスを使用してドキュメントを PDF として保存する
 
 ## はじめに
@@ -166,10 +162,3 @@ Console.WriteLine($"Consumption quantity before operation: {Metered.GetConsumpti
 - [Aspose.Note のメーター制ライセンス](/note/net/licensing/metered-licensing/)
 - [Aspose.Note で PDF に保存](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [Aspose Note .NET でノートブックを PDF に変換](/note/net/notebook-operations/convert-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

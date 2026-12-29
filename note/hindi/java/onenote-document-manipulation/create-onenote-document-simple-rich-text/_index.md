@@ -88,10 +88,6 @@ url: /hi/java/onenote-document-manipulation/create-onenote-document-simple-rich-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में OneNote दस्तावेज़ बनाते समय पैराग्राफ शैली सेट करें
 
 ## परिचय
@@ -287,10 +283,3 @@ doc.save(dataDir + "CreateOneNoteDocumentWithSimpleRichText_out.pdf", SaveFormat
 - [Aspose.Note for Java के साथ OneNote को PDF के रूप में सहेजें](/note/java/onenote-document-loading/load-save-format/)
 - [Aspose.Note के साथ PdfSaveOptions का उपयोग करके OneNote को PDF में बदलना सीखें](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [OneNote में डिफ़ॉल्ट पैराग्राफ शैली सेट करें - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

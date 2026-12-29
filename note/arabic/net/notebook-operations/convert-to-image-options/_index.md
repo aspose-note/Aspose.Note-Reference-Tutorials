@@ -7,10 +7,6 @@ weight: 13
 url: /ar/net/notebook-operations/convert-to-image-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل دفاتر الملاحظات إلى صورة باستخدام الخيارات في Aspose Note .NET
 
 ## مقدمة
@@ -101,9 +97,3 @@ A3: لا يفرض Aspose.Note for .NET قيودًا محددة على حجم د�
 ### س5: هل يدعم Aspose.Note for .NET تنسيقات الصور الأخرى إلى جانب PNG؟
 
 ج5: نعم، يدعم Aspose.Note for .NET العديد من تنسيقات الصور، بما في ذلك JPEG، وBMP، وGIF، وTIFF.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

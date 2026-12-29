@@ -7,10 +7,6 @@ weight: 18
 url: /it/net/note-manipulation/roll-back-document-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rollback delle revisioni nei documenti Aspose.Note
 
 ## introduzione
@@ -105,9 +101,3 @@ R4: Sì, puoi integrare la funzionalità di rollback nelle tue applicazioni e au
 ### Q5: Aspose.Note fornisce supporto in caso di problemi durante il processo di rollback?
 
  R5: Sì, Aspose fornisce supporto dedicato attraverso i propri forum. Puoi visitare il[Forum Aspose.Note](https://forum.aspose.com/c/note/28) per assistenza.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 22
 url: /zh/net/text-manipulation/replace-text-particular-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Note 中替换特定页面上的文本
 
 ## 介绍
@@ -88,9 +84,3 @@ Console.WriteLine("\nText replaced successfully on a particular page.\nFile save
 您可以使用 try-catch 块来实现错误处理，以管理过程中可能发生的异常。
 ### 问：是否有 Aspose.Note 支持的社区论坛？
 是的，您可以在以下网站上寻求帮助并分享您的经验[Aspose.Note 论坛](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

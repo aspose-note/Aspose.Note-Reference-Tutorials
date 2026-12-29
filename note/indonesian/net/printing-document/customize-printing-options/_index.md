@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/printing-document/customize-printing-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Pencetakan dengan Aspose.Note Opsi Cetak
 
 ## Perkenalan
@@ -101,9 +97,3 @@ A4: Aspose.Note mendukung pencetakan ke berbagai printer yang kompatibel dengan 
 ### Q5: Bisakah saya mengotomatiskan tugas pencetakan menggunakan Aspose.Note?
 
 A5: Ya, Aspose.Note memungkinkan pengembang untuk mengotomatiskan tugas pencetakan dengan mengintegrasikan opsi pencetakan ke dalam aplikasi .NET mereka.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

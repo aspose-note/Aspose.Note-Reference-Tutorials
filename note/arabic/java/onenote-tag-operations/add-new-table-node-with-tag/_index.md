@@ -51,10 +51,6 @@ url: /ar/java/onenote-tag-operations/add-new-table-node-with-tag/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ OneNote كملف PDF وإدراج صف جدول في Java
 
 ## مقدمة
@@ -180,13 +176,6 @@ weight: 11
 **تم الاختبار باستخدام:** Aspose.Note for Java 24.12  
 **المؤلف:** Aspose
 
-
-
-
-
-
-
-
 ```java
 import java.io.IOException;
 import com.aspose.note.Document;
@@ -261,11 +250,3 @@ doc.save(dataDir + "AddNewTableNodeWithTag_out.pdf", SaveFormat.Pdf);
 - [كيفية حفظ OneNote كملف PDF باستخدام Aspose.Note for Java](/note/java/onenote-document-loading/load-save-format/)
 - [إضافة علامة إلى صورة في OneNote باستخدام Aspose.Note – Java](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
 - [حفظ OneNote كملف PDF واستبدال النص في جميع الصفحات – Aspose.Note](/note/java/onenote-text-manipulation/replace-text-on-all-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

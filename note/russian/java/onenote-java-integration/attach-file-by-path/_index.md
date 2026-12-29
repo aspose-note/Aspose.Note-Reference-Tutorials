@@ -91,10 +91,6 @@ url: /ru/java/onenote-java-integration/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как прикрепить OneNote по пути с помощью Java
 
 ## Введение
@@ -283,15 +279,8 @@ dataDir = dataDir + "AttachFileByPath_out.one";
 doc.save(dataDir);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие учебники
 
 - [Создать блокнот OneNote – операции с Aspose.Note для Java](/note/java/onenote-notebook-operations/)
 - [Создать документ OneNote Java - прикрепить файл и установить значок](/note/java/onenote-java-integration/attach-file-and-set-icon/)
 - [Как сохранить блокнот OneNote в поток с Aspose.Note](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

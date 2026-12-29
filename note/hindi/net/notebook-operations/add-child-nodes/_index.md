@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/notebook-operations/add-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET में चाइल्ड नोड्स जोड़ें
 
 ## परिचय
@@ -95,9 +91,3 @@ notebook.Save(dataDir);
 ### Q5: क्या .NET के लिए Aspose.Note दस्तावेज़ीकरण के साथ आता है?
 
  A5: हाँ, आप विस्तृत दस्तावेज़ पा सकते हैं[यहाँ](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

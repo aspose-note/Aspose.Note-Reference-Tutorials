@@ -7,10 +7,6 @@ weight: 13
 url: /sv/net/notebook-operations/convert-to-image-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera anteckningsböcker till bild med alternativ i Aspose Note .NET
 
 ## Introduktion
@@ -101,9 +97,3 @@ S4: Ja, Aspose.Note för .NET tillhandahåller olika alternativ för att anpassa
 ### F5: Stöder Aspose.Note för .NET andra bildformat än PNG?
 
 S5: Ja, Aspose.Note för .NET stöder flera bildformat, inklusive JPEG, BMP, GIF och TIFF.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

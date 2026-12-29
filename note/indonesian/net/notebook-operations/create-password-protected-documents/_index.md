@@ -7,10 +7,6 @@ weight: 18
 url: /id/net/notebook-operations/create-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen yang Dilindungi Kata Sandi di Aspose Note .NET
 
 ## Perkenalan
@@ -82,9 +78,3 @@ A4: Ya, Aspose.Note untuk .NET mendukung algoritma enkripsi yang kuat untuk mema
 ### Q5: Dapatkah saya mengintegrasikan pembuatan dokumen yang dilindungi kata sandi ke dalam aplikasi .NET saya dengan mudah?
 
 A5: Tentu saja! Aspose.Note untuk .NET menyediakan API yang sederhana dan intuitif, memungkinkan integrasi pembuatan dokumen yang dilindungi kata sandi ke dalam aplikasi .NET Anda.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

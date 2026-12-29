@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/notebook-operations/add-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавьте дочерние узлы в Aspose Note .NET
 
 ## Введение
@@ -95,9 +91,3 @@ notebook.Save(dataDir);
 ### Вопрос 5: Поставляется ли Aspose.Note для .NET с документацией?
 
  A5: Да, вы можете найти подробную документацию.[здесь](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

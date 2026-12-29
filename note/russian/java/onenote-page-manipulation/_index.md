@@ -51,10 +51,6 @@ url: /ru/java/onenote-page-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Манипуляция страницами OneNote
 
 ## Введение
@@ -153,15 +149,8 @@ Learn how to manage page revisions in OneNote documents using Aspose.Note for Ja
 **Тестировано с:** Aspose.Note for Java (latest)  
 **Автор:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Стратегия разрешения конфликтов для страниц OneNote — Aspose.Note](/note/java/onenote-page-manipulation/conflict-page-manipulation/)
 - [Изменить фон страницы OneNote — Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Aspose Java Tutorial - Получить информацию о страницах в OneNote — Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

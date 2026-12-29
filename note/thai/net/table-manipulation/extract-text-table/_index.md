@@ -7,10 +7,6 @@ weight: 15
 url: /th/net/table-manipulation/extract-text-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกข้อความจากตารางใน Aspose.Note
 
 ## การแนะนำ
@@ -105,9 +101,3 @@ A3: แน่นอน คุณสามารถจัดการข้อค
 ### คำถามที่ 5: ฉันจะหาแหล่งข้อมูลเพิ่มเติมและการสนับสนุนสำหรับ Aspose.Note ได้ที่ไหน
 
  A5: คุณสามารถค้นหาเอกสารประกอบ บทช่วยสอน และฟอรัมการสนับสนุนที่ครอบคลุมได้ที่[ฟอรั่ม Aspose.Note](https://forum.aspose.com/c/note/28)ช่วยให้คุณสามารถสำรวจและแก้ไขข้อสงสัยหรือปัญหาใดๆ ที่คุณพบในระหว่างการพัฒนา
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

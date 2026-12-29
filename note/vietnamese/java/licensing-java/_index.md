@@ -63,10 +63,6 @@ url: /vi/java/licensing-java/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Giám sát tín dụng thời gian thực với Aspose.Note cho Java
 
 ## Giới thiệu
@@ -177,11 +173,3 @@ A: Không. Việc xác thực tín dụng yêu cầu một cuộc gọi trực t
 - [Chuyển đổi OneNote sang PDF và Quản lý giấy phép đo lường trong Java](/note/java/licensing-java/manage-metered-license/)
 - [Tải tệp OneNote bằng Java: Sử dụng Aspose.Note để tải tài liệu OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [Chuyển đổi OneNote sang PDF bằng Cài đặt Trang với Aspose.Note cho Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

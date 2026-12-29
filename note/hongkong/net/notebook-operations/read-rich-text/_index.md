@@ -7,10 +7,6 @@ weight: 23
 url: /zh-hant/net/notebook-operations/read-rich-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose Note .NET 中讀取富文本
 
 ## 介紹
@@ -103,9 +99,3 @@ A1：是的，Aspose.Note for .NET 可讓您以程式設計方式建立、編輯
 ### Q5：在哪裡可以找到 Aspose.Note for .NET 的詳細文件？
 
  A5：您可以在下列位置找到 Aspose.Note for .NET 的綜合文件：[參考頁](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 23
 url: /zh/net/text-manipulation/retrieve-bullet-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检索 Aspose.Note 文本中的项目符号或编号列表
 
 ## 介绍
@@ -93,9 +89,3 @@ Aspose.Note 主要支持 .NET，但该库还有针对不同平台和语言量身
 您可以探索并寻求帮助[Aspose.Note 论坛](https://forum.aspose.com/c/note/28)对于您可能遇到的任何疑问或问题。
 ### Aspose.Note for .NET 有免费试用版吗？
 是的，您可以访问 Aspose.Note for .NET 的免费试用版[这里](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

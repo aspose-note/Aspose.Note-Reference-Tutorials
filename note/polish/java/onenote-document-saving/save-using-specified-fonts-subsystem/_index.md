@@ -73,10 +73,6 @@ url: /pl/java/onenote-document-saving/save-using-specified-fonts-subsystem/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz OneNote jako PDF przy użyciu domyślnego podsystemu czcionek PDF
 
 ## Wprowadzenie
@@ -264,10 +260,3 @@ W tym samouczku nauczyliśmy się, jak **zapisz OneNote jako PDF** kontrolując 
 - [Konwertuj OneNote do PDF przy użyciu ustawień strony z Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Zapisz wybrane strony PDF w OneNote – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [domyślny rozmiar czcionki onenote – Ustaw domyślny styl akapitu w OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

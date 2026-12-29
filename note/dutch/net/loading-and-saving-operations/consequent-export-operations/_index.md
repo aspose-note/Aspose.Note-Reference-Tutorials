@@ -70,10 +70,6 @@ url: /nl/net/loading-and-saving-operations/consequent-export-operations/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OneNote opslaan als PDF met Aspose.Note
 
 ## Inleiding
@@ -205,11 +201,3 @@ A: Visit the Aspose.Note [documentation](https://docs.aspose.com/note/net/) and 
 - [Opslaan als PDF in Aspose.Note](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [Bereik van pagina's opslaan als PDF in Aspose.Note](/note/net/loading-and-saving-operations/save-range-pages-as-pdf/)
 - [Notitieboeken converteren naar PDF in Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

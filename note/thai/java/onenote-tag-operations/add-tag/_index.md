@@ -47,10 +47,6 @@ url: /th/java/onenote-tag-operations/add-tag/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มแท็ก OneNote และสร้างโครงร่างใน OneNote
 
 ## บทนำ
@@ -201,11 +197,3 @@ PDF ที่ได้จะคงลำดับชั้นของโคร�
 - [เพิ่มแท็กใน OneNote – สร้างเอกสาร OneNote ที่มีแท็กด้วย Aspose.Note](/note/java/onenote-tag-operations/)
 - [วิธีสร้างเอกสาร OneNote - เพิ่มโหนดข้อความพร้อมแท็กโดยใช้ Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [สร้างเทมเพลตบันทึกการประชุมด้วย Aspose.Note for Java – สร้างโครงร่างใน OneNote](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

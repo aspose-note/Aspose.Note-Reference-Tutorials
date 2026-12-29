@@ -48,10 +48,6 @@ url: /zh-hant/java/onenote-tag-operations/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 OneNote 中新增標籤 – 建立已標籤的 OneNote 文件
 
 ## 簡介
@@ -172,15 +168,8 @@ A: 取得該節點的標籤集合，移除不需要的標籤，然後儲存文�
 **測試環境：** Aspose.Note for Java (latest)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [在 OneNote 中新增標籤 - Aspose.Note](/note/java/onenote-tag-operations/add-tag/)
 - [在 OneNote 中新增帶標籤的文字節點 - Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [在 OneNote 中為圖片新增標籤 - Aspose.Note – Java](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

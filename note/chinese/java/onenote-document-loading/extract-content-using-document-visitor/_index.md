@@ -69,10 +69,6 @@ url: /zh/java/onenote-document-loading/extract-content-using-document-visitor/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中将 OneNote 转换为文本并提取图像
 
 ## 介绍
@@ -257,11 +253,3 @@ public static void main(String[] args) throws IOException {
 - [使用 Aspose.Note 从 OneNote 笔记本读取富文本](/note/java/onenote-notebook-operations/read-rich-text/)
 - [如何从页面提取 OneNote 文本 – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [使用 PdfSaveOptions 将 OneNote 转换为 PDF](/note/java/onenote-document-loading/load-pdf-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

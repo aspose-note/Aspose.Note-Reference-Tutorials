@@ -7,10 +7,6 @@ weight: 15
 url: /net/text-manipulation/create-title-ms-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Title with MS Style in Aspose.Note
 
 ## Introduction
@@ -86,10 +82,3 @@ Absolutely, you can customize the page further by adding various elements using 
 Utilize exception handling mechanisms in C# to catch and handle any potential errors that may occur during the document creation process.
 ### Where can I find more examples and documentation for Aspose.Note for .NET?
 Refer to the [Aspose.Note for .NET documentation](https://reference.aspose.com/note/net/) for detailed examples and comprehensive documentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

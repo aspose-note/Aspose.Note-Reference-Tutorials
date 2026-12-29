@@ -55,10 +55,6 @@ url: /hi/net/loading-and-saving-operations/create-doc-with-rich-text/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET के साथ रिच टेक्स्ट डॉक्यूमेंट बनाएं
 
 ## परिचय  
@@ -325,11 +321,3 @@ A: आप समुदाय सहायता के लिए [Aspose.Note fo
 - [Aspose.Note में पेज टाइटल के साथ डॉक्यूमेंट बनाएं](/note/net/loading-and-saving-operations/create-doc-with-page-title/)
 - [Aspose.Note में डॉक्यूमेंट को OneNote फ़ॉर्मेट में सहेजें](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [.NET के लिए Aspose.Note के साथ OneNote में टेक्स्ट मैनिपुलेशन](/note/net/text-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

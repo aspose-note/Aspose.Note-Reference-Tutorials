@@ -7,10 +7,6 @@ weight: 26
 url: /ru/net/loading-and-saving-operations/save-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить в PDF в Aspose.Note
 
 ## Введение
@@ -39,7 +35,6 @@ using Aspose.Note.Saving;
 Теперь, когда у нас есть все необходимые условия и импортированы пространства имен, давайте приступим к сохранению документов в PDF с различными макетами страниц.
 
 ## Шаг 1. Сохраните в PDF, используя настройки страницы Letter.
-
 
 ```csharp
 public static void SaveToPdfUsingLetterPageSettings()
@@ -116,9 +111,3 @@ public static void SaveToPdfUsingA4PageSettingsWithoutHeightLimit()
 ### В5: Нужна дополнительная помощь?
 
  A5: Не стесняйтесь задавать любые вопросы или обращаться за поддержкой на форуме Aspose.Note.[здесь](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

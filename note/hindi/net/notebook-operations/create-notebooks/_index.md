@@ -7,10 +7,6 @@ weight: 17
 url: /hi/net/notebook-operations/create-notebooks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET में नोटबुक बनाएं
 
 ## परिचय
@@ -103,12 +99,3 @@ A4: हां, आप Aspose वेबसाइट से अस्थायी 
 ### Q5: मुझे .NET के लिए Aspose.Note के लिए व्यापक दस्तावेज़ कहां मिल सकते हैं?
 
  A5: आप यहां उपलब्ध दस्तावेज़ का संदर्भ ले सकते हैं:[प्रलेखन](https://reference.aspose.com/note/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /java/onenote-notebook-operations/convert-notebook-to-image-with-options/
 date: 2026-03-24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save OneNote as PNG with Options – Convert Notebook to Image
 
 ## Introduction
@@ -108,13 +104,6 @@ A5: Yes, Aspose provides excellent support for developers through their forums a
 ### Q5: Is there a free trial available for Aspose.Note for Java?
 A5: Yes, you can avail of a free trial of Aspose.Note for Java from [download the free trial of Aspose.Note for Java](https://releases.aspose.com/).
 
-
-
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-03-24  
@@ -122,10 +111,3 @@ A5: Yes, you can avail of a free trial of Aspose.Note for Java from [download th
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

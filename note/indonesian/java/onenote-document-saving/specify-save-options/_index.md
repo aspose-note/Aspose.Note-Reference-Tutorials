@@ -79,10 +79,6 @@ url: /id/java/onenote-document-saving/specify-save-options/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan halaman PDF tertentu di OneNote – Aspose.Note
 
 ## Pendahuluan
@@ -228,10 +224,3 @@ A7: Ya, `PdfSaveOptions` mendukung pengaturan tambahan seperti watermark, enkrip
 - [Mengonversi OneNote ke PDF Menggunakan Pengaturan Halaman dengan Aspose.Note untuk Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [konversi onenote ke pdf dengan opsi - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [Ekspor PDF OneNote dengan Metode Algoritma Pembagian – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

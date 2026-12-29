@@ -59,10 +59,6 @@ url: /el/java/onenote-printing-documents/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτυπώσετε Έγγραφα OneNote με το Aspose.Note για Java
 
 ## Εισαγωγή
@@ -178,9 +174,3 @@ Aspose.Note εκθέτει ένα πλούσιο σύνολο ιδιοτήτων
 - [Πώς να Αποθηκεύσετε OneNote ως PDF με το Aspose.Note για Java](/note/java/onenote-document-loading/load-save-format/)
 - [Πώς να Αποθηκεύσετε OneNote ως Εικόνα PNG με το Aspose.Note για Java](/note/java/onenote-document-loading/convert-to-image/)
 - [Aspose Note Java: Διαχείριση Εγγράφου OneNote](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

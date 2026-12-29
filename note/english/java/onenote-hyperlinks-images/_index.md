@@ -40,10 +40,6 @@ schemas:
       objects.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote Hyperlinks and Images
 
 ## Introduction
@@ -143,15 +139,8 @@ A: One image can hold only one hyperlink. To provide multiple links, consider us
 **Tested With:** Aspose.Note for Java 26.4  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Save OneNote as PDF and Add Hyperlink in OneNote with Java](/note/java/onenote-hyperlinks-images/add-hyperlink/)
 - [How to add picture to OneNote using Java – Build Document and Insert Image](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [Extract Images from OneNote using Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

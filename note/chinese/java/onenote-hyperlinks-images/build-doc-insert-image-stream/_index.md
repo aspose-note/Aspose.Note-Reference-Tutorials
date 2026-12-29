@@ -8,10 +8,6 @@ url: /zh/java/onenote-hyperlinks-images/build-doc-insert-image-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 创建 OneNote 文档 – 构建文档并通过流插入图片
 
 ## 介绍
@@ -218,10 +214,3 @@ A5: 有，你可以从 Aspose 发布页面下载免费试用版，全面体验�
 **最后更新：** 2025-12-21  
 **测试环境：** Aspose.Note for Java 26.4（撰写时的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

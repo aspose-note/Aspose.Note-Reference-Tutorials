@@ -40,10 +40,6 @@ url: /cs/java/onenote-styles/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přizpůsobit styly OneNote pomocí Aspose.Note pro Java
 
 V tomto tutoriálu objevíte **jak přizpůsobit** poznámky OneNote programově pomocí Aspose.Note pro Java. Provedeme vás změnou barvy písma, úpravou velikosti písma, aplikací zvýraznění a nastavením výchozího stylu odstavce, aby vaše sešity vypadaly přesně tak, jak chcete. Ať už vytváříte aplikaci pro psaní poznámek nebo automatizujete generování reportů, tyto techniky vám poskytují detailní kontrolu nad obsahem OneNote.
@@ -162,8 +158,3 @@ Nyní máte kompletní, produkčně připravený průvodce **jak přizpůsobit O
 - [Nastavení výchozího stylu odstavce v OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [Změna textového stylu v OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Nastavení stylu odstavce při vytváření dokumentu OneNote v Javě](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

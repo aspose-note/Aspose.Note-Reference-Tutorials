@@ -7,10 +7,6 @@ weight: 27
 url: /fr/net/loading-and-saving-operations/save-to-tiff-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer dans une image TIFF dans Aspose.Note
 
 ## Introduction
@@ -137,9 +133,3 @@ A4 : Oui, vous pouvez automatiser le processus de conversion à l'aide du traite
 ### Q5 : Existe-t-il une version d’essai disponible pour Aspose.Note ?
 
 A5 : Oui, vous pouvez obtenir un essai gratuit d'Aspose.Note auprès de[ici](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/tag-management/add-image-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note にタグ付きの画像ノードを追加
 
 ## 導入
@@ -116,9 +112,3 @@ A4: Aspose.Note は主にローカル ディレクトリからのイメージの
 ### Q5: 追加できる画像のサイズや形式に制限はありますか?
 
 A5: Aspose.Note は幅広い画像形式をサポートしており、画像サイズに厳密な制限がないため、ドキュメントに多様なビジュアルを組み込むことができます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /id/java/onenote-document-manipulation/using-document-visitor/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi OneNote ke txt dengan Java visitor pattern
 
 Dalam tutorial ini Anda akan belajar **cara mengonversi OneNote ke txt** dengan menerapkan **visitor pattern** menggunakan pustaka Aspose.Note untuk Java. Visitor pattern memungkinkan Anda menelusuri dokumen OneNote node‑per‑node, mengumpulkan konten teks biasa, dan menulisnya ke file `.txt`—semua tanpa mengubah struktur dokumen asli. Baik Anda membangun indeks pencarian, memigrasi catatan, atau mengotomatisasi ekstraksi konten, panduan ini memberikan solusi bersih dan dapat digunakan kembali yang dapat Anda sisipkan ke proyek Java mana pun.
@@ -188,10 +184,3 @@ Dengan menerapkan **visitor pattern java** bersama Aspose.Note, Anda kini memili
 - [Konversi OneNote ke Teks dan Ekstrak Gambar menggunakan Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [Ekstrak Semua Teks di OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Visitor Pattern Java untuk Penelusuran Dokumen OneNote](/note/java/onenote-document-manipulation/using-document-visitor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

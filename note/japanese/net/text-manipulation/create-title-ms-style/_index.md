@@ -7,10 +7,6 @@ weight: 15
 url: /ja/net/text-manipulation/create-title-ms-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note で MS スタイルのタイトルを作成する
 
 ## 導入
@@ -86,9 +82,3 @@ Aspose.Note for .NET のおかげで、Microsoft スタイルのタイトルを�
 C# の例外処理メカニズムを利用して、ドキュメント作成プロセス中に発生する可能性のある潜在的なエラーを捕捉して処理します。
 ### Aspose.Note for .NET のその他の例やドキュメントはどこで見つけられますか?
 を参照してください。[Aspose.Note for .NET ドキュメント](https://reference.aspose.com/note/net/)詳細な例と包括的なドキュメントについては、こちらをご覧ください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /cs/net/licensing/apply-license-from-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít licenci z cesty s Aspose.Note pro .NET
 
 ## Úvod
@@ -153,15 +149,8 @@ Po provedení výše uvedených kroků nyní víte **jak použít licenci** z ce
 **Testováno s:** Aspose.Note 24.10 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Ovládání licencování Aspose.Note pro integraci s OneNote](/note/net/licensing/)
 - [Použití licence Aspose.Note z vloženého zdroje](/note/net/licensing/apply-license-embedded-resource/)
 - [Použití licence Aspose.Note pomocí FileStream](/note/net/licensing/apply-license-using-filestream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

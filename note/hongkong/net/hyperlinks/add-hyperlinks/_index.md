@@ -15,10 +15,6 @@ url: /zh-hant/net/hyperlinks/add-hyperlinks/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Note 文件中新增超連結
 
 ## 介紹
@@ -167,10 +163,3 @@ A: 此函式庫支援 OneNote 2010 及之後的版本，包括 Windows 10 UWP �
 **最後更新：** 2026-04-03  
 **測試環境：** Aspose.Note for .NET 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

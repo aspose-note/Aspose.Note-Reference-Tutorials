@@ -63,10 +63,6 @@ url: /el/java/onenote-styles/change-text-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή Μεγέθους Γραμματοσειράς στο OneNote - Aspose.Note
 
 ## Εισαγωγή
@@ -192,9 +188,3 @@ System.out.printf("File saved: %s\n", "Your Document Directory/ChangeTextStyle_o
 - [Ορισμός Προεπιλεγμένου Στυλ Παραγράφου στο OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [Ορισμός Γλώσσας Ελέγχου για Κείμενο στο OneNote - Aspose.Note](/note/java/onenote-text-manipulation/set-proofing-language-for-text/)
 - [Ορισμός Τίτλου Σελίδας σε Στυλ Microsoft OneNote - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

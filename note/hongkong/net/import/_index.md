@@ -69,10 +69,6 @@ url: /zh-hant/net/import/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 附加 PDF 檔案 – 匯入至 OneNote 使用 Aspose.Note
 
 ## 簡介
@@ -158,9 +154,3 @@ Aspose.Note for .NET 是一個 .NET 函式庫，可程式化地建立、操作�
 - [匯入 PDF 文件至 Aspose.Note](/note/net/import/import-pdf-documents/)
 - [將筆記本轉換為 PDF（Aspose Note .NET）](/note/net/notebook-operations/convert-to-pdf/)
 - [使用 Aspose.Note for .NET 操作 OneNote 文件](/note/net/loading-and-saving-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

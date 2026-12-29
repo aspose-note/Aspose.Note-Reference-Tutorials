@@ -49,10 +49,6 @@ url: /hi/java/onenote-text-manipulation/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote टेक्स्ट को निकालें और OneNote टेक्स्ट को हेरफेर करें
 
 ## परिचय
@@ -203,10 +199,3 @@ Aspose.Note for Java का उपयोग करके Microsoft OneNote श�
 - [OneNote पेज से टेक्स्ट निकालना – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [Extract Text onenote – Aspose.Note के साथ OneNote नोटबुक से रिच टेक्स्ट पढ़ें](/note/java/onenote-notebook-operations/read-rich-text/)
 - [OneNote टेबल से रो टेक्स्ट निकालें – Aspose.Note for Java के साथ](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

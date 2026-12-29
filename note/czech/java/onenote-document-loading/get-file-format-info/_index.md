@@ -47,10 +47,6 @@ url: /cs/java/onenote-document-loading/get-file-format-info/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak detekovat formát OneNote pomocí Aspose.Note pro Java
 
 ## Úvod
@@ -165,11 +161,3 @@ A: Ano, můžete otevřít chráněný soubor zadáním hesla při konstrukci ob
 - [Načíst soubor OneNote pomocí Javy: Použít Aspose.Note k načtení dokumentů OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [Získat počet stránek OneNote pomocí Aspose.Note pro Java](/note/java/onenote-page-manipulation/get-page-count/)
 - [Aspose Java tutoriál – Získat informace o stránkách v OneNote – Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

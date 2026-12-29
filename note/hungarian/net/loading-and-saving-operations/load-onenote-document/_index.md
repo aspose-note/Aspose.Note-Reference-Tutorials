@@ -71,10 +71,6 @@ url: /hu/net/loading-and-saving-operations/load-onenote-document/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassunk OneNote dokumentumokat az Aspose.Note for .NET segítségével
 
 ## Bevezetés
@@ -265,11 +261,3 @@ A: Ideiglenes licencet kérhet a [Aspose vásárlási oldalról](https://purchas
 - [Jegyzetfüzet fájlok betöltése betöltési beállításokkal az Aspose Note .NET-ben](/note/net/notebook-operations/load-notebook-files-with-load-options/)
 - [Jelszóval védett dokumentumok betöltése az Aspose Note .NET-ben](/note/net/notebook-operations/load-password-protected-documents/)
 - [Szöveg kinyerése a OneNote-ból az Aspose.Note for .NET segítségével](/note/net/loading-and-saving-operations/extract-content/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

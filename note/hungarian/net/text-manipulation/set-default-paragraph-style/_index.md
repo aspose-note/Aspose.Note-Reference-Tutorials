@@ -7,10 +7,6 @@ weight: 24
 url: /hu/net/text-manipulation/set-default-paragraph-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Állítsa be az alapértelmezett bekezdésstílust az Aspose.Note-ban
 
 ## Bevezetés
@@ -86,9 +82,3 @@ Igen, ugyanazon a dokumentumon belül több körvonalat vagy oldalt is létrehoz
 Igen, az Aspose.Note rendszeresen frissül a legújabb .NET-keretrendszerekkel való kompatibilitás biztosítása érdekében.
 ### Rendelkezésre állnak ideiglenes licencek az Aspose.Note számára?
  Igen, beszerezhet ideiglenes licencet az Aspose.Note-hoz innen[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

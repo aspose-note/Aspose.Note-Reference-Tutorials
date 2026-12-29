@@ -63,10 +63,6 @@ url: /zh/java/onenote-page-manipulation/get-page-revisions/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 OneNote 中跟踪更改 – 使用 Aspose.Note 的页面修订
 
 在本教程中，您将学习如何通过使用 Aspose.Note Java API 提取页面的完整修订历史来**跟踪 OneNote 中的更改**。我们将涵盖从设置开发环境到打印每个修订的作者、时间戳和标题的所有内容，以便您能够为任何基于 OneNote 的解决方案构建可靠的审计跟踪功能。
@@ -176,15 +172,8 @@ A5: 是的，您可以从[网站](https://releases.aspose.com/)下载免费试�
 **测试环境：** Aspose.Note for Java（最新发行版）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [跟踪更改 onenote – 使用 Aspose.Note 管理页面修订](/note/java/onenote-page-manipulation/working-with-page-revisions/)
 - [Aspose Java 教程 - 获取 OneNote 页面信息 - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [更改 OneNote 页面背景 – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 24
 url: /pl/net/text-manipulation/set-default-paragraph-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw domyślny styl akapitu w Aspose.Note
 
 ## Wstęp
@@ -86,9 +82,3 @@ Tak, w tym samym dokumencie możesz utworzyć wiele konspektów lub stron z ró�
 Tak, Aspose.Note jest regularnie aktualizowany, aby zapewnić kompatybilność z najnowszymi frameworkami .NET.
 ### Czy dostępne są licencje tymczasowe dla Aspose.Note?
  Tak, możesz uzyskać tymczasową licencję na Aspose.Note od[Tutaj](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /hu/net/hyperlinks/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá hiperhivatkozást az Aspose.Note .NET-hez
 
 Ebben az oktatóanyagról megtudhatja, hogyan **adhat hozzá hiperhivatkozást** az Aspose.Note dokumentumokhoz a .NET API használatával, lehetővé téve, hogy **interaktív jegyzet** élményeket hozzon létre, amelyek a olvasókat külső erőforrásokra, kapcsolódó oldalakra vagy OneNote szakaszokra irányítják. Áttekintjük a koncepciót, a gyakorlati lépéseket és a legjobb gyakorlatokat, hogy percek alatt növelhesse a dokumentum interaktivitását.
@@ -136,10 +132,3 @@ Az alábbi lépések követésével most már tudja, **hogyan adjon hozzá hiper
 - [Hiperhivatkozások hozzáadása Aspose.Note dokumentumokhoz](/note/net/hyperlinks/add-hyperlinks/)
 - [Képek beillesztése hiperhivatkozásokkal az Aspose.Note-ban](/note/net/images/insert-image-hyperlink/)
 - [Dokumentum létrehozása Rich Text-tel az Aspose.Note-ban](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

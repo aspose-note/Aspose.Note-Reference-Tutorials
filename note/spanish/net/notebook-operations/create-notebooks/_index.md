@@ -7,10 +7,6 @@ weight: 17
 url: /es/net/notebook-operations/create-notebooks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear cuadernos en Aspose Note .NET
 
 ## Introducción
@@ -103,12 +99,3 @@ R4: Sí, puede adquirir una licencia temporal desde el sitio web de Aspose:[Lice
 ### P5: ¿Dónde puedo encontrar documentación completa sobre Aspose.Note para .NET?
 
  R5: Puede consultar la documentación disponible en:[Documentación](https://reference.aspose.com/note/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

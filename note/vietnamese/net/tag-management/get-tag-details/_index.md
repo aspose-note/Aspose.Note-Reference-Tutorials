@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/tag-management/get-tag-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận chi tiết thẻ trong tài liệu Aspose.Note
 
 ## Giới thiệu
@@ -109,9 +105,3 @@ Câu trả lời 4: Có, Aspose.Note cung cấp các tùy chọn tùy chỉnh m�
 ### Câu hỏi 5: Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Note ở đâu?
 
 Câu trả lời 5: Bạn có thể truy cập diễn đàn Aspose.Note hoặc tham khảo tài liệu để được hướng dẫn và hỗ trợ toàn diện.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

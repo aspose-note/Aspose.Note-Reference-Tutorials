@@ -40,10 +40,6 @@ url: /ja/java/onenote-styles/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for Java を使用した OneNote スタイルのカスタマイズ方法
 
 このチュートリアルでは、Aspose.Note for Java を使用して **how to customize OneNote** ノートをプログラムでカスタマイズする方法を紹介します。フォントの色変更、フォントサイズの調整、ハイライトの適用、デフォルトの段落スタイルの設定を順に解説し、ノートブックを思い通りの外観にします。ノート取りアプリの開発やレポート自動生成など、これらのテクニックにより OneNote コンテンツを細かく制御できます。
@@ -168,8 +164,3 @@ A: Aspose.Note は数千ページのノートブックを処理でき、メモ�
 - [OneNote のデフォルト段落スタイルを設定 - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [OneNote のテキストスタイルを変更 - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Java で OneNote ドキュメントを作成しながら段落スタイルを設定](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -63,10 +63,6 @@ url: /nl/java/onenote-document-saving/save-to-stream/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OneNote op te slaan naar stream – Aspose.Note
 
 ## Introductie
@@ -186,16 +182,8 @@ A: Ja, Aspose.Note behoudt afbeeldingen, grafieken en andere ingesloten objecten
 **Getest met:** Aspose.Note for Java 26.4 (latest)  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe OneNote-documenten opslaan met Aspose.Note voor Java](/note/java/onenote-document-saving/)
 - [Hoe OneNote-document opslaan met OneSaveOptions - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [Hoe OneNote-notebook opslaan naar stream met Aspose.Note](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

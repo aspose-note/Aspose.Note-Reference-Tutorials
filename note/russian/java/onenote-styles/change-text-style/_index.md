@@ -63,10 +63,6 @@ url: /ru/java/onenote-styles/change-text-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение размера шрифта в OneNote - Aspose.Note
 
 ## Введение
@@ -194,9 +190,3 @@ A: Посетите портал документации Aspose.Note, скач�
 - [Установить стиль абзаца по умолчанию в OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [Установить язык проверки правописания для текста в OneNote - Aspose.Note](/note/java/onenote-text-manipulation/set-proofing-language-for-text/)
 - [Установка заголовка страницы в стиле Microsoft OneNote - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

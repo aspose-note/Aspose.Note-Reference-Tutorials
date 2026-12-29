@@ -7,10 +7,6 @@ weight: 16
 url: /cs/net/notebook-operations/convert-to-pdf-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převeďte Poznámkové bloky do PDF pomocí možností v Aspose Note .NET
 
 ## Úvod
@@ -108,9 +104,3 @@ Odpověď 4: Ano, z webové stránky si můžete stáhnout bezplatnou zkušební
 ### Q5: Jak mohu získat technickou podporu pro Aspose.Note pro .NET?
 
  Odpověď 5: Technickou podporu pro Aspose.Note pro .NET získáte návštěvou webu[Aspose.Note fórum](https://forum.aspose.com/c/note/28) nebo kontaktujte přímo tým podpory Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

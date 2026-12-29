@@ -34,10 +34,6 @@ url: /nl/net/licensing/apply-license-embedded-resource/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een licentie inbedden – Aspose.Note-licentie toepassen vanuit ingebedde bron
 
 ## Inleiding
@@ -139,18 +135,11 @@ A: Je kunt Aspose.Note‑licenties aanschaffen [hier](https://purchase.aspose.co
 **Getest met:** Aspose.Note 24.11 voor .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Licentie toepassen vanuit pad](/note/net/licensing/apply-license-from-path/)
 - [Licentie toepassen met FileStream](/note/net/licensing/apply-license-using-filestream/)
 - [Beheersen van Aspose.Note-licensering voor OneNote-integratie](/note/net/licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 license.SetLicense("Aspose.Note.lic");

@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/note-manipulation/efficient-page-cloning/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép trang hiệu quả với Aspose.Note
 
 ## Giới thiệu
@@ -96,9 +92,3 @@ Câu trả lời 3: Có, Aspose.Note for .NET tương thích với cả .NET Fra
 ### Câu hỏi 5: Tôi có thể nhận hỗ trợ ở đâu nếu gặp bất kỳ sự cố nào khi sử dụng Aspose.Note?
 
  Câu trả lời 5: Bạn có thể nhận hỗ trợ từ diễn đàn Aspose.Note[đây](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

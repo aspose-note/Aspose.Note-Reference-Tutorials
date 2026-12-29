@@ -7,10 +7,6 @@ weight: 16
 url: /net/tag-management/reporting-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reporting with Tags in Aspose.Note
 
 ## Introduction
@@ -139,10 +135,3 @@ A4: You can find support and engage with the community on the [Aspose.Note forum
 ## Q5: Can I customize the reporting criteria in Aspose.Note for .NET?
 
 A5: Yes, you can tailor the reporting criteria according to your specific requirements using the provided APIs and examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

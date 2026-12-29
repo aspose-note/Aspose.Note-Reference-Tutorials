@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pas opsommingstekens toe op tekst in Aspose.Note
 
 ## Invoering
@@ -92,9 +88,3 @@ Aspose.Note ondersteunt verschillende versies van Microsoft OneNote, waardoor co
  Ja, u kunt een gratis proefversie downloaden[hier](https://releases.aspose.com/).
 ### Waar kan ik aanvullende ondersteuning en hulpmiddelen vinden?
  U kunt het Aspose.Note-communityforum bezoeken[hier](https://forum.aspose.com/c/note/28) voor ondersteuning en discussies.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /ru/net/licensing/apply-license-from-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как применить лицензию из пути с Aspose.Note для .NET
 
 ## Введение
@@ -153,15 +149,8 @@ A: Абсолютно – бесплатная пробная версия до�
 **Tested With:** Aspose.Note 24.10 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Освоение лицензирования Aspose.Note для интеграции с OneNote](/note/net/licensing/)
 - [Применить лицензию Aspose.Note из встроенного ресурса](/note/net/licensing/apply-license-embedded-resource/)
 - [Применить лицензию Aspose.Note с помощью FileStream](/note/net/licensing/apply-license-using-filestream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

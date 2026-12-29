@@ -51,10 +51,6 @@ url: /zh-hant/java/onenote-notebook-operations/working-with-locales/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 OneNote 中設定語系 – Aspose.Note Java
 
 ## 介紹
@@ -167,11 +163,3 @@ oneFile.save("sample.png");
 - [建立 OneNote 筆記本 – 使用 Aspose.Note for Java 進行操作](/note/java/onenote-notebook-operations/)
 - [建立筆記本物件並使用選項載入 OneNote 檔案 - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [將筆記本轉換為影像（含選項）於 OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

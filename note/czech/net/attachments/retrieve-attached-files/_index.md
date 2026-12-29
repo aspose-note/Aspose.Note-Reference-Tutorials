@@ -14,10 +14,6 @@ url: /cs/net/attachments/retrieve-attached-files/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst dokument OneNote a získat přílohy – Aspose.Note
 
 ## Úvod
@@ -131,10 +127,3 @@ A: Můžete požádat o dočasnou licenci od Aspose, abyste mohli v testovacím 
 **Poslední aktualizace:** 2026-04-03  
 **Testováno s:** Aspose.Note 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

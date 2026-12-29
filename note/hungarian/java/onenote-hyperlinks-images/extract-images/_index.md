@@ -10,10 +10,6 @@ url: /hu/java/onenote-hyperlinks-images/extract-images/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract onenote images java – Hogyan nyerjünk ki képeket OneNote dokumentumból Java-val
 
 ## Bevezetés
@@ -121,10 +117,3 @@ A: Igen, hasonló API-k segítségével szöveget, táblázatokat, beágyazott f
 **Legutóbb frissítve:** 2025-12-21  
 **Tesztelve a következővel:** Aspose.Note for Java 26.4  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

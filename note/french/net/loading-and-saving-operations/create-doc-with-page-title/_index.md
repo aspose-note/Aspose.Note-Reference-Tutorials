@@ -70,10 +70,6 @@ url: /fr/net/loading-and-saving-operations/create-doc-with-page-title/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir le titre de page dans un document OneNote avec Aspose.Note
 
 ## Introduction
@@ -228,10 +224,3 @@ doc.Save(dataDir);
 - [Modifier le style du titre de page dans Aspose.Note](/note/net/text-manipulation/change-page-title-style/)
 - [Créer un titre au style MS dans Aspose.Note](/note/net/text-manipulation/create-title-ms-style/)
 - [Définir le style de paragraphe par défaut dans Aspose.Note](/note/net/text-manipulation/set-default-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

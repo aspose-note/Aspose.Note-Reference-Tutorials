@@ -68,10 +68,6 @@ url: /ru/net/loading-and-saving-operations/save-to-image/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование OneNote в BMP с помощью Aspose.Note
 
 ## Введение
@@ -184,11 +180,3 @@ A: Создайте экземпляр `ImageSaveOptions`, задайте сво
 - [Преобразовать изображение страницы OneNote с помощью Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Преобразовать блокноты в изображение в Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
 - [Сохранить в бинарное изображение в Aspose.Note](/note/net/loading-and-saving-operations/save-to-binary-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

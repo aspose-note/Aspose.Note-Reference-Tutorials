@@ -70,10 +70,6 @@ url: /cs/net/loading-and-saving-operations/save-to-binary-image/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést note na png pomocí Aspose.Note
 
 ## Úvod
@@ -202,11 +198,3 @@ Nyní máte kompletní, připravenou metodu pro **convert note to png** pomocí 
 - [Převést obrázek stránky OneNote pomocí Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Převést sešity na obrázek v Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
 - [Převést sešity na obrázek s možnostmi v Aspose Note .NET](/note/net/notebook-operations/convert-to-image-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

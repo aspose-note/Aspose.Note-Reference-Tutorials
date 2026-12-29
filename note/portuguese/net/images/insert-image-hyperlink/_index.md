@@ -15,10 +15,6 @@ url: /pt/net/images/insert-image-hyperlink/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como adicionar hyperlink a imagens no Aspose.Note
 
 ## Introdução
@@ -130,10 +126,3 @@ Neste tutorial cobrimos **como adicionar hyperlink** a uma imagem usando Aspose.
 **Última atualização:** 2026-04-09  
 **Testado com:** Aspose.Note 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

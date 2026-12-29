@@ -52,10 +52,6 @@ url: /ru/java/onenote-document-saving/save-to-grayscale-image/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить в градациях серого в OneNote — Aspose.Note
 
 ## Введение
@@ -159,15 +155,8 @@ A5: Поддержку можно получить на форуме Aspose.Note
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Экспортировать страницу OneNote в PNG‑изображение на Java с помощью Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [aspnote set jpeg resolution – Установить разрешение выходного изображения в OneNote - Aspose.Note](/note/java/onenote-document-saving/set-output-image-resolution/)
 - [Как сохранить OneNote в PDF с помощью Aspose.Note для Java](/note/java/onenote-document-loading/load-save-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

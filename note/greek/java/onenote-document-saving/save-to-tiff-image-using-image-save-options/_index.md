@@ -67,10 +67,6 @@ url: /el/java/onenote-document-saving/save-to-tiff-image-using-image-save-option
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μειώσετε το μέγεθος αρχείου TIFF κατά τη μετατροπή του OneNote σε Java
 
 ## Εισαγωγή
@@ -265,10 +261,3 @@ A: Το API είναι συγχρονισμένο, αλλά μπορείτε ν�
 - [Πώς να αποδώσετε εικόνα σελίδας OneNote (JPEG) χρησιμοποιώντας τη μορφή αποθήκευσης με Aspose.Note for Java](/note/java/onenote-document-saving/save-to-jpeg-image-using-save-format/)
 - [Χρησιμοποιήστε το Aspose.Note for Java για αποθήκευση OneNote ως PNG με επιλογές – Μετατροπή σημειωματάριου σε εικόνα](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
 - [Πώς να εξάγετε το OneNote ως εικόνα σε αποχρώσεις του γκρι – Aspose.Note](/note/java/onenote-document-saving/save-to-grayscale-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

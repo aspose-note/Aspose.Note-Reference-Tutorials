@@ -13,10 +13,6 @@ url: /nl/java/onenote-page-manipulation/conflict-page-manipulation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conflictresolutie‑strategie voor OneNote‑pagina's – Aspose.Note
 
 ## Introductie
@@ -156,10 +152,3 @@ A: Nee. Het wijzigen van de conflict‑vlag beïnvloedt alleen hoe de pagina wor
 **Laatst bijgewerkt:** 2026-04-30  
 **Getest met:** Aspose.Note for Java 24.11  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /de/java/licensing-java/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Echtzeit-Credit-Überwachung mit Aspose.Note für Java
 
 ## Einführung
@@ -177,11 +173,3 @@ A: Nein. Die Credit‑Validierung erfordert einen Online‑Aufruf zum Lizenzserv
 - [OneNote nach PDF konvertieren und nutzungsbasierte Lizenz in Java verwalten](/note/java/licensing-java/manage-metered-license/)
 - [OneNote-Datei mit Java laden: Aspose.Note zum Laden von OneNote-Dokumenten verwenden](/note/java/onenote-document-loading/load-onenote-document/)
 - [OneNote mit Aspose.Note für Java unter Verwendung von Seiteneinstellungen nach PDF konvertieren](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

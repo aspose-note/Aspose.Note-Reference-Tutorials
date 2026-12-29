@@ -7,10 +7,6 @@ weight: 19
 url: /sv/net/text-manipulation/highlight-recent-changes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markera alla senaste ändringar i Aspose.Note-text
 
 ## Introduktion
@@ -76,9 +72,3 @@ Du kan införliva försöksfångstblock för att hantera undantag och ge en smid
 Absolut! Aspose.Note tillhandahåller ett brett utbud av funktioner för textformatering, inklusive teckensnitt, storlekar och mer.
 ### Kan jag integrera denna lösning i en webbapplikation?
 Ja, du kan integrera Aspose.Note för .NET i webbapplikationer för att förbättra dokumentbehandlingskapaciteten.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

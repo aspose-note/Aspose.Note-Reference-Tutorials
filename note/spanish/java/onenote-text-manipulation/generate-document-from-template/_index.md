@@ -19,10 +19,6 @@ Make sure to keep markdown formatting.
 
 Let's produce.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar documento a partir de una plantilla en OneNote - Aspose.Note
 
 ## Introducción
@@ -147,10 +143,3 @@ Sí, puedes acceder a una [prueba gratuita](https://releases.aspose.com/) para e
 **Última actualización:** 2026-03-08  
 **Probado con:** Aspose.Note para Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /zh/java/onenote-document-manipulation/create-onenote-document-formatted-ri
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Note 将 OneNote 保存为 PDF
 
 ## 介绍
@@ -241,10 +237,3 @@ A: 它支持 PDF、HTML、PNG、JPEG 等多种导出格式，您可以灵活地�
 - [学习使用 PdfSaveOptions 将 OneNote 转换为 PDF（Aspose.Note）](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [将 OneNote PDF 保存到流 - Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
 - [在 OneNote 中保存特定页面为 PDF - Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

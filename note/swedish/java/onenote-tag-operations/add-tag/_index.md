@@ -48,10 +48,6 @@ url: /sv/java/onenote-tag-operations/add-tag/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till tagg i OneNote och skapar en disposition i OneNote
 
 ## Introduktion
@@ -204,11 +200,3 @@ A: Absolut. Anropa `richText.getTags().add()` flera gånger med olika `NoteTag`�
 - [Lägg till taggar i OneNote – Skapa taggad OneNote-dokument med Aspose.Note](/note/java/onenote-tag-operations/)
 - [Hur man skapar OneNote-dokument – Lägg till textnod med tagg med Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Generera mötesanteckningsmall med Aspose.Note för Java – Skapa disposition i OneNote](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

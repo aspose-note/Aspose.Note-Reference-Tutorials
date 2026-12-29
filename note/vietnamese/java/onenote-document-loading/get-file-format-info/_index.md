@@ -47,10 +47,6 @@ url: /vi/java/onenote-document-loading/get-file-format-info/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách phát hiện định dạng OneNote với Aspose.Note cho Java
 
 ## Giới thiệu
@@ -167,11 +163,3 @@ A: Có, bạn có thể mở tệp được bảo vệ bằng cách cung cấp m
 - [Tải tệp OneNote bằng Java: Sử dụng Aspose.Note để tải tài liệu OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [Lấy số trang OneNote với Aspose.Note cho Java](/note/java/onenote-page-manipulation/get-page-count/)
 - [Hướng dẫn Java Aspose - Lấy thông tin về các trang trong OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

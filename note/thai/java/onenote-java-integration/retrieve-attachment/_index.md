@@ -9,10 +9,6 @@ url: /th/java/onenote-java-integration/retrieve-attachment/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงไฟล์แนบจาก OneNote ด้วย Java
 
 ## บทนำ
@@ -160,10 +156,3 @@ A: มี, นักพัฒนาสามารถเข้าถึงกา
 **Last Updated:** 2025-12-31  
 **Tested With:** Aspose.Note for Java 26.4  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

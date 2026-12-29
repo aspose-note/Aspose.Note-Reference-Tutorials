@@ -61,10 +61,6 @@ url: /sv/java/onenote-java-integration/attach-file-and-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa OneNote-dokument Java: Bifoga fil och ange ikon
 
 OneNote är ett populärt verktyg för att ta anteckningar och organisera information, och med **Aspose.Note for Java** kan du **skapa OneNote-dokument i Java** programatiskt. I den här handledningen går vi igenom hur du bifogar en fil och anger en anpassad ikon, så att dina anteckningar ser prydliga ut och omedelbart känns igen. I slutet kommer du att förstå varför detta tillvägagångssätt sparar tid och hur det integreras smidigt i alla Java‑projekt.
@@ -226,11 +222,3 @@ Aspose.Note stöder **50+** in‑ och utdataformat, kan hantera dokument med **h
 - [Ange styckeformat medan du skapar OneNote-dokument i Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Hur man sparar OneNote-dokument med Aspose.Note för Java](/note/java/onenote-document-saving/)
 - [Hur man skapar OneNote-dokument i Java – Bygg dokument och infoga bild med ström](/note/java/onenote-hyperlinks-images/build-doc-insert-image-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -40,10 +40,6 @@ url: /zh/java/onenote-performance-optimization/optimize-performance-consequent-e
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何导出 OneNote – Java 中的性能优化
 
 导出 OneNote 笔记本在拥有数百页或需要实时生成 PDF、HTML 或图像时可能成为瓶颈。在本教程中，我们将展示如何使用 Aspose.Note for Java 快速可靠地 **导出 OneNote**，并演示如何 **设置默认文本样式** 以实现一致的格式。完成后，您将拥有一个生产就绪的模式，能够最小化内存使用并最大化吞吐量。
@@ -210,15 +206,8 @@ A: 您可以在 [forum](https://forum.aspose.com/c/note/28) 上找到 Aspose.Not
 **已测试:** Aspose.Note for Java 23.10  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Note 将 OneNote 页面导出为 PNG 图像（Java）](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [如何使用 Aspose.Note for Java 将 OneNote 保存为 PDF](/note/java/onenote-document-loading/load-save-format/)
 - [使用拆分算法方法导出 OneNote 页面 – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

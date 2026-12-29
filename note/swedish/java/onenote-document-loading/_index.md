@@ -55,10 +55,6 @@ url: /sv/java/onenote-document-loading/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar OneNote som HTML, skapar lösenordsskyddade filer och laddar eller konverterar dokument i Java
 
 Om du är en Java‑utvecklare som letar efter **how to save onenote**‑filer som HTML, skydda dem med ett lösenord eller konvertera sidor till PDF och bilder, ger den här guiden dig en komplett, steg‑för‑steg‑genomgång. Du kommer att förstå varför varje API‑anrop är viktigt, se den exakta koden du behöver och upptäcka relaterade sub‑tutorials för varje arbetsflöde—from loading legacy OneNote 2007 notebooks to exporting a single page as a high‑resolution PNG.
@@ -230,10 +226,3 @@ A: Spara dokumentet med `SaveFormat.HTML` och sätt `HtmlSaveOptions.embedResour
 
 - [How to Save OneNote Documents with Aspose.Note for Java](/note/java/onenote-document-saving/)
 - [How to Save OneNote as PNG Image with Aspose.Note for Java](/note/java/onenote-document-loading/convert-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

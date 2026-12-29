@@ -13,10 +13,6 @@ url: /ko/java/onenote-notebook-operations/save-notebook-to-stream/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note를 사용하여 OneNote 노트북을 스트림에 저장하는 방법
 
 이 튜토리얼에서는 Aspose.Note Java API를 사용하여 **OneNote를 스트림에 저장하는 방법**을 배웁니다. 가이드를 마치면 전체 OneNote 노트북을 내보내고, 하위 문서를 처리하며, 결과 바이트 스트림을 클라우드 스토리지, 웹 서비스 또는 다른 Aspose 제품 등 원하는 다운스트림 프로세스로 전달할 수 있습니다.
@@ -134,10 +130,3 @@ if (notebook.getCount() > 0) {
 **마지막 업데이트:** 2026-04-24  
 **테스트 환경:** Aspose.Note for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

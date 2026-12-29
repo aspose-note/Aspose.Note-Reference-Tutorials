@@ -49,10 +49,6 @@ url: /hi/java/onenote-tag-operations/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote में टैग जोड़ें – टैग्ड OneNote दस्तावेज़ बनाएं
 
 ## परिचय
@@ -166,15 +162,8 @@ A: नोड की टैग कलेक्शन प्राप्त कर
 **परीक्षण किया गया:** Aspose.Note for Java (latest)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [OneNote में टैग जोड़ें - Aspose.Note](/note/java/onenote-tag-operations/add-tag/)
 - [OneNote में टैग के साथ टेक्स्ट नोड जोड़ें - Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Aspose.Note – Java के साथ OneNote में इमेज पर टैग जोड़ें](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

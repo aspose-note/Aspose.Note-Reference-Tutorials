@@ -9,10 +9,6 @@ url: /it/java/onenote-text-manipulation/get-outlook-task/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come estrarre attività da OneNote Outlook Tasks
 
 ## Introduzione
@@ -130,10 +126,3 @@ Ora hai padroneggiato **come estrarre attività** da OneNote usando Aspose.Note 
 **Ultimo aggiornamento:** 2026-03-27  
 **Testato con:** Aspose.Note per Java 24.11 (ultima versione al momento della stesura)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

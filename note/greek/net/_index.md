@@ -15,10 +15,6 @@ url: /el/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ενσωματώσετε Υπερσύνδεσμο στο OneNote με το Aspose.Note για .NET
 
 ## Εισαγωγή
@@ -136,10 +132,3 @@ weight: 10
 Κατακτήστε το Aspose.Note με τη διαχείριση ετικετών. Προσθέστε εικόνες, πίνακες, κόμβους κειμένου και δημιουργήστε σημειώσεις συναντήσεων. Ανακτήστε λεπτομέρειες ετικετών και βελτιώστε τη διαχείριση εγγράφων.
 ### [Text Manipulation](./text-manipulation/)
 Μετασχηματίστε τα έγγραφα OneNote με το Aspose.Note για .NET! Μάθετε τεχνικές διαχείρισης κειμένου, από την εφαρμογή κουκίδων και αρίθμησης μέχρι την αλλαγή στυλ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

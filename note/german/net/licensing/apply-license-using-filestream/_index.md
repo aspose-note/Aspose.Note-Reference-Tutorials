@@ -50,10 +50,6 @@ url: /de/net/licensing/apply-license-using-filestream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Initialisieren des Aspose.Note Lizenzobjekts mit FileStream
 
 ## Einführung
@@ -159,15 +155,8 @@ A: Ja, temporäre Lizenzen sind [hier](https://purchase.aspose.com/temporary-lic
 **Getestet mit:** Aspose.Note 24.11 für .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Aspose.Note Lizenz aus eingebetteter Ressource anwenden](/note/net/licensing/apply-license-embedded-resource/)
 - [Aspose.Note Lizenzierung für OneNote-Integration meistern](/note/net/licensing/)
 - [Messbasierte Lizenzierung mit Aspose.Note](/note/net/licensing/metered-licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

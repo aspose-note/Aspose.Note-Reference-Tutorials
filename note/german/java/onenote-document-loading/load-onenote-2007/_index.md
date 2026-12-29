@@ -66,10 +66,6 @@ url: /de/java/onenote-document-loading/load-onenote-2007/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OneNote‑2007‑Dokumente in Java lädt
 
 ## Einführung
@@ -202,10 +198,3 @@ A: Temporäre Lizenzen werden über die Aspose‑Temporär‑Lizenz‑Seite auf 
 - [OneNote in Text konvertieren und Bilder mit Document Visitor extrahieren – Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [Wie man OneNote‑Seite in Java mit Aspose.Note als PNG‑Bild exportiert](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Notebook‑Objekt in Java erstellen – OneNote‑Datei mit Optionen laden – Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

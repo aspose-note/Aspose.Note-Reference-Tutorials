@@ -7,10 +7,6 @@ weight: 11
 url: /es/net/text-manipulation/apply-dark-theme-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transformación de tema oscuro con Aspose.Note para .NET
 
 ## Introducción
@@ -73,9 +69,3 @@ Aspose.Note puede manejar documentos de diferentes tamaños y su rendimiento est
 Sí, puede modificar el código para cambiar entre temas según sus preferencias.
 ### ¿Dónde puedo obtener asistencia para consultas relacionadas con Aspose.Note?
  Para cualquier ayuda, visite el[Foro Aspose.Note](https://forum.aspose.com/c/note/28) o explorar el[documentación](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

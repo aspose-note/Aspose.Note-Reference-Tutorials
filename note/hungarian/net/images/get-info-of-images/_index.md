@@ -16,10 +16,6 @@ url: /hu/net/images/get-info-of-images/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép metaadatok kinyerése az Aspose.Note for .NET segítségével
 
 Ebben a gyakorlati útmutatóban megtanulja, **hogyan kell kinyerni a kép metaadatokat** – beleértve a szélességet, magasságot, az eredeti méretet, a fájlnevet és a módosítási időt – a Microsoft OneNote fájlokból az Aspose.Note C# könyvtár segítségével. Akár képkicsiket kell megjelenítenie, képméreteket ellenőriznie, vagy beágyazott eszközök katalógusát építené, a metaadatok programozott kinyerése rengeteg manuális lépést takarít meg.
@@ -125,10 +121,3 @@ A: Látogassa meg az Aspose.Note fórumot [itt](https://forum.aspose.com/c/note/
 **Utoljára frissítve:** 2026-04-09  
 **Tesztelve:** Aspose.Note 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

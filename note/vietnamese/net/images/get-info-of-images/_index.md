@@ -16,10 +16,6 @@ url: /vi/net/images/get-info-of-images/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất siêu dữ liệu hình ảnh với Aspose.Note cho .NET
 
 Trong tutorial thực hành này, bạn sẽ học **cách trích xuất siêu dữ liệu hình ảnh**—bao gồm chiều rộng, chiều cao, kích thước gốc, tên tệp và thời gian sửa đổi—từ các tệp Microsoft OneNote bằng thư viện Aspose.Note cho C#. Dù bạn cần hiển thị ảnh thu nhỏ, xác thực kích thước ảnh, hay xây dựng danh mục các tài sản nhúng, việc trích xuất thông tin này một cách lập trình sẽ tiết kiệm rất nhiều bước thủ công.
@@ -125,10 +121,3 @@ A: Tham khảo diễn đàn Aspose.Note [tại đây](https://forum.aspose.com/c
 **Cập nhật lần cuối:** 2026-04-09  
 **Kiểm tra với:** Aspose.Note 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

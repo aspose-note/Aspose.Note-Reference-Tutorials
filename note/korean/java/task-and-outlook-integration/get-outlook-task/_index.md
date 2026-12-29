@@ -13,10 +13,6 @@ url: /ko/java/task-and-outlook-integration/get-outlook-task/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Outlook 작업을 OneNote에서 가져오기 - Aspose.Note
 
 ## 소개
@@ -131,10 +127,3 @@ A: Aspose.Note 문서에서 샘플 문서를 [here](https://reference.aspose.com
 **마지막 업데이트:** 2026-04-01  
 **테스트 환경:** Aspose.Note for Java 24.12 (작성 시 최신)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ru/java/onenote-notebook-operations/convert-notebook-to-flattened-pdf/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сплющить PDF из блокнота OneNote – Aspose.Note
 
 ## Введение
@@ -131,10 +127,3 @@ A5: Поддержку и помощь по Aspose.Note для Java можно �
 **Последнее обновление:** 2026-03-24  
 **Тестировано с:** Aspose.Note для Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

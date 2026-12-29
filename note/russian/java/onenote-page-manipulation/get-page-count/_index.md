@@ -67,10 +67,6 @@ url: /ru/java/onenote-page-manipulation/get-page-count/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить количество страниц OneNote с помощью Aspose.Note для Java API
 
 ## Введение
@@ -184,11 +180,3 @@ System.out.printf("Total Pages: %s", count);
 - [Учебник Aspose Java — Получить информацию о страницах в OneNote — Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [Учебник по ревизиям страниц aspose.note — Получить ревизии страниц в OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [Экспорт страниц OneNote — Преобразовать диапазон страниц в PDF с помощью Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

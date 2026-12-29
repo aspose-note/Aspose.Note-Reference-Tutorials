@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/table-manipulation/extract-text-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kibontása a táblázat soraiból az Aspose.Note-ban
 
 ## Bevezetés
@@ -104,9 +100,3 @@ Ebben az oktatóanyagban megvizsgáltuk, hogyan lehet szöveget kivonni a tábl�
 ### 5. kérdés: Kipróbálhatom az Aspose.Note-ot .NET-hez a vásárlás előtt?
 
  5. válasz: Természetesen igénybe veheti az ingyenes próbaverziót a[kiadási oldal](https://releases.aspose.com/) jellemzőinek és képességeinek feltárására.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 24
 url: /ar/net/text-manipulation/set-default-paragraph-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قم بتعيين نمط الفقرة الافتراضي في Aspose.Note
 
 ## مقدمة
@@ -86,9 +82,3 @@ document.Save(Path.Combine("Your Document Directory", "SetDefaultParagraphStyle.
 نعم، يتم تحديث Aspose.Note بانتظام لضمان التوافق مع أحدث أطر عمل .NET.
 ### هل التراخيص المؤقتة متاحة لـ Aspose.Note؟
  نعم، يمكنك الحصول على ترخيص مؤقت لـ Aspose.Note من[هنا](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

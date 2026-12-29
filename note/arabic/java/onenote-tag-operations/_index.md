@@ -48,10 +48,6 @@ url: /ar/java/onenote-tag-operations/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة علامات إلى OneNote – إنشاء مستند OneNote مع علامات
 
 ## المقدمة
@@ -169,14 +165,8 @@ weight: 33
 **تم الاختبار مع:** Aspose.Note for Java (latest)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الدروس ذات الصلة
 
 - [إضافة علامة في OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-tag/)
 - [إضافة عقدة نص مع علامة في OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [إضافة علامة إلى صورة في OneNote مع Aspose.Note – Java](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

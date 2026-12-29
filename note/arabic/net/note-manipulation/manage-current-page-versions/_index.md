@@ -7,10 +7,6 @@ weight: 17
 url: /ar/net/note-manipulation/manage-current-page-versions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دفع وإدارة إصدارات الصفحة الحالية في Aspose.Note
 
 ## مقدمة
@@ -96,9 +92,3 @@ document.Save(dataDir + "PushCurrentPageVersion_out.one");
 ### س5: هل يمكنني أتمتة عملية دفع إصدارات الصفحة باستخدام Aspose.Note لـ .NET؟
 
 ج5: بالتأكيد! يوفر Aspose.Note for .NET إمكانات أتمتة قوية، مما يسمح لك بدمج التحكم في الإصدار بسلاسة في تطبيقاتك.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

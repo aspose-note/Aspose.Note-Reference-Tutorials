@@ -50,10 +50,6 @@ url: /ru/net/licensing/apply-license-using-filestream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Инициализация объекта лицензии Aspose.Note с использованием FileStream
 
 ## Введение
@@ -159,15 +155,8 @@ A: Да, временные лицензии доступны [here](https://pur
 **Тестировано с:** Aspose.Note 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Применить лицензию Aspose.Note из встроенного ресурса](/note/net/licensing/apply-license-embedded-resource/)
 - [Мастерство лицензирования Aspose.Note для интеграции с OneNote](/note/net/licensing/)
 - [Почасовое лицензирование с Aspose.Note](/note/net/licensing/metered-licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

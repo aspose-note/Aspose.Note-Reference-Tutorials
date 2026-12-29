@@ -16,10 +16,6 @@ url: /vi/net/images/insert-image-using-image-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Hình Ảnh vào OneNote qua Luồng Hình Ảnh bằng Aspose.Note
 
 ## Giới thiệu
@@ -170,10 +166,3 @@ A: Bạn có thể tìm tài liệu chi tiết, diễn đàn và hỗ trợ trê
 **Cập nhật lần cuối:** 2026-04-13  
 **Đã kiểm tra với:** Aspose.Note 24.11 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

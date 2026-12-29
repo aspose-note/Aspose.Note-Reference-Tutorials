@@ -7,10 +7,6 @@ weight: 26
 url: /de/net/loading-and-saving-operations/save-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In Aspose.Note als PDF speichern
 
 ## Einführung
@@ -39,7 +35,6 @@ using Aspose.Note.Saving;
 Nachdem wir nun die Voraussetzungen erfüllt und die Namespaces importiert haben, können wir mit dem Speichern von Dokumenten als PDF in verschiedenen Seitenlayouts fortfahren.
 
 ## Schritt 1: Mit den Letter-Seiteneinstellungen als PDF speichern
-
 
 ```csharp
 public static void SaveToPdfUsingLetterPageSettings()
@@ -116,9 +111,3 @@ A1: Ja, Aspose.Note unterstützt verschiedene Features und Funktionalitäten, um
 ### F5: Benötigen Sie weitere Unterstützung?
 
  A5: Sie können jederzeit Fragen stellen oder Unterstützung im Aspose.Note-Forum suchen[Hier](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

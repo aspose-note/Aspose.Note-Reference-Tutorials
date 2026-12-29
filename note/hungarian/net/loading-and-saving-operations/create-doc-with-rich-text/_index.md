@@ -56,10 +56,6 @@ url: /hu/net/loading-and-saving-operations/create-doc-with-rich-text/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rich Text dokumentum létrehozása az Aspose.Note for .NET segítségével
 
 ## Bevezetés  
@@ -324,11 +320,3 @@ A: A [Aspose.Note fórumon](https://forum.aspose.com/c/note/28) közösségi seg
 - [Dokumentum létrehozása oldalcímmel az Aspose.Note-ban](/note/net/loading-and-saving-operations/create-doc-with-page-title/)
 - [Dokumentum mentése OneNote formátumba az Aspose.Note-ban](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Szövegmanipuláció OneNote-ban az Aspose.Note for .NET segítségével](/note/net/text-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

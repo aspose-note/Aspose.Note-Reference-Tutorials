@@ -7,10 +7,6 @@ weight: 25
 url: /id/net/text-manipulation/set-proofing-language-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Bahasa Pemeriksaan untuk Teks di Aspose.Note
 
 ## Perkenalan
@@ -95,9 +91,3 @@ Sangat! Aspose.Note diperbarui secara berkala untuk memastikan kompatibilitas de
  Tentu! Anda dapat mengakses uji coba gratis Aspose.Note untuk .NET[Di Sini](https://releases.aspose.com/).
 ### Menghadapi masalah atau butuh bantuan?
  Mengunjungi[Forum dukungan Aspose.Note](https://forum.aspose.com/c/note/28) untuk terhubung dengan komunitas dan mendapatkan bantuan ahli.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

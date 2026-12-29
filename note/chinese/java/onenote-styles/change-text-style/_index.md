@@ -61,10 +61,6 @@ url: /zh/java/onenote-styles/change-text-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 OneNote 中更改字体大小 - Aspose.Note
 
 ## 介绍
@@ -192,8 +188,3 @@ A: 请访问 Aspose.Note 文档门户，下载完整的 API 参考 PDF，并在 
 - [在 OneNote 中设置默认段落样式 - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [在 OneNote 中为文本设置校对语言 - Aspose.Note](/note/java/onenote-text-manipulation/set-proofing-language-for-text/)
 - [在 Microsoft OneNote 样式中设置页面标题 - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -52,10 +52,6 @@ url: /hu/java/onenote-document-saving/save-to-grayscale-image/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentés szürkeárnyalatos képként a OneNote-ban – Aspose.Note
 
 ## Bevezetés
@@ -155,14 +151,8 @@ Most már megtanulta, **hogyan exportálja a onenote-ot** egy OneNote fájl bet�
 **Tesztelt verzió:** Aspose.Note 27.0 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [OneNote oldal exportálása PNG képre Java-ban az Aspose.Note használatával](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [aspnote jpeg felbontás beállítása – Kimeneti kép felbontás beállítása OneNote-ban - Aspose.Note](/note/java/onenote-document-saving/set-output-image-resolution/)
 - [Hogyan mentse a OneNote-ot PDF-be az Aspose.Note for Java használatával](/note/java/onenote-document-loading/load-save-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

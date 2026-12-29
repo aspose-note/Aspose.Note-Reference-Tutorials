@@ -14,10 +14,6 @@ url: /el/java/onenote-notebook-operations/save-notebook-to-stream/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε το σημειωματάριο OneNote σε ροή με το Aspose.Note
 
 Σε αυτό το σεμινάριο θα μάθετε **πώς να αποθηκεύσετε το OneNote σε ροή** χρησιμοποιώντας το Aspose.Note Java API. Στο τέλος του οδηγού θα μπορείτε να εξάγετε ολόκληρο ένα σημειωματάριο OneNote, να διαχειριστείτε τα θυγατρικά του έγγραφα και να μεταβιβάσετε τη δημιουργούμενη ροή byte σε οποιαδήποτε επόμενη διαδικασία — είτε πρόκειται για αποθήκευση στο cloud, μια υπηρεσία web ή άλλο προϊόν της Aspose.
@@ -135,10 +131,3 @@ if (notebook.getCount() > 0) {
 **Τελευταία Ενημέρωση:** 2026-04-24  
 **Δοκιμάστηκε Με:** Aspose.Note for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /ko/net/text-manipulation/extract-text-from-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note의 페이지에서 텍스트 추출
 
 ## 소개
@@ -67,9 +63,3 @@ A: 발생할 수 있는 모든 예외를 적절하게 관리하기 위해 try-ca
 A: 예, Aspose.Note는 포괄적인 편집 기능을 제공하므로 텍스트 추출 후 문서를 수정하고 저장할 수 있습니다.
 ### 질문: 추가 지원이나 도움은 어디서 구할 수 있나요?
  답: 다음을 방문하세요.[Aspose.Note 포럼](https://forum.aspose.com/c/note/28) 커뮤니티 중심의 지원 및 토론을 위해.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

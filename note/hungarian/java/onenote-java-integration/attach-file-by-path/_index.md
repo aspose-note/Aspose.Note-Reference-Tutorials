@@ -91,10 +91,6 @@ url: /hu/java/onenote-java-integration/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan csatoljunk OneNote-ot útvonal alapján Java-val
 
 ## Bevezetés
@@ -285,15 +281,8 @@ dataDir = dataDir + "AttachFileByPath_out.one";
 doc.save(dataDir);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [OneNote jegyzetfüzet létrehozása – műveletek az Aspose.Note for Java-val](/note/java/onenote-notebook-operations/)
 - [OneNote dokumentum létrehozása Java - fájl csatolása és ikon beállítása](/note/java/onenote-java-integration/attach-file-and-set-icon/)
 - [Hogyan mentse a OneNote jegyzetfüzetet stream-be az Aspose.Note használatával](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

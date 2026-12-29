@@ -40,10 +40,6 @@ url: /cs/java/onenote-notebook-operations/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Návod na OneNote sešit Aspose.Note
 
 ## Úvod
@@ -134,10 +130,3 @@ A: Každý odkazovaný návod obsahuje kompletní, spustitelný Java příklad, 
 - [Jak číst OneNote - Číst rich text z OneNote sešitu - Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Vytvořit OneNote chráněný heslem – Načíst a převést (Java)](/note/java/onenote-document-loading/)
 - [Jak přidat podřízený uzel v OneNote sešitu - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

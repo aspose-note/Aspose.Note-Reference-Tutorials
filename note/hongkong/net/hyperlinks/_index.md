@@ -51,10 +51,6 @@ url: /zh-hant/net/hyperlinks/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Note for .NET 中新增超連結
 
 在本教學中，您將學習如何使用 .NET API 為 Aspose.Note 文件新增 **超連結**，從而 **建立互動筆記** 體驗，指引用戶前往外部資源、相關頁面或 OneNote 區段。我們將說明概念、實作步驟與最佳實踐，讓您在幾分鐘內提升文件的互動性。
@@ -135,10 +131,3 @@ A: 在附加 `Hyperlink` 前，先對段落套用 `RichText` 樣式；視覺外�
 - [在 Aspose.Note 文件中新增超連結](/note/net/hyperlinks/add-hyperlinks/)
 - [在 Aspose.Note 中插入帶超連結的圖像](/note/net/images/insert-image-hyperlink/)
 - [在 Aspose.Note 中使用 Rich Text 建立文件](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /tr/java/onenote-document-saving/save-to-grayscale-image/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'ta Gri Tonlu Görüntü Olarak Kaydet - Aspose.Note
 
 ## Giriş
@@ -157,15 +153,8 @@ Artık **how to export onenote**'ı, bir OneNote dosyasını yükleyerek, **gri 
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Java'da Aspose.Note kullanarak OneNote Sayfasını PNG Görüntüsü olarak Dışa Aktarın](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [aspnote jpeg çözünürlüğünü ayarla – OneNote'ta Çıktı Görüntü Çözünürlüğünü Ayarla - Aspose.Note](/note/java/onenote-document-saving/set-output-image-resolution/)
 - [Java için Aspose.Note ile OneNote'u PDF olarak Kaydetme](/note/java/onenote-document-loading/load-save-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

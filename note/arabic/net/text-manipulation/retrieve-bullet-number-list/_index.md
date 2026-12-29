@@ -7,10 +7,6 @@ weight: 23
 url: /ar/net/text-manipulation/retrieve-bullet-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استرداد قائمة التعداد النقطي أو الرقمي في نص Aspose.Note
 
 ## مقدمة
@@ -93,9 +89,3 @@ Console.WriteLine();
 يمكنك الاستكشاف وطلب المساعدة في[منتدى Aspose.Note](https://forum.aspose.com/c/note/28) لأية استفسارات أو مشاكل قد تواجهها.
 ### هل هناك نسخة تجريبية مجانية من Aspose.Note لـ .NET؟
  نعم، يمكنك الوصول إلى الإصدار التجريبي المجاني من Aspose.Note لـ .NET[هنا](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

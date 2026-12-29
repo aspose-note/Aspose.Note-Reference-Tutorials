@@ -9,10 +9,6 @@ url: /es/java/onenote-notebook-operations/convert-notebook-to-flattened-pdf/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo aplanar PDF desde un cuaderno de OneNote – Aspose.Note
 
 ## Introducción
@@ -131,10 +127,3 @@ R: Normalmente, aplanar reduce el tamaño del archivo porque se eliminan los obj
 **Última actualización:** 2026-03-24  
 **Probado con:** Aspose.Note for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

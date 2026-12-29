@@ -51,10 +51,6 @@ url: /ru/java/onenote-tag-operations/add-text-node-with-tag/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить тег к документу OneNote, добавив текстовый узел с помощью Aspose.Note
 
 ## Введение
@@ -220,11 +216,3 @@ Aspose.Note поддерживает **более 50 форматов ввода
 - [Добавить теги в OneNote – Создать документ OneNote с тегами с помощью Aspose.Note](/note/java/onenote-tag-operations/)
 - [Создать шаблон заметок встречи с Aspose.Note для Java – Создать контур в OneNote](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
 - [Создать документ OneNote Java – Руководство по Aspose Note Java](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

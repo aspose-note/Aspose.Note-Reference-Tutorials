@@ -7,10 +7,6 @@ weight: 24
 url: /vi/net/notebook-operations/remove-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa các nút con trong Aspose Note .NET
 
 ## Giới thiệu
@@ -98,9 +94,3 @@ A4: Chắc chắn rồi! Aspose.Note cung cấp các tính năng mạnh mẽ đ�
 ### Câu hỏi 5: Tôi có thể tìm hỗ trợ bổ sung cho Aspose.Note ở đâu?
 
  Câu trả lời 5: Để được hỗ trợ hoặc giải đáp thêm bất kỳ thắc mắc nào, bạn có thể truy cập[Diễn đàn Aspose.Note](https://forum.aspose.com/c/note/28) nơi các chuyên gia và nhà phát triển đồng nghiệp sẵn sàng trợ giúp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

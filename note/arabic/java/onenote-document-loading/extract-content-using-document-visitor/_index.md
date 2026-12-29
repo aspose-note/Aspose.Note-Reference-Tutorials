@@ -71,10 +71,6 @@ url: /ar/java/onenote-document-loading/extract-content-using-document-visitor/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل OneNote إلى نص واستخراج الصور في Java
 
 ## مقدمة
@@ -259,10 +255,3 @@ public static void main(String[] args) throws IOException {
 - [استخراج نص OneNote – قراءة النص الغني من دفتر OneNote باستخدام Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [كيفية استخراج نص OneNote من صفحة – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [تعلم تحويل OneNote إلى PDF باستخدام Aspose.Note و PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

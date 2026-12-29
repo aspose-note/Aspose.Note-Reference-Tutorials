@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/tag-management/generate-template-meeting-notes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε πρότυπο για σημειώσεις συσκέψεων με το Aspose.Note
 
 ## Εισαγωγή
@@ -131,10 +127,3 @@ A4: Ναι, το Aspose.Note για .NET υποστηρίζει μια ποικ�
 ### Ε5: Υπάρχει διαθέσιμη δωρεάν δοκιμή για το Aspose.Note για .NET;
 
  A5: Ναι, μπορείτε να κάνετε λήψη μιας δωρεάν δοκιμής από[αυτός ο σύνδεσμος](https://releases.aspose.com/).
-   
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /th/net/text-manipulation/change-page-title-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนสไตล์ชื่อหน้าใน Aspose.Note
 
 ## การแนะนำ
@@ -76,9 +72,3 @@ Console.WriteLine("\nTitle's styles are changed successfully.");
  คุณสามารถซื้อใบอนุญาตสำหรับ Aspose.Note[ที่นี่](https://purchase.aspose.com/buy).
 ### ฉันจำเป็นต้องมีใบอนุญาตชั่วคราวเพื่อการทดสอบหรือไม่?
  ได้ หากคุณกำลังทดสอบ Aspose.Note คุณสามารถขอรับใบอนุญาตชั่วคราวได้[ที่นี่](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

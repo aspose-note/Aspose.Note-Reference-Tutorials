@@ -47,10 +47,6 @@ url: /th/net/loading-and-saving-operations/save-to-jpeg-image/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose.Note เพื่อบันทึก OneNote เป็นภาพ JPEG
 
 ## คำตอบสั้น
@@ -142,11 +138,3 @@ oneFile.Save(dataDir, SaveFormat.Jpeg);
 - [แปลงภาพหน้าของ OneNote ด้วย Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [บันทึกเป็นภาพ TIFF ใน Aspose.Note](/note/net/loading-and-saving-operations/save-to-tiff-image/)
 - [แปลงสมุดบันทึกเป็นภาพใน Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

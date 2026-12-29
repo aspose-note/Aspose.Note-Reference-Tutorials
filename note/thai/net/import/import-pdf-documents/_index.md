@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/import/import-pdf-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # นำเข้าเอกสาร PDF ลงใน Aspose.Note
 
 ## การแนะนำ
@@ -157,9 +153,3 @@ A3: ได้ คุณสามารถปรับแต่งลักษณ
 ### คำถามที่ 5: ฉันจะรับการสนับสนุนหรือแหล่งข้อมูลเพิ่มเติมได้จากที่ไหน
 
  A5: สำหรับการสนับสนุนเพิ่มเติม เอกสาร หรือความช่วยเหลือจากชุมชน โปรดไปที่[ฟอรั่ม Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /hu/net/attachments/attach-file-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni ikon beállítása és fájl csatolása az Aspose.Note-ban
 
 ## Bevezetés
@@ -171,10 +167,3 @@ A: Az Aspose.Note önmagában nem szab szigorú korlátot, de nagyon nagy fájlo
 **Utolsó frissítés:** 2026-04-03  
 **Tesztelve a következővel:** Aspose.Note 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

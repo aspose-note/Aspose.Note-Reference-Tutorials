@@ -7,12 +7,7 @@ weight: 29
 url: /id/net/table-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Tabel dengan Integrasi OneNote
-
 
 ## Perkenalan
 
@@ -68,9 +63,3 @@ Pelajari cara mengekstrak teks dari tabel di Aspose.Note menggunakan C# dengan k
 Pelajari cara menyisipkan tabel ke dalam dokumen Note dengan Aspose.Note untuk .NET. Atur data dengan lancar untuk meningkatkan keterbacaan dan presentasi.
 ### [Atur Warna Latar Belakang Sel di Tabel Aspose.Note](./set-cell-background-color/)
 Pelajari cara mengatur warna latar belakang sel di tabel Aspose.Note menggunakan panduan langkah demi langkah. Sempurnakan visual dokumen dengan mudah.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

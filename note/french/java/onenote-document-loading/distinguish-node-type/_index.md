@@ -73,10 +73,6 @@ url: /fr/java/onenote-document-loading/distinguish-node-type/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment charger des fichiers OneNote et obtenir le type de nœud en Java
 
 ## Introduction
@@ -197,11 +193,3 @@ R : Oui, vous pouvez explorer les fonctionnalités d’Aspose.Note for Java av
 - [Convertir OneNote en texte brut – Extraire tout le texte avec Aspose.Note for Java](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Convertir OneNote en PDF en utilisant les paramètres de page avec Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Convertir OneNote en texte et extraire les images en utilisant Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

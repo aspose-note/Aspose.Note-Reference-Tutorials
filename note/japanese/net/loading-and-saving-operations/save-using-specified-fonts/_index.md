@@ -7,10 +7,6 @@ weight: 28
 url: /ja/net/loading-and-saving-operations/save-using-specified-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note で指定したフォントを使用して保存する
 
 ## 導入
@@ -137,9 +133,3 @@ A4: はい、Aspose.Note ではフォントを埋め込むことができ、ド�
 ### Q5: Aspose.Note に関するさらなるサポートはどこで受けられますか?
 
  A5: さらに支援や技術サポートが必要な場合は、次のサイトにアクセスしてください。[Aspose.Note フォーラム](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

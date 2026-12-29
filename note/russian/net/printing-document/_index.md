@@ -7,10 +7,6 @@ weight: 28
 url: /ru/net/printing-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение печати OneNote с помощью Aspose.Note для .NET
 
 ## Введение
@@ -55,9 +51,3 @@ url: /ru/net/printing-document/
 Узнайте, как распечатать документы OneNote с помощью Aspose.Note для .NET. Пошаговое руководство по плавной интеграции в ваши приложения .NET.
 ### [Настройте печать с помощью параметров печати Aspose.Note](./customize-printing-options/)
 Узнайте, как настроить печать документов с помощью Aspose.Note для .NET. Точная настройка параметров для получения оптимальных распечаток.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

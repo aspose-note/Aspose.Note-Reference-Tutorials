@@ -13,10 +13,6 @@ url: /sv/net/images/extract-images/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man extraherar bilder från Aspose.Note-dokument
 
 ## Introduktion
@@ -140,10 +136,3 @@ Genom att följa stegen ovan vet du nu **hur man extraherar bilder** från Aspos
 **Senast uppdaterad:** 2026-04-06  
 **Testad med:** Aspose.Note 24.12 för .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

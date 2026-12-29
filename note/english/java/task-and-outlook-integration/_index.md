@@ -14,10 +14,6 @@ keywords:
 - create onenote task
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Task and Outlook Integration
 
 ## Introduction
@@ -105,10 +101,3 @@ A: You can implement a sync routine that checks the `LastModifiedTime` property 
 **Last Updated:** 2026-04-09  
 **Tested With:** Aspose.Note for Java 23.10  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

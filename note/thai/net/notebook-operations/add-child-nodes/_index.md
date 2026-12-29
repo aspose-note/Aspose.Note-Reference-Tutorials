@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/notebook-operations/add-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มโหนดลูกใน Aspose Note .NET
 
 ## การแนะนำ
@@ -95,9 +91,3 @@ notebook.Save(dataDir);
 ### คำถามที่ 5: Aspose.Note สำหรับ .NET มาพร้อมกับเอกสารประกอบหรือไม่
 
  A5: ใช่ คุณสามารถค้นหาเอกสารโดยละเอียดได้[ที่นี่](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

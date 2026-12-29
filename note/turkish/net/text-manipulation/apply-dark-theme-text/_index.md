@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/text-manipulation/apply-dark-theme-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET ile Karanlık Tema Dönüşümü
 
 ## giriiş
@@ -73,9 +69,3 @@ Aspose.Note farklı boyutlardaki belgeleri işleyebilir ve performansı verimlil
 Evet, tercihlerinize göre temalar arasında geçiş yapmak için kodu değiştirebilirsiniz.
 ### Aspose.Note ile ilgili sorgular için nereden destek alabilirim?
  Herhangi bir yardım için şu adresi ziyaret edin:[Aspose.Note forumu](https://forum.aspose.com/c/note/28) veya keşfedin[dokümantasyon](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

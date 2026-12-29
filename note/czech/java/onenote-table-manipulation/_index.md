@@ -38,10 +38,6 @@ url: /cs/java/onenote-table-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # programaticky vytvořit tabulku OneNote – Manipulace s tabulkami OneNote
 
 ## Úvod
@@ -140,15 +136,8 @@ A: Ano, tutoriál „Vytvoření tabulky se zamknutými sloupci“ obsahuje při
 **Testováno s:** Aspose.Note for Java 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Sestavení tabulky v OneNote – Aspose.Note](/note/java/onenote-table-manipulation/compose-table/)
 - [Změna stylu tabulky v OneNote – Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [Vytvoření tabulky se zamknutými sloupci v OneNote – Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /nl/net/text-manipulation/change-page-title-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wijzig de stijl van de paginatitel in Aspose.Note
 
 ## Invoering
@@ -76,9 +72,3 @@ Gefeliciteerd! U hebt met succes geleerd hoe u paginatitelstijlen kunt wijzigen 
  U kunt een licentie kopen voor Aspose.Note[hier](https://purchase.aspose.com/buy).
 ### Heb ik een tijdelijke licentie nodig voor testdoeleinden?
  Ja, als u Aspose.Note test, kunt u een tijdelijke licentie verkrijgen[hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

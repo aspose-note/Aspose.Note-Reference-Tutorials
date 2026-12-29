@@ -7,10 +7,6 @@ weight: 16
 url: /zh/net/notebook-operations/convert-to-pdf-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose Note .NET 中的选项将笔记本转换为 PDF
 
 ## 介绍
@@ -108,9 +104,3 @@ A4：是的，您可以从网站下载 Aspose.Note for .NET 的免费试用版�
 ### Q5：如何获得 Aspose.Note for .NET 的技术支持？
 
  A5：您可以通过访问 Aspose.Note for .NET 获得技术支持[Aspose.Note 论坛](https://forum.aspose.com/c/note/28)或直接联系 Aspose 支持团队。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

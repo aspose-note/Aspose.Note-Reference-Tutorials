@@ -63,10 +63,6 @@ url: /ru/java/onenote-document-saving/save-to-stream/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить OneNote в поток – Aspose.Note
 
 ## Введение
@@ -188,16 +184,8 @@ System.out.println("Stream Size: " + stream.size() + " bytes");
 **Тестировано с:** Aspose.Note for Java 26.4 (latest)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие руководства
 
 - [Как сохранять документы OneNote с помощью Aspose.Note для Java](/note/java/onenote-document-saving/)
 - [Как сохранять документ OneNote, используя OneSaveOptions - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [Как сохранять блокнот OneNote в поток с Aspose.Note](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

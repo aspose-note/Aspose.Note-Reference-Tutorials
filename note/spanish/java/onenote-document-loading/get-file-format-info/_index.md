@@ -49,10 +49,6 @@ url: /es/java/onenote-document-loading/get-file-format-info/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo detectar el formato OneNote con Aspose.Note para Java
 
 ## Introducción
@@ -169,11 +165,3 @@ A: Sí, puedes abrir un archivo protegido proporcionando la contraseña al crear
 - [Cargar archivo OneNote con Java: usar Aspose.Note para cargar documentos OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [Obtener recuento de páginas OneNote con Aspose.Note para Java](/note/java/onenote-page-manipulation/get-page-count/)
 - [Tutorial Java de Aspose - Obtener información sobre páginas en OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

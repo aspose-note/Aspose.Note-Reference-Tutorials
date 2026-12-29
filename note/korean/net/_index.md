@@ -14,10 +14,6 @@ url: /ko/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET을 사용하여 OneNote에 하이퍼링크 삽입하는 방법
 
 ## 소개
@@ -135,10 +131,3 @@ Aspose.Note for .NET으로 시각적으로 매력적인 문서를 만들세요! 
 태그 관리를 통해 Aspose.Note를 마스터하세요. 이미지, 표, 텍스트 노드를 추가하고 회의 노트를 생성합니다. 태그 세부 정보를 가져와 문서 조작을 강화하세요.
 ### [텍스트 조작](./text-manipulation/)
 Aspose.Note for .NET으로 OneNote 문서를 변형하세요! 글머리표와 번호 매기기 적용, 스타일 변경 등 텍스트 조작 기술을 배우세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/table-manipulation/insert-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szúrjon be táblázatokat az Aspose.Note dokumentumokba
 
 ## Bevezetés
@@ -137,9 +133,3 @@ A4: Az integráció egyszerű; egyszerűen adja hozzá az Aspose.Note DLL hivatk
 ### 5. kérdés: Az Aspose.Note támogatja a különböző fájlformátumokat?
 
 5. válasz: Igen, az Aspose.Note különféle fájlformátumokat támogat, beleértve a OneNote-ot (ONE), a PDF-et, a HTML-t és a képformátumokat a dokumentumok exportálásához és importálásához.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

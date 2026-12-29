@@ -7,10 +7,6 @@ weight: 12
 url: /ja/net/note-manipulation/retrieve-number-of-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note ドキュメントのページ数を取得する
 
 ## 導入
@@ -106,9 +102,3 @@ A2: もちろん、Aspose.Note は PDF、HTML、画像などのさまざまな�
 ### Q5: Aspose.Note のテクニカル サポートを受けるにはどうすればよいですか?
 
  A5: 支援を求めたり、コミュニティに参加したりできます。[Aspose.Note サポート フォーラム](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

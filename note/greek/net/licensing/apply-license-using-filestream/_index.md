@@ -50,10 +50,6 @@ url: /el/net/licensing/apply-license-using-filestream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αρχικοποίηση Αντικειμένου Άδειας Aspose.Note με χρήση FileStream
 
 ## Εισαγωγή
@@ -159,14 +155,8 @@ A: Ναι, προσωρινές άδειες είναι διαθέσιμες [ε
 **Δοκιμή με:** Aspose.Note 24.11 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Εφαρμογή Άδειας Aspose.Note από Ενσωματωμένο Πόρο](/note/net/licensing/apply-license-embedded-resource/)
 - [Απόκτηση Εξοικείωσης με την Αδειοδότηση Aspose.Note για Ενσωμάτωση OneNote](/note/net/licensing/)
 - [Αδειοδότηση Μετρημένης Χρήσης με Aspose.Note](/note/net/licensing/metered-licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

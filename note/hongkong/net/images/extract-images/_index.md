@@ -12,10 +12,6 @@ url: /zh-hant/net/images/extract-images/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 Aspose.Note 文件中提取圖像
 
 ## 介紹
@@ -139,10 +135,3 @@ A5：如有任何問題或需要協助，您可前往 [Aspose.Note 論壇](https
 **Last Updated:** 2026-04-06  
 **Tested With:** Aspose.Note 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

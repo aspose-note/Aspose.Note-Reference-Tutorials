@@ -9,10 +9,6 @@ url: /zh-hant/java/onenote-notebook-operations/convert-notebook-to-image-with-op
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 OneNote 儲存為 PNG（含選項） – 將筆記本轉換為圖像
 
 ## 簡介
@@ -118,13 +114,6 @@ A4：是的，Aspose 透過論壇與文件為開發者提供優秀的支援，�
 ### Q5：是否提供 Aspose.Note for Java 的免費試用？
 
 A5：可以，您可從 [here](https://releases.aspose.com/) 取得 Aspose.Note for Java 的免費試用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

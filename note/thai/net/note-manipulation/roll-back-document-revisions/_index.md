@@ -7,10 +7,6 @@ weight: 18
 url: /th/net/note-manipulation/roll-back-document-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ย้อนกลับการแก้ไขในเอกสาร Aspose.Note
 
 ## การแนะนำ
@@ -105,9 +101,3 @@ A4: ได้ คุณสามารถรวมฟังก์ชันกา
 ### คำถามที่ 5: Aspose.Note ให้การสนับสนุนหรือไม่หากฉันพบปัญหาใดๆ ในระหว่างกระบวนการย้อนกลับ
 
  A5: ใช่ Aspose ให้การสนับสนุนโดยเฉพาะผ่านฟอรัมของพวกเขา ท่านสามารถเยี่ยมชมได้ที่[ฟอรั่ม Aspose.Note](https://forum.aspose.com/c/note/28) สำหรับความช่วยเหลือ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ url: /zh-hant/java/onenote-hyperlinks-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 超連結與圖片
 
 ## 介紹
@@ -144,15 +140,8 @@ A: 一張圖片只能保有一個超連結。如需多個連結，可考慮使�
 **測試環境：** Aspose.Note for Java 26.4  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [將 OneNote 儲存為 PDF 並使用 Java 為 OneNote 新增超連結](/note/java/onenote-hyperlinks-images/add-hyperlink/)
 - [如何使用 Java 為 OneNote 新增圖片 – 建立文件並插入圖片](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [使用 Document Visitor 從 OneNote 擷取圖片 - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

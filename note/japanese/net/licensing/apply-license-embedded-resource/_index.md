@@ -33,10 +33,6 @@ url: /ja/net/licensing/apply-license-embedded-resource/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ライセンスの埋め込み方法 – 埋め込みリソースから Aspose.Note ライセンスを適用する
 
 ## はじめに
@@ -140,17 +136,11 @@ A: Aspose.Note のライセンスは [こちら](https://purchase.aspose.com/buy
 **テスト環境:** Aspose.Note 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [パスから Aspose.Note ライセンスを適用する](/note/net/licensing/apply-license-from-path/)
 - [FileStream を使用して Aspose.Note ライセンスを適用する](/note/net/licensing/apply-license-using-filestream/)
 - [OneNote 統合のための Aspose.Note ライセンス活用マスター](/note/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 license.SetLicense("Aspose.Note.lic");

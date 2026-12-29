@@ -7,10 +7,6 @@ weight: 19
 url: /zh-hant/net/notebook-operations/load-notebooks-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Aspose Note .NET 中的串流載入筆記本
 
 ## 介紹
@@ -98,9 +94,3 @@ A1：是的，Aspose.Note for .NET 支援各種版本的 OneNote 文件，包括
 ### Q5：是否可以選擇臨時許可？
 
  A5：是的，您可以從以下機構獲得臨時許可證：[這裡](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

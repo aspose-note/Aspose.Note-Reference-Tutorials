@@ -13,10 +13,6 @@ keywords:
 - insert image using stream
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert Image into OneNote – Mastering OneNote Image Manipulation
 
 ## Introduction
@@ -95,10 +91,3 @@ Learn how to seamlessly insert images into Aspose.Note documents using .NET for 
 **Last Updated:** 2026-04-06  
 **Tested With:** Aspose.Note for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

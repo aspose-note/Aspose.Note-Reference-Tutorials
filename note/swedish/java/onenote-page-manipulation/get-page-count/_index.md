@@ -66,10 +66,6 @@ url: /sv/java/onenote-page-manipulation/get-page-count/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta OneNote‑sidantal med Aspose.Note för Java‑API
 
 ## Introduktion
@@ -183,10 +179,3 @@ A: Ja, iterera över `doc.getChildNodes(Page.class)` och anropa `page.getTitle()
 - [Aspose Java‑handledning – Hämta information om sidor i OneNote – Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [aspose.note‑sidrevisions‑handledning – Hämta sidrevisioner i OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [Exportera OneNote‑sidor – Konvertera specifikt sidintervall till PDF med Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

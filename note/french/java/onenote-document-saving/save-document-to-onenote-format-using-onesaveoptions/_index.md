@@ -63,10 +63,6 @@ url: /fr/java/onenote-document-saving/save-document-to-onenote-format-using-ones
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer onenote
 
 ## Introduction
@@ -169,11 +165,3 @@ R : Vous pouvez trouver une documentation complète, des tutoriels et des foru
 - [Charger un fichier OneNote avec Java : Utiliser Aspose.Note pour charger des documents OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [Comment détecter le format de fichier OneNote avec Aspose.Note – Java](/note/java/onenote-document-loading/get-file-format-info/)
 - [convertir onenote en pdf – Convertir le bloc‑note en PDF avec Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

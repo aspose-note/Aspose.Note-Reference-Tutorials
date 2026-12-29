@@ -59,10 +59,6 @@ url: /zh-hant/java/onenote-table-manipulation/change-table-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 OneNote 表格中設定列背景顏色 – Aspose.Note
 
 ## 簡介
@@ -190,10 +186,3 @@ A: 您可從[ Aspose.Note 購買頁面](https://purchase.aspose.com/buy)購買�
 - [在 OneNote 中設定儲存格背景顏色 - Aspose.Note](/note/java/onenote-table-manipulation/setting-cell-background-color/)
 - [從 OneNote 文件的表格中擷取列文字 - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [在 OneNote 中插入表格列（Java） - 新增帶標籤的表格節點 - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

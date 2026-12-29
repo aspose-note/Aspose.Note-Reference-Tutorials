@@ -16,10 +16,6 @@ url: /sv/net/images/build-doc-insert-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa OneNote-dokument och infoga bild med Aspose.Note
 
 ## Introduktion
@@ -184,10 +180,3 @@ A5: Du kan utforska Aspose.Note-dokumentationen [här](https://reference.aspose.
 **Senast uppdaterad:** 2026-04-06  
 **Testat med:** Aspose.Note 24.11 för .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

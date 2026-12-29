@@ -53,10 +53,6 @@ url: /sv/java/onenote-tag-operations/generate-template-for-meeting-notes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till kryssrutor onenote och skapa anteckningsmall i Java
 
 ## Introduktion
@@ -251,11 +247,3 @@ A: Du kan sätta kryssrutans tillstånd genom att lägga till en `NoteCheckBox`�
 - [Lägg till taggar i OneNote – Skapa taggad OneNote‑dokument med Aspose.Note](/note/java/onenote-tag-operations/)
 - [Hur man anpassar OneNote‑stilar med Aspose.Note för Java](/note/java/onenote-styles/)
 - [Skapa OneNote‑dokument Java – Aspose Note Java‑handledning](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

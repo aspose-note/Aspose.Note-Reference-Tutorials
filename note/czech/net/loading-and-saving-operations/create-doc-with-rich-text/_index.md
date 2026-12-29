@@ -56,10 +56,6 @@ url: /cs/net/loading-and-saving-operations/create-doc-with-rich-text/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte dokument Rich Text pomocí Aspose.Note pro .NET
 
 ## Úvod  
@@ -326,11 +322,3 @@ A: Můžete prozkoumat [Aspose.Note fórum](https://forum.aspose.com/c/note/28) 
 - [Vytvořit dokument s titulkem stránky v Aspose.Note](/note/net/loading-and-saving-operations/create-doc-with-page-title/)
 - [Uložit dokument do formátu OneNote v Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Manipulace s textem v OneNote pomocí Aspose.Note pro .NET](/note/net/text-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

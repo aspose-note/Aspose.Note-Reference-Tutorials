@@ -7,10 +7,6 @@ weight: 16
 url: /hi/net/note-manipulation/efficient-page-cloning/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note के साथ पृष्ठों को कुशलतापूर्वक क्लोन करें
 
 ## परिचय
@@ -96,9 +92,3 @@ A3: हां, .NET के लिए Aspose.Note .NET फ्रेमवर्�
 ### Q5: यदि Aspose.Note का उपयोग करते समय मुझे कोई समस्या आती है तो मुझे सहायता कहाँ से मिल सकती है?
 
  A5: आप Aspose.Note फोरम से समर्थन प्राप्त कर सकते हैं[यहाँ](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

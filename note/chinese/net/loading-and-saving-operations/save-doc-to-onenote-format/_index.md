@@ -59,10 +59,6 @@ url: /zh/net/loading-and-saving-operations/save-doc-to-onenote-format/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 以编程方式创建 OneNote 文件
 
 ## 介绍
@@ -166,11 +162,3 @@ doc.Save(dataDir + outputFile);
 - [使用 Aspose.Note for .NET 创建富文本文档](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
 - [使用 Aspose.Note API 创建 OneNote 文档并通过路径附加文件](/note/net/attachments/attach-file-by-path/)
 - [使用 Aspose.Note 创建 OneNote 文档并插入图像](/note/net/images/build-doc-insert-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

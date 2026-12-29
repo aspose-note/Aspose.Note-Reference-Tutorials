@@ -39,10 +39,6 @@ schemas:
       support team.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export OneNote – Performance Optimization in Java
 
 Exporting OneNote notebooks can become a bottleneck when you have hundreds of pages or need to generate PDFs, HTML, or images on the fly. In this tutorial we’ll show **how to export OneNote** quickly and reliably using Aspose.Note for Java, while also demonstrating how to **set default text style** for consistent formatting. By the end you’ll have a production‑ready pattern that minimizes memory usage and maximizes throughput.
@@ -209,15 +205,8 @@ A: You can find support for Aspose.Note for Java on the [forum](https://forum.as
 **Tested With:** Aspose.Note for Java 23.10  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Export OneNote Page to PNG Image in Java using Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [How to Save OneNote as PDF with Aspose.Note for Java](/note/java/onenote-document-loading/load-save-format/)
 - [Export OneNote Pages with Splitting Algorithm Method – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

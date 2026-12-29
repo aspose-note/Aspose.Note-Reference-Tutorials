@@ -7,10 +7,6 @@ weight: 22
 url: /hu/net/notebook-operations/load-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Töltsön be jelszóval védett dokumentumokat az Aspose Note .NET-be
 
 ## Bevezetés
@@ -83,9 +79,3 @@ Ebben az oktatóanyagban megtanultuk, hogyan tölthetünk be jelszóval védett 
 ### 5. kérdés: Elérhető-e próbaverzió az Aspose.Note-hoz .NET-hez?
 
  5. válasz: Igen, elérheti az Aspose.Note ingyenes próbaverzióját .NET-hez innen[itt](https://releases.aspose.com/), amely lehetővé teszi, hogy vásárlás előtt felfedezze szolgáltatásait.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ url: /sv/net/loading-and-saving-operations/create-doc-with-rich-text/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Rich Text-dokument med Aspose.Note för .NET
 
 ## Introduktion  
@@ -323,11 +319,3 @@ A: Du kan utforska [Aspose.Note forum](https://forum.aspose.com/c/note/28) för 
 - [Skapa dokument med sidtitel i Aspose.Note](/note/net/loading-and-saving-operations/create-doc-with-page-title/)
 - [Spara dokument i OneNote-format i Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Textmanipulation i OneNote med Aspose.Note för .NET](/note/net/text-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

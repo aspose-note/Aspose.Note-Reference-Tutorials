@@ -7,10 +7,6 @@ weight: 23
 url: /tr/net/text-manipulation/retrieve-bullet-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note Metninde Madde İşareti veya Numara Listesini Alma
 
 ## giriiş
@@ -93,9 +89,3 @@ Evet, Aspose.Note çok çeşitli OneNote formatlarını destekleyerek en son sü
 Şurayı keşfedebilir ve yardım isteyebilirsiniz:[Aspose.Note forumu](https://forum.aspose.com/c/note/28) Karşılaşabileceğiniz her türlü soru veya sorun için.
 ### Aspose.Note for .NET'in ücretsiz deneme sürümü var mı?
  Evet, Aspose.Note for .NET'in ücretsiz deneme sürümüne erişebilirsiniz[Burada](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

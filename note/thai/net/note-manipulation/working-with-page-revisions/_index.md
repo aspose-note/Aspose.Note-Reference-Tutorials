@@ -7,10 +7,6 @@ weight: 20
 url: /th/net/note-manipulation/working-with-page-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียนรู้การแก้ไขหน้าในเอกสาร OneNote
 
 ## การแนะนำ
@@ -118,9 +114,3 @@ A4: Aspose.Note ได้รับการออกแบบมาเพื่�
 ### คำถามที่ 5: ฉันสามารถทำให้กระบวนการจัดการการแก้ไขหน้าโดยใช้ Aspose.Note เป็นแบบอัตโนมัติได้หรือไม่
 
 A5: ใช่ Aspose.Note มี API ที่ครอบคลุมที่ช่วยให้นักพัฒนาสามารถทำงานที่เกี่ยวข้องกับการแก้ไขหน้าได้โดยอัตโนมัติ และทำให้กระบวนการเวิร์กโฟลว์คล่องตัวขึ้น
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

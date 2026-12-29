@@ -49,10 +49,6 @@ url: /el/java/onenote-notebook-operations/retrieve-documents-from-onenote-notebo
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση σελίδων OneNote προγραμματιστικά – Aspose.Note Java
 
 ## Εισαγωγή
@@ -170,12 +166,3 @@ A: Η τεκμηρίωση του Aspose.Note και το επίσημο απο�
 - [Aspose Java Tutorial - Λήψη Πληροφοριών για Σελίδες στο OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [Πώς να Εξάγετε Σελίδα OneNote σε Εικόνα PNG σε Java χρησιμοποιώντας Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Αποθήκευση Συγκεκριμένων Σελίδων PDF σε OneNote - Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

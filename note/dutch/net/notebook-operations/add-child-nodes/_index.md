@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/notebook-operations/add-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg onderliggende knooppunten toe in Aspose Note .NET
 
 ## Invoering
@@ -95,9 +91,3 @@ Gefeliciteerd! U hebt met succes geleerd hoe u onderliggende knooppunten kunt to
 ### V5: Wordt bij Aspose.Note voor .NET documentatie meegeleverd?
 
  A5: Ja, u kunt gedetailleerde documentatie vinden[hier](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

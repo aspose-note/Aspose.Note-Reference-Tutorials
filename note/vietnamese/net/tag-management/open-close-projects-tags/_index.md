@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/tag-management/open-close-projects-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở và đóng dự án bằng thẻ trong Aspose.Note
 
 ## Giới thiệu
@@ -118,9 +114,3 @@ Trả lời 1: Aspose.Note hỗ trợ Microsoft OneNote 2010 và các phiên b�
 ### Câu hỏi 5: Tôi có thể nhận hỗ trợ cho Aspose.Note ở đâu?
 
  Câu trả lời 5: Để được hỗ trợ, bạn có thể truy cập Aspose.Note[diễn đàn](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

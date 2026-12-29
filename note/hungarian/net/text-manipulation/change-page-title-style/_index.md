@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/text-manipulation/change-page-title-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Módosítsa az oldalcímstílust az Aspose.Note-ban
 
 ## Bevezetés
@@ -76,9 +72,3 @@ Gratulálunk! Sikeresen megtanulta, hogyan módosíthatja az oldalcímstílusoka
  Vásárolhat licencet az Aspose.Note számára[itt](https://purchase.aspose.com/buy).
 ### Szükségem van ideiglenes licencre tesztelés céljából?
  Igen, ha teszteli az Aspose.Note-ot, szerezhet ideiglenes licencet[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

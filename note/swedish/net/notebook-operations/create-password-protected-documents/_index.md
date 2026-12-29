@@ -7,10 +7,6 @@ weight: 18
 url: /sv/net/notebook-operations/create-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa lösenordsskyddade dokument i Aspose Note .NET
 
 ## Introduktion
@@ -82,9 +78,3 @@ S4: Ja, Aspose.Note för .NET stöder starka krypteringsalgoritmer för att säk
 ### F5: Kan jag enkelt integrera lösenordsskyddat dokumentskapande i min .NET-applikation?
 
 A5: Absolut! Aspose.Note för .NET tillhandahåller ett enkelt och intuitivt API, vilket möjliggör sömlös integration av lösenordsskyddade dokumentskapande i dina .NET-applikationer.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

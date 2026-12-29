@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/table-manipulation/compose-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σύνθεση πινάκων με Aspose.Σημείωση
 
 ## Εισαγωγή
@@ -176,9 +172,3 @@ A4: Ναι, μπορείτε να συμπληρώσετε δυναμικά πί
 ### Ε5: Είναι διαθέσιμη τεχνική υποστήριξη για τους χρήστες του Aspose.Note;
    
 A5: Ναι, η Aspose παρέχει ολοκληρωμένη τεχνική υποστήριξη μέσω των φόρουμ και των αποκλειστικών καναλιών υποστήριξης.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

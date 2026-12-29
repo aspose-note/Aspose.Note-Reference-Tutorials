@@ -110,10 +110,6 @@ url: /java/licensing-java/manage-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save OneNote as PDF with a metered license in Java
 
 ## Introduction
@@ -216,8 +212,6 @@ System.out.println(String.format("Consumption quantity before operation: %.02f",
 
 Running the same calls after the `save` operation will show the updated values, letting you verify that the metered license is tracking usage correctly.
 
-
-
 ## Common issues and solutions
 
 | Issue | Why it happens | Fix |
@@ -258,10 +252,3 @@ You now have a complete, production‑ready workflow to **save OneNote as PDF** 
 - [Aspose.Note Licensing with Java – How to Monitor Credits](/note/java/licensing-java/)
 - [convert onenote to pdf – Convert Notebook to PDF with Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 - [Convert Notebook to PDF with Options in OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /hu/net/licensing/apply-license-using-filestream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note licencobjektum inicializálása FileStream használatával
 
 ## Bevezetés
@@ -159,15 +155,8 @@ V: Igen, ideiglenes licencek elérhetők [here](https://purchase.aspose.com/temp
 **Tesztelve a következővel:** Aspose.Note 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Apply Aspose.Note License from Embedded Resource](/note/net/licensing/apply-license-embedded-resource/)
 - [Mastering Aspose.Note Licensing for OneNote Integration](/note/net/licensing/)
 - [Metered Licensing with Aspose.Note](/note/net/licensing/metered-licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

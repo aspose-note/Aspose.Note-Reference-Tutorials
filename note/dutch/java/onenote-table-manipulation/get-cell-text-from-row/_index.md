@@ -38,10 +38,6 @@ url: /nl/java/onenote-table-manipulation/get-cell-text-from-row/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer tabel naar platte-tekst tabel in OneNote (Java)
 
 ## Inleiding
@@ -167,12 +163,3 @@ A: Duik in de Aspose.Note‑documentatie voor een schat aan voorbeeld‑document
 - [Rijtekst uit Tabel in OneNote-document extraheren - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Tekst uit Tabel in OneNote extraheren - Aspose.Note](/note/java/onenote-table-manipulation/extract-text-from-table/)
 - [Alle Tekst in OneNote extraheren - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

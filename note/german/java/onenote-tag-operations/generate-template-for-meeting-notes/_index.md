@@ -54,10 +54,6 @@ url: /de/java/onenote-tag-operations/generate-template-for-meeting-notes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Checkboxen zu OneNote hinzufügen und Notizvorlage in Java erstellen
 
 ## Einleitung
@@ -252,11 +248,3 @@ A: Sie können den Checkbox‑Zustand setzen, indem Sie ein `NoteCheckBox`‑Tag
 - [Tags zu OneNote hinzufügen – Getaggtes OneNote-Dokument mit Aspose.Note erstellen](/note/java/onenote-tag-operations/)
 - [Wie man OneNote-Stile mit Aspose.Note für Java anpasst](/note/java/onenote-styles/)
 - [OneNote-Dokument in Java erstellen – Aspose Note Java Tutorial](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

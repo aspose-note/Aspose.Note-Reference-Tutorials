@@ -7,10 +7,6 @@ weight: 12
 url: /sv/net/note-manipulation/retrieve-number-of-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta antal sidor i Aspose.Note-dokument
 
 ## Introduktion
@@ -106,9 +102,3 @@ S2: Absolut, Aspose.Note stöder konvertering till olika format inklusive PDF, H
 ### F5: Hur kan jag få teknisk support för Aspose.Note?
 
  S5: Du kan söka hjälp och engagera dig i samhället[Aspose.Note supportforum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 25
 url: /tr/net/notebook-operations/retrieve-documents-from-onenote-notebook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET'te OneNote Notebook'tan Belgeleri Alma
 
 ## giriiş
@@ -101,9 +97,3 @@ C4: Evet, Aspose, gereksinimlerinize uyacak şekilde ücretsiz denemeler, geçic
 ### S5: Aspose.Note ile ilgili ek desteği veya yardımı nerede bulabilirim?
 
  Cevap5: Sorularınız veya yardım için Aspose.Note forumunu ziyaret edebilirsiniz:[Destek Forumu](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

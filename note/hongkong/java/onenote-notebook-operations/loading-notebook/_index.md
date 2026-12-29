@@ -62,10 +62,6 @@ url: /zh-hant/java/onenote-notebook-operations/loading-notebook/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 OneNote 文件（Java） – 使用 Aspose.Note 載入筆記本
 
 ## 簡介
@@ -200,11 +196,3 @@ A: 當然可以。載入 `Document` 後，遍歷其 `Page` 物件，並透過 `g
 - [如何建立 OneNote 筆記本 - Aspose.Note](/note/java/onenote-notebook-operations/create-notebook/)
 - [建立 Notebook 物件並使用選項載入 OneNote 檔案 - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [即時載入 OneNote 筆記本 – Aspose.Note for Java](/note/java/onenote-notebook-operations/load-notebook-instantly/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

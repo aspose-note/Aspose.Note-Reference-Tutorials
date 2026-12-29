@@ -7,10 +7,6 @@ weight: 26
 url: /cs/net/notebook-operations/write-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pište dokumenty chráněné heslem v Aspose Note .NET
 
 ## Úvod
@@ -96,9 +92,3 @@ Odpověď 4: Ano, Aspose.Note pro .NET používá k zabezpečení obsahu vašich
 ### Q5: Je k dispozici technická podpora pro Aspose.Note pro .NET?
 
  A5: Ano, technická podpora je k dispozici prostřednictvím[Aspose.Note fórum](https://forum.aspose.com/c/note/28), kde můžete vyhledat pomoc a radu od odborníků.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

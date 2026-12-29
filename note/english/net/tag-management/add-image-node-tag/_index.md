@@ -7,10 +7,6 @@ weight: 10
 url: /net/tag-management/add-image-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Image Node with Tag in Aspose.Note
 
 ## Introduction
@@ -116,10 +112,3 @@ A4: Aspose.Note primarily supports adding images from local directories, but you
 ### Q5: Are there any limitations on the size or format of images that can be added?
 
 A5: Aspose.Note supports a wide range of image formats and imposes no strict limitations on image size, allowing you to incorporate diverse visuals into your documents.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

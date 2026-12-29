@@ -71,10 +71,6 @@ url: /ru/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать OneNote с помощью Java – Полное руководство
 
 ## Введение
@@ -232,15 +228,8 @@ A: Включите измеряемое лицензирование, по во
 **Тестировано с:** Aspose.Note for Java latest release  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебники
 
 - [Как сохранять документы OneNote с помощью Aspose.Note for Java](/note/java/onenote-document-saving/)
 - [Создание блокнота OneNote — операции с Aspose.Note for Java](/note/java/onenote-notebook-operations/)
 - [Как добавить альтернативный текст к изображению в OneNote с помощью Java](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /zh-hant/net/notebook-operations/create-notebooks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose Note .NET 中建立筆記本
 
 ## 介紹
@@ -103,12 +99,3 @@ A4：是的，您可以從 Aspose 網站取得臨時許可證：[臨時執照](h
 ### 問題 5：在哪裡可以找到 Aspose.Note for .NET 的綜合文件？
 
  A5：您可以參考以下位置的文件：[文件](https://reference.aspose.com/note/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /pt/net/notebook-operations/load-notebooks-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carregar Notebooks do Stream no Aspose Note .NET
 
 ## Introdução
@@ -98,9 +94,3 @@ A1: Sim, Aspose.Note for .NET oferece suporte a várias versões de arquivos One
 ### P5: Existe uma opção de licenciamento temporário?
 
  A5: Sim, você pode obter uma licença temporária de[aqui](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ url: /el/java/onenote-table-manipulation/extract-row-text-from-table/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου Γραμμής από Πίνακα OneNote χρησιμοποιώντας το Aspose.Note για Java - extract row text onenote
 
 ## Εισαγωγή
@@ -170,15 +166,8 @@ A: Η βιβλιοθήκη λειτουργεί σε οποιοδήποτε OS �
 **Δοκιμή Με:** Aspose.Note 24.11 for Java  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Εξαγωγή Κειμένου από Πίνακα στο OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-text-from-table/)
 - [Μετατροπή Πίνακα σε Κείμενο στο OneNote με Aspose.Note (Java)](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [Εξαγωγή Όλου του Κειμένου στο OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

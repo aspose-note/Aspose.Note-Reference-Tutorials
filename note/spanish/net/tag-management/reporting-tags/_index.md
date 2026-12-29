@@ -7,10 +7,6 @@ weight: 16
 url: /es/net/tag-management/reporting-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Informes con etiquetas en Aspose.Note
 
 ## Introducción
@@ -139,9 +135,3 @@ R2: Sí, puede acceder a una prueba gratuita de Aspose.Note para .NET desde[siti
 ## P5: ¿Puedo personalizar los criterios de generación de informes en Aspose.Note para .NET?
 
 R5: Sí, puede adaptar los criterios de generación de informes según sus requisitos específicos utilizando las API y los ejemplos proporcionados.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

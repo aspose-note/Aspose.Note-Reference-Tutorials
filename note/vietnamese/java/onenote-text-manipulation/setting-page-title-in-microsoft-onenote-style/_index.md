@@ -51,10 +51,6 @@ url: /vi/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tự động tạo trang OneNote với tiêu đề trang
 
 ## Giới thiệu
@@ -190,11 +186,3 @@ A: Bạn có thể đặt ngôn ngữ bằng cách điều chỉnh thuộc tính
 - [Tạo tài liệu OneNote Java – Hướng dẫn Aspose Note Java](/note/java/onenote-document-manipulation/)
 - [Thêm bảng vào OneNote với Aspose.Note for Java](/note/java/onenote-table-manipulation/compose-table/)
 - [Chuyển đổi OneNote sang PDF bằng Cài đặt Trang với Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ url: /ar/java/onenote-document-loading/get-file-format-info/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية اكتشاف تنسيق OneNote باستخدام Aspose.Note للـ Java
 
 ## مقدمة
@@ -168,10 +164,3 @@ Aspose.Note للـ Java يدعم إصدارات مختلفة من ملفات One
 - [تحميل ملف OneNote باستخدام Java: استخدم Aspose.Note لتحميل مستندات OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [الحصول على عدد صفحات OneNote باستخدام Aspose.Note للـ Java](/note/java/onenote-page-manipulation/get-page-count/)
 - [دروس Aspose Java - الحصول على معلومات حول الصفحات في OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

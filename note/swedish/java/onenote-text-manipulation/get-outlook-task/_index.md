@@ -9,10 +9,6 @@ url: /sv/java/onenote-text-manipulation/get-outlook-task/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man extraherar uppgift från OneNote Outlook-uppgifter
 
 ## Introduktion
@@ -130,10 +126,3 @@ Du har nu lärt dig **hur man extraherar uppgift**‑detaljer från OneNote med 
 **Senast uppdaterad:** 2026-03-27  
 **Testat med:** Aspose.Note for Java 24.11 (senaste vid skrivtillfället)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

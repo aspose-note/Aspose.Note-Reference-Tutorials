@@ -66,10 +66,6 @@ url: /vi/java/onenote-page-manipulation/get-page-count/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy số lượng trang OneNote bằng API Aspose.Note cho Java
 
 ## Giới thiệu
@@ -183,11 +179,3 @@ A: Có, lặp qua `doc.getChildNodes(Page.class)` và gọi `page.getTitle()` ch
 - [Hướng dẫn Java Aspose - Lấy thông tin về các trang trong OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [hướng dẫn sửa đổi trang aspose.note – Lấy các phiên bản trang trong OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [Xuất các trang OneNote – Chuyển đổi phạm vi trang cụ thể sang PDF bằng Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

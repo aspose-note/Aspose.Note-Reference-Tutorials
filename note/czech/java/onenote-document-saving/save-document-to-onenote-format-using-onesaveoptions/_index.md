@@ -63,10 +63,6 @@ url: /cs/java/onenote-document-saving/save-document-to-onenote-format-using-ones
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit OneNote
 
 ## Úvod
@@ -168,11 +164,3 @@ A: Kompletní dokumentaci, tutoriály a komunitní fóra najdete na [webu Aspose
 - [Načíst soubor OneNote s Java: Použít Aspose.Note k načtení dokumentů OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [Jak detekovat formát souboru OneNote s Aspose.Note – Java](/note/java/onenote-document-loading/get-file-format-info/)
 - [převést onenote na pdf – Převést sešit na PDF s Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

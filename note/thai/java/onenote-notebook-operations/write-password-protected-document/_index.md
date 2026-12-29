@@ -50,10 +50,6 @@ url: /th/java/onenote-notebook-operations/write-password-protected-document/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ป้องกันรหัสผ่าน onenote ด้วย Aspose.Note สำหรับ Java
 
 ## บทนำ
@@ -174,16 +170,8 @@ A: Aspose.Note ไม่กำหนดข้อจำกัดที่เข�
 **ทดสอบกับ:** Aspose.Note 24.12 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [โหลดเอกสาร OneNote ที่ป้องกันด้วยรหัสผ่าน – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [สร้างโน้ตบุ๊ก OneNote – การดำเนินการกับ Aspose.Note สำหรับ Java](/note/java/onenote-notebook-operations/)
 - [วิธีบันทึกเอกสาร OneNote ด้วย Aspose.Note สำหรับ Java](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -79,10 +79,6 @@ url: /vi/java/onenote-tag-operations/add-new-image-node-with-tag/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn hình ảnh vào OneNote và thêm thẻ với Aspose.Note – Java
 
 ## Giới thiệu
@@ -266,11 +262,3 @@ Việc thành thạo Aspose.Note cho Java mở ra nhiều khả năng thú vị 
 - [Cách thêm hình ảnh vào OneNote bằng Java – Xây dựng tài liệu và chèn hình ảnh](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [Cách lưu OneNote dưới dạng PDF với Aspose.Note cho Java](/note/java/onenote-document-loading/load-save-format/)
 - [Chèn hàng bảng Java - Thêm nút bảng với thẻ trong OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

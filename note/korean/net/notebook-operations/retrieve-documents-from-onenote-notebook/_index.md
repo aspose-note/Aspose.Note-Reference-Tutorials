@@ -7,10 +7,6 @@ weight: 25
 url: /ko/net/notebook-operations/retrieve-documents-from-onenote-notebook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET의 OneNote 노트북에서 문서 검색
 
 ## 소개
@@ -101,9 +97,3 @@ A4: 예, Aspose는 귀하의 요구 사항에 맞는 무료 평가판, 임시 �
 ### Q5: Aspose.Note에 대한 추가 지원은 어디서 찾을 수 있나요?
 
  A5: 질문이나 도움이 필요하면 Aspose.Note 포럼을 방문하세요.[지원 포럼](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

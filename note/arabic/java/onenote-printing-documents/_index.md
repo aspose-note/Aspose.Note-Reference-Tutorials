@@ -59,10 +59,6 @@ url: /ar/java/onenote-printing-documents/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية طباعة مستندات OneNote باستخدام Aspose.Note للـ Java
 
 ## مقدمة
@@ -182,8 +178,3 @@ notebook.print(options);
 - [كيفية حفظ OneNote كملف PDF باستخدام Aspose.Note للـ Java](/note/java/onenote-document-loading/load-save-format/)
 - [كيفية حفظ OneNote كصورة PNG باستخدام Aspose.Note للـ Java](/note/java/onenote-document-loading/convert-to-image/)
 - [Aspose Note Java: معالجة مستندات OneNote](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

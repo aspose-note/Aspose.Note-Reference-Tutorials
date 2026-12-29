@@ -50,10 +50,6 @@ url: /th/java/onenote-tag-operations/add-new-table-node-with-tag/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก OneNote เป็น PDF และแทรกแถวตารางใน Java
 
 ## บทนำ
@@ -180,13 +176,6 @@ A: เยี่ยมชม [Aspose.Note Forum](https://forum.aspose.com/c/note/
 **ทดสอบกับ:** Aspose.Note for Java 24.12  
 **ผู้เขียน:** Aspose
 
-
-
-
-
-
-
-
 ```java
 import java.io.IOException;
 import com.aspose.note.Document;
@@ -261,11 +250,3 @@ doc.save(dataDir + "AddNewTableNodeWithTag_out.pdf", SaveFormat.Pdf);
 - [วิธีบันทึก OneNote เป็น PDF ด้วย Aspose.Note for Java](/note/java/onenote-document-loading/load-save-format/)
 - [เพิ่มแท็กให้รูปภาพใน OneNote ด้วย Aspose.Note – Java](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
 - [บันทึก OneNote เป็น PDF และแทนที่ข้อความบนทุกหน้า – Aspose.Note](/note/java/onenote-text-manipulation/replace-text-on-all-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

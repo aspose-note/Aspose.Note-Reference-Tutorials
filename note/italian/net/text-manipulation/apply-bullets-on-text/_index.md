@@ -7,10 +7,6 @@ weight: 10
 url: /it/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applica punti elenco sul testo in Aspose.Note
 
 ## introduzione
@@ -92,9 +88,3 @@ Aspose.Note supporta varie versioni di Microsoft OneNote, garantendo la compatib
  Sì, puoi scaricare una versione di prova gratuita[Qui](https://releases.aspose.com/).
 ### Dove posso trovare ulteriore supporto e risorse?
  È possibile visitare il forum della comunità Aspose.Note[Qui](https://forum.aspose.com/c/note/28) per supporto e discussioni.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

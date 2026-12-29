@@ -68,10 +68,6 @@ url: /tr/java/onenote-document-loading/load-password-protected-onenote/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şifre korumalı OneNote belgelerini Java ile açma
 
 Bu öğreticide Aspose.Note for Java ile **şifre korumalı OneNote** dosyalarını nasıl açacağınızı öğreneceksiniz. Masaüstü yardımcı programı, mikro‑servis veya web tabanlı işleme hattı oluşturuyor olun, şifrelenmiş OneNote defterlerinin kilidini açabilmek güvenli belge iş akışları için esastır. Ayrıca **OneNote dosya formatını nasıl alacağınızı** ve defter açıldıktan sonra **OneNote'tan görüntüleri nasıl çıkaracağınızı** da ele alacağız.
@@ -190,11 +186,3 @@ A: Belge başarıyla yüklendikten sonra, sayfalarını dolaşabilir ve standart
 - [Aspose.Note for Java ile onenote şifreleme](/note/java/onenote-notebook-operations/write-password-protected-document/)
 - [Aspose.Note ile OneNote Dosya Formatını Algılama – Java](/note/java/onenote-document-loading/get-file-format-info/)
 - [Document Visitor kullanarak OneNote'u Metne Dönüştürme ve Görüntüleri Çıkarma - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/table-manipulation/compose-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Составляйте таблицы с помощью Aspose.Note
 
 ## Введение
@@ -176,9 +172,3 @@ Console.WriteLine("\nThe document is composed successfully.");
 ### В5: Доступна ли техническая поддержка для пользователей Aspose.Note?
    
 О5: Да, Aspose предоставляет комплексную техническую поддержку через свои форумы и специальные каналы поддержки.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

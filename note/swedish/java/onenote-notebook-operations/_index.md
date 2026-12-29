@@ -40,10 +40,6 @@ url: /sv/java/onenote-notebook-operations/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note OneNote-anteckningsbokhandledning
 
 ## Introduktion
@@ -164,11 +160,3 @@ A: Varje länkad handledning innehåller ett komplett, körbart Java‑exempel s
 - [Hur man läser OneNote - Läs rich text från OneNote-anteckningsbok - Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Skapa lösenordsskyddad OneNote – Ladda & konvertera (Java)](/note/java/onenote-document-loading/)
 - [Hur man lägger till undernod i OneNote-anteckningsbok - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

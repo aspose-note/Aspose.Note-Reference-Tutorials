@@ -14,10 +14,6 @@ url: /it/java/onenote-notebook-operations/save-notebook-to-stream/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare un notebook OneNote in stream con Aspose.Note
 
 ## Risposte rapide
@@ -133,10 +129,3 @@ Lo stream generato può essere inviato direttamente ad altri prodotti Aspose (ad
 **Ultimo aggiornamento:** 2026-04-24  
 **Testato con:** Aspose.Note per Java 24.12  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

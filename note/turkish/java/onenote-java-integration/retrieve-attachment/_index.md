@@ -9,10 +9,6 @@ url: /tr/java/onenote-java-integration/retrieve-attachment/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java ile onenote eklerini nasıl çıkarılır
 
 ## Giriş
@@ -163,10 +159,3 @@ C: Evet, geliştiriciler Aspose.Note forumu üzerinden kapsamlı desteğe ulaşa
 **Son Güncelleme:** 2025-12-31  
 **Test Edilen Sürüm:** Aspose.Note for Java 26.4  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

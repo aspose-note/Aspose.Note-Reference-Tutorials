@@ -11,10 +11,6 @@ url: /hu/java/onenote-hyperlinks-images/build-doc-insert-image-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre onenote dokumentumot Java‑ban – Dokumentum építése és kép beszúrása stream‑ből
 
 ## Introduction
@@ -221,10 +217,3 @@ Most már van egy teljes, vég‑től‑végig példád arra, hogyan **create on
 **Last Updated:** 2025-1221  
 **Tested With:** Aspose.Note for Java 26.4 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

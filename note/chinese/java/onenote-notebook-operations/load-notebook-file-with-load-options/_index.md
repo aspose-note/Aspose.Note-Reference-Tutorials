@@ -8,10 +8,6 @@ url: /zh/java/onenote-notebook-operations/load-notebook-file-with-load-options/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Notebook 对象 Java – 使用选项加载 OneNote 文件
 
 在本指南中，您将了解如何使用 Aspose.Note for Java **create notebook object java**，加载带有自定义选项的 OneNote 笔记本，并遍历其内容。无论您是构建迁移工具、自动化报告生成，还是从 OneNote 中提取数据，这些步骤都为您在任何 Java 应用程序中集成 OneNote 处理提供了坚实的基础。
@@ -112,10 +108,3 @@ A5: 如果您正在评估产品，可以在 [here](https://purchase.aspose.com/t
 **Last Updated:** 2025-12-31  
 **Tested With:** Aspose.Note 26.4 for Java  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

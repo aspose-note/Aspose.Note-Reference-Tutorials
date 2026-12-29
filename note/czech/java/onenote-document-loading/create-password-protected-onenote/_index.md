@@ -9,10 +9,6 @@ url: /cs/java/onenote-document-loading/create-password-protected-onenote/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat heslo do dokumentů OneNote pomocí Javy
 
 V tomto tutoriálu **zjistíte, jak přidat heslo do souborů OneNote** pomocí knihovny Aspose.Note pro Javu. Ať už ukládáte důvěrné zápisy ze schůzek, finanční plány nebo osobní výzkum, přidání hesla do OneNote vám poskytne další vrstvu zabezpečení, která odradí neoprávněné oči. Provedeme vás každým krokem – od přípravy vývojového prostředí až po uložení uzamčeného sešitu – takže své OneNote poznámky můžete zabezpečit během několika minut.
@@ -108,10 +104,3 @@ Nyní víte, **jak přidat heslo do OneNote** vytvořením souboru chráněného
 **Last Updated:** 2026-02-07  
 **Testováno s:** Aspose.Note for Java (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /zh/net/tag-management/add-table-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在Aspose.Note中添加带标签的表节点
 
 ## 介绍
@@ -143,9 +139,3 @@ A4：是的，Aspose.Note提供了对OneNote文档加密的支持，以确保数
 ### Q5：Aspose.Note 用户可以获得技术支持吗？
 
  A5：是的，通过 Aspose 论坛提供技术支持[这里](https://forum.aspose.com/c/note/28)，您可以在这里寻求专家的帮助。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

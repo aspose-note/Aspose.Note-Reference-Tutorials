@@ -63,10 +63,6 @@ url: /hi/java/onenote-table-manipulation/change-table-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote तालिकाओं में पंक्ति पृष्ठभूमि रंग सेट करें – Aspose.Note
 
 ## परिचय
@@ -195,11 +191,3 @@ Aspose.Note for Java OneNote फ़ाइलों को हेरफेर क
 - [Setting Cell Background Color in OneNote - Aspose.Note](/note/java/onenote-table-manipulation/setting-cell-background-color/)
 - [Extract Row Text from Table in OneNote Document - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Insert Table Row Java - Add Table Node with Tag in OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

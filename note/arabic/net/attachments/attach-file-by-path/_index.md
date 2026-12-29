@@ -13,10 +13,6 @@ url: /ar/net/attachments/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند OneNote وإرفاق ملف بالمسار باستخدام Aspose.Note
 
 ## مقدمة
@@ -179,10 +175,3 @@ A5: يمكنك طلب الدعم من منتديات مجتمع Aspose.Note [ه�
 **آخر تحديث:** 2026-04-01  
 **تم الاختبار مع:** Aspose.Note 24.11 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

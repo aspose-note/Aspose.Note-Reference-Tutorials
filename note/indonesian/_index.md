@@ -37,10 +37,6 @@ url: /id/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impor PDF ke OneNote dengan Aspose.Note
 
 Selamat datang di pusat tutorial Aspose.Note dimana kami menunjukkan **cara mengimpor PDF ke OneNote** dan kemudian memanfaatkan sepenuhnya set fitur kaya OneNote. Apakah Anda membangun aplikasi desktop .NET atau layanan web Java, panduan langkah‑demi‑langkah ini akan membantu Anda menyederhanakan pemrosesan dokumen, mulai dari lisensi dan penanganan gambar hingga mencetak dokumen OneNote dan mengelola tag. Pada akhir panduan ini Anda akan tahu persis cara membawa PDF ke OneNote, membuat hyperlink, membangun tabel, dan bahkan mengintegrasikan tugas Outlook—semua tanpa meninggalkan lingkungan pengembangan Anda.
@@ -87,9 +83,8 @@ Objek `Tag` memungkinkan Anda menandai bagian penting, pertanyaan, atau penanda 
 - **Integrasi tugas Outlook onenote:** Konversi item yang ditandai menjadi tugas Outlook untuk tindak lanjut.
 
 ## Tutorial Aspose.Note untuk .NET
-{{% alert color="primary" %}}
-Mulailah perjalanan transformatif dengan Aspose.Note untuk .NET, di mana tutorial komprehensif mendefinisikan ulang pendekatan Anda terhadap manipulasi dokumen OneNote. Dari kerumitan lisensi hingga kehebatan penanganan gambar, jelajahi panduan langkah‑demi‑langkah yang memberdayakan aplikasi .NET Anda. Tingkatkan keterampilan Anda dalam lampiran, hyperlink, dan manipulasi teks, membuka potensi penuh Aspose.Note untuk pengembangan dokumen yang mulus. Lepaskan kekuatan pembuatan tabel yang tepat, impor PDF yang efisien, dan manajemen tag yang ahli. Cetak kreasi OneNote Anda dengan opsi kustomisasi, dan selami operasi memuat, menyimpan, serta notebook dengan mudah. Dengan Aspose.Note, revolusionerkan pengalaman manipulasi dokumen Anda, satu tutorial pada satu waktu.
-{{% /alert %}}
+> [!NOTE]
+> Mulailah perjalanan transformatif dengan Aspose.Note untuk .NET, di mana tutorial komprehensif mendefinisikan ulang pendekatan Anda terhadap manipulasi dokumen OneNote. Dari kerumitan lisensi hingga kehebatan penanganan gambar, jelajahi panduan langkah‑demi‑langkah yang memberdayakan aplikasi .NET Anda. Tingkatkan keterampilan Anda dalam lampiran, hyperlink, dan manipulasi teks, membuka potensi penuh Aspose.Note untuk pengembangan dokumen yang mulus. Lepaskan kekuatan pembuatan tabel yang tepat, impor PDF yang efisien, dan manajemen tag yang ahli. Cetak kreasi OneNote Anda dengan opsi kustomisasi, dan selami operasi memuat, menyimpan, serta notebook dengan mudah. Dengan Aspose.Note, revolusionerkan pengalaman manipulasi dokumen Anda, satu tutorial pada satu waktu.
 
 Berikut ini beberapa tautan ke sumber daya berguna:
 
@@ -107,9 +102,8 @@ Berikut ini beberapa tautan ke sumber daya berguna:
 - [Manipulasi Teks](./net/text-manipulation/)
 
 ## Tutorial Aspose.Note untuk Java
-{{% alert color="primary" %}}
-Mulailah perjalanan transformatif dengan tutorial Aspose.Note untuk Java, dirancang untuk meningkatkan pengalaman OneNote Anda dan menyederhanakan pengembangan Java. Selami panduan komprehensif yang mencakup integrasi Java, manipulasi dokumen, hyperlink, gambar, lisensi, optimisasi kinerja, penyimpanan dokumen, operasi notebook, manipulasi halaman, pencetakan, gaya, manipulasi tabel, operasi tag, manipulasi teks, dan integrasi Outlook. Lepaskan potensi penuh Aspose.Note, meningkatkan kemampuan pemrosesan dokumen Anda dan menguasai seni pengembangan Java yang efisien.
-{{% /alert %}}
+> [!NOTE]
+> Mulailah perjalanan transformatif dengan tutorial Aspose.Note untuk Java, dirancang untuk meningkatkan pengalaman OneNote Anda dan menyederhanakan pengembangan Java. Selami panduan komprehensif yang mencakup integrasi Java, manipulasi dokumen, hyperlink, gambar, lisensi, optimisasi kinerja, penyimpanan dokumen, operasi notebook, manipulasi halaman, pencetakan, gaya, manipulasi tabel, operasi tag, manipulasi teks, dan integrasi Outlook. Lepaskan potensi penuh Aspose.Note, meningkatkan kemampuan pemrosesan dokumen Anda dan menguasai seni pengembangan Java yang efisien.
 
 Berikut ini beberapa tautan ke sumber daya berguna:
 
@@ -152,9 +146,3 @@ A: Proses PDF secara bertahap (misalnya satu halaman sekaligus) dan buang objek 
 **Terakhir Diperbarui:** 2026-06-30  
 **Diuji Dengan:** Aspose.Note 26.4 for .NET & Java  
 **Penulis:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

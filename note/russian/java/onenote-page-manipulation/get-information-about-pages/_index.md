@@ -67,10 +67,6 @@ url: /ru/java/onenote-page-manipulation/get-information-about-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Подробности страницы Aspose Note – Java‑урок для OneNote
 
 ## Введение
@@ -192,11 +188,3 @@ A: Да, вы можете скачать бесплатную пробную в
 - [Как получить время последнего изменения страниц OneNote – Aspose.Note](/note/java/onenote-page-manipulation/get-revisions-of-pages/)
 - [Получить количество страниц OneNote с помощью Aspose.Note для Java](/note/java/onenote-page-manipulation/get-page-count/)
 - [Извлечение текста со страницы OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

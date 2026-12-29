@@ -71,10 +71,6 @@ url: /ko/java/onenote-document-loading/distinguish-node-type/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 파일을 로드하고 Java에서 노드 유형을 가져오는 방법
 
 ## 소개
@@ -193,10 +189,3 @@ A: 예, [Aspose free trial download](https://releases.aspose.com/)에서 제공�
 - [OneNote를 일반 텍스트로 변환 – Aspose.Note for Java로 모든 텍스트 추출](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Aspose.Note for Java의 페이지 설정을 사용하여 OneNote를 PDF로 변환](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Document Visitor를 사용하여 OneNote를 텍스트로 변환하고 이미지 추출 - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

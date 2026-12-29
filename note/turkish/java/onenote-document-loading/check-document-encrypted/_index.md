@@ -14,10 +14,6 @@ url: /tr/java/onenote-document-loading/check-document-encrypted/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # OneNote Belgesi Şifreli mi? – Java  
 
 ## Giriş  
@@ -167,15 +163,8 @@ Bu rehberde Aspose.Note for Java kullanarak **onenote şifrelemesinin nasıl kon
 **Test Edilen Versiyon:** Aspose.Note 26.4 for Java  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [OneNote Belgesi Oluştur – Aspose.Note ile Defteri Yükle](/note/java/onenote-notebook-operations/loading-notebook/)
 - [Aspose.Note for Java ile onenote'u Şifreyle Koru](/note/java/onenote-notebook-operations/write-password-protected-document/)
 - [Java Kullanarak OneNote'dan Aspose Note Dosya Formatı Bilgisi Al](/note/java/onenote-document-loading/get-file-format-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -15,10 +15,6 @@ url: /es/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar hipervínculo en OneNote con Aspose.Note para .NET
 
 ## Introducción
@@ -147,10 +143,3 @@ Domina Aspose.Note con la gestión de etiquetas. Agrega imágenes, tablas, nodos
 
 ### [Manipulación de texto](./text-manipulation/)
 ¡Transforma tus documentos OneNote con Aspose.Note para .NET! Aprende técnicas de manipulación de texto, desde aplicar viñetas y numeración hasta cambiar estilos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /el/java/onenote-document-loading/get-file-format-info/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εντοπίσετε τη μορφή OneNote με το Aspose.Note για Java
 
 ## Εισαγωγή
@@ -168,11 +164,3 @@ A: Ναι, μπορείτε να ανοίξετε ένα προστατευμέ�
 - [Φόρτωση αρχείου OneNote με Java: Χρήση Aspose.Note για φόρτωση εγγράφων OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [Λήψη αριθμού σελίδων OneNote με Aspose.Note for Java](/note/java/onenote-page-manipulation/get-page-count/)
 - [Aspose Java Tutorial - Λήψη πληροφοριών για τις σελίδες στο OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /net/table-manipulation/compose-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compose Tables with Aspose.Note
 
 ## Introduction
@@ -176,10 +172,3 @@ A4: Yes, you can dynamically populate tables by fetching data from databases, AP
 ### Q5: Is technical support available for Aspose.Note users?
    
 A5: Yes, Aspose provides comprehensive technical support through their forums and dedicated support channels.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

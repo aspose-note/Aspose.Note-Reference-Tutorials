@@ -79,10 +79,6 @@ url: /cs/java/onenote-document-saving/specify-save-options/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení konkrétních stránek PDF v OneNote – Aspose.Note
 
 ## Úvod
@@ -228,11 +224,3 @@ A7: Ano, `PdfSaveOptions` podporuje další nastavení, jako jsou vodoznaky, ši
 - [Převést OneNote do PDF pomocí nastavení stránek s Aspose.Note pro Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [převést onenote do pdf s možnostmi - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [Exportovat OneNote PDF metodou rozdělovacího algoritmu – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

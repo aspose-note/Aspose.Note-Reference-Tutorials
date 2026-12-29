@@ -14,10 +14,6 @@ url: /hu/java/onenote-notebook-operations/load-password-protected-documents/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelszóval védett OneNote dokumentumok betöltése
 
 Ebben az oktatóanyagban megtudja, **hogyan lehet programozottan betölteni a jelszóval védett onenote** fájlokat az Aspose.Note for Java segítségével. Akár migrációs eszközt, jelentéskészítő motorot vagy biztonságos dokumentumnézőt épít, a titkosított OneNote szakaszok megnyitása lehetővé teszi, hogy az adatokat bizalmasan tartsa, miközben teljes hozzáférést kap a jegyzetfüzet tartalmához.
@@ -108,10 +104,3 @@ A fenti lépések követésével most már szilárd alapja van a jelszóval véd
 **Utoljára frissítve:** 2026-04-24  
 **Tesztelve:** Aspose.Note 26.4 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /id/net/licensing/apply-license-using-filestream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inisialisasi Objek Lisensi Aspose.Note Menggunakan FileStream
 
 ## Pendahuluan
@@ -159,15 +155,8 @@ Dalam panduan ini Anda belajar **cara menginisialisasi objek lisensi Aspose.Note
 **Diuji Dengan:** Aspose.Note 24.11 untuk .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Terapkan Lisensi Aspose.Note dari Sumber Daya Tertanam](/note/net/licensing/apply-license-embedded-resource/)
 - [Menguasai Lisensi Aspose.Note untuk Integrasi OneNote](/note/net/licensing/)
 - [Lisensi Metered dengan Aspose.Note](/note/net/licensing/metered-licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

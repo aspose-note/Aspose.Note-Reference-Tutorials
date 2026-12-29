@@ -66,10 +66,6 @@ url: /ar/java/onenote-document-loading/load-password-protected-onenote/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح مستندات OneNote المحمية بكلمة مرور باستخدام Java
 
 في هذا الدرس ستتعلم **كيفية فتح ملفات OneNote المحمية بكلمة مرور** باستخدام Aspose.Note for Java. سواءً كنت تبني أداة سطح مكتب، أو خدمة مصغرة، أو خط معالجة قائم على الويب، فإن القدرة على فك تشفير دفاتر OneNote المشفرة أمر أساسي لتدفقات العمل الآمنة للوثائق. سنغطي أيضًا كيفية **استخراج تنسيق ملف OneNote** وكيفية **استخراج الصور من OneNote** بعد فك قفل الدفتر.
@@ -190,10 +186,3 @@ System.out.println(doc.getFileFormat());
 - [حماية onenote بكلمة مرور باستخدام Aspose.Note for Java](/note/java/onenote-notebook-operations/write-password-protected-document/)
 - [كيفية اكتشاف تنسيق ملف OneNote باستخدام Aspose.Note – Java](/note/java/onenote-document-loading/get-file-format-info/)
 - [تحويل OneNote إلى نص واستخراج الصور باستخدام Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

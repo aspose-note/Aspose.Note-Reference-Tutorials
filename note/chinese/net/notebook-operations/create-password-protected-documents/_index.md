@@ -7,10 +7,6 @@ weight: 18
 url: /zh/net/notebook-operations/create-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose Note .NET 中创建受密码保护的文档
 
 ## 介绍
@@ -82,9 +78,3 @@ A4：是的，Aspose.Note for .NET 支持强大的加密算法，以确保强大
 ### 问题 5：我可以轻松地将受密码保护的文档创建集成到我的 .NET 应用程序中吗？
 
 A5：当然！ Aspose.Note for .NET 提供了一个简单直观的 API，可以将受密码保护的文档创建无缝集成到您的 .NET 应用程序中。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /cs/net/notebook-operations/convert-to-image-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převést notebooky na obrázek (zploštěný) v Aspose Note .NET
 
 ## Úvod
@@ -99,9 +95,3 @@ Odpověď 1: Ano, Aspose.Note pro .NET je schopen efektivně zpracovávat složi
 ### Q5: Kde najdu dokumentaci k Aspose.Note pro .NET?
 
  A5: Můžete najít dokumentaci[tady](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

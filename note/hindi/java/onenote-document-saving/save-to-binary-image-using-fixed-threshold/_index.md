@@ -64,10 +64,6 @@ url: /hi/java/onenote-document-saving/save-to-binary-image-using-fixed-threshold
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote को PNG में परिवर्तनीय थ्रेशोल्ड के साथ कैसे बदलें
 
 ## परिचय
@@ -211,10 +207,3 @@ A: Aspose.Note Java लाइब्रेरी प्लेटफ़ॉर्�
 - [Java में Aspose.Note का उपयोग करके OneNote पृष्ठ को PNG इमेज में निर्यात कैसे करें](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [OneNote को PNG में बदलें – Aspose.Note के साथ नोटबुक को इमेज में फ्लैटन करें](/note/java/onenote-notebook-operations/convert-notebook-to-flattened-image/)
 - [Aspose.Note के साथ OneNote सहेजते समय इमेज रिज़ॉल्यूशन सेट करें](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

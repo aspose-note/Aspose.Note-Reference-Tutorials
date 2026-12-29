@@ -74,10 +74,6 @@ url: /zh-hant/java/onenote-hyperlinks-images/get-image-info/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 OneNote 取得影像尺寸（Java）
 
 ## 介紹
@@ -250,10 +246,3 @@ A5：您可從 [Temporary license/](https://purchase.aspose.com/temporary-licens
 - [如何使用 Java 從 OneNote 文件抽取影像](/note/java/onenote-hyperlinks-images/extract-images/)
 - [如何使用 Aspose.Note 在 Java 中將 OneNote 頁面匯出為 PNG 影像](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [將 OneNote 筆記本轉換為影像 - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

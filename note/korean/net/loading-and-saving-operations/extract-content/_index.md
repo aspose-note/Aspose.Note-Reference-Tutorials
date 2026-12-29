@@ -72,10 +72,6 @@ url: /ko/net/loading-and-saving-operations/extract-content/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET을 사용한 OneNote 텍스트 추출
 
 ## 소개
@@ -251,8 +247,6 @@ A5: 네, Aspose는 포럼을 통한 전용 기술 지원을 제공하여 사용�
 **테스트 환경:** Aspose.Note 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 MyOneNoteToTxtWriter myConverter = new MyOneNoteToTxtWriter();
 doc.Accept(myConverter);
@@ -265,8 +259,3 @@ Console.WriteLine(myConverter.GetText());
 - [Aspose.Note for .NET을 사용한 OneNote 문서 조작](/note/net/loading-and-saving-operations/)
 - [Aspose.Note for .NET을 사용한 OneNote 텍스트 조작](/note/net/text-manipulation/)
 - [Aspose Note .NET에서 리치 텍스트 읽기](/note/net/notebook-operations/read-rich-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

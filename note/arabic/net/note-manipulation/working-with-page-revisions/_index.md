@@ -7,10 +7,6 @@ weight: 20
 url: /ar/net/note-manipulation/working-with-page-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان مراجعات الصفحة في مستندات OneNote
 
 ## مقدمة
@@ -118,9 +114,3 @@ document.Save(dataDir + "WorkingWithPageRevisions_out.one");
 ### س5: هل يمكنني أتمتة عملية إدارة مراجعات الصفحة باستخدام Aspose.Note؟
 
 ج5: نعم، يقدم Aspose.Note واجهات برمجة التطبيقات الشاملة التي تسمح للمطورين بأتمتة المهام المتعلقة بمراجعات الصفحات، وتبسيط عمليات سير العمل.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

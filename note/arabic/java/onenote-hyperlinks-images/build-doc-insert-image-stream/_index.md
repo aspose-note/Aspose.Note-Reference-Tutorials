@@ -9,10 +9,6 @@ url: /ar/java/onenote-hyperlinks-images/build-doc-insert-image-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند OneNote باستخدام Java – بناء المستند وإدراج صورة عبر Stream
 
 ## مقدمة
@@ -219,10 +215,3 @@ A5: نعم، يمكنك تنزيل نسخة تجريبية مجانية من ص�
 **آخر تحديث:** 2025-12-21  
 **تم الاختبار مع:** Aspose.Note for Java 26.4 (latest at time of writing)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

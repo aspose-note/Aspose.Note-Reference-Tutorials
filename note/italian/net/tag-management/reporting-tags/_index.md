@@ -7,10 +7,6 @@ weight: 16
 url: /it/net/tag-management/reporting-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Segnalazione con tag in Aspose.Note
 
 ## introduzione
@@ -139,9 +135,3 @@ A2: Sì, puoi accedere a una prova gratuita di Aspose.Note per .NET da[sito web]
 ## Q5: posso personalizzare i criteri di reporting in Aspose.Note per .NET?
 
 R5: Sì, puoi personalizzare i criteri di reporting in base ai tuoi requisiti specifici utilizzando le API e gli esempi forniti.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

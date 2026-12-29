@@ -49,10 +49,6 @@ url: /java/onenote-tag-operations/add-tag/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to add tag onenote and create outline in OneNote
 
 ## Introduction
@@ -198,12 +194,6 @@ A: Use `PdfSaveOptions` to adjust image quality, compression, and security befor
 **Q: Is it possible to add multiple tags to the same text?**  
 A: Absolutely. Call `richText.getTags().add()` multiple times with different `NoteTag` instances.
 
-
-
-
-
-
-
 ---
 
 ## Related Tutorials
@@ -211,11 +201,3 @@ A: Absolutely. Call `richText.getTags().add()` multiple times with different `No
 - [Add Tags to OneNote – Create Tagged OneNote Document with Aspose.Note](/note/java/onenote-tag-operations/)
 - [How to create OneNote document - Add Text Node with Tag using Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Generate Meeting Notes Template with Aspose.Note for Java – Create Outline in OneNote](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

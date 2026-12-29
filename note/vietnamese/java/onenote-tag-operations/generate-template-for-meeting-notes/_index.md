@@ -52,10 +52,6 @@ url: /vi/java/onenote-tag-operations/generate-template-for-meeting-notes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hộp kiểm onenote và tạo mẫu ghi chú trong Java
 
 ## Giới thiệu
@@ -250,11 +246,3 @@ A: Bạn có thể đặt trạng thái hộp kiểm bằng cách thêm thẻ `N
 - [Add Tags to OneNote – Create Tagged OneNote Document with Aspose.Note](/note/java/onenote-tag-operations/)
 - [How to Customize OneNote Styles with Aspose.Note for Java](/note/java/onenote-styles/)
 - [Create OneNote Document Java – Aspose Note Java Tutorial](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

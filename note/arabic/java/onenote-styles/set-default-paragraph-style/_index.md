@@ -50,10 +50,6 @@ url: /ar/java/onenote-styles/set-default-paragraph-style/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين حجم الخط الافتراضي في OneNote – تعيين نمط الفقرة الافتراضي في OneNote
 
 ## مقدمة
@@ -234,10 +230,3 @@ A: نعم، يمكنك الوصول إلى نسخة تجريبية مجانية 
 - [تغيير نمط النص في OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [تعيين نمط الفقرة أثناء إنشاء مستند OneNote في Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [تعيين اللغة الافتراضية في OneNote – Aspose.Note Java](/note/java/onenote-notebook-operations/working-with-locales/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

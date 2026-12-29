@@ -77,10 +77,6 @@ url: /ja/java/onenote-document-saving/specify-save-options/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote で特定ページの PDF を保存 – Aspose.Note
 
 ## 概要
@@ -226,11 +222,3 @@ A7: はい、`PdfSaveOptions` は透かし、暗号化、メタデータなど�
 - [Aspose.Note for Java を使用したページ設定で OneNote を PDF に変換](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [オプション付きで OneNote を PDF に変換 - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [分割アルゴリズム方式で OneNote PDF をエクスポート – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

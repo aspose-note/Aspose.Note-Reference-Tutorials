@@ -9,10 +9,6 @@ url: /hi/java/onenote-notebook-operations/add-child-node/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote चाइल्ड नोड कैसे जोड़ें – Aspise.Note के साथ Onenote कैसे जोड़ें
 
 ## परिचय
@@ -145,10 +141,3 @@ A7: रीड‑ऑनली नोटबुक में बदलाव सह
 **अंतिम अपडेट:** 2025-12-25  
 **परीक्षित संस्करण:** Aspose.Note for Java 26.4  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

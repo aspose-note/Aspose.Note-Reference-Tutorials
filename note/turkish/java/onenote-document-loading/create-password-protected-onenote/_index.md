@@ -49,10 +49,6 @@ url: /tr/java/onenote-document-loading/create-password-protected-onenote/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote belgelerini Java ile şifreleme nasıl yapılır
 
 Bu öğreticide **OneNote'i şifreleme** dosyalarını Java ve Aspose.Note kütüphanesiyle nasıl koruyacağınızı öğreneceksiniz. Gizli toplantı tutanakları, finansal planlar veya kişisel araştırmalar depolasanız da, bir şifre eklemek, yetkisiz kişilerin not defterini açmasını engelleyen ekstra bir şifreleme katmanı sağlar. SDK'yı kurmaktan kilitli bir not defterini kaydetmeye kadar her adımı adım adım göstereceğiz; böylece OneNote not defterlerinizi on dakikadan kısa bir sürede güvence altına alabilirsiniz.
@@ -151,10 +147,3 @@ Artık Java ve Aspose.Note kullanarak **OneNote'i şifreleme** konusunda bilgi s
 - [Şifre Koruması Olan OneNote Belgelerini Yükle – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Notebook Nesnesi Oluşturma Java – Seçeneklerle OneNote Dosyasını Yükle - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [OneNote Notebook Oluşturma – Aspose.Note for Java ile İşlemler](/note/java/onenote-notebook-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

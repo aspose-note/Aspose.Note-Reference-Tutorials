@@ -7,10 +7,6 @@ weight: 23
 url: /pt/net/text-manipulation/retrieve-bullet-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar lista de marcadores ou números no texto Aspose.Note
 
 ## Introdução
@@ -93,9 +89,3 @@ Sim, o Aspose.Note oferece suporte a uma ampla variedade de formatos do OneNote,
 Você pode explorar e procurar ajuda no[Fórum Aspose.Note](https://forum.aspose.com/c/note/28) para quaisquer dúvidas ou problemas que você possa encontrar.
 ### Existe uma versão de teste gratuita do Aspose.Note para .NET?
  Sim, você pode acessar a versão de avaliação gratuita do Aspose.Note for .NET[aqui](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

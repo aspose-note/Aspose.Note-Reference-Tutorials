@@ -7,10 +7,6 @@ weight: 16
 url: /ko/net/note-manipulation/efficient-page-cloning/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note를 사용하여 효율적으로 페이지 복제
 
 ## 소개
@@ -96,9 +92,3 @@ A3: 예, .NET용 Aspose.Note는 .NET Framework 및 .NET Core 모두와 호환됩
 ### Q5: Aspose.Note를 사용하는 동안 문제가 발생하면 어디서 지원을 받을 수 있나요?
 
  A5: Aspose.Note 포럼에서 지원을 받을 수 있습니다.[여기](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

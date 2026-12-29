@@ -7,10 +7,6 @@ weight: 11
 url: /it/net/table-manipulation/compose-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comporre tabelle con Aspose.Note
 
 ## introduzione
@@ -176,9 +172,3 @@ R4: Sì, puoi popolare dinamicamente le tabelle recuperando dati da database, AP
 ### Q5: il supporto tecnico è disponibile per gli utenti Aspose.Note?
    
 R5: Sì, Aspose fornisce supporto tecnico completo attraverso i propri forum e canali di supporto dedicati.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

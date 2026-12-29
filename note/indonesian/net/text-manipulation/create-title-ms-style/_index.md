@@ -7,10 +7,6 @@ weight: 15
 url: /id/net/text-manipulation/create-title-ms-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Judul dengan MS Style di Aspose.Note
 
 ## Perkenalan
@@ -86,9 +82,3 @@ Tentu saja, Anda dapat menyesuaikan halaman lebih lanjut dengan menambahkan berb
 Memanfaatkan mekanisme penanganan pengecualian di C# untuk menangkap dan menangani potensi kesalahan yang mungkin terjadi selama proses pembuatan dokumen.
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi untuk Aspose.Note untuk .NET?
  Mengacu kepada[Aspose.Note untuk dokumentasi .NET](https://reference.aspose.com/note/net/)untuk contoh rinci dan dokumentasi komprehensif.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

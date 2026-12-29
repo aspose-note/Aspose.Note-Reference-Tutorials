@@ -67,10 +67,6 @@ url: /sv/java/onenote-page-manipulation/get-information-about-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note-sidans detaljer – Java-handledning för OneNote
 
 ## Introduktion
@@ -192,11 +188,3 @@ Du har nu slutfört en **aspose java tutorial** som extraherar detaljerade **asp
 - [Hur man får den senaste ändringstiden för OneNote‑sidor – Aspose.Note](/note/java/onenote-page-manipulation/get-revisions-of-pages/)
 - [Hämta antalet OneNote‑sidor med Aspose.Note för Java](/note/java/onenote-page-manipulation/get-page-count/)
 - [Extrahera text från en sida i OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

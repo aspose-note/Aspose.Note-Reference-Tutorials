@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/net/table-manipulation/create-table-locked-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 建立具有鎖定列的表
 
 ## 介紹
@@ -153,9 +149,3 @@ A4：是的，您可以透過以下方式獲得技術支援：[Aspose.Note 論�
 ### Q5：我可以在購買前試用 Aspose.Note for .NET 嗎？
 
  A5：是的，您可以從以下位置下載 Aspose.Note for .NET 的免費試用版：[這裡](https://releases.aspose.com/)評估其功能以及與您的要求的兼容性。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

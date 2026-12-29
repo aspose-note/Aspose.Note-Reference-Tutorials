@@ -37,10 +37,6 @@ url: /ar/java/onenote-table-manipulation/insert-table/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة جدول إلى OneNote باستخدام Aspose.Note
 
 ## مقدمة
@@ -125,8 +121,6 @@ weight: 16
 **Tested With:** Aspose.Note for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 import com.aspose.note.*;
 import java.awt.*;
@@ -205,8 +199,3 @@ public static OutlineElement GetOutlineElementWithText(String text)
 - [إنشاء جدول بأعمدة مقفلة في OneNote - Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
 - [تحويل الجدول إلى نص في OneNote باستخدام Aspose.Note (Java)](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [إضافة عقدة جدول جديدة مع علامة في OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -61,10 +61,6 @@ url: /ja/java/licensing-java/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for Java を使用したリアルタイム クレジット モニタリング
 
 ## はじめに
@@ -175,10 +171,3 @@ A: いいえ。クレジットの検証には Aspose のライセンスサーバ
 - [Java で OneNote を PDF に変換し、メーターライセンスを管理する](/note/java/licensing-java/manage-metered-license/)
 - [Java で OneNote ファイルをロードする: Aspose.Note を使用して OneNote ドキュメントをロード](/note/java/onenote-document-loading/load-onenote-document/)
 - [Java 用 Aspose.Note のページ設定を使用して OneNote を PDF に変換する](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

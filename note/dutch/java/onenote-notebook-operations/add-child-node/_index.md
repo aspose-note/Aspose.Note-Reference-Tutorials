@@ -10,10 +10,6 @@ url: /nl/java/onenote-notebook-operations/add-child-node/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OneNote‑onderknooppunt toe te voegen – Hoe OneNote toe te voegen met Aspise.Note
 
 ## Introductie
@@ -144,10 +140,3 @@ In deze tutorial hebben we **how to add onenote** onderknooppunten behandeld met
 **Last Updated:** 2025-12-25  
 **Tested With:** Aspose.Note for Java 26.4  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

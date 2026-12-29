@@ -110,10 +110,6 @@ url: /hi/java/licensing-java/manage-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में मेटरड लाइसेंस के साथ OneNote को PDF के रूप में सहेजना
 
 ## परिचय
@@ -256,10 +252,3 @@ System.out.println(String.format("Consumption quantity before operation: %.02f",
 - [Java के साथ Aspose.Note लाइसेंसिंग – क्रेडिट मॉनिटर कैसे करें](/note/java/licensing-java/)
 - [OneNote को PDF में बदलें – Aspose.Note के साथ नोटबुक को PDF में बदलें](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 - [OneNote में विकल्पों के साथ नोटबुक को PDF में बदलें - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 25
 url: /de/net/text-manipulation/set-proofing-language-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Legen Sie die Korrektursprache für Text in Aspose.Note fest
 
 ## Einführung
@@ -95,9 +91,3 @@ Absolut! Aspose.Note wird regelmäßig aktualisiert, um die Kompatibilität mit 
  Sicherlich! Sie können auf eine kostenlose Testversion von Aspose.Note für .NET zugreifen[Hier](https://releases.aspose.com/).
 ### Haben Sie Probleme oder benötigen Sie Hilfe?
  Besuche den[Aspose.Note-Supportforum](https://forum.aspose.com/c/note/28) um mit der Community in Kontakt zu treten und Expertenhilfe zu erhalten.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

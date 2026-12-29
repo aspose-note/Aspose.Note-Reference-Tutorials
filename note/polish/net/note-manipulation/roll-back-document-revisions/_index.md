@@ -7,10 +7,6 @@ weight: 18
 url: /pl/net/note-manipulation/roll-back-document-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wycofuj wersje w dokumentach Aspose.Note
 
 ## Wstęp
@@ -105,9 +101,3 @@ Odpowiedź 4: Tak, możesz zintegrować funkcję przywracania zmian ze swoimi ap
 ### P5: Czy Aspose.Note zapewnia wsparcie, jeśli napotkam jakiekolwiek problemy podczas procesu wycofywania?
 
  Odpowiedź 5: Tak, Aspose zapewnia dedykowane wsparcie za pośrednictwem swoich forów. Możesz odwiedzić[Forum Aspose.Note](https://forum.aspose.com/c/note/28) do pomocy.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /pl/net/notebook-operations/convert-to-image-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj notesy na obraz (spłaszczony) w programie Aspose Note .NET
 
 ## Wstęp
@@ -99,9 +95,3 @@ Odpowiedź 1: Tak, Aspose.Note dla .NET jest w stanie efektywnie obsługiwać z�
 ### P5: Gdzie mogę znaleźć dokumentację Aspose.Note dla .NET?
 
  Odpowiedź 5: Możesz znaleźć dokumentację[Tutaj](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

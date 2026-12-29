@@ -77,10 +77,6 @@ url: /zh/java/onenote-text-manipulation/replace-text-on-all-pages/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 OneNote 保存为 PDF 并替换所有页面的文本 – Aspose.Note
 
 ## 简介
@@ -214,11 +210,3 @@ A: 可以，您可以从 [Aspose.Note purchase page](https://purchase.aspose.com
 - [使用 Aspose.Note for Java 将 OneNote 保存为 PDF 并指定字体子系统](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [在 OneNote 中保存特定页面为 PDF – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [使用页面设置将 OneNote 转换为 PDF，使用 Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ url: /tr/java/onenote-document-saving/save-using-specified-fonts-subsystem/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Varsayılan PDF yazı tipi alt sistemini kullanarak OneNote'u PDF olarak kaydet
 
 ## Giriş
@@ -266,11 +262,3 @@ Bu öğreticide, Aspose.Note ile Java’da yazı tipi alt sistemini kontrol eder
 - [Aspose.Note for Java ile Sayfa Ayarları Kullanarak OneNote'u PDF'ye Dönüştürme](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [OneNote'da Belirli Sayfaları PDF Olarak Kaydet – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [default font size onenote – OneNote'ta Varsayılan Paragraf Stilini Ayarlama - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

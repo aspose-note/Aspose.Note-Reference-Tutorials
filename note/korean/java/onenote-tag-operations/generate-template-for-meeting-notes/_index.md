@@ -51,10 +51,6 @@ url: /ko/java/onenote-tag-operations/generate-template-for-meeting-notes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 add checkboxes onenote 및 메모 템플릿 만들기
 
 ## 소개
@@ -249,10 +245,3 @@ A: `Checked` 속성을 `true`로 설정한 `NoteCheckBox` 태그를 추가하여
 - [OneNote에 태그 추가 – Aspose.Note로 태그가 있는 OneNote 문서 만들기](/note/java/onenote-tag-operations/)
 - [Aspose.Note for Java로 OneNote 스타일 맞춤화하는 방법](/note/java/onenote-styles/)
 - [Java로 OneNote 문서 만들기 – Aspose Note Java 튜토리얼](/note/java/onenote-document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

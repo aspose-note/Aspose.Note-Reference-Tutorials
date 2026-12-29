@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta Metne Madde İşaretleri Uygula
 
 ## giriiş
@@ -92,9 +88,3 @@ Aspose.Note, Microsoft OneNote'un çeşitli sürümlerini destekleyerek hem eski
  Evet, ücretsiz deneme sürümünü indirebilirsiniz[Burada](https://releases.aspose.com/).
 ### Ek destek ve kaynakları nerede bulabilirim?
  Aspose.Note topluluk forumunu ziyaret edebilirsiniz[Burada](https://forum.aspose.com/c/note/28) Destek ve tartışmalar için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

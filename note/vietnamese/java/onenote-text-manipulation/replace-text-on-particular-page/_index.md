@@ -46,10 +46,6 @@ url: /vi/java/onenote-text-manipulation/replace-text-on-particular-page/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu OneNote dưới dạng PDF và thay thế văn bản trang bằng Aspose.Note
 
 ## Giới thiệu
@@ -167,11 +163,3 @@ oneFile.save(dataDir + "ReplaceTextonParticularPage_out.pdf", SaveFormat.Pdf);
 - [Lưu OneNote dưới dạng PDF và Thay thế Văn bản trên Tất cả các Trang – Aspose.Note](/note/java/onenote-text-manipulation/replace-text-on-all-pages/)
 - [Chuyển đổi OneNote sang PDF bằng Cài đặt Trang với Aspose.Note cho Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Cách Trích xuất Văn bản OneNote từ một Trang – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

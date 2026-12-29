@@ -74,10 +74,6 @@ url: /fr/java/onenote-document-saving/save-using-specified-fonts-subsystem/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer OneNote en PDF en utilisant le sous‑système de police PDF par défaut
 
 ## Introduction
@@ -268,11 +264,3 @@ Dans ce tutoriel, nous avons appris comment **enregistrer OneNote en PDF** tout 
 - [Convertir OneNote en PDF en utilisant les paramètres de page avec Aspose.Note pour Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Enregistrer des pages PDF spécifiques dans OneNote – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [taille de police par défaut onenote – Définir le style de paragraphe par défaut dans OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

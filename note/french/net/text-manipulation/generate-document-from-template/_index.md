@@ -7,10 +7,6 @@ weight: 18
 url: /fr/net/text-manipulation/generate-document-from-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer un document à partir d'un modèle dans Aspose.Note
 
 ## Introduction
@@ -86,9 +82,3 @@ Oui, vous pouvez explorer les capacités d'Aspose.Note pour .NET avec un essai g
  Oui, vous pouvez obtenir une licence temporaire[ici](https://purchase.aspose.com/temporary-license/) à des fins de tests et d’évaluation.
 ### Où puis-je trouver une documentation complète pour Aspose.Note pour .NET ?
  Se référer au[Documentation](https://reference.aspose.com/note/net/) pour des informations détaillées sur l’utilisation d’Aspose.Note pour .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

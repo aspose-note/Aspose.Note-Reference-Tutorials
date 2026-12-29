@@ -9,10 +9,6 @@ url: /ko/java/onenote-notebook-operations/convert-notebook-to-flattened-pdf/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 노트북에서 PDF 평탄화하는 방법 – Aspose.Note
 
 ## 소개
@@ -131,10 +127,3 @@ A: 일반적으로 인터랙티브 객체가 제거되면서 파일 크기가 �
 **마지막 업데이트:** 2026-03-24  
 **테스트 환경:** Aspose.Note for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

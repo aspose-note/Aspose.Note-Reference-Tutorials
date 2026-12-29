@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/table-manipulation/change-table-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير نمط الجدول في Aspose.Note
 
 ## مقدمة
@@ -101,9 +97,3 @@ A1: نعم، يمكنك تخصيص نمط الصفوف أو الأعمدة ال�
 ### س5: أين يمكنني العثور على المزيد من الموارد والدعم لـ Aspose.Note؟
 
  ج5: يمكنك استكشاف وثائق Aspose.Note[هنا](https://reference.aspose.com/note/net/) واطلب المساعدة من منتديات مجتمع Aspose.Note[هنا](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

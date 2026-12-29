@@ -40,10 +40,6 @@ url: /ar/java/onenote-notebook-operations/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل Aspose.Note لمفكرة OneNote
 
 ## مقدمة
@@ -164,10 +160,3 @@ weight: 28
 - [كيفية قراءة OneNote - قراءة النص الغني من مفكرة OneNote - Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [إنشاء OneNote محمي بكلمة مرور – تحميل وتحويل (Java)](/note/java/onenote-document-loading/)
 - [كيفية إضافة عقدة فرعية في مفكرة OneNote - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /nl/net/note-manipulation/extract-page-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraheer pagina-informatie met Aspose.Note voor .NET
 
 ## Invoering
@@ -109,9 +105,3 @@ A4: Ja, u kunt bijlagen extraheren, wijzigen en toevoegen met Aspose.Note voor .
 ### V5: Waar kan ik meer ondersteuning en bronnen vinden voor Aspose.Note voor .NET?
 
  A5: U kunt het Aspose.Note voor .NET-forum bezoeken[hier](https://forum.aspose.com/c/note/28) voor alle hulp of vragen die u heeft.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

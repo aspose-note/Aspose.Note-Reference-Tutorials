@@ -63,10 +63,6 @@ url: /es/java/onenote-notebook-operations/create-notebook/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un cuaderno de OneNote – how to create onenote
 
 ## Introducción
@@ -177,16 +173,8 @@ A: La biblioteca funciona con Java 8 y versiones posteriores, incluidas Java�
 **Probado con:** Aspose.Note for Java 26.4  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Crear objeto Notebook y cargar archivo OneNote con opciones - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Cómo agregar nodo hijo en cuaderno OneNote - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
 - [convertir onenote a pdf – Convertir cuaderno a PDF con Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

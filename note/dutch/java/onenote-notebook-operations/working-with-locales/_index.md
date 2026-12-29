@@ -53,10 +53,6 @@ url: /nl/java/onenote-notebook-operations/working-with-locales/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de locale instellen in OneNote – Aspose.Note Java
 
 ## Inleiding
@@ -170,11 +166,3 @@ Door deze stappen te volgen heb je geleerd **hoe de locale in te stellen**, **ee
 - [OneNote-notebook maken – bewerkingen met Aspose.Note voor Java](/note/java/onenote-notebook-operations/)
 - [Notebook‑object maken en OneNote‑bestand laden met opties - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Notebook converteren naar afbeelding met opties in OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

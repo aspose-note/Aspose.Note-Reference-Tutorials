@@ -12,10 +12,6 @@ url: /ja/net/images/image-alternative-text/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note で画像に代替テキストを追加する方法
 
 ## はじめに
@@ -151,10 +147,3 @@ A5: はい、[here](https://releases.aspose.com/) から Aspose.Note の無料�
 **最終更新日:** 2026-04-09  
 **テスト環境:** Aspose.Note 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

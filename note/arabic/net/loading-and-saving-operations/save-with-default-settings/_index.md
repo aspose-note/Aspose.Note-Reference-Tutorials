@@ -7,10 +7,6 @@ weight: 29
 url: /ar/net/loading-and-saving-operations/save-with-default-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احفظ باستخدام الإعدادات الافتراضية في Aspose.Note
 
 ## مقدمة
@@ -92,9 +88,3 @@ Console.WriteLine("\nOneNote document saved successfully with default settings.\
 ### س5: هل يمكنني تجربة Aspose.Note قبل الشراء؟
 
  ج5: نعم، يمكنك تنزيل نسخة تجريبية مجانية من[موقع إلكتروني](https://releases.aspose.com/) لاستكشاف ميزات Aspose.Note قبل إجراء عملية الشراء.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,10 +11,6 @@ url: /el/java/onenote-notebook-operations/load-notebook-file-with-load-options/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αντικειμένου Notebook Java – Φόρτωση Αρχείου OneNote με Επιλογές
 
 Σε αυτόν τον οδηγό θα ανακαλύψετε πώς να **create notebook object java** χρησιμοποιώντας το Aspose.Note for Java, να φορτώσετε ένα βιβλίο OneNote με προσαρμοσμένες επιλογές και να επαναλάβετε το περιεχόμενό του. Είτε δημιουργείτε ένα εργαλείο μετεγκατάστασης, αυτοματοποιείτε τη δημιουργία αναφορών ή εξάγετε δεδομένα από το OneNote, αυτά τα βήματα σας παρέχουν μια σταθερή βάση για ενσωμάτωση της διαχείρισης OneNote σε οποιαδήποτε εφαρμογή Java.
@@ -115,10 +111,3 @@ A5: Αν αξιολογείτε το προϊόν, μπορείτε να απο�
 **Last Updated:** 2025-12-31  
 **Tested With:** Aspose.Note 26.4 for Java  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

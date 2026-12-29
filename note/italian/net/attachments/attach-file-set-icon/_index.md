@@ -16,10 +16,6 @@ url: /it/net/attachments/attach-file-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta icona personalizzata e allega file in Aspose.Note
 
 ## Introduzione
@@ -172,10 +168,3 @@ R: Aspose.Note di per sé non impone un limite rigido, ma file molto grandi poss
 **Ultimo aggiornamento:** 2026-04-03  
 **Testato con:** Aspose.Note 24.11 per .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

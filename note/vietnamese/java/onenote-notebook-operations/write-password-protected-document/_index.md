@@ -51,10 +51,6 @@ url: /vi/java/onenote-notebook-operations/write-password-protected-document/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ OneNote bằng mật khẩu với Aspose.Note cho Java
 
 ## Giới thiệu
@@ -177,16 +173,8 @@ Bạn đã có một phương pháp hoàn chỉnh, sẵn sàng cho môi trườn
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tải tài liệu OneNote được bảo vệ bằng mật khẩu – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Tạo sổ ghi chú OneNote – Các thao tác với Aspose.Note cho Java](/note/java/onenote-notebook-operations/)
 - [Cách lưu tài liệu OneNote với Aspose.Note cho Java](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

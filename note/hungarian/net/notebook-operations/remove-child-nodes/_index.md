@@ -7,10 +7,6 @@ weight: 24
 url: /hu/net/notebook-operations/remove-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Távolítsa el a gyermek csomópontokat az Aspose Note .NET-ből
 
 ## Bevezetés
@@ -98,9 +94,3 @@ A4: Abszolút! Az Aspose.Note robusztus szolgáltatásokat kínál a OneNote-fá
 ### 5. kérdés: Hol találok további támogatást az Aspose.Note számára?
 
  V5: További segítségért vagy kérdésért keresse fel a[Aspose.Note fórum](https://forum.aspose.com/c/note/28) ahol szakértők és fejlesztőtársak állnak a segítségükre.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

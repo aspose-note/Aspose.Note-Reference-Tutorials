@@ -65,10 +65,6 @@ url: /zh/net/loading-and-saving-operations/save-to-image/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 将 OneNote 转换为 BMP
 
 ## 介绍
@@ -181,11 +177,3 @@ A：创建 `ImageSaveOptions` 实例，设置 `Resolution`（DPI）属性，然�
 - [使用 Aspose.Note 将 OneNote 页面转换为图像](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [在 Aspose Note .NET 中将笔记本转换为图像](/note/net/notebook-operations/convert-to-image/)
 - [在 Aspose.Note 中保存为二进制图像](/note/net/loading-and-saving-operations/save-to-binary-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

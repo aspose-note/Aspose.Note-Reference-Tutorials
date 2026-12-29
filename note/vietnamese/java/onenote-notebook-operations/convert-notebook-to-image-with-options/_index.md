@@ -11,10 +11,6 @@ url: /vi/java/onenote-notebook-operations/convert-notebook-to-image-with-options
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu OneNote dưới dạng PNG với Tùy chọn – Chuyển Notebook thành Hình ảnh
 
 ## Giới thiệu
@@ -110,13 +106,6 @@ Bây giờ bạn đã biết cách **lưu OneNote dưới dạng PNG** với cá
 
 ### Hỏi 5: Có bản dùng thử miễn phí cho Aspose.Note cho Java không?
 Đáp 5: Có, bạn có thể nhận bản dùng thử miễn phí của Aspose.Note cho Java từ [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -49,10 +49,6 @@ url: /hu/java/onenote-text-manipulation/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az összes szöveg kinyerése a OneNote-ból és a OneNote szöveg manipulálása
 
 ## Bevezetés
@@ -205,10 +201,3 @@ A: Nem. Ugyanaz a Aspose.Note JAR működik Java 8, 11, 17 és későbbi v
 - [Hogyan nyerjünk ki OneNote szöveget egy oldalról – Aspose.Note Java](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
 - [Szöveg kinyerése a OneNote-ból – Rich Text olvasása OneNote jegyzetfüzetből az Aspose.Note használatával](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Sor szövegének kinyerése OneNote táblázatból az Aspose.Note for Java használatával – extract row text onenote](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

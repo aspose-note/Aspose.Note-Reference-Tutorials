@@ -71,10 +71,6 @@ url: /hu/net/loading-and-saving-operations/consequent-export-operations/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a OneNote-ot PDF-ként az Aspose.Note segítségével
 
 ## Bevezetés
@@ -206,11 +202,3 @@ A: Látogassa meg az Aspose.Note [dokumentációt](https://docs.aspose.com/note/
 - [Mentés PDF-be az Aspose.Note-ban](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [Oldalak tartományának mentése PDF-be az Aspose.Note-ban](/note/net/loading-and-saving-operations/save-range-pages-as-pdf/)
 - [Jegyzetfüzetek konvertálása PDF-be az Aspose Note .NET-ben](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

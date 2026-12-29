@@ -62,10 +62,6 @@ url: /hi/java/onenote-notebook-operations/create-notebook/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote नोटबुक कैसे बनाएं – how to create onenote
 
 ## परिचय
@@ -176,16 +172,8 @@ Aspose.Note COM इंटरऑप या Office इंस्टॉलेशन 
 **परीक्षण किया गया:** Aspose.Note for Java 26.4  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [विकल्पों के साथ Notebook ऑब्जेक्ट बनाएं और OneNote फ़ाइल लोड करें - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [OneNote नोटबुक में चाइल्ड नोड कैसे जोड़ें - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
 - [convert onenote to pdf – Aspose.Note के साथ नोटबुक को PDF में कनवर्ट करें](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

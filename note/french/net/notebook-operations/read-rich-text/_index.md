@@ -7,10 +7,6 @@ weight: 23
 url: /fr/net/notebook-operations/read-rich-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lire du texte enrichi dans Aspose Note .NET
 
 ## Introduction
@@ -103,9 +99,3 @@ A1 : Oui, Aspose.Note pour .NET vous permet de créer, modifier et manipuler des
 ### Q5 : Où puis-je trouver une documentation détaillée pour Aspose.Note pour .NET ?
 
  A5 : Vous pouvez trouver une documentation complète pour Aspose.Note pour .NET sur le[page de référence](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/import/import-pdf-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impor Dokumen PDF ke Aspose.Note
 
 ## Perkenalan
@@ -157,9 +153,3 @@ A4: Ya, Aspose.Note kompatibel dengan .NET Core, memungkinkan Anda mengintegrasi
 ### Q5: Di mana saya dapat menemukan dukungan atau sumber daya tambahan?
 
  A5: Untuk dukungan tambahan, dokumentasi, atau bantuan komunitas, kunjungi[Aspose.Catatan forum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

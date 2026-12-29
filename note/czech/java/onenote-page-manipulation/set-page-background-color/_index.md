@@ -57,10 +57,6 @@ url: /cs/java/onenote-page-manipulation/set-page-background-color/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna pozadí stránky OneNote – Aspose.Note pro Java
 
 ## Úvod
@@ -186,11 +182,3 @@ Nyní jste se naučili, jak **změnit pozadí stránky OneNote** a **upravit bar
 - [Jak exportovat stránku OneNote do PNG obrázku v Javě pomocí Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Jak vykreslit obrázek stránky OneNote (JPEG) pomocí Save Format s Aspose.Note pro Java](/note/java/onenote-document-saving/save-to-jpeg-image-using-save-format/)
 - [Aspose Java tutoriál – Získat informace o stránkách v OneNote – Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

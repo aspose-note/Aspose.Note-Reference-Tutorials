@@ -73,10 +73,6 @@ url: /id/net/loading-and-saving-operations/extract-content/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak teks dari OneNote dengan Aspose.Note untuk .NET
 
 ## Pendahuluan
@@ -246,8 +242,6 @@ A5: Ya, Aspose menyediakan dukungan teknis khusus melalui forum mereka untuk mem
 **Diuji Dengan:** Aspose.Note 24.11 untuk .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 MyOneNoteToTxtWriter myConverter = new MyOneNoteToTxtWriter();
 doc.Accept(myConverter);
@@ -260,8 +254,3 @@ Console.WriteLine(myConverter.GetText());
 - [Manipulasi Dokumen OneNote dengan Aspose.Note untuk .NET](/note/net/loading-and-saving-operations/)
 - [Manipulasi Teks di OneNote dengan Aspose.Note untuk .NET](/note/net/text-manipulation/)
 - [Baca Rich Text di Aspose Note .NET](/note/net/notebook-operations/read-rich-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

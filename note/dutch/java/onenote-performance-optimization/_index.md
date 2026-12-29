@@ -40,10 +40,6 @@ url: /nl/java/onenote-performance-optimization/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OneNote naar PDF exporteren – Prestatie‑optimalisatiegids
 
 ## Introductie
@@ -137,15 +133,8 @@ A: Aspose biedt eeuwigdurende licenties en abonnementsmodellen. Een gratis proef
 **Getest met:** Aspose.Note for Java 24.12  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [OneNote naar PDF converteren - Java](/note/java/onenote-document-loading/convert-to-pdf/)
 - [Notebook naar PDF converteren met opties in OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [OneNote PDF opslaan naar stream - Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

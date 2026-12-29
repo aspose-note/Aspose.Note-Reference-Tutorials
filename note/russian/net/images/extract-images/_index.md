@@ -13,10 +13,6 @@ url: /ru/net/images/extract-images/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь изображения из документов Aspose.Note
 
 ## Введение
@@ -140,10 +136,3 @@ A5: По любым вопросам или для получения помощ
 **Последнее обновление:** 2026-04-06  
 **Тестировано с:** Aspose.Note 24.12 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

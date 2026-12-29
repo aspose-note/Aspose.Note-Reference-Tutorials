@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/note-manipulation/create-documents-root-sub-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak documenten met hoofd- en subpagina's met Aspose.Note
 
 ## Invoering
@@ -136,9 +132,3 @@ A4: Aspose.Note richt zich primair op ontwikkeling op locatie, maar u kunt het o
 ### V5: Is er technische ondersteuning beschikbaar voor Aspose.Note?
 
 A5: Ja, Aspose biedt speciale technische ondersteuning via hun forum waar u vragen kunt stellen en hulp kunt krijgen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

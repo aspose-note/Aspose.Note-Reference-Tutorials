@@ -38,10 +38,6 @@ url: /de/java/onenote-table-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmatisch OneNote-Tabelle erstellen – OneNote-Tabellenmanipulation
 
 ## Einleitung
@@ -142,15 +138,8 @@ A: Ja, das Tutorial „Tabelle mit gesperrten Spalten erstellen“ enthält ein 
 **Getestet mit:** Aspose.Note for Java 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Tabellen in OneNote zusammenstellen – Aspose.Note](/note/java/onenote-table-manipulation/compose-table/)
 - [Tabellenstil in OneNote ändern – Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [Tabelle mit gesperrten Spalten in OneNote erstellen – Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

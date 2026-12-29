@@ -61,10 +61,6 @@ url: /zh/java/onenote-document-saving/save-document-to-onenote-format-using-ones
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何保存 OneNote
 
 ## 介绍
@@ -169,11 +165,3 @@ A: 您可以在 [Aspose website](https://forum.aspose.com/c/note/28) 上找到�
 - [使用 Java 加载 OneNote 文件：使用 Aspose.Note 加载 OneNote 文档](/note/java/onenote-document-loading/load-onenote-document/)
 - [如何使用 Aspose.Note 检测 OneNote 文件格式 – Java](/note/java/onenote-document-loading/get-file-format-info/)
 - [将 OneNote 转换为 PDF – 使用 Aspose.Note 将笔记本转换为 PDF](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,10 +11,6 @@ url: /hu/java/onenote-text-manipulation/extract-all-text/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote átalakítása egyszerű szöveggé – Minden szöveg kinyerése az Aspose.Note segítségével
 
 ## Introduction
@@ -114,13 +110,6 @@ A: Az Aspose.Note for Java nagy OneNote fájlok hatékony kezelésére van terve
 
 ### Q: Where can I find additional support or community discussions?
 A: Látogasson el az [Aspose.Note fórumra](https://forum.aspose.com/c/note/28) támogatás és beszélgetések céljából.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

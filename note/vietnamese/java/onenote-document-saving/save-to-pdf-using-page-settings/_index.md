@@ -79,10 +79,6 @@ url: /vi/java/onenote-document-saving/save-to-pdf-using-page-settings/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt kích thước trang PDF khi chuyển OneNote sang PDF trong Java
 
 ## Giới thiệu
@@ -226,11 +222,3 @@ Bây giờ bạn đã biết **cách đặt kích thước trang PDF** khi chuy�
 - [chuyển đổi onenote sang pdf với tùy chọn - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [Xuất OneNote PDF với phương pháp Thuật toán Phân tách – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
 - [Cách lưu OneNote vào Stream – Aspose.Note](/note/java/onenote-document-saving/save-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

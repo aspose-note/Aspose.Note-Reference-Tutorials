@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/note-manipulation/create-documents-root-sub-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu với trang gốc và trang phụ bằng Aspose.Note
 
 ## Giới thiệu
@@ -136,9 +132,3 @@ Câu trả lời 4: Aspose.Note chủ yếu tập trung vào phát triển tại
 ### Câu hỏi 5: Aspose.Note có hỗ trợ kỹ thuật không?
 
 Câu trả lời 5: Có, Aspose cung cấp hỗ trợ kỹ thuật chuyên dụng thông qua diễn đàn của họ, nơi bạn có thể đặt câu hỏi và nhận trợ giúp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

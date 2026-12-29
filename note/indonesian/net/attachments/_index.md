@@ -7,10 +7,6 @@ weight: 21
 url: /id/net/attachments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lampiran File dan Pengambilan di dokumen OneNote
 
 ## Perkenalan
@@ -43,9 +39,3 @@ Pelajari cara melampirkan file dan mengatur ikon di Aspose.Note untuk .NET. Ting
 Pelajari cara melampirkan file ke dokumen Microsoft OneNote secara terprogram menggunakan Aspose.Note untuk .NET. Sederhanakan proses pengembangan Anda dengan tutorial komprehensif ini.
 ### [Ambil File Terlampir dengan Aspose.Note](./retrieve-attached-files/)
 Pelajari cara mengambil file lampiran dari dokumen Microsoft OneNote menggunakan Aspose.Note untuk .NET. Ikuti langkah-langkah untuk memuat, mendapatkan node, dan melakukan iterasi melalui lampiran.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

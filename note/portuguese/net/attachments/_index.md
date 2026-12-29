@@ -7,10 +7,6 @@ weight: 21
 url: /pt/net/attachments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anexos de arquivos e recuperação em documentos do OneNote
 
 ## Introdução
@@ -43,9 +39,3 @@ Aprenda como anexar arquivos e definir ícones no Aspose.Note for .NET. Aprimore
 Aprenda como anexar arquivos a documentos do Microsoft OneNote programaticamente usando Aspose.Note for .NET. Simplifique seu processo de desenvolvimento com este tutorial abrangente.
 ### [Recuperar arquivos anexados com Aspose.Note](./retrieve-attached-files/)
 Aprenda como recuperar arquivos anexados de documentos do Microsoft OneNote usando Aspose.Note for .NET. Siga as etapas para carregar, obter nós e iterar por meio de anexos.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

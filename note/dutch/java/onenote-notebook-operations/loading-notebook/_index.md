@@ -63,10 +63,6 @@ url: /nl/java/onenote-notebook-operations/loading-notebook/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote-document Java maken – Notebook laden met Aspose.Note
 
 ## Inleiding
@@ -204,11 +200,3 @@ We hebben de volledige levenscyclus doorlopen van **OneNote-documenten maken**, 
 - [Hoe een OneNote-notebook maken - Aspose.Note](/note/java/onenote-notebook-operations/create-notebook/)
 - [Notebook‑object maken en OneNote‑bestand laden met opties - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Instant laden van OneNote-notebook – Aspose.Note voor Java](/note/java/onenote-notebook-operations/load-notebook-instantly/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

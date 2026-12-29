@@ -7,10 +7,6 @@ weight: 29
 url: /cs/net/loading-and-saving-operations/save-with-default-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit s výchozím nastavením v Aspose.Note
 
 ## Úvod
@@ -92,9 +88,3 @@ A3: Rozhodně! Aspose.Note nabízí robustní funkce a výkon, díky čemuž je 
 ### Q5: Mohu vyzkoušet Aspose.Note před nákupem?
 
  A5: Ano, můžete si stáhnout bezplatnou zkušební verzi z[webová stránka](https://releases.aspose.com/) k prozkoumání funkcí Aspose.Note před nákupem.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

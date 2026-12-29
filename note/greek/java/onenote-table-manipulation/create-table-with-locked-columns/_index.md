@@ -53,10 +53,6 @@ url: /el/java/onenote-table-manipulation/create-table-with-locked-columns/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη πίνακα στο OneNote με κλειδωμένες στήλες – Aspose.Note Java
 
 ## Εισαγωγή
@@ -195,12 +191,3 @@ A: Επισκεφθείτε τη [σελίδα προσωρινής άδειας
 - [Μετατροπή πίνακα σε κείμενο στο OneNote με Aspose.Note (Java)](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [Εισαγωγή γραμμής πίνακα Java - Προσθήκη κόμβου πίνακα με ετικέτα στο OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
 - [Aspose Note Java: Διαχείριση εγγράφου OneNote](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

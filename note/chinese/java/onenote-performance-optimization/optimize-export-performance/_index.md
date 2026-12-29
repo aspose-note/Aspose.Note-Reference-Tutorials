@@ -79,10 +79,6 @@ url: /zh/java/onenote-performance-optimization/optimize-export-performance/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 导出 OneNote – 优化导出性能
 
 ## 介绍
@@ -261,15 +257,8 @@ A5: Aspose 为已授权客户提供专属技术支持，响应时间低于 4 小
 **测试环境：** Aspose.Note for Java 24.11（撰写时的最新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何导出 OneNote – 性能优化指南](/note/java/onenote-performance-optimization/)
 - [导出 OneNote 页面 – 使用 Java 将特定页面范围转换为 PDF](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [如何使用 Java 将 OneNote 页面导出为图像](/note/java/onenote-document-loading/convert-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

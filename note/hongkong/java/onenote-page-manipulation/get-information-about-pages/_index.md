@@ -65,10 +65,6 @@ url: /zh-hant/java/onenote-page-manipulation/get-information-about-pages/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 筆記頁面詳細資訊 – OneNote Java 教學
 
 ## 簡介
@@ -190,11 +186,3 @@ A: 有，您可從 [here](https://releases.aspose.com/) 下載 Aspose.Note for J
 - [如何取得 OneNote 頁面的最後修改時間 – Aspose.Note](/note/java/onenote-page-manipulation/get-revisions-of-pages/)
 - [取得 OneNote 頁面數量 – Aspose.Note for Java](/note/java/onenote-page-manipulation/get-page-count/)
 - [從 OneNote 頁面提取文字 – Aspose.Note](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

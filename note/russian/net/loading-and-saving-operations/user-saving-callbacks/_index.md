@@ -7,10 +7,6 @@ weight: 31
 url: /ru/net/loading-and-saving-operations/user-saving-callbacks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обратные вызовы, сохраняющие пользователя в Aspose.Note
 
 ## Введение
@@ -124,9 +120,3 @@ A3: Вы можете включить механизмы обработки о�
 ### Вопрос 5. Могу ли я динамически изменять режим сохранения в зависимости от действий пользователя или других условий?
 
 О5: Да, вы можете включить условную логику в методы обратного вызова, чтобы динамически регулировать поведение сохранения в зависимости от различных факторов.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

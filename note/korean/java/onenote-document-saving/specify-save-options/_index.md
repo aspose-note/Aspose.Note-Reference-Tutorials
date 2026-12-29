@@ -77,10 +77,6 @@ url: /ko/java/onenote-document-saving/specify-save-options/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote에서 특정 페이지 PDF 저장 – Aspose.Note
 
 ## 소개
@@ -226,10 +222,3 @@ doc.save(dataDir, opts);
 - [Aspose.Note for Java를 사용한 페이지 설정으로 OneNote를 PDF로 변환](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [옵션을 사용해 OneNote를 PDF로 변환 - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [분할 알고리즘 방법으로 OneNote PDF 내보내기 – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

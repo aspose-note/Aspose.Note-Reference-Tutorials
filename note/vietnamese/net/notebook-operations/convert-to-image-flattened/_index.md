@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/notebook-operations/convert-to-image-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi sổ ghi chép thành hình ảnh (làm phẳng) trong Aspose Note .NET
 
 ## Giới thiệu
@@ -99,9 +95,3 @@ Câu trả lời 1: Có, Aspose.Note for .NET có khả năng xử lý các sổ
 ### Câu hỏi 5: Tôi có thể tìm tài liệu về Aspose.Note cho .NET ở đâu?
 
  A5: Bạn có thể tìm tài liệu[đây](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

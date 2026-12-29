@@ -50,10 +50,6 @@ url: /nl/net/licensing/apply-license-using-filestream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Initialiseer Aspose.Note Licentie‑object met FileStream
 
 ## Introductie
@@ -159,15 +155,8 @@ A: Ja, tijdelijke licenties zijn beschikbaar [hier](https://purchase.aspose.com/
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Licentie van Aspose.Note toepassen vanuit ingebedde resource](/note/net/licensing/apply-license-embedded-resource/)
 - [Beheersen van Aspose.Note licensering voor OneNote-integratie](/note/net/licensing/)
 - [Metered licensering met Aspose.Note](/note/net/licensing/metered-licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

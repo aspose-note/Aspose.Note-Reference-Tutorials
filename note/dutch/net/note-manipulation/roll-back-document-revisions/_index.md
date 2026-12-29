@@ -7,10 +7,6 @@ weight: 18
 url: /nl/net/note-manipulation/roll-back-document-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Revisies terugdraaien in Aspose.Note-documenten
 
 ## Invoering
@@ -105,9 +101,3 @@ A4: Ja, u kunt de rollback-functionaliteit in uw applicaties integreren en het p
 ### V5: Biedt Aspose.Note ondersteuning als ik problemen ondervind tijdens het terugdraaiproces?
 
  A5: Ja, Aspose biedt speciale ondersteuning via hun forums. U kunt een bezoek brengen aan de[Aspose.Note-forum](https://forum.aspose.com/c/note/28) Voor assistentie.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/notebook-operations/convert-to-pdf-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jegyzetfüzetek konvertálása PDF formátumba az Aspose Note .NET beállításaival
 
 ## Bevezetés
@@ -108,9 +104,3 @@ Ebben az oktatóanyagban megtanultuk, hogyan konvertálhat OneNote-jegyzetfüzet
 ### 5. kérdés: Hogyan kaphatok műszaki támogatást az Aspose.Note for .NET-hez?
 
  5. válasz: Technikai támogatást kaphat az Aspose.Note for .NET-hez, ha felkeresi a[Aspose.Note fórum](https://forum.aspose.com/c/note/28) vagy lépjen kapcsolatba közvetlenül az Aspose ügyfélszolgálati csapatával.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

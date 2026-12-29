@@ -7,10 +7,6 @@ weight: 27
 url: /id/net/loading-and-saving-operations/save-to-tiff-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan ke Gambar TIFF di Aspose.Note
 
 ## Perkenalan
@@ -137,9 +133,3 @@ A4: Ya, Anda dapat mengotomatiskan proses konversi menggunakan pemrosesan batch 
 ### Q5: Apakah ada versi uji coba yang tersedia untuk Aspose.Note?
 
 A5: Ya, Anda bisa mendapatkan uji coba gratis Aspose.Note dari[Di Sini](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ url: /hu/java/onenote-printing-documents/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan nyomtassuk a OneNote dokumentumokat az Aspose.Note for Java segítségével
 
 ## Bevezetés
@@ -181,9 +177,3 @@ Ismerd meg, hogyan nyomtathatsz dokumentumokat a OneNote-ban az Aspose.Note for 
 - [Hogyan mentsük a OneNote-ot PDF‑ként az Aspose.Note for Java segítségével](/note/java/onenote-document-loading/load-save-format/)
 - [Hogyan mentsük a OneNote-ot PNG képként az Aspose.Note for Java segítségével](/note/java/onenote-document-loading/convert-to-image/)
 - [Aspose Note Java: OneNote dokumentum manipuláció](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

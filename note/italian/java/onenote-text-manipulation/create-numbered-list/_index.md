@@ -10,10 +10,6 @@ url: /it/java/onenote-text-manipulation/create-numbered-list/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva OneNote come PDF – Crea un elenco numerato con Aspose.Note
 
 ## Introduzione
@@ -154,13 +150,6 @@ A: Puoi acquistare una licenza [qui](https://purchase.aspose.com/buy).
 
 ## Conclusione
 In questo tutorial abbiamo dimostrato come **salvare OneNote come PDF** creando al contempo un elenco numerato pulito usando Aspose.Note for Java. Impostando uno stile di testo predefinito, personalizzando il formato di numerazione e seguendo la guida passo‑passo, puoi generare PDF professionali dalle pagine OneNote in modo rapido e affidabile.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

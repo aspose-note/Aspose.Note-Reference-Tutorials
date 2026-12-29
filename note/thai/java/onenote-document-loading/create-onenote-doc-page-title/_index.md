@@ -80,10 +80,6 @@ url: /th/java/onenote-document-loading/create-onenote-doc-page-title/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งชื่อหน้าของ OneNote ใน Java
 
 ## บทนำ
@@ -245,9 +241,3 @@ A: เยี่ยมชม [Aspose.Note forum](https://forum.aspose.com/c/note/
 - [ตั้งค่าชื่อหน้าในสไตล์ Microsoft OneNote - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
 - [วิธีสร้างหน้า OneNote พร้อมชื่อ - Java](/note/java/onenote-document-loading/create-onenote-doc-page-title/)
 - [เปลี่ยนพื้นหลังหน้า OneNote – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

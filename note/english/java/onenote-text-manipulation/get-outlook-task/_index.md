@@ -8,10 +8,6 @@ url: /java/onenote-text-manipulation/get-outlook-task/
 date: 2026-03-27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Extract Task from OneNote Outlook Tasks
 
 ## Introduction
@@ -129,10 +125,3 @@ You’ve now mastered **how to extract task** details from OneNote using Aspose.
 **Last Updated:** 2026-03-27  
 **Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

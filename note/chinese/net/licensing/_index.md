@@ -12,10 +12,6 @@ url: /zh/net/licensing/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 Aspose.Note 许可以实现 OneNote 集成
 
 ## 介绍
@@ -96,10 +92,3 @@ A: 在验证计费周期后调用 `License.SetMeteredLicenseUsage(0)`，或从 A
 **最后更新:** 2026-05-05  
 **测试环境:** Aspose.Note 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

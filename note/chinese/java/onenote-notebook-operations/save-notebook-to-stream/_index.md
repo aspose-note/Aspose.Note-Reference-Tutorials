@@ -13,10 +13,6 @@ url: /zh/java/onenote-notebook-operations/save-notebook-to-stream/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note 将 OneNote 笔记本保存到流
 
 在本教程中，您将学习 **如何将 OneNote 保存到流**，使用 Aspose.Note Java API。完成本指南后，您将能够导出整个 OneNote 笔记本，处理其子文档，并将生成的字节流传递给任何下游过程——无论是云存储、Web 服务，还是其他 Aspose 产品。
@@ -134,10 +130,3 @@ if (notebook.getCount() > 0) {
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Note for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /vi/java/onenote-text-manipulation/create-bulleted-list/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi OneNote sang PDF với Aspose.Note cho Java
 
 ## Giới thiệu
@@ -195,10 +191,3 @@ Aspose.Note cho Java giúp thực hiện dễ dàng **chuyển đổi OneNote sa
 - [Chuyển đổi OneNote sang PDF bằng Cài đặt Trang với Aspose.Note cho Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Cách xuất OneNote sang PDF với Aspose.Note – Hướng dẫn Tối ưu hiệu năng](/note/java/onenote-performance-optimization/)
 - [chuyển đổi onenote sang pdf với tùy chọn - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

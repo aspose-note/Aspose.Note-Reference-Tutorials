@@ -69,10 +69,6 @@ url: /ko/java/onenote-document-loading/convert-page-range-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 OneNote 페이지 범위 PDF로 내보내기
 
 ## 소개
@@ -185,10 +181,3 @@ A: 물론 가능합니다. `.one` 파일 컬렉션을 순회하면서 동일한 
 - [PdfSaveOptions를 사용하여 Aspose.Note로 OneNote를 PDF로 변환](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [OneNote에서 특정 페이지를 PDF로 저장 - Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [convert onenote to pdf – Aspose.Note를 사용하여 노트북을 PDF로 변환](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

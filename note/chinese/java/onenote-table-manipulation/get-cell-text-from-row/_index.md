@@ -37,10 +37,6 @@ url: /zh/java/onenote-table-manipulation/get-cell-text-from-row/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 OneNote 中的表格转换为纯文本表格（Java）
 
 ## 介绍
@@ -166,11 +162,3 @@ A: 请深入阅读 Aspose.Note 文档，那里有大量示例文档和代码片�
 - [从 OneNote 文档表格中提取行文本 - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [从 OneNote 表格中提取文本 - Aspose.Note](/note/java/onenote-table-manipulation/extract-text-from-table/)
 - [提取 OneNote 中的所有文本 - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

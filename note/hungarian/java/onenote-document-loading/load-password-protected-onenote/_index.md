@@ -68,10 +68,6 @@ url: /hu/java/onenote-document-loading/load-password-protected-onenote/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelszóval védett OneNote dokumentumok megnyitása Java-val
 
 Ebben az útmutatóban megtanulja, hogyan nyithat meg **jelszóval védett OneNote** fájlokat az Aspose.Note for Java segítségével. Akár asztali segédprogramot, mikro‑szolgáltatást vagy web‑alapú feldolgozási csővezetéket épít, a titkosított OneNote jegyzetfüzetek feloldása elengedhetetlen a biztonságos dokumentumfolyamatokhoz. Emellett bemutatjuk, hogyan **kérdezhető le a OneNote fájlformátum**, és hogyan **nyerhet ki képeket a OneNote‑ból** a jegyzetfüzet feloldása után.
@@ -191,10 +187,3 @@ A: Miután a dokumentum sikeresen betöltődött, végigjárhatja az oldalakat, 
 - [Jelszóval védeni a onenote-ot az Aspose.Note for Java segítségével](/note/java/onenote-notebook-operations/write-password-protected-document/)
 - [Hogyan detektáljuk a OneNote fájlformátumot az Aspose.Note‑vel – Java](/note/java/onenote-document-loading/get-file-format-info/)
 - [OneNote konvertálása szöveggé és képek kinyerése Document Visitor használatával – Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

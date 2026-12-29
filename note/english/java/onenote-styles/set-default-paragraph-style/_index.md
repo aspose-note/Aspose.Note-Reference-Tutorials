@@ -48,10 +48,6 @@ schemas:
     answer: Yes, you can access a free trial of Aspose.Note from the [website](https://releases.aspose.com/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Default Font Size onenote – Set Default Paragraph Style in OneNote
 
 ## Introduction
@@ -234,11 +230,3 @@ A: Yes, you can access a free trial of Aspose.Note from the [website](https://re
 - [Change Text Style in OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Set Paragraph Style while Creating OneNote Document in Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Set Default Locale in OneNote – Aspose.Note Java](/note/java/onenote-notebook-operations/working-with-locales/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

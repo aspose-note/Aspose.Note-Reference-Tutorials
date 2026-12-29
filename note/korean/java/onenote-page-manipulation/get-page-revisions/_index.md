@@ -65,10 +65,6 @@ url: /ko/java/onenote-page-manipulation/get-page-revisions/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote에서 변경 사항 추적 – Aspose.Note를 사용한 페이지 개정
 
 ## 빠른 답변
@@ -173,15 +169,8 @@ A5: 예, [website](https://releases.aspose.com/)에서 무료 체험판을 다�
 **테스트 환경:** Aspose.Note for Java (latest release)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [track changes onenote – Aspose.Note로 페이지 개정 관리](/note/java/onenote-page-manipulation/working-with-page-revisions/)
 - [Aspose Java Tutorial - OneNote 페이지 정보 가져오기 - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [OneNote 페이지 배경 색상 변경 – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

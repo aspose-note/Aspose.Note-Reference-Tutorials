@@ -12,10 +12,6 @@ keywords:
 - extract images from .one
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Extract Images from Aspose.Note Documents
 
 ## Introduction
@@ -139,10 +135,3 @@ By following the steps above, you now know **how to extract images** from Aspose
 **Last Updated:** 2026-04-06  
 **Tested With:** Aspose.Note 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

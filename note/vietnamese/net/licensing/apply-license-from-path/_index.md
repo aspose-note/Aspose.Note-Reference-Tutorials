@@ -38,10 +38,6 @@ url: /vi/net/licensing/apply-license-from-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách áp dụng giấy phép từ đường dẫn với Aspose.Note cho .NET
 
 ## Giới thiệu
@@ -163,14 +159,8 @@ Bằng cách làm theo các bước trên, bạn hiện đã biết **cách áp 
 **Kiểm tra với:** Aspose.Note 24.10 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Làm chủ giấy phép Aspose.Note cho tích hợp OneNote](/note/net/licensing/)
 - [Áp dụng giấy phép Aspose.Note từ tài nguyên nhúng](/note/net/licensing/apply-license-embedded-resource/)
 - [Áp dụng giấy phép Aspose.Note bằng FileStream](/note/net/licensing/apply-license-using-filestream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

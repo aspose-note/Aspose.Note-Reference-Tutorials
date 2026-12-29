@@ -59,10 +59,6 @@ url: /ja/java/onenote-table-manipulation/change-table-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote テーブルの行の背景色を設定 – Aspose.Note
 
 ## はじめに
@@ -188,11 +184,3 @@ A: [Aspose.Note 購入ページ](https://purchase.aspose.com/buy)からライブ
 - [OneNote のセル背景色設定 - Aspose.Note](/note/java/onenote-table-manipulation/setting-cell-background-color/)
 - [OneNote ドキュメントのテーブルから行テキストを抽出 - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Insert Table Row Java - Add Table Node with Tag in OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /zh-hant/java/onenote-document-loading/load-onenote-document/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note 在 Java 中載入 OneNote 檔案
 
 在本教學中，您將學習 **如何載入 OneNote** 文件於 Java 應用程式中，使用 Aspose.Note。無論您是建立遷移工具、分析管線，或內容匯入服務，以下步驟可讓您快速讀取 `.one` 檔案，且不需在伺服器上安裝 Microsoft Office。
@@ -153,11 +149,3 @@ A: 可以，將密碼傳入 `Document` 建構子，或使用接受密碼字串�
 - [建立 Notebook 物件 Java – 使用選項載入 OneNote 檔案 - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [載入受密碼保護的 OneNote 文件 – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [將 OneNote 儲存至串流使用 Aspose.Note – Java 指南](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /id/net/loading-and-saving-operations/save-to-binary-image/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi catatan ke png menggunakan Aspose.Note
 
 ## Pendahuluan
@@ -204,11 +200,3 @@ Anda sekarang memiliki metode lengkap dan siap produksi untuk **convert note to 
 - [Konversi Gambar Halaman OneNote dengan Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Konversi Notebook ke Gambar di Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
 - [Konversi Notebook ke Gambar dengan Opsi di Aspose Note .NET](/note/net/notebook-operations/convert-to-image-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /ar/net/tag-management/add-text-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أضف عقدة نصية مع علامة في Aspose.Note
 
 ## مقدمة
@@ -113,9 +109,3 @@ A1: نعم، يمكنك إضافة عقد نصية متعددة بعلامات �
 ### س5: أين يمكنني العثور على المزيد من الموارد والدعم لـ Aspose.Note لـ .NET؟
 
  ج5: يمكنك استكشاف[Aspose.Note لوثائق .NET](https://reference.aspose.com/note/net/)وطلب المساعدة من[منتدى Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

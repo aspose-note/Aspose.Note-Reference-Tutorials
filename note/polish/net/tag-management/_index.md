@@ -7,12 +7,7 @@ weight: 30
 url: /pl/net/tag-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note dla samouczków dotyczących zarządzania tagami .NET
-
 
 ## Wstęp
 
@@ -55,9 +50,3 @@ Dowiedz się, jak odzyskać szczegóły znaczników z dokumentów Aspose.Note pr
 Dowiedz się, jak programowo manipulować plikami Microsoft OneNote przy użyciu Aspose.Note dla .NET. Efektywnie otwieraj i zamykaj projekty za pomocą tagów.
 ### [Raportowanie za pomocą tagów w Aspose.Note](./reporting-tags/)
 Dowiedz się, jak generować wnikliwe raporty z dokumentów cyfrowych za pomocą Aspose.Note dla .NET. Dostarczono przewodnik krok po kroku.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

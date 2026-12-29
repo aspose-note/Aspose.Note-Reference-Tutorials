@@ -51,10 +51,6 @@ url: /vi/java/onenote-page-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác Trang OneNote
 
 ## Giới thiệu
@@ -153,14 +149,8 @@ Tìm hiểu cách quản lý các phiên bản trang trong tài liệu OneNote b
 **Kiểm tra với:** Aspose.Note for Java (latest)  
 **Tác giả:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Chiến lược giải quyết xung đột cho các trang OneNote – Aspose.Note](/note/java/onenote-page-manipulation/conflict-page-manipulation/)
 - [Thay đổi nền trang OneNote – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Hướng dẫn Java Aspose - Lấy Thông tin về Các Trang trong OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

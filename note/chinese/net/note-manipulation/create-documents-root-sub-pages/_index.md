@@ -7,10 +7,6 @@ weight: 11
 url: /zh/net/note-manipulation/create-documents-root-sub-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 创建带有根页面和子页面的文档
 
 ## 介绍
@@ -136,9 +132,3 @@ A4：Aspose.Note 主要专注于本地开发，但您可以通过正确的设置
 ### Q5：Aspose.Note 提供技术支持吗？
 
 A5：是的，Aspose 通过他们的论坛提供专门的技术支持，您可以在其中提出问题并获得帮助。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

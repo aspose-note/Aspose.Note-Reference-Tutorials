@@ -7,10 +7,6 @@ weight: 31
 url: /pt/net/loading-and-saving-operations/user-saving-callbacks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Retornos de chamada para salvar o usuário em Aspose.Note
 
 ## Introdução
@@ -124,9 +120,3 @@ R4: Embora esses retornos de chamada ofereçam flexibilidade, certifique-se de q
 ### P5: Posso alterar dinamicamente o comportamento de salvamento com base na entrada do usuário ou em outras condições?
 
 R5: Sim, você pode incorporar lógica condicional nos métodos de retorno de chamada para ajustar o comportamento de salvamento dinamicamente com base em vários fatores.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

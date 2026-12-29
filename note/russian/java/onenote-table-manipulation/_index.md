@@ -38,10 +38,6 @@ url: /ru/java/onenote-table-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # программно создавать таблицу OneNote – OneNote Table Manipulation
 
 ## Введение
@@ -140,15 +136,8 @@ A: Да, в руководстве «Create Table with Locked Columns» вклю
 **Tested With:** Aspose.Note for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создать таблицу в OneNote - Aspose.Note](/note/java/onenote-table-manipulation/compose-table/)
 - [Изменить стиль таблицы в OneNote - Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [Создать таблицу с заблокированными столбцами в OneNote - Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

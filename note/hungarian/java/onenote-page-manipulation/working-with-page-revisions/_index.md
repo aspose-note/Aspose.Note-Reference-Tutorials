@@ -40,10 +40,6 @@ url: /hu/java/onenote-page-manipulation/working-with-page-revisions/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote oldalrevíziók kezelése - Aspose.Note
 
 ## Bevezetés
@@ -147,8 +143,6 @@ Az Aspose.Note for Java használatával teljes mértékben **track changes oneno
 **Tesztelve a következővel:** Aspose.Note for Java 24.12  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 pageRevisionInfo.setAuthorMostRecent("New Author");
 Calendar modifiedDate = Calendar.getInstance();
@@ -161,11 +155,6 @@ document.save(dataDir + "WorkingWithPageRevisions_out.one");
 - [aspose.note oldalrevíziók bemutató – Oldalrevíziók lekérése OneNote‑ban](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [Hogyan módosítsuk a OneNote oldal történetét az Aspose.Note‑val](/note/java/onenote-page-manipulation/modify-page-history/)
 - [OneNote oldalszám lekérése Aspose.Note for Java‑val](/note/java/onenote-page-manipulation/get-page-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.note.Document;

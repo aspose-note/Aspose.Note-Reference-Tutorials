@@ -7,10 +7,6 @@ weight: 25
 url: /hu/net/notebook-operations/retrieve-documents-from-onenote-notebook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok lekérése a OneNote-jegyzetfüzetből az Aspose Note .NET-ben
 
 ## Bevezetés
@@ -101,9 +97,3 @@ A3: Abszolút! Akár egyéni fejlesztő, akár egy nagy szervezet tagja, az Aspo
 ### 5. kérdés: Hol találhatok további támogatást vagy segítséget az Aspose.Note-hoz?
 
  5. válasz: Ha kérdése van, vagy segítségre van szüksége, keresse fel az Aspose.Note fórumot a címen[Támogatói fórum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

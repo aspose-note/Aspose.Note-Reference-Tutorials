@@ -69,10 +69,6 @@ url: /ja/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでOneNoteを作成する方法 – 包括的チュートリアル
 
 ## はじめに
@@ -232,14 +228,8 @@ A: メーター制ライセンスを有効にし、可能な限り `Document` �
 **テスト対象:** Aspose.Note for Java latest release  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Note for Java を使用した OneNote ドキュメントの保存方法](/note/java/onenote-document-saving/)
 - [Aspose.Note for Java で OneNote ノートブックを作成 – 操作](/note/java/onenote-notebook-operations/)
 - [Java を使用して OneNote の画像に代替テキストを追加する方法](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

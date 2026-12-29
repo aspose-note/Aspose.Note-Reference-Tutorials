@@ -58,10 +58,6 @@ url: /tr/java/onenote-page-manipulation/set-page-background-color/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote sayfa arka planını değiştir – Aspose.Note for Java
 
 ## Giriş
@@ -187,11 +183,3 @@ Artık **OneNote sayfa arka planını** ve **OneNote sayfa rengini** Aspose.Note
 - [Java'da Aspose.Note kullanarak OneNote Sayfasını PNG Görüntüsü Olarak Dışa Aktarma](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Aspose.Note for Java ile Kaydetme Formatı Kullanarak OneNote Sayfa Görüntüsü (JPEG) Oluşturma](/note/java/onenote-document-saving/save-to-jpeg-image-using-save-format/)
 - [Aspose Java Eğitimi - OneNote Sayfaları Hakkında Bilgi Almak - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

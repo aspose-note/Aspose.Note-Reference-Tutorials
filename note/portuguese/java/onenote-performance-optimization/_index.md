@@ -40,10 +40,6 @@ url: /pt/java/onenote-performance-optimization/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Exportar OneNote para PDF – Guia de Otimização de Desempenho
 
 ## Introdução
@@ -136,14 +132,8 @@ A: A Aspose oferece licenças perpétuas e modelos de assinatura. Um teste gratu
 **Testado com:** Aspose.Note for Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Converter OneNote para PDF - Java](/note/java/onenote-document-loading/convert-to-pdf/)
 - [Converter Caderno para PDF com Opções no OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [Salvar PDF do OneNote em Stream - Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

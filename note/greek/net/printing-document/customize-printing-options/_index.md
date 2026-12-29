@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/printing-document/customize-printing-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμόστε την εκτύπωση με τις επιλογές εκτύπωσης Aspose.Note
 
 ## Εισαγωγή
@@ -101,9 +97,3 @@ A4: Το Aspose.Note υποστηρίζει την εκτύπωση σε μεγ�
 ### Ε5: Μπορώ να αυτοματοποιήσω τις εργασίες εκτύπωσης χρησιμοποιώντας το Aspose.Note;
 
 A5: Ναι, το Aspose.Note επιτρέπει στους προγραμματιστές να αυτοματοποιούν τις εργασίες εκτύπωσης ενσωματώνοντας επιλογές εκτύπωσης στις εφαρμογές τους .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

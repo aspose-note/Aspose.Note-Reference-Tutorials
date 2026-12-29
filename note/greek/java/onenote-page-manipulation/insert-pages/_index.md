@@ -67,10 +67,6 @@ url: /el/java/onenote-page-manipulation/insert-pages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σελίδων στο OneNote - Aspose.Note
 
 ## Εισαγωγή
@@ -238,14 +234,7 @@ System.out.println("Files Saved Successfully!");
 **Tested With:** Aspose.Note for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικές Εκπαιδεύσεις
 
 - [Ορισμός Τίτλου Σελίδας σε Στυλ Microsoft OneNote - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
 - [Εκπαίδευση Java Aspose - Λήψη Πληροφοριών για Σελίδες στο OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

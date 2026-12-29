@@ -38,10 +38,6 @@ url: /vi/java/onenote-table-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tạo bảng OneNote bằng lập trình – Thao tác Bảng OneNote
 
 ## Giới thiệu
@@ -140,15 +136,8 @@ A: Có, tutorial “Tạo Bảng với Cột Khóa” bao gồm đoạn mã sẵ
 **Tested With:** Aspose.Note for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Soạn Bảng trong OneNote - Aspose.Note](/note/java/onenote-table-manipulation/compose-table/)
 - [Thay đổi Kiểu Bảng trong OneNote - Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [Tạo Bảng với Cột Khóa trong OneNote - Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

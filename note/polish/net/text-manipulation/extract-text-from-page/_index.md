@@ -7,10 +7,6 @@ weight: 17
 url: /pl/net/text-manipulation/extract-text-from-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij tekst ze strony w Aspose.Note
 
 ## Wstęp
@@ -67,9 +63,3 @@ O: Zaimplementuj mechanizmy obsługi błędów przy użyciu bloków try-catch, a
 Odp.: Tak, Aspose.Note zapewnia wszechstronne możliwości edycji, umożliwiając modyfikację i zapisanie dokumentu po wyodrębnieniu tekstu.
 ### P: Gdzie mogę szukać dodatkowego wsparcia lub pomocy?
  O: Odwiedź[Forum Aspose.Note](https://forum.aspose.com/c/note/28) za wsparcie i dyskusje kierowane przez społeczność.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

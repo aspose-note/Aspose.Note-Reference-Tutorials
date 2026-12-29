@@ -10,10 +10,6 @@ url: /hu/java/onenote-notebook-operations/convert-notebook-to-flattened-pdf/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan laposítsuk a PDF-et OneNote jegyzetfüzetből – Aspose.Note
 
 ## Bevezetés
@@ -128,10 +124,3 @@ A: Általában a laposítás csökkenti a fájlméretet, mivel az interaktív ob
 **Utolsó frissítés:** 2026-03-24  
 **Tesztelve:** Aspose.Note for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

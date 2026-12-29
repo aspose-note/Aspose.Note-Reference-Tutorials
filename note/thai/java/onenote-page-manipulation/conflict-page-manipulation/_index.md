@@ -13,10 +13,6 @@ url: /th/java/onenote-page-manipulation/conflict-page-manipulation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กลยุทธ์การแก้ไขข้อขัดแย้งสำหรับหน้า OneNote – Aspose.Note
 
 ## บทนำ
@@ -156,10 +152,3 @@ A: ไม่. การเปลี่ยนแปลงธงข้อขัด
 **อัปเดตล่าสุด:** 2026-04-30  
 **ทดสอบด้วย:** Aspose.Note for Java 24.11  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

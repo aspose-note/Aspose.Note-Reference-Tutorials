@@ -49,10 +49,6 @@ url: /fr/java/onenote-tag-operations/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des balises à OneNote – Créer un document OneNote balisé
 
 ## Introduction
@@ -167,15 +163,8 @@ A: Récupérez la collection de balises du nœud, supprimez la balise indésirab
 **Testé avec :** Aspose.Note for Java (latest)  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Ajouter une balise dans OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-tag/)
 - [Ajouter un nœud texte avec balise dans OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Ajouter une balise à une image dans OneNote avec Aspose.Note – Java](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

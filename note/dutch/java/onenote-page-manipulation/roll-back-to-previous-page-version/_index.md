@@ -54,10 +54,6 @@ url: /nl/java/onenote-page-manipulation/roll-back-to-previous-page-version/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een eerdere OneNote-versie te herstellen – Aspose.Note
 
 ## Introductie
@@ -179,15 +175,8 @@ A: Ja, je kunt het [Aspose.Note‑forum](https://forum.aspose.com/c/note/28) bez
 **Getest met:** Aspose.Note for Java (latest release)  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe OneNote-paginaversie opslaan – Huidige paginaversie pushen in OneNote - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [Aspose Java‑tutorial - Informatie over pagina's in OneNote ophalen - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [Aantal OneNote-pagina's ophalen met Aspose.Note voor Java](/note/java/onenote-page-manipulation/get-page-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

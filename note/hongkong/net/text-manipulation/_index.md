@@ -7,12 +7,7 @@ weight: 31
 url: /zh-hant/net/text-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note for .NET 在 OneNote 中進行文字操作
-
 
 ## 介紹
 
@@ -116,9 +111,3 @@ url: /zh-hant/net/text-manipulation/
 透過我們有關設定預設段落樣式的逐步指南，探索 Aspose.Note for .NET 的強大功能。毫不費力地提升您的文件操作技能。
 ### [在 Aspose.Note 中設定文字校對語言](./set-proofing-language-text/)
 使用 Aspose.Note for .NET 解鎖強大的文字操作。透過逐步指導輕鬆設定校對語言。立即增強您的 .NET 專案！
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

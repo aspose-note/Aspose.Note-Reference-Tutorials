@@ -10,10 +10,6 @@ url: /el/java/onenote-text-manipulation/get-list-properties/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε ιδιότητες λίστας στο OneNote - Aspose.Note
 
 ## Εισαγωγή
@@ -140,10 +136,3 @@ System.out.println("Is italic: " + list.isItalic());
 **Τελευταία ενημέρωση:** 2026-03-08  
 **Δοκιμή με:** Aspose.Note for Java (τελευταία έκδοση)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

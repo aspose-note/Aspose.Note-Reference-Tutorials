@@ -7,10 +7,6 @@ weight: 13
 url: /hi/net/table-manipulation/extract-text-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note में तालिका कक्षों से पाठ निकालें
 
 ## परिचय
@@ -101,9 +97,3 @@ A3: हाँ, Aspose.Note .one, .onenote, .onepkg, और .pdf सहित व
 ### Q5: क्या Aspose.Note व्यक्तिगत और व्यावसायिक उपयोग दोनों के लिए उपयुक्त है?
 
 A5: हां, Aspose.Note व्यक्तिगत और व्यावसायिक उपयोग दोनों के लिए उपयुक्त लाइसेंसिंग विकल्प प्रदान करता है, जो लचीलापन और स्केलेबिलिटी प्रदान करता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

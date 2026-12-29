@@ -70,10 +70,6 @@ url: /hi/java/onenote-page-manipulation/push-current-page-version/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote पेज संस्करण कैसे सहेजें – OneNote में वर्तमान पेज संस्करण पुश करें
 
 इस ट्यूटोरियल में आप **OneNote पेज संस्करण को कैसे सहेजें** यह सीखेंगे, जिसमें Aspose.Note for Java का उपयोग करके वर्तमान पेज संस्करण को पुश किया जाता है। चाहे आपको अनुपालन के लिए ऑडिट ट्रेल चाहिए, सहयोगी संपादन इतिहास चाहिए, या विश्वसनीय बैकअप रणनीति चाहिए, नीचे दिए गए चरणों में OneNote फ़ाइल लोड करना, इतिहास प्रविष्टियाँ जोड़ना, पेज को क्लोन करना, और प्रोग्रामेटिक रूप से अपडेटेड संस्करण को स्थायी बनाना शामिल है।
@@ -192,11 +188,3 @@ document.save(dataDir + "PushCurrentPageVersion_out.one");
 - [Aspose.Note के साथ OneNote पेज इतिहास कैसे संशोधित करें](/note/java/onenote-page-manipulation/modify-page-history/)
 - [OneNote पेज बैकग्राउंड बदलें – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Aspose Note Java: OneNote दस्तावेज़ हेरफेर](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

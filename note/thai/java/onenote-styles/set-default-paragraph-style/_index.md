@@ -49,10 +49,6 @@ url: /th/java/onenote-styles/set-default-paragraph-style/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าขนาดฟอนต์เริ่มต้นใน OneNote – ตั้งค่าสไตล์ย่อหน้าเริ่มต้นใน OneNote
 
 ## บทนำ
@@ -235,11 +231,3 @@ A: มี, คุณสามารถเข้าถึงรุ่นทดล
 - [เปลี่ยนสไตล์ข้อความใน OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [ตั้งค่าสไตล์ย่อหน้าในขณะสร้างเอกสาร OneNote ด้วย Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [ตั้งค่าภูมิภาคเริ่มต้นใน OneNote – Aspose.Note Java](/note/java/onenote-notebook-operations/working-with-locales/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

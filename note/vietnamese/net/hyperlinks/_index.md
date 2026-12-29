@@ -52,10 +52,6 @@ url: /vi/net/hyperlinks/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Hyperlink trong Aspose.Note cho .NET
 
 Trong tutorial này, bạn sẽ khám phá **cách thêm hyperlink** vào tài liệu Aspose.Note bằng .NET API, cho phép bạn **tạo trải nghiệm ghi chú tương tác** giúp hướng người đọc tới các tài nguyên bên ngoài, trang liên quan, hoặc các phần OneNote. Chúng tôi sẽ hướng dẫn qua khái niệm, các bước thực tế, và các thực tiễn tốt nhất để bạn có thể tăng cường tính tương tác của tài liệu trong vài phút.
@@ -136,10 +132,3 @@ Bằng cách thực hiện các bước trên, bạn đã biết **cách thêm h
 - [Thêm Hyperlink trong Tài liệu Aspose.Note](/note/net/hyperlinks/add-hyperlinks/)
 - [Chèn Hình ảnh với Hyperlink trong Aspose.Note](/note/net/images/insert-image-hyperlink/)
 - [Tạo Tài liệu với Văn bản Định dạng trong Aspose.Note](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ url: /id/java/onenote-document-saving/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur resolusi gambar saat menyimpan OneNote dengan Aspose.Note
 
 ## Pendahuluan
@@ -247,10 +243,3 @@ A: API streaming library yang dipadukan dengan `ImageSaveOptions` dan Splitting 
 - [Cara Mengekspor Halaman OneNote ke Gambar PNG di Java menggunakan Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Cara Menyesuaikan Ambang Saat Menyimpan OneNote ke Gambar Biner](/note/java/onenote-document-saving/save-to-binary-image-using-fixed-threshold/)
 - [Cara Menyimpan OneNote ke Stream – Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

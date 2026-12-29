@@ -33,10 +33,6 @@ url: /tr/net/licensing/apply-license-embedded-resource/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lisansı Gömme – Aspose.Note Lisansını Gömülü Kaynak'tan Uygulama
 
 ## Giriş
@@ -138,18 +134,11 @@ A: Aspose.Note lisanslarını [buradan](https://purchase.aspose.com/buy) satın 
 **Test Edilen:** Aspose.Note 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.Note Lisansını Yoldan Uygula](/note/net/licensing/apply-license-from-path/)
 - [Aspose.Note Lisansını FileStream Kullanarak Uygula](/note/net/licensing/apply-license-using-filestream/)
 - [OneNote Entegrasyonu için Aspose.Note Lisanslamasını Ustalıkla Öğrenme](/note/net/licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 license.SetLicense("Aspose.Note.lic");

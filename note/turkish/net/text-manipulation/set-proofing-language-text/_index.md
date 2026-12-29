@@ -7,10 +7,6 @@ weight: 25
 url: /tr/net/text-manipulation/set-proofing-language-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta Metin Yazım Denetleme Dilini Ayarlama
 
 ## giriiş
@@ -95,9 +91,3 @@ Kesinlikle! Aspose.Note, en yeni .NET çerçeveleriyle uyumluluğu sağlamak iç
  Kesinlikle! Aspose.Note for .NET'in ücretsiz deneme sürümüne erişebilirsiniz[Burada](https://releases.aspose.com/).
 ### Sorunlarla mı karşılaşıyorsunuz veya yardıma mı ihtiyacınız var?
  Ziyaret edin[Aspose.Note destek forumu](https://forum.aspose.com/c/note/28) toplulukla bağlantı kurmak ve uzman yardımı almak için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

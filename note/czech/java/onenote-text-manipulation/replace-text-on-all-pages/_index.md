@@ -80,10 +80,6 @@ url: /cs/java/onenote-text-manipulation/replace-text-on-all-pages/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení OneNote jako PDF a nahrazení textu na všech stránkách – Aspose.Note
 
 ## Úvod
@@ -217,11 +213,3 @@ A: Ano, můžete si koupit Aspose.Note pro Java na [stránce nákupu Aspose.Note
 - [Použít Aspose.Note pro Java k uložení OneNote jako PDF se specifikovaným podřízeným systémem fontů](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [Uložit konkrétní stránky PDF v OneNote – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [Převést OneNote na PDF pomocí nastavení stránky s Aspose.Note pro Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

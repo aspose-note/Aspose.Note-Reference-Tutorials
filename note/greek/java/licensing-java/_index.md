@@ -61,10 +61,6 @@ url: /el/java/licensing-java/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποκτήσετε πιστώσεις με το Aspose.Note για Java
 
 ## Εισαγωγή
@@ -177,11 +173,3 @@ A: Όχι. Η επικύρωση των πιστώσεων απαιτεί δια
 - [Μετατροπή OneNote σε PDF και Διαχείριση Μετρημένης Άδειας σε Java](/note/java/licensing-java/manage-metered-license/)
 - [Φόρτωση αρχείου OneNote με Java: Χρήση Aspose.Note για Φόρτωση Εγγράφων OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [Μετατροπή OneNote σε PDF Χρησιμοποιώντας Ρυθμίσεις Σελίδας με Aspose.Note για Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /zh/net/tag-management/open-close-projects-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Note 中打开和关闭带有标签的项目
 
 ## 介绍
@@ -118,9 +114,3 @@ A3：是的，您可以获得免费试用[这里](https://releases.aspose.com/).
 ### Q5：在哪里可以获得 Aspose.Note 的支持？
 
  A5：如需支持，您可以访问Aspose.Note[论坛](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

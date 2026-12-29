@@ -7,10 +7,6 @@ weight: 26
 url: /id/net/loading-and-saving-operations/save-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan ke PDF di Aspose.Note
 
 ## Perkenalan
@@ -39,7 +35,6 @@ using Aspose.Note.Saving;
 Sekarang kita telah memenuhi prasyarat dan namespace telah diimpor, mari lanjutkan dengan menyimpan dokumen ke PDF dalam tata letak halaman yang berbeda.
 
 ## Langkah 1: Simpan ke PDF menggunakan Pengaturan Halaman Surat
-
 
 ```csharp
 public static void SaveToPdfUsingLetterPageSettings()
@@ -116,9 +111,3 @@ A1: Ya, Aspose.Note mendukung berbagai fitur dan fungsi untuk menangani file One
 ### Q5: Butuh bantuan lebih lanjut?
 
  A5: Jangan ragu untuk mengajukan pertanyaan atau mencari dukungan di forum Aspose.Note[Di Sini](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

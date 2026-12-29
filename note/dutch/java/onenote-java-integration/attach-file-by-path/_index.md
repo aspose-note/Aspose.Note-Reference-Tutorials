@@ -91,10 +91,6 @@ url: /nl/java/onenote-java-integration/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OneNote bijvoegen via pad met Java
 
 ## Inleiding
@@ -279,15 +275,8 @@ dataDir = dataDir + "AttachFileByPath_out.one";
 doc.save(dataDir);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [OneNote-notitieboek maken – Operaties met Aspose.Note for Java](/note/java/onenote-notebook-operations/)
 - [OneNote-document maken Java - Bestand bijvoegen en pictogram instellen](/note/java/onenote-java-integration/attach-file-and-set-icon/)
 - [Hoe OneNote-notitieboek opslaan naar stream met Aspose.Note](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

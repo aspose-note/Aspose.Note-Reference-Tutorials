@@ -7,10 +7,6 @@ weight: 15
 url: /de/net/text-manipulation/create-title-ms-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie einen Titel im MS-Stil in Aspose.Note
 
 ## Einführung
@@ -86,9 +82,3 @@ Sie können die Seite auf jeden Fall weiter anpassen, indem Sie mithilfe der Asp
 Nutzen Sie Ausnahmebehandlungsmechanismen in C#, um potenzielle Fehler, die während des Dokumenterstellungsprozesses auftreten können, abzufangen und zu behandeln.
 ### Wo finde ich weitere Beispiele und Dokumentation für Aspose.Note für .NET?
  Siehe die[Aspose.Note für .NET-Dokumentation](https://reference.aspose.com/note/net/)Ausführliche Beispiele und umfassende Dokumentation finden Sie hier.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

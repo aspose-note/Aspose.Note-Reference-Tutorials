@@ -47,10 +47,6 @@ url: /vi/java/onenote-document-loading/convert-page-to-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất các trang OneNote thành hình ảnh một cách hiệu quả bằng Java
 
 ## Giới thiệu
@@ -185,17 +181,8 @@ A: Thư viện có thể tạo hình ảnh lên tới 10.000 × 10.000 pixel
 **Kiểm thử với:** Aspose.Note for Java 26.4  
 **Tác giả:** Aspose  
 
-
-
 ## Các hướng dẫn liên quan
 
 - [Xuất các trang OneNote – Chuyển đổi phạm vi trang cụ thể sang PDF bằng Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [Chuyển đổi sổ ghi chú sang hình ảnh trong OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image/)
 - [Hướng dẫn Java Aspose - Lấy thông tin về các trang trong OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 29
 url: /hi/net/table-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote एकीकरण के साथ तालिकाओं में महारत हासिल करना
-
 
 ## परिचय
 
@@ -68,9 +63,3 @@ C# का उपयोग करके Aspose.Note में तालिका 
 .NET के लिए Aspose.Note के साथ नोट दस्तावेज़ों में तालिकाएँ सम्मिलित करना सीखें। बेहतर पठनीयता और प्रस्तुति के लिए डेटा को निर्बाध रूप से व्यवस्थित करें।
 ### [Aspose.Note तालिकाओं में सेल पृष्ठभूमि रंग सेट करें](./set-cell-background-color/)
 चरण-दर-चरण मार्गदर्शिका का उपयोग करके Aspose.Note तालिकाओं में सेल पृष्ठभूमि रंग सेट करना सीखें। दस्तावेज़ दृश्यों को सहजता से बढ़ाएं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

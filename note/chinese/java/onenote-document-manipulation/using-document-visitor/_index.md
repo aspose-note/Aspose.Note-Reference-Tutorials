@@ -43,10 +43,6 @@ url: /zh/java/onenote-document-manipulation/using-document-visitor/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 访问者模式将 OneNote 转换为 txt
 
 在本教程中，您将学习 **如何将 OneNote 转换为 txt**，方法是使用 Aspose.Note for Java 库的 **访问者模式**。访问者模式允许您逐节点遍历 OneNote 文档，收集纯文本内容，并将其写入 `.txt` 文件——无需修改原始文档结构。无论您是构建搜索索引、迁移笔记，还是自动化内容提取，本指南都提供了一个干净、可重用的解决方案，您可以将其直接嵌入任何 Java 项目中。
@@ -190,10 +186,3 @@ A5: 有，您可以在 [here](https://reference.aspose.com/note/java/) 找到文
 - [使用文档访问者将 OneNote 转换为文本并提取图像 - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [提取 OneNote 中的所有文本 - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
 - [OneNote 文档遍历的 Visitor Pattern Java](/note/java/onenote-document-manipulation/using-document-visitor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

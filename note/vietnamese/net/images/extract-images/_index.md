@@ -13,10 +13,6 @@ url: /vi/net/images/extract-images/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Trích Xuất Hình Ảnh từ Tài Liệu Aspose.Note
 
 ## Giới thiệu
@@ -140,10 +136,3 @@ Bằng cách thực hiện các bước trên, bạn đã biết **cách trích 
 **Cập nhật lần cuối:** 2026-04-06  
 **Đã kiểm tra với:** Aspose.Note 24.12 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

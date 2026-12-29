@@ -7,10 +7,6 @@ weight: 31
 url: /pl/net/loading-and-saving-operations/user-saving-callbacks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wywołania zwrotne oszczędzające użytkownika w Aspose.Note
 
 ## Wstęp
@@ -124,9 +120,3 @@ O4: Chociaż te wywołania zwrotne zapewniają elastyczność, należy upewnić 
 ### P5: Czy mogę dynamicznie zmieniać sposób zapisywania w oparciu o dane wprowadzone przez użytkownika lub inne warunki?
 
 Odpowiedź 5: Tak, możesz włączyć logikę warunkową do metod wywołania zwrotnego, aby dynamicznie dostosowywać zachowanie zapisywania w oparciu o różne czynniki.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

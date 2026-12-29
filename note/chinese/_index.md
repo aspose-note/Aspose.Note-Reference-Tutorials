@@ -37,10 +37,6 @@ url: /zh/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note 将 PDF 导入 OneNote
 
 欢迎来到 Aspose.Note 教程中心，我们将在这里向您展示 **如何将 PDF 导入 OneNote**，并充分利用 OneNote 丰富的功能集。无论您是构建 .NET 桌面应用还是 Java Web 服务，这些一步步的指南都将帮助您简化文档处理，从许可和图像处理到打印 OneNote 文档以及管理标签。完成本教程后，您将确切了解如何将 PDF 导入 OneNote、创建超链接、构建表格，甚至集成 Outlook 任务——全部在您的开发环境中完成。
@@ -87,9 +83,8 @@ weight: 11
 - **Outlook 任务集成 OneNote：** 将带标签的项目转换为 Outlook 任务以便后续跟进。
 
 ## Aspose.Note for .NET 教程
-{{% alert color="primary" %}}
-踏上 Aspose.Note for .NET 的变革之旅，全面教程将重新定义您处理 OneNote 文档的方式。从许可细节到图像处理的卓越表现，探索一步步的指南，赋能您的 .NET 应用程序。提升在附件、超链接和文本操作方面的技能，释放 Aspose.Note 的全部潜力，实现无缝文档开发。发挥精准表格制作、高效 PDF 导入和精通标签管理的力量。使用自定义选项打印您的 OneNote 创作，并轻松深入加载、保存和笔记本操作。借助 Aspose.Note，彻底革新您的文档操作体验，一次教程一个改变。
-{{% /alert %}}
+> [!NOTE]
+> 踏上 Aspose.Note for .NET 的变革之旅，全面教程将重新定义您处理 OneNote 文档的方式。从许可细节到图像处理的卓越表现，探索一步步的指南，赋能您的 .NET 应用程序。提升在附件、超链接和文本操作方面的技能，释放 Aspose.Note 的全部潜力，实现无缝文档开发。发挥精准表格制作、高效 PDF 导入和精通标签管理的力量。使用自定义选项打印您的 OneNote 创作，并轻松深入加载、保存和笔记本操作。借助 Aspose.Note，彻底革新您的文档操作体验，一次教程一个改变。
 
 - [许可](./net/licensing/)
 - [附件](./net/attachments/)
@@ -105,9 +100,8 @@ weight: 11
 - [文本操作](./net/text-manipulation/)
 
 ## Aspose.Note for Java 教程
-{{% alert color="primary" %}}
-踏上 Aspose.Note for Java 教程的变革之旅，旨在提升您的 OneNote 体验并简化 Java 开发。深入全面指南，涵盖 Java 集成、文档操作、超链接、图像、许可、性能优化、文档保存、笔记本操作、页面操作、打印、样式、表格操作、标签操作、文本操作以及 Outlook 集成。释放 Aspose.Note 的全部潜力，增强您的文档处理能力，掌握高效 Java 开发的艺术。
-{{% /alert %}}
+> [!NOTE]
+> 踏上 Aspose.Note for Java 教程的变革之旅，旨在提升您的 OneNote 体验并简化 Java 开发。深入全面指南，涵盖 Java 集成、文档操作、超链接、图像、许可、性能优化、文档保存、笔记本操作、页面操作、打印、样式、表格操作、标签操作、文本操作以及 Outlook 集成。释放 Aspose.Note 的全部潜力，增强您的文档处理能力，掌握高效 Java 开发的艺术。
 
 - [OneNote Java 集成](./java/onenote-java-integration/)
 - [OneNote 文档操作](./java/onenote-document-manipulation/)
@@ -148,9 +142,3 @@ A: 将 PDF 分块处理（例如一次处理一页），并释放中间对象以
 **最后更新：** 2026-06-30  
 **测试环境：** Aspose.Note 26.4 for .NET & Java  
 **作者：** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

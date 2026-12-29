@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/notebook-operations/add-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidejte podřízené uzly v Aspose Note .NET
 
 ## Úvod
@@ -95,9 +91,3 @@ Gratulujeme! Úspěšně jste se naučili, jak přidat podřízené uzly v Aspos
 ### Q5: Obsahuje Aspose.Note pro .NET dokumentaci?
 
  A5: Ano, můžete najít podrobnou dokumentaci[tady](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

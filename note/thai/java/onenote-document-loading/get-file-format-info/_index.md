@@ -46,10 +46,6 @@ url: /th/java/onenote-document-loading/get-file-format-info/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจจับรูปแบบ OneNote ด้วย Aspose.Note สำหรับ Java
 
 ## บทนำ
@@ -166,11 +162,3 @@ A: ใช่, คุณสามารถเปิดไฟล์ที่ป้
 - [โหลดไฟล์ OneNote ด้วย Java: ใช้ Aspose.Note เพื่อโหลดเอกสาร OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [รับจำนวนหน้าของ OneNote ด้วย Aspose.Note for Java](/note/java/onenote-page-manipulation/get-page-count/)
 - [บทแนะนำ Aspose Java - รับข้อมูลเกี่ยวกับหน้าใน OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

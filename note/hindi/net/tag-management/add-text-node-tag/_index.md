@@ -7,10 +7,6 @@ weight: 12
 url: /hi/net/tag-management/add-text-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note में टैग के साथ टेक्स्ट नोड जोड़ें
 
 ## परिचय
@@ -113,9 +109,3 @@ A4: हां, .NET के लिए Aspose.Note डेटा सुरक्ष
 ### Q5: मुझे .NET के लिए Aspose.Note के लिए अधिक संसाधन और समर्थन कहां मिल सकता है?
 
  A5: आप इसका पता लगा सकते हैं[.NET दस्तावेज़ीकरण के लिए Aspose.Note](https://reference.aspose.com/note/net/)और से सहायता मांगें[Aspose.नोट फोरम](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

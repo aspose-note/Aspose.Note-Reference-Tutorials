@@ -54,10 +54,6 @@ url: /vi/net/loading-and-saving-operations/convert-specific-page-to-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Hình Ảnh Trang OneNote với Aspose.Note
 
 ## Giới thiệu
@@ -202,14 +198,7 @@ Bằng cách làm theo các bước trên, bạn có thể **convert onenote pag
 **Kiểm tra với:** Aspose.Note 23.11 cho .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Chuyển đổi sổ ghi chú sang hình ảnh trong Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
 - [Trích xuất thông tin trang với Aspose.Note cho .NET](/note/net/note-manipulation/extract-page-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

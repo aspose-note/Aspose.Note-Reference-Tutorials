@@ -9,10 +9,6 @@ url: /ar/java/onenote-text-manipulation/apply-dark-theme/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق السمة الداكنة على النص في OneNote - Aspose.Note
 
 ## Introduction
@@ -131,13 +127,6 @@ A: The conversion preserves the page order and basic formatting, but complex One
 
 ## Conclusion
 باتباع هذا الدليل خطوة بخطوة، يمكنك بسهولة **تحويل OneNote إلى PDF** مع سمة داكنة احترافية، تغيير لون النص، والتحكم في خلفية الصفحة — كل ذلك باستخدام Aspose.Note for Java. هذه التقنية لا تعزز الجاذبية البصرية فحسب، بل تُجهّز ملاحظاتك للتوزيع الآمن والقابل للمشاركة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

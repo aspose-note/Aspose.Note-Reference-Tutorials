@@ -52,10 +52,6 @@ url: /th/java/onenote-notebook-operations/working-with-locales/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่า Locale ใน OneNote – Aspose.Note Java
 
 ## บทนำ
@@ -153,10 +149,3 @@ A: แน่นอน, คุณสามารถสำรวจความส
 - [สร้างโน้ตบุ๊ก OneNote – การดำเนินการกับ Aspose.Note สำหรับ Java](/note/java/onenote-notebook-operations/)
 - [สร้างอ็อบเจ็กต์โน้ตบุ๊กและโหลดไฟล์ OneNote ด้วยตัวเลือก - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [แปลงโน้ตบุ๊กเป็นภาพด้วยตัวเลือกใน OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

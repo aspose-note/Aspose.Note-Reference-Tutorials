@@ -63,10 +63,6 @@ url: /id/java/onenote-notebook-operations/create-notebook/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Notebook OneNote – cara membuat onenote
 
 ## Pendahuluan
@@ -177,16 +173,8 @@ A: Pustaka ini bekerja dengan Java 8 dan versi yang lebih baru, termasuk Java�
 **Diuji Dengan:** Aspose.Note for Java 26.4  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat Objek Notebook dan Muat File OneNote dengan Opsi - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Cara Menambahkan Node Anak dalam Notebook OneNote - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
 - [konversi onenote ke pdf – Konversi Notebook ke PDF dengan Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

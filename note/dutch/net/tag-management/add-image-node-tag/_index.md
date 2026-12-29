@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/tag-management/add-image-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg een afbeeldingsknooppunt met tag toe in Aspose.Note
 
 ## Invoering
@@ -116,9 +112,3 @@ A4: Aspose.Note ondersteunt voornamelijk het toevoegen van afbeeldingen uit loka
 ### Vraag 5: Zijn er beperkingen op de grootte of het formaat van afbeeldingen die kunnen worden toegevoegd?
 
 A5: Aspose.Note ondersteunt een breed scala aan afbeeldingsformaten en legt geen strikte beperkingen op aan de afbeeldingsgrootte, waardoor u diverse beelden in uw documenten kunt opnemen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

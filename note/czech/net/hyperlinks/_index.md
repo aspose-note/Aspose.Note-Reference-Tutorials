@@ -52,10 +52,6 @@ url: /cs/net/hyperlinks/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat hypertextový odkaz v Aspose.Note pro .NET
 
 V tomto tutoriálu se dozvíte **jak přidat hypertextový odkaz** do dokumentů Aspose.Note pomocí .NET API, což vám umožní **vytvářet interaktivní poznámky**, které čtenáře navigují na externí zdroje, související stránky nebo sekce OneNote. Provedeme vás konceptem, praktickými kroky a osvědčenými postupy, abyste během několika minut zvýšili interaktivitu dokumentu.
@@ -136,11 +132,3 @@ Po absolvování těchto kroků nyní víte **jak přidat hypertextový odkaz** 
 - [Add Hyperlinks in Aspose.Note Documents](/note/net/hyperlinks/add-hyperlinks/)
 - [Insert Images with Hyperlinks in Aspose.Note](/note/net/images/insert-image-hyperlink/)
 - [Create Document with Rich Text in Aspose.Note](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /el/java/onenote-notebook-operations/add-child-node/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Παιδικό Κόμβο OneNote – Πώς να Προσθέσετε OneNote με Aspise.Note
 
 ## Εισαγωγή
@@ -140,10 +136,3 @@ A7: Η προσπάθεια αποθήκευσης αλλαγών σε ένα σ
 **Τελευταία ενημέρωση:** 2025-12-25  
 **Δοκιμή με:** Aspose.Note for Java 26.4  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

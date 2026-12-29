@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/import/import-pdf-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importujte dokumenty PDF do Aspose.Note
 
 ## Úvod
@@ -157,9 +153,3 @@ Odpověď 4: Ano, Aspose.Note je kompatibilní s .NET Core, což vám umožňuje
 ### Q5: Kde najdu další podporu nebo zdroje?
 
  A5: Další podporu, dokumentaci nebo pomoc komunity naleznete na adrese[Aspose.Note fórum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

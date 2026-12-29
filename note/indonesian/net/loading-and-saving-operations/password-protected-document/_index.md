@@ -64,10 +64,6 @@ url: /id/net/loading-and-saving-operations/password-protected-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memuat dokumen yang dilindungi kata sandi di Aspose.Note
 
 Dalam tutorial ini Anda akan belajar **cara memuat file dokumen yang dilindungi kata sandi** menggunakan Aspose.Note untuk .NET. Perlindungan kata sandi menambahkan lapisan keamanan tambahan, dan Aspose.Note menyediakan API yang sederhana untuk membuka file tersebut tanpa mengekspos kata sandi dalam kode Anda.
@@ -165,11 +161,3 @@ Penanganan dokumen yang dilindungi kata sandi di Aspose.Note untuk .NET sangat s
 - [Buat Dokumen yang Dilindungi Kata Sandi di Aspose Note .NET](/note/net/notebook-operations/create-password-protected-documents/)
 - [Tulis Dokumen yang Dilindungi Kata Sandi di Aspose Note .NET](/note/net/notebook-operations/write-password-protected-documents/)
 - [Muat File Notebook dengan Opsi Pemuatan di Aspose Note .NET](/note/net/notebook-operations/load-notebook-files-with-load-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/notebook-operations/convert-to-image-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertálja a notebookokat képpé az Aspose Note .NET beállításaival
 
 ## Bevezetés
@@ -101,9 +97,3 @@ Végezetül megvizsgáltuk, hogyan konvertálhatunk notebookokat képekké kül�
 ### 5. kérdés: Az Aspose.Note for .NET támogatja a PNG-n kívül más képformátumokat is?
 
 5. válasz: Igen, az Aspose.Note for .NET számos képformátumot támogat, beleértve a JPEG-et, BMP-t, GIF-et és TIFF-et.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

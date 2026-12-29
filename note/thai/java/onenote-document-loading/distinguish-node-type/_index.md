@@ -71,10 +71,6 @@ url: /th/java/onenote-document-loading/distinguish-node-type/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลดไฟล์ OneNote และรับประเภทโหนดใน Java
 
 ## บทนำ
@@ -193,10 +189,3 @@ A: มี, คุณสามารถสำรวจคุณสมบัติ
 - [แปลง OneNote เป็นข้อความธรรมดา – สกัดข้อความทั้งหมดด้วย Aspose.Note for Java](/note/java/onenote-text-manipulation/extract-all-text/)
 - [แปลง OneNote เป็น PDF ด้วยการตั้งค่าหน้าใน Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [แปลง OneNote เป็นข้อความและสกัดรูปภาพโดยใช้ Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

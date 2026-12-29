@@ -60,10 +60,6 @@ url: /hu/java/onenote-document-saving/save-to-jpeg-image-using-save-format/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljuk a OneNote-ot JPEG-re az Aspose.Note for Java segítségével
 
 ## Bevezetés
@@ -184,11 +180,3 @@ Minden szükséges információt lefedtünk a **OneNote oldal képének renderel
 - [OneNote exportálása BMP képre az Aspose.Note for Java Image Save Options használatával](/note/java/onenote-document-saving/save-to-bmp-image-using-image-save-options/)
 - [Az Aspose.Note for Java használata a OneNote PNG-ként mentésére opciókkal – Jegyzetfüzet konvertálása képre](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
 - [OneNote oldal exportálása képre Java használatával](/note/java/onenote-document-loading/convert-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /id/java/onenote-page-manipulation/modify-page-history/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memodifikasi riwayat halaman onenote dengan Aspose.Note
 
 Dalam tutorial ini Anda akan belajar **cara memodifikasi riwayat halaman onenote** langkah‑demi‑langkah menggunakan Aspose.Note untuk Java API. Baik Anda perlu menghapus revisi lama, mengganti nama halaman historis, atau menyisipkan entri baru, panduan ini akan membawa Anda melalui alur kerja siap produksi yang berfungsi dengan notebook OneNote apa pun.
@@ -212,14 +208,8 @@ A: Ya, Anda dapat mengunjungi [forum Aspose.Note](https://forum.aspose.com/c/not
 **Diuji Dengan:** Aspose.Note for Java 24.11 (terbaru pada saat penulisan)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [tutorial revisi halaman aspose.note – Dapatkan Revisi Halaman di OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [Cara Menyimpan Versi Halaman OneNote – Dorong Versi Halaman Saat Ini di OneNote - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [lacak perubahan onenote – Kelola Revisi Halaman dengan Aspose.Note](/note/java/onenote-page-manipulation/working-with-page-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

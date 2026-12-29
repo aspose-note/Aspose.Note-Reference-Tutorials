@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/note-manipulation/modify-page-history/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta Sayfa Geçmişini Değiştirme
 
 ## giriiş
@@ -100,10 +96,3 @@ Cevap4: Evet, geliştiriciler Aspose.Note for .NET'e özel Aspose destek forumun
 ### S5: Satın almadan önce Aspose.Note for .NET'i deneyebilir miyim?
 
 Cevap5: Kesinlikle, geliştiriciler Aspose.Note for .NET'in ücretsiz deneme sürümünden yararlanarak özelliklerini ve projelerine uygunluğunu değerlendirebilirler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

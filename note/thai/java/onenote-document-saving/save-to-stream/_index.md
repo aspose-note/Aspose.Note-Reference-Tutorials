@@ -63,10 +63,6 @@ url: /th/java/onenote-document-saving/save-to-stream/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก OneNote ไปยัง Stream – Aspose.Note
 
 ## บทนำ
@@ -187,16 +183,8 @@ A: ใช่, Aspose.Note จะรักษาภาพ, แผนภูมิ,
 **ทดสอบด้วย:** Aspose.Note for Java 26.4 (latest)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีบันทึกเอกสาร OneNote ด้วย Aspose.Note for Java](/note/java/onenote-document-saving/)
 - [วิธีบันทึกเอกสาร OneNote โดยใช้ OneSaveOptions - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [วิธีบันทึก OneNote Notebook ไปยัง Stream ด้วย Aspose.Note](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

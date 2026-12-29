@@ -7,10 +7,6 @@ weight: 23
 url: /ru/net/text-manipulation/retrieve-bullet-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить список маркеров или номеров в тексте Aspose.Note
 
 ## Введение
@@ -93,9 +89,3 @@ Aspose.Note в первую очередь поддерживает .NET, но �
 Вы можете изучить и обратиться за помощью в[Форум Aspose.Note](https://forum.aspose.com/c/note/28) по любым вопросам или проблемам, с которыми вы можете столкнуться.
 ### Существует ли бесплатная пробная версия Aspose.Note для .NET?
  Да, вы можете получить доступ к бесплатной пробной версии Aspose.Note для .NET.[здесь](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

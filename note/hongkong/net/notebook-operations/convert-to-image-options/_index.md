@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/net/notebook-operations/convert-to-image-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose Note .NET 中的選項將筆記本轉換為映像
 
 ## 介紹
@@ -101,9 +97,3 @@ A4：是的，Aspose.Note for .NET 提供了各種自訂影像輸出的選項，
 ### Q5：Aspose.Note for .NET 是否支援 PNG 以外的其他圖片格式？
 
 A5：是的，Aspose.Note for .NET 支援多種影像格式，包括 JPEG、BMP、GIF 和 TIFF。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

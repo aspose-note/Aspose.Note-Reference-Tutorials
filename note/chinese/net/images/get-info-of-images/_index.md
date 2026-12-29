@@ -14,10 +14,6 @@ url: /zh/net/images/get-info-of-images/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note for .NET 提取图像元数据
 
 在本实践教程中，您将学习**如何提取图像元数据**——包括宽度、高度、原始尺寸、文件名和修改时间——从 Microsoft OneNote 文件中使用 Aspose.Note 库（C#）。无论是显示图像缩略图、验证图像尺寸，还是构建嵌入资源目录，程序化提取这些信息都能为您节省大量手动步骤。
@@ -123,10 +119,3 @@ A: 访问 Aspose.Note 论坛 [here](https://forum.aspose.com/c/note/28) 获取�
 **最后更新：** 2026-04-09  
 **测试环境：** Aspose.Note 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

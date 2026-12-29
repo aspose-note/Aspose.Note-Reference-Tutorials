@@ -10,10 +10,6 @@ url: /tr/java/onenote-text-manipulation/create-numbered-list/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'u PDF Olarak Kaydet – Aspose.Note ile Numaralı Liste Oluştur
 
 ## Introduction
@@ -156,13 +152,6 @@ A: Lisansı [buradan](https://purchase.aspose.com/buy) satın alabilirsiniz.
 
 ## Conclusion
 Bu öğreticide, Aspose.Note for Java kullanarak **OneNote'u PDF olarak kaydetme** ve temiz bir numaralı liste oluşturma sürecini gösterdik. Varsayılan metin stilini ayarlayarak, numaralandırma biçimini özelleştirerek ve adım adım rehberi izleyerek OneNote sayfalarından hızlı ve güvenilir bir şekilde profesyonel PDF'ler üretebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

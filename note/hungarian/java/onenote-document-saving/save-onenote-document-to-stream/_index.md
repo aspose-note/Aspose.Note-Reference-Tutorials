@@ -45,10 +45,6 @@ url: /hu/java/onenote-document-saving/save-onenote-document-to-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertálja a .one fájlt PDF-re, és mentse adatfolyamba az Aspose.Note segítségével
 
 ## Bevezetés
@@ -163,11 +159,3 @@ Most már rendelkezik egy teljes, termelés‑kész módszerrel a **convert .one
 - [OneNote fájl betöltése Java-val: Aspose.Note használata OneNote dokumentumok betöltéséhez](/note/java/onenote-document-loading/load-onenote-document/)
 - [Tanulja meg a OneNote PDF-re konvertálását Aspose.Note segítségével a PdfSaveOptions használatával](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [OneNote konvertálása PDF-re oldalbeállítások használatával Aspose.Note for Java-val](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

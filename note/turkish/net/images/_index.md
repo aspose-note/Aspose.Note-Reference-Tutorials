@@ -14,10 +14,6 @@ url: /tr/net/images/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'a Görsel Ekle – OneNote Görsel İşlemede Uzmanlaşma
 
 ## Giriş
@@ -96,10 +92,3 @@ Aspose.Note for .NET kullanarak görsellere köprü eklemeyi zahmetsizce öğren
 **Son Güncelleme:** 2026-04-06  
 **Test Edilen:** Aspose.Note for .NET (latest release)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

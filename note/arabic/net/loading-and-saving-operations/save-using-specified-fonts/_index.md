@@ -7,10 +7,6 @@ weight: 28
 url: /ar/net/loading-and-saving-operations/save-using-specified-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحفظ باستخدام الخطوط المحددة في Aspose.Note
 
 ## مقدمة
@@ -137,9 +133,3 @@ A1: نعم، يمكنك تحديد أي خط لحفظ المستندات. فقط
 ### س5: أين يمكنني الحصول على المزيد من المساعدة فيما يتعلق بـ Aspose.Note؟
 
  ج5: لمزيد من المساعدة أو الدعم الفني، يمكنك زيارة[منتدى Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

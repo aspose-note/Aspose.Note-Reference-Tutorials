@@ -51,10 +51,6 @@ url: /cs/java/onenote-notebook-operations/write-password-protected-document/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zabezpečení OneNote heslem pomocí Aspose.Note pro Java
 
 ## Úvod
@@ -177,16 +173,8 @@ Nyní máte kompletní, připravený přístup k **ochraně OneNote heslem** pom
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Načtení chráněných OneNote dokumentů – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Vytvoření OneNote notebooku – Operace s Aspose.Note pro Java](/note/java/onenote-notebook-operations/)
 - [Jak uložit OneNote dokumenty pomocí Aspose.Note pro Java](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

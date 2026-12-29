@@ -61,10 +61,6 @@ url: /ar/java/onenote-document-saving/save-document-to-onenote-format-using-ones
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ OneNote
 
 ## مقدمة
@@ -166,11 +162,3 @@ A: يمكنك العثور على وثائق شاملة، دروس، ومنتد�
 - [تحميل ملف OneNote باستخدام Java: استخدم Aspose.Note لتحميل مستندات OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [كيفية اكتشاف تنسيق ملف OneNote باستخدام Aspose.Note – Java](/note/java/onenote-document-loading/get-file-format-info/)
 - [تحويل OneNote إلى PDF – تحويل دفتر الملاحظات إلى PDF باستخدام Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

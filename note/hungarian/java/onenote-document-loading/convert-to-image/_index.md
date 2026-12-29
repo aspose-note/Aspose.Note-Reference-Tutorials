@@ -74,10 +74,6 @@ url: /hu/java/onenote-document-loading/convert-to-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljuk a OneNote-ot PNG-re az Aspose.Note for Java segítségével
 
 ## Bevezetés
@@ -215,9 +211,3 @@ A: Adja meg a jelszót a `Document` konstruktorban: `new Document(path, password
 - [Hogyan exportáljunk OneNote oldalt PNG képre Java-ban az Aspose.Note használatával](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [OneNote exportálása BMP képre az Aspose.Note for Java Image Save Options használatával](/note/java/onenote-document-saving/save-to-bmp-image-using-image-save-options/)
 - [Tanulja meg növelni a JPEG DPI-t – Kimeneti képfelbontás beállítása OneNote-ban az Aspose.Note segítségével](/note/java/onenote-document-saving/set-output-image-resolution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

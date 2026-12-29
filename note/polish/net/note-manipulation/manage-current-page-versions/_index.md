@@ -7,10 +7,6 @@ weight: 17
 url: /pl/net/note-manipulation/manage-current-page-versions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wypychaj i zarządzaj bieżącymi wersjami stron w Aspose.Note
 
 ## Wstęp
@@ -96,9 +92,3 @@ O4: Tak, Aspose.Note dla .NET zapewnia kompleksowe interfejsy API do zarządzani
 ### P5: Czy mogę zautomatyzować proces przesyłania wersji stron za pomocą Aspose.Note dla .NET?
 
 A5: Absolutnie! Aspose.Note dla .NET oferuje solidne możliwości automatyzacji, umożliwiając bezproblemową integrację kontroli wersji z aplikacjami.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

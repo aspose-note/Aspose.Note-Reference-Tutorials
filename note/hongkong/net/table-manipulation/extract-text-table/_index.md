@@ -7,10 +7,6 @@ weight: 15
 url: /zh-hant/net/table-manipulation/extract-text-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Aspose.Note 中的表格中提取文本
 
 ## 介紹
@@ -105,9 +101,3 @@ A4：是的，Aspose.Note 可用於多種平台和程式語言，包括 Java 和
 ### Q5：在哪裡可以找到更多 Aspose.Note 資源和支援？
 
  A5：您可以在以下位置找到大量文件、教學和支援論壇：[Aspose.Note 論壇](https://forum.aspose.com/c/note/28)，使您能夠探索並解決開發過程中遇到的任何疑問或問題。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

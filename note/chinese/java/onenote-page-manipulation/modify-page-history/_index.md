@@ -65,10 +65,6 @@ url: /zh/java/onenote-page-manipulation/modify-page-history/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note 修改 OneNote 页面历史
 
 在本教程中，您将逐步学习**如何修改 OneNote 页面历史**，使用 Aspose.Note for Java API。无论是删除旧的修订、重命名历史页面，还是插入新条目，指南都会带您完成适用于任何 OneNote 笔记本的生产就绪工作流。
@@ -213,15 +209,8 @@ document.save(dataDir + "ModifyPageHistory_out.one");
 **测试环境：** Aspose.Note for Java 24.11（撰写时最新）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [aspose.note page revisions tutorial – Get Page Revisions in OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [How to Save OneNote Page Version – Push Current Page Version in OneNote - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [track changes onenote – Manage Page Revisions with Aspose.Note](/note/java/onenote-page-manipulation/working-with-page-revisions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

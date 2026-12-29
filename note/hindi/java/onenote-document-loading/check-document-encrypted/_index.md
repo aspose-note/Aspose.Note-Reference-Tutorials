@@ -52,10 +52,6 @@ url: /hi/java/onenote-document-loading/check-document-encrypted/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जांचें कि OneNote दस्तावेज़ एन्क्रिप्टेड है या नहीं – Java  
 
 ## परिचय  
@@ -190,18 +186,12 @@ A: समुदाय सहायता के लिए **Aspose.Note फ़�
 **परीक्षित संस्करण:** Aspose.Note 26.4 for Java  
 **लेखक:** Aspose  
 
-
-
 ## संबंधित ट्यूटोरियल
 
 - [OneNote दस्तावेज़ बनाएं – Aspose.Note के साथ नोटबुक लोड करें](/note/java/onenote-notebook-operations/loading-notebook/)
 - [Aspose.Note for Java के साथ OneNote को पासवर्ड से सुरक्षित करें](/note/java/onenote-notebook-operations/write-password-protected-document/)
 - [Java का उपयोग करके OneNote से Aspose Note फ़ाइल फ़ॉर्मेट जानकारी प्राप्त करें](/note/java/onenote-document-loading/get-file-format-info/)
 
-
-
-
-
 ```java
 import com.aspose.note.Document;
 import com.aspose.note.LoadOptions;
@@ -217,10 +207,3 @@ import java.io.FileInputStream;
 import java.io.IOException;
 import java.nio.file.Paths;
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

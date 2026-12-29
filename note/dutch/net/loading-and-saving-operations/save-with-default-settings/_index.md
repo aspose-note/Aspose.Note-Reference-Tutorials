@@ -7,10 +7,6 @@ weight: 29
 url: /nl/net/loading-and-saving-operations/save-with-default-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opslaan met standaardinstellingen in Aspose.Note
 
 ## Invoering
@@ -92,9 +88,3 @@ A3: Absoluut! Aspose.Note biedt robuuste functies en prestaties, waardoor het ge
 ### Vraag 5: Kan ik Aspose.Note uitproberen voordat ik een aankoop doe?
 
  A5: Ja, u kunt een gratis proefversie downloaden van de[website](https://releases.aspose.com/) om de functies van Aspose.Note te verkennen voordat u een aankoop doet.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

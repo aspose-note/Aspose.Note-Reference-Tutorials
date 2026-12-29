@@ -69,10 +69,6 @@ url: /tr/java/onenote-text-manipulation/set-proofing-language-for-text/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote belgesinde dil ayarlama – Aspose.Note
 
 ## Giriş
@@ -182,11 +178,3 @@ document.save(Paths.get(dataDir, "SetProofingLanguageForText.one").toString());
 - [Java ile OneNote Dosyası Yükleme: Aspose.Note ile OneNote Belgelerini Yükle](/note/java/onenote-document-loading/load-onenote-document/)
 - [OneNote'u Düz Metne Dönüştür – Aspose.Note for Java ile Tüm Metni Çıkar](/note/java/onenote-text-manipulation/extract-all-text/)
 - [OneNote'u PDF'e Dönüştür – Sayfa Ayarlarıyla Aspose.Note for Java Kullanarak](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

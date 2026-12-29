@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/tag-management/add-table-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أضف عقدة الجدول مع العلامة في Aspose.Note
 
 ## مقدمة
@@ -143,9 +139,3 @@ A1: يدعم Aspose.Note for .NET إصدارات .NET Framework 2.0 والإصد
 ### س5: هل يتوفر الدعم الفني لمستخدمي Aspose.Note؟
 
  ج5: نعم، يتم توفير الدعم الفني عبر منتديات Aspose[هنا](https://forum.aspose.com/c/note/28)حيث يمكنك طلب المساعدة من الخبراء.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

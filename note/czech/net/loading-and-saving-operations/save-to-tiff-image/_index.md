@@ -7,10 +7,6 @@ weight: 27
 url: /cs/net/loading-and-saving-operations/save-to-tiff-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit do obrázku TIFF v Aspose.Note
 
 ## Úvod
@@ -137,9 +133,3 @@ A4: Ano, můžete automatizovat proces převodu pomocí dávkového zpracování
 ### Q5: Je k dispozici zkušební verze pro Aspose.Note?
 
 A5: Ano, můžete získat bezplatnou zkušební verzi Aspose.Note od[tady](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

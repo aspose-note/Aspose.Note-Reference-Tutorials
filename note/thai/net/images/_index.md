@@ -14,10 +14,6 @@ url: /th/net/images/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกรูปภาพลงใน OneNote – การเชี่ยวชาญการจัดการรูปภาพใน OneNote
 
 ## บทนำ
@@ -96,10 +92,3 @@ weight: 23
 **อัปเดตล่าสุด:** 2026-04-06  
 **ทดสอบด้วย:** Aspose.Note for .NET (latest release)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

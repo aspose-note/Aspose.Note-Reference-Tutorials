@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/note-manipulation/conflict-page-resolution/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Selesaikan Konflik di Dokumen Aspose.Note
 
 ## Perkenalan
@@ -106,9 +102,3 @@ A4: Ya, Anda dapat mengotomatiskan penyelesaian konflik dengan menerapkan logika
 ### Q5: Apakah Aspose.Note mendukung fitur kolaborasi waktu nyata?
 
 A5: Aspose.Note terutama berfokus pada manipulasi dokumen dan tidak menawarkan fitur kolaborasi waktu nyata.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

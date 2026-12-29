@@ -54,10 +54,6 @@ url: /hu/java/onenote-page-manipulation/roll-back-to-previous-page-version/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote korábbi verziójának visszaállítása – Aspose.Note
 
 ## Bevezetés
@@ -179,15 +175,8 @@ A: Igen, meglátogathatod a [Aspose.Note fórumot](https://forum.aspose.com/c/no
 **Tested With:** Aspose.Note for Java (latest release)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan mentse a OneNote oldal verzióját – Aktuális oldal verziójának feltöltése a OneNote-ban - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [Aspose Java útmutató – Információk lekérése a OneNote oldalakról - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [OneNote oldal számának lekérése Aspose.Note for Java segítségével](/note/java/onenote-page-manipulation/get-page-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /sv/net/note-manipulation/modify-page-history/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra sidhistorik i Aspose.Note
 
 ## Introduktion
@@ -100,10 +96,3 @@ S4: Ja, utvecklare kan söka hjälp och vägledning från Asposes supportforum f
 ### F5: Kan jag prova Aspose.Note för .NET innan jag köper?
 
 S5: Absolut, utvecklare kan använda sig av en gratis testversion av Aspose.Note för .NET för att utvärdera dess funktioner och lämplighet för sina projekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

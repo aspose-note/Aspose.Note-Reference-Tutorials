@@ -9,10 +9,6 @@ url: /th/java/onenote-image-alternative-text/add-alternative-text-to-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร OneNote & เพิ่มข้อความแทนภาพใน Java
 
 ## บทนำ
@@ -169,10 +165,3 @@ A: ได้. โหลดเอกสารที่มีอยู่ด้ว
 **Last Updated:** 2025-12-23  
 **Tested With:** Aspose.Note for Java 26.4  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

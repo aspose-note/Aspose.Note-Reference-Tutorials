@@ -51,10 +51,6 @@ url: /th/java/onenote-document-saving/save-to-grayscale-image/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเป็นภาพระดับสีเทาใน OneNote - Aspose.Note
 
 ## บทนำ
@@ -145,13 +141,7 @@ A5: คุณสามารถหาการสนับสนุนได้�
 **ทดสอบด้วย:** Aspose.Note 27.0 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 - [ส่งออกหน้า OneNote เป็นภาพ PNG ใน Java โดยใช้ Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [aspnote set jpeg resolution – ตั้งค่าความละเอียดภาพเอาต์พุตใน OneNote - Aspose.Note](/note/java/onenote-document-saving/set-output-image-resolution/)
 - [วิธีบันทึก OneNote เป็น PDF ด้วย Aspose.Note สำหรับ Java](/note/java/onenote-document-loading/load-save-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -38,10 +38,6 @@ url: /es/java/onenote-table-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear programáticamente una tabla de OneNote – Manipulación de Tablas de OneNote
 
 ## Introducción
@@ -149,15 +145,8 @@ A: Sí, el tutorial “Crear tabla con columnas bloqueadas” incluye un fragmen
 **Probado con:** Aspose.Note for Java 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Componer tabla en OneNote - Aspose.Note](/note/java/onenote-table-manipulation/compose-table/)
 - [Cambiar estilo de tabla en OneNote - Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [Crear tabla con columnas bloqueadas en OneNote - Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -59,10 +59,6 @@ url: /zh/java/onenote-java-integration/attach-file-and-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 OneNote 文档（Java）：附加文件并设置图标
 
 OneNote 是一个流行的笔记和信息组织工具，使用 **Aspose.Note for Java**，您可以以编程方式 **创建 OneNote 文档（Java）**。在本教程中，我们将指导您如何附加文件并设置自定义图标，使您的笔记整洁且一目了然。完成后，您将了解此方法为何能节省时间以及如何无缝集成到任何 Java 项目中。
@@ -224,10 +220,3 @@ Aspose.Note 支持 **50+** 输入和输出格式，能够在不将整个文件�
 - [在创建 OneNote 文档（Java）时设置段落样式](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [如何使用 Aspose.Note for Java 保存 OneNote 文档](/note/java/onenote-document-saving/)
 - [如何创建 OneNote 文档（Java）——使用流构建文档并插入图像](/note/java/onenote-hyperlinks-images/build-doc-insert-image-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

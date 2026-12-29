@@ -49,10 +49,6 @@ url: /id/net/loading-and-saving-operations/save-to-jpeg-image/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggunakan Aspose.Note untuk menyimpan OneNote sebagai gambar JPEG
 
 Dalam tutorial ini Anda akan belajar **cara menggunakan Aspose.Note** untuk mengekspor halaman notebook OneNote sebagai gambar JPEG menggunakan .NET. Perpustakaan ini menangani elemen halaman yang kompleks—teks, tinta, tabel, dan media tersemat—sehingga Anda dapat menghasilkan gambar dengan fidelitas tinggi tanpa menginstal Microsoft OneNote. Ikuti panduan langkah demi langkah di bawah ini untuk mendapatkan solusi yang berfungsi dalam hitungan menit.
@@ -146,11 +142,3 @@ J: Anda dapat mencari bantuan di **forum komunitas Aspose**([here](https://forum
 - [Konversi Gambar Halaman OneNote dengan Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Simpan ke Gambar TIFF di Aspose.Note](/note/net/loading-and-saving-operations/save-to-tiff-image/)
 - [Konversi Notebook ke Gambar di Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

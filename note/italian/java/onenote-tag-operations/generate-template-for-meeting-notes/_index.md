@@ -54,10 +54,6 @@ url: /it/java/onenote-tag-operations/generate-template-for-meeting-notes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere caselle di controllo OneNote e creare modello di note in Java
 
 ## Introduzione
@@ -252,11 +248,3 @@ A: Puoi impostare lo stato della casella aggiungendo un tag `NoteCheckBox` con l
 - [Aggiungere tag a OneNote – Creare documento OneNote con tag usando Aspose.Note](/note/java/onenote-tag-operations/)
 - [Come personalizzare gli stili di OneNote con Aspose.Note per Java](/note/java/onenote-styles/)
 - [Creare documento OneNote Java – Tutorial Aspose Note Java](/note/java/onenote-document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

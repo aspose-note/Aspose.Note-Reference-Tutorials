@@ -70,10 +70,6 @@ url: /hi/net/import/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF फ़ाइलें जोड़ें – Aspose.Note के साथ OneNote में आयात करें
 
 ## परिचय
@@ -159,8 +155,3 @@ A: हाँ, उत्पन्न .one फ़ाइलें डेस्क�
 - [Aspose.Note में PDF दस्तावेज़ आयात करें](/note/net/import/import-pdf-documents/)
 - [Aspose Note .NET में नोटबुक को PDF में बदलें](/note/net/notebook-operations/convert-to-pdf/)
 - [Aspose.Note for .NET के साथ OneNote दस्तावेज़ हेरफेर](/note/net/loading-and-saving-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

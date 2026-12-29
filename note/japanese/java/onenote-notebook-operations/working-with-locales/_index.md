@@ -51,10 +51,6 @@ url: /ja/java/onenote-notebook-operations/working-with-locales/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote のロケール設定方法 – Aspose.Note Java
 
 ## はじめに
@@ -168,11 +164,3 @@ A: もちろんです。ウェブサイトで提供されている無料トラ�
 - [OneNote ノートブックの作成 – Aspose.Note for Java の操作](/note/java/onenote-notebook-operations/)
 - [Notebook オブジェクトの作成とオプション付き OneNote ファイルの読み込み - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [OneNote でオプション付きノートブックを画像に変換 - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

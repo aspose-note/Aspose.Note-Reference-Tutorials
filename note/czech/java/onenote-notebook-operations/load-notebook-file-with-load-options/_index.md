@@ -10,10 +10,6 @@ url: /cs/java/onenote-notebook-operations/load-notebook-file-with-load-options/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření objektu Notebook v Java – Načtení souboru OneNote s možnostmi
 
 V tomto průvodci se dozvíte, jak **create notebook object java** pomocí Aspose.Note pro Java, načíst notebook OneNote s vlastními možnostmi a procházet jeho obsah. Ať už vytváříte migrační nástroj, automatizujete generování reportů nebo extrahujete data z OneNote, tyto kroky vám poskytnou pevný základ pro integraci práce s OneNote do jakékoli Java aplikace.
@@ -112,10 +108,3 @@ A5: Pokud produkt hodnotíte, můžete získat dočasnou licenci [zde](https://p
 **Poslední aktualizace:** 2025-12-31  
 **Testováno s:** Aspose.Note 26.4 pro Java  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

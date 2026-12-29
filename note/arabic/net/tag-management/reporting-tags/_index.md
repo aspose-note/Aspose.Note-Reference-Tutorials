@@ -7,10 +7,6 @@ weight: 16
 url: /ar/net/tag-management/reporting-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعداد التقارير باستخدام العلامات في Aspose.Note
 
 ## مقدمة
@@ -139,9 +135,3 @@ public static void GenerateReport_ItemsRelatedToSpecifiedProject()
 ## س5: هل يمكنني تخصيص معايير إعداد التقارير في Aspose.Note لـ .NET؟
 
 ج5: نعم، يمكنك تخصيص معايير إعداد التقارير وفقًا لمتطلباتك المحددة باستخدام واجهات برمجة التطبيقات والأمثلة المتوفرة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ url: /zh/java/onenote-tag-operations/add-tag/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 OneNote 中添加标签并创建大纲
 
 ## 介绍
@@ -202,10 +198,3 @@ A: 当然。可多次调用 `richText.getTags().add()`，使用不同的 `NoteTa
 - [向 OneNote 添加标签 – 使用 Aspose.Note 创建带标签的 OneNote 文档](/note/java/onenote-tag-operations/)
 - [如何创建 OneNote 文档 - 使用 Aspose.Note 添加带标签的文本节点](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [使用 Aspose.Note for Java 生成会议记录模板 – 在 OneNote 中创建大纲](/note/java/onenote-tag-operations/generate-template-for-meeting-notes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

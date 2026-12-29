@@ -7,10 +7,6 @@ weight: 14
 url: /nl/net/table-manipulation/extract-text-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraheer tekst uit tabelrijen in Aspose.Note
 
 ## Invoering
@@ -104,9 +100,3 @@ A2: Absoluut, Aspose.Note voor .NET biedt uitgebreide opmaakopties om de geëxtr
 ### V5: Kan ik Aspose.Note voor .NET uitproberen voordat ik een aankoop doe?
 
  A5: Natuurlijk kunt u gebruikmaken van een gratis proefperiode van de[pagina vrijgeven](https://releases.aspose.com/) om de kenmerken en mogelijkheden ervan te verkennen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

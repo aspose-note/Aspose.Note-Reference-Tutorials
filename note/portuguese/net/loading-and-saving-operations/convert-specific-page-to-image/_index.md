@@ -54,10 +54,6 @@ url: /pt/net/loading-and-saving-operations/convert-specific-page-to-image/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter Imagem de Página OneNote com Aspose.Note
 
 ## Introdução
@@ -199,14 +195,7 @@ Seguindo os passos acima, você pode **convert onenote page image** para PNG, JP
 **Tested With:** Aspose.Note 23.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Converter Cadernos para Imagem no Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
 - [Extrair Informações da Página com Aspose.Note para .NET](/note/net/note-manipulation/extract-page-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

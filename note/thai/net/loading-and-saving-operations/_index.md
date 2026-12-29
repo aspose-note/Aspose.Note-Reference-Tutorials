@@ -39,10 +39,6 @@ url: /th/net/loading-and-saving-operations/
 weight: 25
 ---
 
-{{< blocks/products/products-backtop-button >}}
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลดเอกสาร OneNote ด้วย Aspose.Note สำหรับ .NET
 
 ## บทนำ
@@ -181,15 +177,8 @@ A: No. A single Aspose.Note for .NET license covers .NET Framework, .NET Core, a
 **ทดสอบด้วย:** Aspose.Note 24.12 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/pf/main-container >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [Load OneNote Document in Aspose.Note](/note/net/loading-and-saving-operations/load-onenote-document/)
 - [Save Document to OneNote Format in Aspose.Note](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [Convert Notebooks to PDF in Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

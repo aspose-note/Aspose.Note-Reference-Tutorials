@@ -7,10 +7,6 @@ weight: 19
 url: /hu/net/notebook-operations/load-notebooks-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jegyzetfüzetek betöltése a Streamből az Aspose Note .NET-ben
 
 ## Bevezetés
@@ -98,9 +94,3 @@ Ebben az oktatóanyagban megtanultuk, hogyan tölthet be jegyzetfüzeteket az As
 ### 5. kérdés: Van lehetőség ideiglenes engedélyezésre?
 
  V5: Igen, ideiglenes engedélyt szerezhet be[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

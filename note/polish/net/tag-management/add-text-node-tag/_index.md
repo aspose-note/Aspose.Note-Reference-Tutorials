@@ -7,10 +7,6 @@ weight: 12
 url: /pl/net/tag-management/add-text-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj węzeł tekstowy ze znacznikiem w Aspose.Note
 
 ## Wstęp
@@ -113,9 +109,3 @@ O4: Tak, Aspose.Note dla .NET obsługuje szyfrowanie dokumentów, aby zapewnić 
 ### P5: Gdzie mogę znaleźć więcej zasobów i wsparcia dla Aspose.Note dla .NET?
 
  Odpowiedź 5: Możesz eksplorować[Aspose.Note dla dokumentacji .NET](https://reference.aspose.com/note/net/) zwrócić się o pomoc do[Forum Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

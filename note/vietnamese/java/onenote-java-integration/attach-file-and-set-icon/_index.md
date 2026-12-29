@@ -61,10 +61,6 @@ url: /vi/java/onenote-java-integration/attach-file-and-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài liệu OneNote Java: Đính kèm Tệp và Đặt Biểu tượng
 
 OneNote là một công cụ phổ biến để ghi chú và tổ chức thông tin, và với **Aspose.Note for Java** bạn có thể **tạo tài liệu OneNote Java** một cách lập trình. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn cách đính kèm một tệp và đặt biểu tượng tùy chỉnh, để các ghi chú của bạn trông gọn gàng và dễ nhận biết ngay lập tức. Khi hoàn thành, bạn sẽ hiểu vì sao cách tiếp cận này tiết kiệm thời gian và cách nó tích hợp sạch sẽ vào bất kỳ dự án Java nào.
@@ -226,11 +222,3 @@ Aspose.Note hỗ trợ **hơn 50** định dạng đầu vào và đầu ra, có
 - [Đặt Kiểu Đoạn Văn khi Tạo Tài liệu OneNote trong Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Cách Lưu Tài liệu OneNote với Aspose.Note cho Java](/note/java/onenote-document-saving/)
 - [Cách tạo tài liệu onenote java – Xây dựng Doc và Chèn Hình ảnh bằng Stream](/note/java/onenote-hyperlinks-images/build-doc-insert-image-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

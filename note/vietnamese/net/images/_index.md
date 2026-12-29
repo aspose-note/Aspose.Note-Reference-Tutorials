@@ -15,10 +15,6 @@ url: /vi/net/images/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Hình ảnh vào OneNote – Thành thạo việc thao tác hình ảnh trong OneNote
 
 ## Giới thiệu
@@ -97,10 +93,3 @@ Tìm hiểu cách chèn hình ảnh một cách liền mạch vào tài liệu A
 **Cập nhật lần cuối:** 2026-04-06  
 **Được kiểm tra với:** Aspose.Note for .NET (latest release)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

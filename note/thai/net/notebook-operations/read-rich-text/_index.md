@@ -7,10 +7,6 @@ weight: 23
 url: /th/net/notebook-operations/read-rich-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่าน Rich Text ใน Aspose Note .NET
 
 ## การแนะนำ
@@ -103,9 +99,3 @@ A1: ใช่ Aspose.Note สำหรับ .NET อนุญาตให้ค
 ### คำถามที่ 5: ฉันจะหาเอกสารโดยละเอียดสำหรับ Aspose.Note สำหรับ .NET ได้ที่ไหน
 
  A5: คุณสามารถค้นหาเอกสารที่ครอบคลุมสำหรับ Aspose.Note สำหรับ .NET ได้บน[หน้าอ้างอิง](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

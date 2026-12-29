@@ -7,10 +7,6 @@ weight: 21
 url: /nl/net/attachments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestandsbijlagen en ophalen in OneNote-documenten
 
 ## Invoering
@@ -43,9 +39,3 @@ Leer hoe u bestanden bijvoegt en pictogrammen in Aspose.Note voor .NET instelt. 
 Leer hoe u programmatisch bestanden aan Microsoft OneNote-documenten kunt toevoegen met Aspose.Note voor .NET. Vereenvoudig uw ontwikkelingsproces met deze uitgebreide tutorial.
 ### [Haal bijgevoegde bestanden op met Aspose.Note](./retrieve-attached-files/)
 Leer hoe u bijgevoegde bestanden uit Microsoft OneNote-documenten kunt ophalen met Aspose.Note voor .NET. Volg de stappen om te laden, knooppunten op te halen en bijlagen te doorlopen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

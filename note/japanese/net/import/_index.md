@@ -69,10 +69,6 @@ url: /ja/net/import/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF ファイルの追加 – Aspose.Note を使用した OneNote へのインポート
 
 ## はじめに
@@ -161,9 +157,3 @@ A: はい、生成された .one ファイルはデスクトップクライア�
 - [Aspose.Note への PDF ドキュメントのインポート](/note/net/import/import-pdf-documents/)
 - [Aspose Note .NET でノートブックを PDF に変換](/note/net/notebook-operations/convert-to-pdf/)
 - [Aspose.Note for .NET を使用した OneNote ドキュメント操作](/note/net/loading-and-saving-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

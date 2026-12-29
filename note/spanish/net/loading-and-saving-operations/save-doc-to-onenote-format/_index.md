@@ -61,10 +61,6 @@ url: /es/net/loading-and-saving-operations/save-doc-to-onenote-format/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un archivo onenote programáticamente con Aspose.Note
 
 ## Introducción
@@ -168,11 +164,3 @@ doc.Save(dataDir + outputFile);
 - [Crear documento de texto enriquecido con Aspose.Note para .NET](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
 - [Crear documento OneNote y adjuntar archivo por ruta usando la API de Aspose.Note](/note/net/attachments/attach-file-by-path/)
 - [Crear documento OneNote e insertar imagen usando Aspose.Note](/note/net/images/build-doc-insert-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

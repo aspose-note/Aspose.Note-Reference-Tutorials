@@ -91,10 +91,6 @@ url: /id/java/onenote-java-integration/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyisipkan OneNote dengan Path Menggunakan Java
 
 ## Pendahuluan
@@ -285,15 +281,8 @@ dataDir = dataDir + "AttachFileByPath_out.one";
 doc.save(dataDir);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat Notebook OneNote – Operasi dengan Aspose.Note untuk Java](/note/java/onenote-notebook-operations/)
 - [Buat Dokumen OneNote Java - Lampirkan File dan Atur Ikon](/note/java/onenote-java-integration/attach-file-and-set-icon/)
 - [Cara Menyimpan Notebook OneNote ke Stream dengan Aspose.Note](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

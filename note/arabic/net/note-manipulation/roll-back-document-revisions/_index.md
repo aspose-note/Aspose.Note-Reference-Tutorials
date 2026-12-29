@@ -7,10 +7,6 @@ weight: 18
 url: /ar/net/note-manipulation/roll-back-document-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استرجاع المراجعات في مستندات Aspose.Note
 
 ## مقدمة
@@ -105,9 +101,3 @@ A1: نعم، يمكنك تكرار الصفحات الموجودة في المس
 ### س5: هل يوفر Aspose.Note الدعم إذا واجهت أية مشكلات أثناء عملية العودة إلى الحالة السابقة؟
 
  ج5: نعم، توفر Aspose دعمًا مخصصًا من خلال منتدياتها. يمكنك زيارة[منتدى Aspose.Note](https://forum.aspose.com/c/note/28) للمساعدة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

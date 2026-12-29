@@ -40,10 +40,6 @@ url: /vi/java/onenote-notebook-operations/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Sổ ghi chú OneNote Aspose.Note
 
 ## Giới thiệu
@@ -163,10 +159,3 @@ A: Mỗi hướng dẫn liên kết đều chứa một ví dụ Java đầy đ�
 - [Cách Đọc OneNote - Đọc Văn bản Định dạng Đặc biệt từ Sổ ghi chú OneNote - Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Tạo OneNote Bảo mật bằng Mật khẩu – Tải & Chuyển đổi (Java)](/note/java/onenote-document-loading/)
 - [Cách Thêm nút con trong Sổ ghi chú OneNote - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

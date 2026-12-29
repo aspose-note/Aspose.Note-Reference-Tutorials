@@ -64,10 +64,6 @@ url: /ar/net/loading-and-saving-operations/save-to-grayscale-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل OneNote إلى PNG وحفظه كصورة بتدرج رمادي
 
 ## مقدمة
@@ -182,11 +178,3 @@ Console.WriteLine("\nOneNote document converted successfully to grayscale image.
 - [حفظ كصورة في Aspose.Note](/note/net/loading-and-saving-operations/save-to-image/)
 - [تحويل صورة صفحة OneNote باستخدام Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [تحويل الدفاتر إلى صورة في Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

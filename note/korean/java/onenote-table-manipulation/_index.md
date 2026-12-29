@@ -37,10 +37,6 @@ url: /ko/java/onenote-table-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로그래밍 방식으로 OneNote 테이블 만들기 – OneNote Table Manipulation
 
 ## 소개
@@ -138,13 +134,7 @@ A: 예, “Create Table with Locked Columns” 튜토리얼에는 `Table.setLock
 **테스트 환경:** Aspose.Note for Java 24.11  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 - [OneNote에서 테이블 구성 - Aspose.Note](/note/java/onenote-table-manipulation/compose-table/)
 - [OneNote에서 테이블 스타일 변경 - Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [OneNote에서 잠긴 열이 있는 테이블 만들기 - Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

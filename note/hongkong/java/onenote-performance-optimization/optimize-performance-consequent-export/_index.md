@@ -39,10 +39,6 @@ url: /zh-hant/java/onenote-performance-optimization/optimize-performance-consequ
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何匯出 OneNote – Java 效能最佳化
 
 ## 快速解答
@@ -205,15 +201,8 @@ A: 您可於[論壇](https://forum.aspose.com/c/note/28)取得支援，於此您
 **測試環境：** Aspose.Note for Java 23.10  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.Note 在 Java 中匯出 OneNote 頁面為 PNG 影像](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [如何使用 Aspose.Note for Java 將 OneNote 儲存為 PDF](/note/java/onenote-document-loading/load-save-format/)
 - [使用分割演算法方法匯出 OneNote 頁面 – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

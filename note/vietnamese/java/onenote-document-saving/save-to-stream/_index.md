@@ -63,10 +63,6 @@ url: /vi/java/onenote-document-saving/save-to-stream/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu OneNote vào Stream – Aspose.Note
 
 ## Giới thiệu
@@ -184,14 +180,8 @@ A: Có, Aspose.Note bảo tồn hình ảnh, biểu đồ và các đối tượ
 **Kiểm tra với:** Aspose.Note for Java 26.4 (mới nhất)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách lưu tài liệu OneNote với Aspose.Note cho Java](/note/java/onenote-document-saving/)
 - [Cách lưu tài liệu OneNote bằng OneSaveOptions - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [Cách lưu sổ tay OneNote vào Stream với Aspose.Note](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

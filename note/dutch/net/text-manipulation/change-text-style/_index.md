@@ -7,10 +7,6 @@ weight: 14
 url: /nl/net/text-manipulation/change-text-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wijzig de tekststijl in Aspose.Note
 
 ## Invoering
@@ -69,9 +65,3 @@ Absoluut! Aspose.Note voor .NET biedt een gebruiksvriendelijke interface, waardo
  Haal uw tijdelijke licentie[hier](https://purchase.aspose.com/temporary-license/).
 ### Waar kan ik Aspose.Note voor .NET kopen?
  U kunt Aspose.Note voor .NET kopen[hier](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

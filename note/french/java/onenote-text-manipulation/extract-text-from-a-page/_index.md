@@ -16,10 +16,6 @@ Also note rule 5: "For French, ensure proper RTL formatting if needed" - not nee
 
 Now produce final content.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment extraire le texte OneNote d'une page – Aspose.Note Java
 
 ## Introduction
@@ -128,13 +124,6 @@ Vous pouvez acheter le produit [ici](https://purchase.aspose.com/buy).
 
 ### Ai-je besoin d'une licence temporaire pour Aspose.Note pour Java ?
 Si vous avez besoin d'une licence temporaire, vous pouvez en obtenir une [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

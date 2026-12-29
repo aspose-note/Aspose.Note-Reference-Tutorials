@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/table-manipulation/compose-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skládání tabulek pomocí Aspose.Poznámka
 
 ## Úvod
@@ -176,9 +172,3 @@ Odpověď 4: Ano, tabulky můžete dynamicky plnit načítáním dat z databáz�
 ### Q5: Je pro uživatele Aspose.Note k dispozici technická podpora?
    
 A5: Ano, Aspose poskytuje komplexní technickou podporu prostřednictvím svých fór a vyhrazených kanálů podpory.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

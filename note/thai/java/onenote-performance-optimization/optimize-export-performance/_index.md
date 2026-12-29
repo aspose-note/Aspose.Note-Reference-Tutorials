@@ -80,10 +80,6 @@ url: /th/java/onenote-performance-optimization/optimize-export-performance/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก OneNote ด้วย Java – ปรับประสิทธิภาพการส่งออก
 
 ## บทนำ
@@ -261,15 +257,8 @@ A5: Aspose มีการสนับสนุนทางเทคนิคเ
 **ทดสอบด้วย:** Aspose.Note for Java 24.11 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีส่งออก OneNote – คู่มือการเพิ่มประสิทธิภาพการทำงาน](/note/java/onenote-performance-optimization/)
 - [ส่งออกหน้า OneNote – แปลงช่วงหน้าที่กำหนดเป็น PDF ด้วย Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [วิธีส่งออกหน้า OneNote เป็นภาพโดยใช้ Java](/note/java/onenote-document-loading/convert-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

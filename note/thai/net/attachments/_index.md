@@ -7,10 +7,6 @@ weight: 21
 url: /th/net/attachments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ไฟล์แนบและการเรียกค้นในเอกสาร OneNote
 
 ## การแนะนำ
@@ -43,9 +39,3 @@ url: /th/net/attachments/
 เรียนรู้วิธีแนบไฟล์ลงในเอกสาร Microsoft OneNote โดยใช้โปรแกรม Aspose.Note สำหรับ .NET ลดความซับซ้อนของกระบวนการพัฒนาของคุณด้วยบทช่วยสอนที่ครอบคลุมนี้
 ### [ดึงไฟล์ที่แนบมาด้วย Aspose.Note](./retrieve-attached-files/)
 เรียนรู้วิธีดึงไฟล์ที่แนบมาจากเอกสาร Microsoft OneNote โดยใช้ Aspose.Note สำหรับ .NET ทำตามขั้นตอนเพื่อโหลด รับโหนด และวนซ้ำไฟล์แนบ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

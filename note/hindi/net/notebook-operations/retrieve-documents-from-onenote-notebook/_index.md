@@ -7,10 +7,6 @@ weight: 25
 url: /hi/net/notebook-operations/retrieve-documents-from-onenote-notebook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET में OneNote नोटबुक से दस्तावेज़ पुनर्प्राप्त करें
 
 ## परिचय
@@ -101,9 +97,3 @@ A4: हां, Aspose आपकी आवश्यकताओं के अन�
 ### Q5: मुझे Aspose.Note के साथ अतिरिक्त सहायता या सहायता कहां मिल सकती है?
 
  A5: किसी भी प्रश्न या सहायता के लिए, आप Aspose.Note फोरम पर जा सकते हैं[सहयता मंच](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

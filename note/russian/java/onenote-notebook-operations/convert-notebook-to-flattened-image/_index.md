@@ -10,10 +10,6 @@ url: /ru/java/onenote-notebook-operations/convert-notebook-to-flattened-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как «сплющить» блокнот – преобразовать OneNote в PNG
 
 ## Введение
@@ -146,10 +142,3 @@ notebook.save(dataDir + "ExportImageasFlattenedNotebook_out.png", saveOptions);
 **Последнее обновление:** 2025-12-25  
 **Тестировано с:** Aspose.Note для Java 26.4  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

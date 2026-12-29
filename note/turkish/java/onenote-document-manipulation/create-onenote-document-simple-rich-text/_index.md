@@ -88,10 +88,6 @@ url: /tr/java/onenote-document-manipulation/create-onenote-document-simple-rich-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da OneNote belgesi oluştururken paragraf stilini ayarlama
 
 ## Giriş
@@ -289,10 +285,3 @@ Artık Aspose.Note for Java kullanarak **paragraf stilini ayarlamayı**, **tasla
 - [Aspose.Note for Java ile OneNote'u PDF olarak kaydetme](/note/java/onenote-document-loading/load-save-format/)
 - [Aspose.Note kullanarak PdfSaveOptions ile OneNote'u PDF'ye dönüştürmeyi öğrenin](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [OneNote'ta Varsayılan Paragraf Stilini Ayarlama - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

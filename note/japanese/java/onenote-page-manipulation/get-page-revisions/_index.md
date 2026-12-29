@@ -63,10 +63,6 @@ url: /ja/java/onenote-page-manipulation/get-page-revisions/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote の変更履歴の追跡 – Aspose.Note を使用したページリビジョン
 
 このチュートリアルでは、Aspose.Note Java API を使用してページの完全なリビジョン履歴を抽出することで、**OneNote の変更履歴を追跡**する方法を学びます。開発環境の設定から各リビジョンの作成者、タイムスタンプ、タイトルの出力までをカバーし、任意の OneNote ベースのソリューション向けに信頼性の高い監査トレイル機能を構築できるようにします。
@@ -176,15 +172,8 @@ A5: はい、[website](https://releases.aspose.com/) から無料トライアル
 **テスト環境:** Aspose.Note for Java (latest release)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [OneNote の変更履歴の追跡 – Aspose.Note でページリビジョンを管理](/note/java/onenote-page-manipulation/working-with-page-revisions/)
 - [Aspose Java チュートリアル - OneNote のページ情報取得 - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [OneNote ページの背景を変更 – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

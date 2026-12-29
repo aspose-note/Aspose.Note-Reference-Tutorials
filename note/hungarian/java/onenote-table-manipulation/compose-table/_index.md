@@ -33,10 +33,6 @@ url: /hu/java/onenote-table-manipulation/compose-table/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat hozzáadása a OneNote-hoz az Aspose.Note for Java segítségével
 
 ## Bevezetés
@@ -160,10 +156,3 @@ A: Ideiglenes licenc kérhető [itt](https://purchase.aspose.com/temporary-licen
 - [Táblázat stílusának módosítása a OneNote-ban – Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [Táblázat szöveggé konvertálása a OneNote-ban az Aspose.Note (Java) segítségével](/note/java/onenote-table-manipulation/get-cell-text-from-row/)
 - [Új táblázatcsomópont hozzáadása címkével a OneNote-ban – Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

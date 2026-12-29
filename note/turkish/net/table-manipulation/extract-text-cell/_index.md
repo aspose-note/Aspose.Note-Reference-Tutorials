@@ -7,10 +7,6 @@ weight: 13
 url: /tr/net/table-manipulation/extract-text-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta Tablo Hücrelerinden Metin Çıkarma
 
 ## giriiş
@@ -101,9 +97,3 @@ C4: Evet, metnin belirli hücrelerden seçici olarak çıkarılmasına olanak ta
 ### S5: Aspose.Note hem kişisel hem de ticari kullanıma uygun mudur?
 
 Cevap5: Evet, Aspose.Note hem kişisel hem de ticari kullanıma uygun, esneklik ve ölçeklenebilirlik sağlayan lisanslama seçenekleri sunuyor.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

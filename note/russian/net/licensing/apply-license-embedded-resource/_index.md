@@ -33,10 +33,6 @@ url: /ru/net/licensing/apply-license-embedded-resource/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как встроить лицензию – Применить лицензию Aspose.Note из встроенного ресурса
 
 ## Введение
@@ -136,17 +132,11 @@ Aspose.Note.License license = new Aspose.Note.License();
 **Тестировано с:** Aspose.Note 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Применить лицензию Aspose.Note из пути](/note/net/licensing/apply-license-from-path/)
 - [Применить лицензию Aspose.Note с помощью FileStream](/note/net/licensing/apply-license-using-filestream/)
 - [Мастерство лицензирования Aspose.Note для интеграции с OneNote](/note/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 license.SetLicense("Aspose.Note.lic");

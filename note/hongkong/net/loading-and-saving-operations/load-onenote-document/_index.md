@@ -67,10 +67,6 @@ url: /zh-hant/net/loading-and-saving-operations/load-onenote-document/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note for .NET 讀取 OneNote 文件
 
 ## 介紹
@@ -261,11 +257,3 @@ A: 您可於 [Aspose 購買頁面](https://purchase.aspose.com/temporary-license
 - [使用載入選項載入筆記本檔案（Aspose Note .NET）](/note/net/notebook-operations/load-notebook-files-with-load-options/)
 - [載入受密碼保護的文件（Aspose Note .NET）](/note/net/notebook-operations/load-password-protected-documents/)
 - [使用 Aspose.Note for .NET 從 OneNote 提取文字](/note/net/loading-and-saving-operations/extract-content/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -89,10 +89,6 @@ url: /th/java/onenote-java-integration/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแนบ OneNote ด้วยเส้นทางโดยใช้ Java
 
 ## คำแนะนำ
@@ -281,15 +277,8 @@ dataDir = dataDir + "AttachFileByPath_out.one";
 doc.save(dataDir);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้าง OneNote Notebook – การดำเนินการกับ Aspose.Note สำหรับ Java](/note/java/onenote-notebook-operations/)
 - [สร้าง OneNote Document Java - แนบไฟล์และตั้งค่าไอคอน](/note/java/onenote-java-integration/attach-file-and-set-icon/)
 - [วิธีบันทึก OneNote Notebook ไปยัง Stream ด้วย Aspose.Note](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

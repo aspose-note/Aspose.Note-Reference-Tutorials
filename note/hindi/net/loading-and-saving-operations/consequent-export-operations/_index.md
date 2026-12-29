@@ -70,10 +70,6 @@ url: /hi/net/loading-and-saving-operations/consequent-export-operations/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote को Aspose.Note के साथ PDF के रूप में सहेजें
 
 ## परिचय
@@ -205,11 +201,3 @@ doc.Save(dataDir + "ConsequentExportOperations_out.bmp");
 - [Aspose.Note में PDF के रूप में सहेजें](/note/net/loading-and-saving-operations/save-to-pdf/)
 - [Aspose.Note में पृष्ठों की रेंज को PDF के रूप में सहेजें](/note/net/loading-and-saving-operations/save-range-pages-as-pdf/)
 - [Aspose Note .NET में नोटबुक को PDF में बदलें](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

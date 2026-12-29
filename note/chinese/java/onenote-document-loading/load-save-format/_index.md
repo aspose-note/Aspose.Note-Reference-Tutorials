@@ -50,10 +50,6 @@ url: /zh/java/onenote-document-loading/load-save-format/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Note for Java 将 OneNote 保存为 PDF
 
 在现代的 Java 开发中，能够**将 OneNote 保存为 PDF**快速且可靠是一个常见需求——无论是需要归档会议记录、与非 OneNote 用户共享文档，还是自动化生成报告。本教程将准确展示如何使用 Aspose.Note for Java **将 OneNote 保存为 PDF**以及**将 OneNote 转换为 PDF**，并提供每一步的清晰说明和最佳实践技巧。
@@ -164,10 +160,3 @@ A: 加入 Aspose 论坛的 [Aspose.Note 社区页面](https://forum.aspose.com/c
 - [学习使用 Aspose.Note 的 PdfSaveOptions 将 OneNote 转换为 PDF](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [使用 Aspose.Note for Java 通过指定字体子系统将 OneNote 保存为 PDF](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [导出 OneNote 页面 – 使用 Java 将特定页面范围转换为 PDF](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

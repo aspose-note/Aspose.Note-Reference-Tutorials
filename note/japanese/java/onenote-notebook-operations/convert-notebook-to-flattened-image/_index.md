@@ -9,10 +9,6 @@ url: /ja/java/onenote-notebook-operations/convert-notebook-to-flattened-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ノートブックをフラット化する方法 – OneNote を PNG に変換
 
 ## はじめに
@@ -145,10 +141,3 @@ A5: Aspose.Note フォーラム [here](https://forum.aspose.com/c/note/28) で�
 **最終更新日:** 2025-12-25  
 **テスト環境:** Aspose.Note for Java 26.4  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

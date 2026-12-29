@@ -87,10 +87,6 @@ url: /ar/java/onenote-document-manipulation/create-onenote-document-simple-rich-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط نمط الفقرة أثناء إنشاء مستند OneNote في Java
 
 ## مقدمة
@@ -289,10 +285,3 @@ A: توثيق Aspose.Note الرسمي ومنتدى [الدعم](https://forum.a
 - [كيفية حفظ OneNote كملف PDF باستخدام Aspose.Note for Java](/note/java/onenote-document-loading/load-save-format/)
 - [تعلم تحويل OneNote إلى PDF باستخدام Aspose.Note مع PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [ضبط نمط الفقرة الافتراضي في OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

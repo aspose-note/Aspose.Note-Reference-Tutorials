@@ -70,10 +70,6 @@ url: /id/java/onenote-page-manipulation/push-current-page-version/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan versi halaman OneNote – dorong versi halaman saat ini di OneNote
 
 Dalam tutorial ini Anda akan belajar **cara menyimpan versi halaman OneNote** dengan mendorong versi halaman saat ini menggunakan Aspose.Note for Java. Apakah Anda membutuhkan jejak audit untuk kepatuhan, riwayat edit kolaboratif, atau strategi cadangan yang dapat diandalkan, langkah‑langkah di bawah ini akan memandu Anda melalui memuat file OneNote, menambahkan entri riwayat, mengkloning halaman, dan menyimpan versi yang diperbarui secara programatis.
@@ -192,11 +188,3 @@ A: Kunjungi [Aspose.Note forum](https://forum.aspose.com/c/note/28) untuk bantua
 - [Cara memodifikasi riwayat halaman onenote dengan Aspose.Note](/note/java/onenote-page-manipulation/modify-page-history/)
 - [Ubah Latar Belakang Halaman OneNote – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Aspose Note Java: Manipulasi Dokumen OneNote](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

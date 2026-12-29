@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd punkter på text i Aspose.Note
 
 ## Introduktion
@@ -92,9 +88,3 @@ Aspose.Note stöder olika versioner av Microsoft OneNote, vilket säkerställer 
  Ja, du kan ladda ner en gratis testversion[här](https://releases.aspose.com/).
 ### Var kan jag hitta ytterligare support och resurser?
  Du kan besöka Aspose.Note-gemenskapsforumet[här](https://forum.aspose.com/c/note/28) för stöd och diskussioner.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /ko/net/table-manipulation/extract-text-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note의 테이블 행에서 텍스트 추출
 
 ## 소개
@@ -104,9 +100,3 @@ A2: 물론입니다. .NET용 Aspose.Note는 요구 사항에 따라 추출된 �
 ### Q5: 구매하기 전에 Aspose.Note for .NET을 사용해 볼 수 있나요?
 
  A5: 물론 무료 평가판을 이용할 수 있습니다.[릴리스 페이지](https://releases.aspose.com/) 기능과 기능을 살펴보겠습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,10 +13,6 @@ keywords:
 - import encrypted pdf
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Single Page PDF Merge: Import PDF Documents into Aspose.Note
 
 ## Introduction
@@ -188,10 +184,3 @@ A5: For additional support, documentation, or community assistance, visit the [A
 **Last Updated:** 2026-04-13  
 **Tested With:** Aspose.Note 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

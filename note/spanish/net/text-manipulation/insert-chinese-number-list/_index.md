@@ -7,10 +7,6 @@ weight: 20
 url: /es/net/text-manipulation/insert-chinese-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar lista de números chinos en el texto Aspose.Note
 
 ## Introducción
@@ -97,9 +93,3 @@ R: Explore el completo[Documentación de Aspose.Note](https://reference.aspose.c
  R: Obtener una licencia temporal[aquí](https://purchase.aspose.com/temporary-license/).
 ### P: ¿Dónde puedo buscar ayuda o discutir consultas relacionadas con Aspose.Note?
  R: Visita el[Foro de soporte de Aspose.Note](https://forum.aspose.com/c/note/28) para el apoyo de la comunidad.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

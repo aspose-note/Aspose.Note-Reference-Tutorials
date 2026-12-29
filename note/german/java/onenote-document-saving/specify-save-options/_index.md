@@ -79,10 +79,6 @@ url: /de/java/onenote-document-saving/specify-save-options/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speichern bestimmter Seiten pdf in OneNote – Aspose.Note
 
 ## Einführung
@@ -226,11 +222,3 @@ A7: Ja, `PdfSaveOptions` unterstützt zusätzliche Einstellungen wie Wasserzeich
 - [OneNote mit Seiteneinstellungen in PDF konvertieren mit Aspose.Note für Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [OneNote mit Optionen in PDF konvertieren – Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [OneNote PDF mit Splitting-Algorithmus-Methode exportieren – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

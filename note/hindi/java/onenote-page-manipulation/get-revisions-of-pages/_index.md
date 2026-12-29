@@ -45,10 +45,6 @@ url: /hi/java/onenote-page-manipulation/get-revisions-of-pages/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note का उपयोग करके OneNote पेज संशोधित समय प्राप्त करें
 
 ## परिचय
@@ -179,10 +175,3 @@ for (Page pageRevision : revisions) {
 - [Aspose Java ट्यूटोरियल - OneNote में पेजों के बारे में जानकारी प्राप्त करें - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
 - [aspose.note पेज रिवीजन ट्यूटोरियल – OneNote में पेज रिवीजन प्राप्त करें](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [track changes onenote – Aspose.Note के साथ पेज रिवीजन प्रबंधित करें](/note/java/onenote-page-manipulation/working-with-page-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /cs/net/loading-and-saving-operations/save-to-jpeg-image/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít Aspose.Note k uložení OneNote jako JPEG obrázek
 
 V tomto tutoriálu se naučíte **jak používat Aspose.Note** k exportu stránky poznámkového bloku OneNote jako JPEG obrázku pomocí .NET. Knihovna zvládá složité prvky stránky — text, inkoust, tabulky a vložená média — takže můžete generovat vysoce věrné obrázky bez instalace Microsoft OneNote. Postupujte podle níže uvedeného krok za krokem průvodce a během několika minut získáte funkční řešení.
@@ -146,11 +142,3 @@ A: Můžete požádat o pomoc na **fóru komunity Aspose**([zde](https://forum.a
 - [Převést obrázek stránky OneNote pomocí Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Uložit jako TIFF obrázek v Aspose.Note](/note/net/loading-and-saving-operations/save-to-tiff-image/)
 - [Převést poznámkové bloky na obrázek v Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

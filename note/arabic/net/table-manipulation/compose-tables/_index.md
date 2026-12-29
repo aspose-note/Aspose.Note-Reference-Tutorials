@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/table-manipulation/compose-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء الجداول باستخدام Aspose.Note
 
 ## مقدمة
@@ -176,9 +172,3 @@ Console.WriteLine("\nThe document is composed successfully.");
 ### س5: هل يتوفر الدعم الفني لمستخدمي Aspose.Note؟
    
 ج5: نعم، توفر Aspose دعمًا فنيًا شاملاً من خلال منتدياتها وقنوات الدعم المخصصة لها.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

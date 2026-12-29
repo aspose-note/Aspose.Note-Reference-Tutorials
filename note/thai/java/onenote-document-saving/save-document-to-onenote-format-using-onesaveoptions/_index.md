@@ -61,10 +61,6 @@ url: /th/java/onenote-document-saving/save-document-to-onenote-format-using-ones
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก onenote
 
 ## บทนำ
@@ -166,11 +162,3 @@ A: คุณสามารถค้นหาเอกสารประกอ�
 - [โหลดไฟล์ OneNote ด้วย Java: ใช้ Aspose.Note เพื่อโหลดเอกสาร OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [วิธีตรวจจับรูปแบบไฟล์ OneNote ด้วย Aspose.Note – Java](/note/java/onenote-document-loading/get-file-format-info/)
 - [แปลง onenote เป็น pdf – แปลงสมุดบันทึกเป็น PDF ด้วย Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

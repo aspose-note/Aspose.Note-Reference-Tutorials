@@ -68,10 +68,6 @@ url: /ar/java/onenote-page-manipulation/push-current-page-version/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ نسخة صفحة OneNote – دفع نسخة الصفحة الحالية في OneNote
 
 في هذا الدرس ستتعلم **كيفية حفظ نسخة صفحة OneNote** عن طريق دفع نسخة الصفحة الحالية باستخدام Aspose.Note for Java. سواء كنت تحتاج إلى سجل تدقيق للامتثال، أو تاريخ تحرير تعاوني، أو استراتيجية نسخ احتياطي موثوقة، فإن الخطوات أدناه ترشدك إلى تحميل ملف OneNote، وإضافة إدخالات التاريخ، واستنساخ الصفحة، وحفظ النسخة المحدثة برمجياً.
@@ -190,10 +186,3 @@ document.save(dataDir + "PushCurrentPageVersion_out.one");
 - [كيفية تعديل تاريخ صفحة OneNote باستخدام Aspose.Note](/note/java/onenote-page-manipulation/modify-page-history/)
 - [تغيير خلفية صفحة OneNote – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Aspose Note Java: معالجة مستند OneNote](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

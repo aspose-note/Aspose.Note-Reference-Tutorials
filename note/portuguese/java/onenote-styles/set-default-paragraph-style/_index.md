@@ -52,10 +52,6 @@ url: /pt/java/onenote-styles/set-default-paragraph-style/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir Tamanho de Fonte Padrão no OneNote – Definir Estilo de Parágrafo Padrão no OneNote
 
 ## Introdução
@@ -238,11 +234,3 @@ R: Sim, você pode acessar uma avaliação gratuita do Aspose.Note no [website](
 - [Alterar Estilo de Texto no OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Definir Estilo de Parágrafo ao Criar Documento OneNote em Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Definir Local Padrão no OneNote – Aspose.Note Java](/note/java/onenote-notebook-operations/working-with-locales/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

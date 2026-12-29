@@ -7,10 +7,6 @@ weight: 12
 url: /ar/net/table-manipulation/create-table-locked-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جدول بالأعمدة المقفلة باستخدام Aspose.Note
 
 ## مقدمة
@@ -153,9 +149,3 @@ Console.WriteLine("\nTable with locked columns created successfully.\nFile saved
 ### س5: هل يمكنني تجربة Aspose.Note لـ .NET قبل الشراء؟
 
  ج5: نعم، يمكنك تنزيل نسخة تجريبية مجانية من Aspose.Note لـ .NET من[هنا](https://releases.aspose.com/) لتقييم مميزاته ومدى توافقه مع متطلباتك.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

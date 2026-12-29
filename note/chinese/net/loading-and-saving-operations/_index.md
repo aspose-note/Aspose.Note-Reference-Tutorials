@@ -39,10 +39,6 @@ url: /zh/net/loading-and-saving-operations/
 weight: 25
 ---
 
-{{< blocks/products/products-backtop-button >}}
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note for .NET 加载 OneNote 文档
 
 ## 介绍
@@ -181,15 +177,8 @@ Aspose.Note 还允许您设置 **metadata**（元数据），如作者、创建�
 **测试版本：** Aspose.Note 24.12 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/pf/main-container >}}
-
 ## 相关教程
 
 - [在 Aspose.Note 中加载 OneNote 文档](/note/net/loading-and-saving-operations/load-onenote-document/)
 - [在 Aspose.Note 中将文档保存为 OneNote 格式](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
 - [在 Aspose Note .NET 中将笔记本转换为 PDF](/note/net/notebook-operations/convert-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

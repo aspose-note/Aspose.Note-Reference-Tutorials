@@ -63,10 +63,6 @@ url: /cs/java/onenote-table-manipulation/change-table-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení barvy pozadí řádku v tabulkách OneNote – Aspose.Note
 
 ## Úvod
@@ -194,10 +190,3 @@ A: Knihovnu můžete zakoupit na [stránce nákupu Aspose.Note](https://purchase
 - [Nastavení barvy pozadí buňky v OneNote - Aspose.Note](/note/java/onenote-table-manipulation/setting-cell-background-color/)
 - [Extrahování textu řádku z tabulky v dokumentu OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Vložení řádku tabulky v Javě – Přidání uzlu tabulky s tagem v OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

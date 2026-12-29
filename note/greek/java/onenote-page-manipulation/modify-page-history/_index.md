@@ -66,10 +66,6 @@ url: /el/java/onenote-page-manipulation/modify-page-history/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να τροποποιήσετε το ιστορικό σελίδων OneNote με το Aspose.Note
 
 ## Γρήγορες Απαντήσεις
@@ -210,14 +206,8 @@ document.save(dataDir + "ModifyPageHistory_out.one");
 **Δοκιμή με:** Aspose.Note for Java 24.11 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [aspose.note σεμινάριο αναθεωρήσεων σελίδας – Λήψη Αναθεωρήσεων Σελίδας στο OneNote](/note/java/onenote-page-manipulation/get-page-revisions/)
 - [Πώς να αποθηκεύσετε την έκδοση σελίδας OneNote – Προώθηση Τρέχουσας Έκδοσης Σελίδας στο OneNote - Aspose.Note](/note/java/onenote-page-manipulation/push-current-page-version/)
 - [παρακολούθηση αλλαγών onenote – Διαχείριση Αναθεωρήσεων Σελίδας με Aspose.Note](/note/java/onenote-page-manipulation/working-with-page-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

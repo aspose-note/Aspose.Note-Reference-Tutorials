@@ -58,10 +58,6 @@ url: /id/java/onenote-table-manipulation/extract-text-from-table/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks Dari Tabel OneNote – ekstrak teks dari onenote
 
 ## Pendahuluan
@@ -197,10 +193,3 @@ Dengan memanfaatkan Aspose.Note untuk Java, Anda dapat **mengekstrak teks dari o
 - [Ekstrak Teks Baris dari Tabel dalam Dokumen OneNote - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Ekstrak Semua Teks di OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Ekstrak Teks dari Halaman di OneNote - Aspose.Note](/note/java/onenote-text-manipulation/extract-text-from-a-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

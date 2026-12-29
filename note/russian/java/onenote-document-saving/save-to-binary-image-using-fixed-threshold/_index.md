@@ -63,10 +63,6 @@ url: /ru/java/onenote-document-saving/save-to-binary-image-using-fixed-threshold
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать OneNote в PNG с регулируемым порогом
 
 ## Введение
@@ -207,10 +203,3 @@ Aspose.Note for Java не имеет ограничений по размеру 
 - [Как экспортировать страницу OneNote в PNG‑изображение на Java с помощью Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Как конвертировать OneNote в PNG — преобразовать тетрадь в изображение с помощью Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-flattened-image/)
 - [Установить разрешение изображения при сохранении OneNote с Aspose.Note](/note/java/onenote-document-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

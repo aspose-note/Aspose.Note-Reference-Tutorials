@@ -10,10 +10,6 @@ url: /tr/java/onenote-table-manipulation/setting-cell-background-color/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Onenote Tablo Biçimlendirme: Hücre Arka Plan Rengini Ayarlama
 
 ## Giriş
@@ -125,10 +121,3 @@ Tebrikler! Aspose.Note for Java kullanarak OneNote'ta hücre arka plan renklerin
 **Last Updated:** 2026-03-05  
 **Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

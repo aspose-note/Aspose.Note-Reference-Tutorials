@@ -53,10 +53,6 @@ url: /sv/java/onenote-notebook-operations/working-with-locales/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in språkregion i OneNote – Aspose.Note Java
 
 ## Introduktion
@@ -170,11 +166,3 @@ Genom att följa dessa steg har du lärt dig **hur man ställer in språkregion*
 - [Skapa OneNote‑anteckningsbok – Operationer med Aspose.Note för Java](/note/java/onenote-notebook-operations/)
 - [Skapa Notebook‑objekt och ladda OneNote‑fil med alternativ - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Konvertera Notebook till bild med alternativ i OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/notebook-operations/convert-to-pdf-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Notebook sang PDF (Flattened) trong Aspose Note .NET
 
 ## Giới thiệu
@@ -97,9 +93,3 @@ A3: Chắc chắn rồi! Aspose.Note cung cấp các tùy chọn mở rộng đ�
 ### Câu hỏi 5: Tôi có thể nhận hỗ trợ ở đâu nếu gặp bất kỳ vấn đề nào?
 
  Câu trả lời 5: Bạn có thể tìm kiếm sự hỗ trợ từ cộng đồng Aspose tại[Diễn đàn Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

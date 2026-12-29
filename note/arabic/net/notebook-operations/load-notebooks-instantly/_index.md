@@ -7,10 +7,6 @@ weight: 21
 url: /ar/net/notebook-operations/load-notebooks-instantly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قم بتحميل دفاتر الملاحظات على الفور في Aspose Note .NET
 
 ## مقدمة
@@ -90,9 +86,3 @@ foreach (INotebookChildNode notebookChildNode in notebook.OfType<Document>())
 ### س5: أين يمكنني شراء ترخيص كامل لـ Aspose.Note لـ .NET؟
 
  ج5: يمكنك شراء ترخيص كامل لـ Aspose.Note لـ .NET من[هنا](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

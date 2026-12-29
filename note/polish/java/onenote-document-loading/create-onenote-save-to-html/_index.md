@@ -75,10 +75,6 @@ url: /pl/java/onenote-document-loading/create-onenote-save-to-html/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować OneNote na HTML i wyeksportować czcionki w Javie
 
 ## Wprowadzenie
@@ -267,11 +263,3 @@ Teraz wiesz **jak wyeksportować czcionki**, jednocześnie **konwertując OneNot
 - [Użyj Aspose.Note for Java do zapisu OneNote jako PDF z określonym podsystemem czcionek](/note/java/onenote-document-saving/save-using-specified-fonts-subsystem/)
 - [Konwertuj OneNote na tekst i wyodrębnij obrazy przy użyciu Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [Konwertuj OneNote na PDF używając ustawień strony z Aspose.Note for Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

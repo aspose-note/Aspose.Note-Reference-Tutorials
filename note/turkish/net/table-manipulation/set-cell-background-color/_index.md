@@ -7,10 +7,6 @@ weight: 17
 url: /tr/net/table-manipulation/set-cell-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note Tablolarında Hücre Arkaplan Rengini Ayarlama
 
 ## giriiş
@@ -128,9 +124,3 @@ Cevap4: Aspose.Note for .NET özellikle OneNote dosya formatlarını hedefler. W
 ### S5: Aspose.Note for .NET için daha fazla kaynağı ve desteği nerede bulabilirim?
 
  A5: keşfedebilirsiniz[Aspose.Note belgeleri](https://reference.aspose.com/note/net/) ayrıntılı API referansları ve örnekleri için. Ayrıca Aspose topluluğundan şu adreste yardım isteyebilirsiniz:[Aspose.Note forumu](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

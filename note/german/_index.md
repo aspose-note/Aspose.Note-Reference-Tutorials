@@ -38,10 +38,6 @@ url: /de/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF in OneNote mit Aspose.Note importieren
 
 Willkommen im Aspose.Note Tutorial‑Hub, in dem wir Ihnen **zeigen, wie Sie PDF in OneNote importieren** und anschließend die umfangreichen Funktionen von OneNote voll ausnutzen können. Egal, ob Sie eine .NET‑Desktop‑App oder einen Java‑Webservice erstellen, diese Schritt‑für‑Schritt‑Anleitungen helfen Ihnen, die Dokumentenverarbeitung zu optimieren, von Lizenzierung und Bildverarbeitung bis zum Drucken von OneNote‑Dokumenten und der Verwaltung von Tags. Am Ende dieses Durchlaufs wissen Sie genau, wie Sie PDFs in OneNote bringen, Hyperlinks erstellen, Tabellen bauen und sogar Outlook‑Aufgaben integrieren – alles, ohne Ihre Entwicklungsumgebung zu verlassen.
@@ -88,9 +84,8 @@ Die Methode `ImportPdf` bietet einen einfachen Weg, ein PDF in OneNote zu bringe
 - **Outlook‑Aufgaben‑Integration in OneNote:** Markierte Elemente in Outlook‑Aufgaben für die Nachverfolgung umwandeln.  
 
 ## Aspose.Note für .NET‑Tutorials
-{{% alert color="primary" %}}
-Beginnen Sie eine transformative Reise mit Aspose.Note für .NET, bei der umfassende Tutorials Ihren Ansatz zur OneNote‑Dokumentmanipulation neu definieren. Von Lizenzierungsdetails bis hin zur brillanten Bildverarbeitung erkunden Sie Schritt‑für‑Schritt‑Anleitungen, die Ihre .NET‑Anwendungen stärken. Verbessern Sie Ihre Fähigkeiten in Anhängen, Hyperlinks und Textmanipulation und erschließen Sie das volle Potenzial von Aspose.Note für nahtlose Dokumentenentwicklung. Nutzen Sie die Kraft präziser Tabellenerstellung, effizienter PDF‑Importe und meisterhafter Tag‑Verwaltung. Drucken Sie Ihre OneNote‑Erstellungen mit Anpassungsoptionen und tauchen Sie mühelos in Laden, Speichern und Notizbuch‑Operationen ein. Mit Aspose.Note revolutionieren Sie Ihre Dokumentmanipulationserfahrung, ein Tutorial nach dem anderen.
-{{% /alert %}}
+> [!NOTE]
+> Beginnen Sie eine transformative Reise mit Aspose.Note für .NET, bei der umfassende Tutorials Ihren Ansatz zur OneNote‑Dokumentmanipulation neu definieren. Von Lizenzierungsdetails bis hin zur brillanten Bildverarbeitung erkunden Sie Schritt‑für‑Schritt‑Anleitungen, die Ihre .NET‑Anwendungen stärken. Verbessern Sie Ihre Fähigkeiten in Anhängen, Hyperlinks und Textmanipulation und erschließen Sie das volle Potenzial von Aspose.Note für nahtlose Dokumentenentwicklung. Nutzen Sie die Kraft präziser Tabellenerstellung, effizienter PDF‑Importe und meisterhafter Tag‑Verwaltung. Drucken Sie Ihre OneNote‑Erstellungen mit Anpassungsoptionen und tauchen Sie mühelos in Laden, Speichern und Notizbuch‑Operationen ein. Mit Aspose.Note revolutionieren Sie Ihre Dokumentmanipulationserfahrung, ein Tutorial nach dem anderen.
 
 Dies sind Links zu einigen nützlichen Ressourcen:
  
@@ -108,9 +103,8 @@ Dies sind Links zu einigen nützlichen Ressourcen:
 - [Text‑Manipulation](./net/text-manipulation/)
 
 ## Aspose.Note für Java‑Tutorials
-{{% alert color="primary" %}}
-Beginnen Sie eine transformative Reise mit Aspose.Note‑Java‑Tutorials, die darauf ausgelegt sind, Ihr OneNote‑Erlebnis zu verbessern und die Java‑Entwicklung zu optimieren. Tauchen Sie ein in umfassende Leitfäden zu Java‑Integration, Dokumentenmanipulation, Hyperlinks, Bildern, Lizenzierung, Leistungsoptimierung, Dokumentenspeicherung, Notizbuch‑Operationen, Seiten‑Manipulation, Druck, Stilen, Tabellen‑Manipulation, Tag‑Operationen, Text‑Manipulation und Outlook‑Integration. Entfesseln Sie das volle Potenzial von Aspose.Note, erweitern Sie Ihre Dokumentenverarbeitungs‑Fähigkeiten und meistern Sie die Kunst der effizienten Java‑Entwicklung. 
-{{% /alert %}}
+> [!NOTE]
+> Beginnen Sie eine transformative Reise mit Aspose.Note‑Java‑Tutorials, die darauf ausgelegt sind, Ihr OneNote‑Erlebnis zu verbessern und die Java‑Entwicklung zu optimieren. Tauchen Sie ein in umfassende Leitfäden zu Java‑Integration, Dokumentenmanipulation, Hyperlinks, Bildern, Lizenzierung, Leistungsoptimierung, Dokumentenspeicherung, Notizbuch‑Operationen, Seiten‑Manipulation, Druck, Stilen, Tabellen‑Manipulation, Tag‑Operationen, Text‑Manipulation und Outlook‑Integration. Entfesseln Sie das volle Potenzial von Aspose.Note, erweitern Sie Ihre Dokumentenverarbeitungs‑Fähigkeiten und meistern Sie die Kunst der effizienten Java‑Entwicklung. 
 
 Dies sind Links zu einigen nützlichen Ressourcen:
  
@@ -153,9 +147,3 @@ A: Verarbeiten Sie das PDF in Teilen (z. B. eine Seite nach der anderen) und g
 **Zuletzt aktualisiert:** 2026-06-30  
 **Getestet mit:** Aspose.Note 26.4 für .NET & Java  
 **Autor:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

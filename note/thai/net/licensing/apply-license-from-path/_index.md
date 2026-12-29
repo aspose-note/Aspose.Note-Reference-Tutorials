@@ -37,10 +37,6 @@ url: /th/net/licensing/apply-license-from-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการใช้ใบอนุญาตจากเส้นทางกับ Aspose.Note สำหรับ .NET
 
 ## บทนำ
@@ -152,15 +148,8 @@ A: แน่นอน – มีเวอร์ชันทดลองฟรี
 **ทดสอบด้วย:** Aspose.Note 24.10 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [การควบคุมใบอนุญาต Aspose.Note อย่างเชี่ยวชาญสำหรับการรวม OneNote](/note/net/licensing/)
 - [ใช้ใบอนุญาต Aspose.Note จาก Embedded Resource](/note/net/licensing/apply-license-embedded-resource/)
 - [ใช้ใบอนุญาต Aspose.Note ด้วย FileStream](/note/net/licensing/apply-license-using-filestream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

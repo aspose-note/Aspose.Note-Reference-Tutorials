@@ -56,10 +56,6 @@ url: /hi/java/onenote-document-saving/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note के साथ OneNote को सहेजते समय छवि रिज़ॉल्यूशन सेट करें
 
 ## परिचय
@@ -233,11 +229,3 @@ Java में Aspose.Note का उपयोग करके OneNote दस्
 - [How to Export OneNote Page to PNG Image in Java using Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [How to Adjust Threshold When Saving OneNote to Binary Image](/note/java/onenote-document-saving/save-to-binary-image-using-fixed-threshold/)
 - [How to Save OneNote to Stream – Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

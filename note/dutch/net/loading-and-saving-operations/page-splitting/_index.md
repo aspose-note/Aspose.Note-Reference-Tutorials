@@ -66,10 +66,6 @@ url: /nl/net/loading-and-saving-operations/page-splitting/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote naar PDF converteren met paginaverdeling in Aspose.Note
 
 ## Inleiding
@@ -183,11 +179,3 @@ In this tutorial you learned how to convert OneNote to PDF with page splitting u
 - [Notitieboeken naar PDF converteren in Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Notitieboeken naar PDF converteren met opties in Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Notitieboeken naar PDF (Vlak) converteren in Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-flattened/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

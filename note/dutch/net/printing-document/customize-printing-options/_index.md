@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/printing-document/customize-printing-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pas het afdrukken aan met Aspose.Note-afdrukopties
 
 ## Invoering
@@ -101,9 +97,3 @@ A4: Aspose.Note ondersteunt afdrukken naar een breed scala aan printers die comp
 ### V5: Kan ik afdruktaken automatiseren met Aspose.Note?
 
 A5: Ja, met Aspose.Note kunnen ontwikkelaars afdruktaken automatiseren door afdrukopties in hun .NET-toepassingen te integreren.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

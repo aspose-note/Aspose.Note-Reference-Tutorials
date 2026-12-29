@@ -14,10 +14,6 @@ url: /ja/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET を使用した OneNote へのハイパーリンク埋め込み方法
 
 ## はじめに
@@ -146,10 +142,3 @@ Aspose.Note for .NET で視覚的に魅力的なドキュメントを作成！�
 
 ### [テキスト操作](./text-manipulation/)
 Aspose.Note for .NET で OneNote ドキュメントを変革！箇条書きや番号付けの適用からスタイル変更まで、テキスト操作テクニックを学びます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

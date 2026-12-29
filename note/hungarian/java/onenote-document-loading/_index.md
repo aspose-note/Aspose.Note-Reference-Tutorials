@@ -56,10 +56,6 @@ url: /hu/java/onenote-document-loading/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a OneNote-ot HTML-ként, hozzon létre jelszóval védett fájlokat, és töltsön be vagy konvertáljon dokumentumokat Java-ban
 
 Ha Java fejlesztő vagy, és **how to save onenote** fájlokat HTML‑ként szeretnéd menteni, jelszóval védenéd őket, vagy oldalakat PDF‑re és képekre konvertálnád, ez az útmutató egy teljes, lépésről‑lépésre bemutatót nyújt. Megérted, miért fontos minden API‑hívás, láthatod a pontos kódot, és felfedezheted a kapcsolódó al‑tutorialokat minden munkafolyamathoz – a régi OneNote 2007 jegyzetfüzetek betöltésétől egyetlen oldal exportálásáig magas felbontású PNG‑ként.
@@ -228,10 +224,3 @@ Ismerje meg, hogyan töltsön be jelszóval védett OneNote dokumentumokat Java�
 
 - [Hogyan mentse a OneNote dokumentumokat az Aspose.Note for Java segítségével](/note/java/onenote-document-saving/)
 - [Hogyan mentse a OneNote-ot PNG képként az Aspose.Note for Java segítségével](/note/java/onenote-document-loading/convert-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

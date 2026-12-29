@@ -7,10 +7,6 @@ weight: 20
 url: /tr/net/text-manipulation/insert-chinese-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note Metnine Çince Numara Listesi Ekle
 
 ## giriiş
@@ -97,9 +93,3 @@ C: Kapsamlı olanı keşfedin[Aspose.Note belgeleri](https://reference.aspose.co
  C: Geçici bir lisans alın[Burada](https://purchase.aspose.com/temporary-license/).
 ### S: Nereden yardım alabilirim veya Aspose.Note ile ilgili soruları tartışabilirim?
  C: Ziyaret edin[Aspose.Note destek forumu](https://forum.aspose.com/c/note/28) topluluk desteği için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

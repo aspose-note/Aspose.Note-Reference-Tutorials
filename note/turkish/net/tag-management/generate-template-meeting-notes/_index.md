@@ -7,10 +7,6 @@ weight: 13
 url: /tr/net/tag-management/generate-template-meeting-notes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note ile Toplantı Notları için Şablon Oluşturun
 
 ## giriiş
@@ -131,10 +127,3 @@ Cevap4: Evet, Aspose.Note for .NET, OneNote (*.one) ve PDF.
 ### S5: Aspose.Note for .NET'in ücretsiz deneme sürümü mevcut mu?
 
  C5: Evet, ücretsiz deneme sürümünü şuradan indirebilirsiniz:[bu bağlantı](https://releases.aspose.com/).
-   
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

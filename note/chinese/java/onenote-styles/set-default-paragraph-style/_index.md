@@ -48,10 +48,6 @@ url: /zh/java/onenote-styles/set-default-paragraph-style/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置默认字体大小 onenote – 在 OneNote 中设置默认段落样式
 
 ## 介绍
@@ -232,11 +228,3 @@ A: 有，您可以从[网站](https://releases.aspose.com/)获取 Aspose.Note �
 - [在 OneNote 中更改文本样式 - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [在 Java 中创建 OneNote 文档时设置段落样式](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [在 OneNote 中设置默认语言环境 – Aspose.Note Java](/note/java/onenote-notebook-operations/working-with-locales/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

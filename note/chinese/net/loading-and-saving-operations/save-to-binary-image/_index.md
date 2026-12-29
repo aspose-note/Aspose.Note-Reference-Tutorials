@@ -68,10 +68,6 @@ url: /zh/net/loading-and-saving-operations/save-to-binary-image/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note 将笔记转换为 PNG
 
 ## 简介
@@ -200,10 +196,3 @@ A: 浏览 [Aspose.Note 文档](https://reference.aspose.com/note/net/) 并在 [A
 - [使用 Aspose.Note 将 OneNote 页面图像转换](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [在 Aspose Note .NET 中将笔记本转换为图像](/note/net/notebook-operations/convert-to-image/)
 - [在 Aspose Note .NET 中使用选项将笔记本转换为图像](/note/net/notebook-operations/convert-to-image-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

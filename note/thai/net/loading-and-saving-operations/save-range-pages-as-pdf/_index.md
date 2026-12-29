@@ -58,10 +58,6 @@ url: /th/net/loading-and-saving-operations/save-range-pages-as-pdf/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก PDF ของหน้าที่ระบุด้วย Aspose.Note
 
 ## บทนำ
@@ -184,11 +180,3 @@ A5: สำหรับการสนับสนุนเพิ่มเติ�
 - [แปลงโน้ตบุ๊กเป็น PDF ใน Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [แปลงโน้ตบุ๊กเป็น PDF พร้อมตัวเลือกใน Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf-options/)
 - [แปลงภาพหน้า OneNote ด้วย Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

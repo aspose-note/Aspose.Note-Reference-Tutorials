@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/net/text-manipulation/apply-numbering-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Note 中對文字套用編號
 
 ## 介紹
@@ -87,9 +83,3 @@ Aspose.Note 提供了廣泛的格式選項，包括字體樣式、顏色等。
 當然！您可以探索免費試用[這裡](https://releases.aspose.com/).
 ### 5. 我可以在哪裡獲得Aspose.Note的支援？
 如需任何協助或疑問，請訪問[Aspose.Note 論壇](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

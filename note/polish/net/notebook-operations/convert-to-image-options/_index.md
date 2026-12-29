@@ -7,10 +7,6 @@ weight: 13
 url: /pl/net/notebook-operations/convert-to-image-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj notesy na obraz za pomocą opcji w Aspose Note .NET
 
 ## Wstęp
@@ -101,9 +97,3 @@ O4: Tak, Aspose.Note dla .NET zapewnia różne opcje dostosowywania wyjściowego
 ### P5: Czy Aspose.Note dla .NET obsługuje inne formaty obrazów oprócz PNG?
 
 O5: Tak, Aspose.Note dla .NET obsługuje kilka formatów obrazów, w tym JPEG, BMP, GIF i TIFF.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ url: /sv/java/onenote-table-manipulation/change-table-style/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange radbakgrundsfärg i OneNote‑tabeller – Aspose.Note
 
 ## Introduktion
@@ -192,11 +188,3 @@ A: Du kan köpa biblioteket från [Aspose.Note‑köpsidan](https://purchase.asp
 - [Ställa in cellbakgrundsfärg i OneNote - Aspose.Note](/note/java/onenote-table-manipulation/setting-cell-background-color/)
 - [Extrahera radtext från tabell i OneNote‑dokument - Aspose.Note](/note/java/onenote-table-manipulation/extract-row-text-from-table/)
 - [Infoga tabellrad Java - Lägg till tabellnod med tagg i OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

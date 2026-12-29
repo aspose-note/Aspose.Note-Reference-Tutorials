@@ -9,10 +9,6 @@ url: /ja/java/onenote-hyperlinks-images/build-doc-insert-image-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでOneNoteドキュメントを作成する方法 – ドキュメントの構築とストリームで画像を挿入
 
 ## はじめに
@@ -219,10 +215,3 @@ Aspose.Note for Java はさまざまな OneNote ファイル形式をサポー�
 **最終更新日:** 2025-12-21  
 **テスト環境:** Aspose.Note for Java 26.4（執筆時点の最新バージョン）  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

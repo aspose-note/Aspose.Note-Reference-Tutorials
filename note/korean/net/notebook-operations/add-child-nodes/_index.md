@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/notebook-operations/add-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Note .NET에 하위 노드 추가
 
 ## 소개
@@ -95,9 +91,3 @@ notebook.Save(dataDir);
 ### Q5: .NET용 Aspose.Note에는 설명서가 포함되어 있나요?
 
  A5: 예, 자세한 문서를 찾을 수 있습니다.[여기](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

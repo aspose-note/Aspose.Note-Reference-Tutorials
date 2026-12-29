@@ -7,10 +7,6 @@ weight: 12
 url: /th/net/table-manipulation/create-table-locked-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างตารางที่มีคอลัมน์ที่ถูกล็อคโดยใช้ Aspose.Note
 
 ## การแนะนำ
@@ -153,9 +149,3 @@ A4: ใช่ คุณสามารถเข้าถึงการสนั
 ### คำถามที่ 5: ฉันสามารถลองใช้ Aspose.Note สำหรับ .NET ก่อนซื้อได้หรือไม่
 
  A5: ได้ คุณสามารถดาวน์โหลด Aspose.Note สำหรับ .NET เวอร์ชันทดลองใช้ฟรีได้จาก[ที่นี่](https://releases.aspose.com/) เพื่อประเมินคุณสมบัติและความเข้ากันได้กับความต้องการของคุณ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

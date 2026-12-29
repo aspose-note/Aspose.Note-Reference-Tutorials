@@ -65,10 +65,6 @@ url: /es/net/loading-and-saving-operations/save-to-grayscale-image/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo convertir OneNote a PNG y guardar como imagen en escala de grises
 
 ## Introducción
@@ -183,10 +179,3 @@ En este tutorial, ha aprendido cómo **convertir OneNote a PNG** y guardar el re
 - [Guardar como imagen en Aspose.Note](/note/net/loading-and-saving-operations/save-to-image/)
 - [Convertir imagen de página OneNote con Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Convertir cuadernos a imagen en Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

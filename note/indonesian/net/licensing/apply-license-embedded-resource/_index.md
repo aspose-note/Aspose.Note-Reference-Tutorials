@@ -34,10 +34,6 @@ url: /id/net/licensing/apply-license-embedded-resource/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyematkan Lisensi – Terapkan Lisensi Aspose.Note dari Sumber Daya Tertanam
 
 ## Pendahuluan
@@ -135,17 +131,11 @@ A: Anda dapat membeli lisensi Aspose.Note [sini](https://purchase.aspose.com/buy
 **Diuji Dengan:** Aspose.Note 24.11 for .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Terapkan Lisensi Aspose.Note dari Path](/note/net/licensing/apply-license-from-path/)
 - [Terapkan Lisensi Aspose.Note menggunakan FileStream](/note/net/licensing/apply-license-using-filestream/)
 - [Menguasai Lisensi Aspose.Note untuk Integrasi OneNote](/note/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 license.SetLicense("Aspose.Note.lic");

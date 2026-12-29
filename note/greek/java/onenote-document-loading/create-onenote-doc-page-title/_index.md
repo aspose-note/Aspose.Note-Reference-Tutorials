@@ -82,10 +82,6 @@ url: /el/java/onenote-document-loading/create-onenote-doc-page-title/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε τον τίτλο σελίδας OneNote σε Java
 
 ## Εισαγωγή
@@ -254,9 +250,3 @@ doc.save(dataDir);
 - [Ορισμός τίτλου σελίδας σε στυλ Microsoft OneNote - Aspose.Note](/note/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-style/)
 - [Πώς να δημιουργήσετε σελίδα OneNote με τίτλο - Java](/note/java/onenote-document-loading/create-onenote-doc-page-title/)
 - [Αλλαγή φόντου σελίδας OneNote – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

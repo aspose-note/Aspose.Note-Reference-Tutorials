@@ -7,10 +7,6 @@ weight: 17
 url: /th/net/table-manipulation/set-cell-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าสีพื้นหลังของเซลล์ในตาราง Aspose.Note
 
 ## การแนะนำ
@@ -128,9 +124,3 @@ A4: Aspose.Note สำหรับ .NET กำหนดเป้าหมาย�
 ### คำถามที่ 5: ฉันจะค้นหาแหล่งข้อมูลเพิ่มเติมและการสนับสนุนสำหรับ Aspose.Note สำหรับ .NET ได้ที่ไหน
 
  A5: คุณสามารถสำรวจ[เอกสาร Aspose.Note](https://reference.aspose.com/note/net/) สำหรับการอ้างอิงและตัวอย่าง API โดยละเอียด นอกจากนี้ คุณสามารถขอความช่วยเหลือจากชุมชน Aspose ได้ที่[ฟอรั่ม Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

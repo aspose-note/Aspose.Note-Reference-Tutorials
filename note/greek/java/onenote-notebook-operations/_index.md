@@ -40,10 +40,6 @@ url: /el/java/onenote-notebook-operations/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκπαίδευση Σημειωματάριου OneNote Aspose.Note
 
 ## Εισαγωγή
@@ -166,10 +162,3 @@ A: Κάθε συνδεδεμένο μάθημα περιέχει ένα πλήρ
 - [Πώς να Διαβάσετε OneNote - Ανάγνωση Εμπλουτισμένου Κειμένου από Σημειωματάριο OneNote - Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Δημιουργία Προστατευμένου με Κωδικό OneNote – Φόρτωση & Μετατροπή (Java)](/note/java/onenote-document-loading/)
 - [Πώς να Προσθέσετε Παιδικό Κόμβο σε Σημειωματάριο OneNote - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

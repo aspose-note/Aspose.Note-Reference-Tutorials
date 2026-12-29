@@ -7,10 +7,6 @@ weight: 20
 url: /es/net/notebook-operations/load-notebook-files-with-load-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cargue archivos de Notebook con opciones de carga en Aspose Note .NET
 
 ## Introducción
@@ -100,9 +96,3 @@ R2: Sí, puede aprovechar una prueba gratuita de Aspose.Note para .NET desde[aqu
 ### P5: ¿Dónde puedo buscar ayuda si encuentro algún problema o tengo consultas relacionadas con Aspose.Note para .NET?
 
  R5: Puedes visitar el foro Aspose.Note[aquí](https://forum.aspose.com/c/note/28) para buscar apoyo, hacer preguntas e interactuar con otros desarrolladores y expertos.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 26
 url: /nl/net/notebook-operations/write-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schrijf met een wachtwoord beveiligde documenten in Aspose Note .NET
 
 ## Invoering
@@ -96,9 +92,3 @@ A4: Ja, Aspose.Note voor .NET gebruikt sterke encryptie-algoritmen om de inhoud 
 ### V5: Is er technische ondersteuning beschikbaar voor Aspose.Note voor .NET?
 
  A5: Ja, technische ondersteuning is beschikbaar via de[Aspose.Note-forum](https://forum.aspose.com/c/note/28), waar u hulp en begeleiding kunt krijgen van experts.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

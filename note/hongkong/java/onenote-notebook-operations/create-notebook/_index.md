@@ -61,10 +61,6 @@ url: /zh-hant/java/onenote-notebook-operations/create-notebook/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何建立 OneNote 筆記本 – how to create onenote
 
 ## 介紹
@@ -175,16 +171,8 @@ Aspose.Note 免除 COM 互操作或 Office 安裝的需求，可在任何支援 
 **測試環境：** Aspose.Note for Java 26.4  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [建立 Notebook 物件並使用選項載入 OneNote 檔案 - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [如何在 OneNote 筆記本中新增子節點 - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
 - [將 onenote 轉換為 pdf – 使用 Aspose.Note 將筆記本轉為 PDF](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

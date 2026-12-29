@@ -16,10 +16,6 @@ url: /cs/net/images/get-info-of-images/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování metadat obrázku pomocí Aspose.Note pro .NET
 
 V tomto praktickém tutoriálu se naučíte **jak extrahovat metadata obrázku** – včetně šířky, výšky, původní velikosti, názvu souboru a času úpravy – z souborů Microsoft OneNote pomocí knihovny Aspose.Note pro C#. Ať už potřebujete zobrazovat miniatury obrázků, ověřovat velikosti obrázků nebo vytvářet katalog vložených aktiv, programové získávání těchto informací vám ušetří nespočet ručních kroků.
@@ -125,10 +121,3 @@ A: Navštivte fórum Aspose.Note [zde](https://forum.aspose.com/c/note/28) pro t
 **Poslední aktualizace:** 2026-04-09  
 **Testováno s:** Aspose.Note 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

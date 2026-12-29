@@ -7,10 +7,6 @@ weight: 17
 url: /ja/net/text-manipulation/extract-text-from-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note のページからテキストを抽出する
 
 ## 導入
@@ -67,9 +63,3 @@ A: try-catch ブロックを使用してエラー処理メカニズムを実装�
 A: はい、Aspose.Note は包括的な編集機能を提供しており、テキスト抽出後にドキュメントを変更して保存できます。
 ### Q: 追加のサポートや援助はどこに求めればよいですか?
  A: にアクセスしてください。[Aspose.Note フォーラム](https://forum.aspose.com/c/note/28)コミュニティ主導のサポートとディスカッションのために。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

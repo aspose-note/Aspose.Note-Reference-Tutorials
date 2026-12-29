@@ -14,10 +14,6 @@ url: /fr/java/onenote-notebook-operations/save-notebook-to-stream/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un carnet OneNote dans un flux avec Aspose.Note
 
 Dans ce tutoriel, vous apprendrez **comment enregistrer OneNote dans un flux** en utilisant l'API Java d'Aspose.Note. À la fin du guide, vous serez capable d'exporter un carnet OneNote complet, de gérer ses documents enfants, et de diriger le flux d'octets résultant vers n'importe quel processus en aval — que ce soit un stockage cloud, un service web ou un autre produit Aspose.
@@ -135,10 +131,3 @@ Le flux que vous générez peut être injecté directement dans d'autres produit
 **Dernière mise à jour :** 2026-04-24  
 **Testé avec :** Aspose.Note for Java 24.12  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

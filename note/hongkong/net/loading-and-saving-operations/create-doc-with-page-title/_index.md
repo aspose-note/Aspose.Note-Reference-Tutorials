@@ -66,10 +66,6 @@ url: /zh-hant/net/loading-and-saving-operations/create-doc-with-page-title/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 OneNote 文件中使用 Aspose.Note 設定頁面標題
 
 ## 介紹
@@ -222,9 +218,3 @@ doc.Save(dataDir);
 - [變更 Aspose.Note 頁面標題樣式](/note/net/text-manipulation/change-page-title-style/)
 - [使用 Microsoft 樣式在 Aspose.Note 中建立標題](/note/net/text-manipulation/create-title-ms-style/)
 - [設定 Aspose.Note 預設段落樣式](/note/net/text-manipulation/set-default-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

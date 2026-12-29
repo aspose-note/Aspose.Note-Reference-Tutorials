@@ -14,10 +14,6 @@ url: /es/java/onenote-page-manipulation/conflict-page-manipulation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrategia de Resolución de Conflictos para Páginas de OneNote – Aspose.Note
 
 ## Introducción
@@ -157,10 +153,3 @@ R: No. Cambiar la bandera de conflicto solo influye en cómo se trata la página
 **Última actualización:** 2026-04-30  
 **Probado con:** Aspose.Note para Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

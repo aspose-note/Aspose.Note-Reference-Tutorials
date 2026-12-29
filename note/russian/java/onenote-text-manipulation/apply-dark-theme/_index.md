@@ -10,10 +10,6 @@ url: /ru/java/onenote-text-manipulation/apply-dark-theme/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применить тёмную тему к тексту в OneNote — Aspose.Note
 
 ## Introduction
@@ -132,13 +128,6 @@ doc.save(Paths.get(dataDir, "AsposeDarkTheme.pdf").toString());
 
 ## Conclusion
 Следуя этому пошаговому руководству, вы сможете без усилий **convert OneNote to PDF** с профессиональной тёмной темой, изменить цвет текста и управлять фоном страниц — всё с помощью Aspose.Note for Java. Эта техника не только улучшает визуальную привлекательность, но и готовит ваши заметки к безопасному, удобному распространению.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

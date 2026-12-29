@@ -50,10 +50,6 @@ url: /cs/java/onenote-document-saving/use-splitting-algorithm-method/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export OneNote do PDF s algoritmem rozdělení Aspose.Note
 
 ## Úvod
@@ -184,11 +180,3 @@ A: Můžete požádat o [dočasnou licenci](https://purchase.aspose.com/temporar
 - [Převést OneNote do PDF pomocí nastavení stránky s Aspose.Note pro Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Jak exportovat OneNote do PDF s Aspose.Note – Průvodce optimalizací výkonu](/note/java/onenote-performance-optimization/)
 - [převod onenote do pdf s možnostmi – Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

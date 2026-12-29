@@ -7,10 +7,6 @@ weight: 13
 url: /sv/net/note-manipulation/extract-page-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera sidinformation med Aspose.Note för .NET
 
 ## Introduktion
@@ -109,9 +105,3 @@ S4: Ja, du kan extrahera, ändra och lägga till bilagor med Aspose.Note för .N
 ### F5: Var kan jag hitta mer support och resurser för Aspose.Note för .NET?
 
  S5: Du kan besöka Aspose.Note for .NET-forumet[här](https://forum.aspose.com/c/note/28) för all hjälp eller frågor du kan ha.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

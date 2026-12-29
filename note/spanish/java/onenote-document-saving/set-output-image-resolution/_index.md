@@ -76,10 +76,6 @@ url: /es/java/onenote-document-saving/set-output-image-resolution/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo aumentar DPI en la exportación de imágenes de OneNote con Aspose.Note
 
 ## Introducción
@@ -192,12 +188,6 @@ Al seguir estos pasos ahora sabes **cómo aumentar DPI** y, efectivamente, **aum
 **Probado con:** Aspose.Note for Java 27.5 (última versión al momento de escribir)  
 **Autor:** Aspose  
 
-
-
-
-
-
-
 ```java
 doc.save(dataDir + "SetOutputImageResolution_out.jpeg", imageSaveOptions);
 ```
@@ -207,11 +197,3 @@ doc.save(dataDir + "SetOutputImageResolution_out.jpeg", imageSaveOptions);
 - [Cómo renderizar una imagen de página OneNote (JPEG) usando Save Format con Aspose.Note para Java](/note/java/onenote-document-saving/save-to-jpeg-image-using-save-format/)
 - [Convertir OneNote a TIFF con compresión JPEG usando Aspose.Note para Java](/note/java/onenote-document-saving/save-to-tiff-image-using-image-save-options/)
 - [Exportar página OneNote a imagen usando Java](/note/java/onenote-document-loading/convert-page-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

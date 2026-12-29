@@ -37,10 +37,6 @@ url: /vi/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhập PDF vào OneNote với Aspose.Note
 
 Chào mừng bạn đến với trung tâm hướng dẫn Aspose.Note, nơi chúng tôi chỉ cho bạn **cách nhập PDF vào OneNote** và tận dụng tối đa bộ tính năng phong phú của OneNote. Dù bạn đang xây dựng một ứng dụng .NET desktop hay một dịch vụ web Java, các hướng dẫn từng bước này sẽ giúp bạn tối ưu hoá quy trình xử lý tài liệu, từ cấp phép và xử lý hình ảnh đến in tài liệu OneNote và quản lý thẻ. Khi hoàn thành hướng dẫn này, bạn sẽ biết chính xác cách đưa PDF vào OneNote, tạo siêu liên kết, xây dựng bảng và thậm chí tích hợp nhiệm vụ Outlook — tất cả mà không rời khỏi môi trường phát triển của mình.
@@ -87,9 +83,8 @@ Phương thức `ImportPdf` cung cấp cách đơn giản để đưa PDF vào O
 - **Outlook task integration onenote:** Chuyển các mục đã gắn thẻ thành nhiệm vụ Outlook để theo dõi.
 
 ## Aspose.Note cho .NET Tutorials
-{{% alert color="primary" %}}
-Bắt đầu một hành trình biến đổi với Aspose.Note cho .NET, nơi các hướng dẫn toàn diện tái định nghĩa cách bạn thao tác tài liệu OneNote. Từ các chi tiết cấp phép đến sự xuất sắc trong xử lý hình ảnh, khám phá các hướng dẫn từng bước giúp nâng cao ứng dụng .NET của bạn. Nâng cao kỹ năng trong việc đính kèm, siêu liên kết và xử lý văn bản, khai thác tối đa tiềm năng của Aspose.Note cho phát triển tài liệu liền mạch. Giải phóng sức mạnh của việc tạo bảng chính xác, nhập PDF hiệu quả và quản lý thẻ tinh tế. In các sáng tạo OneNote của bạn với các tùy chọn tùy chỉnh, và dễ dàng thực hiện tải, lưu và các thao tác sổ ghi chú. Với Aspose.Note, cách mạng hoá trải nghiệm thao tác tài liệu của bạn, từng hướng dẫn một.
-{{% /alert %}}
+> [!NOTE]
+> Bắt đầu một hành trình biến đổi với Aspose.Note cho .NET, nơi các hướng dẫn toàn diện tái định nghĩa cách bạn thao tác tài liệu OneNote. Từ các chi tiết cấp phép đến sự xuất sắc trong xử lý hình ảnh, khám phá các hướng dẫn từng bước giúp nâng cao ứng dụng .NET của bạn. Nâng cao kỹ năng trong việc đính kèm, siêu liên kết và xử lý văn bản, khai thác tối đa tiềm năng của Aspose.Note cho phát triển tài liệu liền mạch. Giải phóng sức mạnh của việc tạo bảng chính xác, nhập PDF hiệu quả và quản lý thẻ tinh tế. In các sáng tạo OneNote của bạn với các tùy chọn tùy chỉnh, và dễ dàng thực hiện tải, lưu và các thao tác sổ ghi chú. Với Aspose.Note, cách mạng hoá trải nghiệm thao tác tài liệu của bạn, từng hướng dẫn một.
 
 These are links to some useful resources:
  
@@ -107,9 +102,8 @@ These are links to some useful resources:
 - [Text Manipulation](./net/text-manipulation/)
 
 ## Aspose.Note cho Java Tutorials
-{{% alert color="primary" %}}
-Bắt đầu một hành trình biến đổi với các hướng dẫn Aspose.Note cho Java, được thiết kế để nâng cao trải nghiệm OneNote của bạn và tối ưu hoá phát triển Java. Đắm mình trong các hướng dẫn toàn diện bao gồm tích hợp Java, thao tác tài liệu, siêu liên kết, hình ảnh, cấp phép, tối ưu hiệu năng, lưu tài liệu, thao tác sổ ghi chú, thao tác trang, in ấn, kiểu dáng, thao tác bảng, thao tác thẻ, xử lý văn bản và tích hợp Outlook. Giải phóng toàn bộ tiềm năng của Aspose.Note, nâng cao khả năng xử lý tài liệu và làm chủ nghệ thuật phát triển Java hiệu quả.
-{{% /alert %}}
+> [!NOTE]
+> Bắt đầu một hành trình biến đổi với các hướng dẫn Aspose.Note cho Java, được thiết kế để nâng cao trải nghiệm OneNote của bạn và tối ưu hoá phát triển Java. Đắm mình trong các hướng dẫn toàn diện bao gồm tích hợp Java, thao tác tài liệu, siêu liên kết, hình ảnh, cấp phép, tối ưu hiệu năng, lưu tài liệu, thao tác sổ ghi chú, thao tác trang, in ấn, kiểu dáng, thao tác bảng, thao tác thẻ, xử lý văn bản và tích hợp Outlook. Giải phóng toàn bộ tiềm năng của Aspose.Note, nâng cao khả năng xử lý tài liệu và làm chủ nghệ thuật phát triển Java hiệu quả.
 
 These are links to some useful resources:
  
@@ -152,9 +146,3 @@ A: Xử lý PDF theo từng khối (ví dụ, một trang một lần) và giả
 **Last Updated:** 2026-06-30  
 **Tested With:** Aspose.Note 26.4 for .NET & Java  
 **Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

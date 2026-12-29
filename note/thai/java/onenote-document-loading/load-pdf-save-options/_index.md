@@ -67,10 +67,6 @@ url: /th/java/onenote-document-loading/load-pdf-save-options/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง OneNote เป็น PDF ด้วย Aspose.Note โดยใช้ PdfSaveOptions
 
 ## บทนำ
@@ -189,11 +185,3 @@ A: ฟอรั่มชุมชนของ Aspose เป็นสถานท
 - [แปลง OneNote เป็น PDF ด้วยการตั้งค่าหน้ากับ Aspose.Note สำหรับ Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [แปลง onenote เป็น pdf ด้วยตัวเลือก - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [ใช้ Aspose.Note สำหรับ Java เพื่อบันทึก OneNote เป็น PNG ด้วยตัวเลือก – แปลงสมุดบันทึกเป็นภาพ](/note/java/onenote-notebook-operations/convert-notebook-to-image-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

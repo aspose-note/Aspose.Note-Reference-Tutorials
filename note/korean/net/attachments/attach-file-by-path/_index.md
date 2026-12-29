@@ -13,10 +13,6 @@ url: /ko/net/attachments/attach-file-by-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note으로 OneNote 문서 만들기 및 파일 경로로 첨부
 
 ## 소개
@@ -179,10 +175,3 @@ A5: Aspose.Note 커뮤니티 포럼([here](https://forum.aspose.com/c/note/28))�
 **마지막 업데이트:** 2026-04-01  
 **테스트 환경:** Aspose.Note 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

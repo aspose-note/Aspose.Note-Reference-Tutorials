@@ -7,10 +7,6 @@ weight: 15
 url: /ar/net/notebook-operations/convert-to-pdf-flattened/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل دفاتر الملاحظات إلى PDF (مسطحة) في Aspose Note .NET
 
 ## مقدمة
@@ -97,9 +93,3 @@ A1: يقوم Aspose.Note بتسوية المحتوى، بما في ذلك الع
 ### س5: أين يمكنني الحصول على الدعم إذا واجهت أية مشكلات؟
 
  ج5: يمكنك طلب الدعم من مجتمع Aspose على[منتديات Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /ja/net/table-manipulation/extract-text-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note のテーブル行からテキストを抽出する
 
 ## 導入
@@ -104,9 +100,3 @@ A2: もちろん、Aspose.Note for .NET には、要件に応じて抽出され�
 ### Q5: 購入する前に Aspose.Note for .NET を試すことはできますか?
 
  A5: 確かに、から無料トライアルを利用できます。[リリースページ](https://releases.aspose.com/)その機能と機能を探索します。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

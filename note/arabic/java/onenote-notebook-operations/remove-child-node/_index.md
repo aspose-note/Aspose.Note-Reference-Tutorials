@@ -55,10 +55,6 @@ url: /ar/java/onenote-notebook-operations/remove-child-node/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java delete onenote page – إزالة عقدة فرعية في دفتر ملاحظات OneNote
 
 ## مقدمة
@@ -191,10 +187,6 @@ Aspose.Note يدعم **أكثر من 20 صيغة إدخال وإخراج** وي�
 - [الحصول على عدد صفحات OneNote باستخدام Aspose.Note for Java](/note/java/onenote-page-manipulation/get-page-count/)
 - [تحويل onenote إلى pdf – تحويل دفتر الملاحظات إلى PDF باستخدام Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 import java.io.IOException;
 
@@ -222,6 +214,3 @@ for (INotebookChildNode child : new List<>(notebook)) {
 dataDir = dataDir + "RemoveChildNodeFromOneNoteNotebook_out.onetoc2";
 notebook.save(dataDir);
 ```
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -47,10 +47,6 @@ url: /el/java/onenote-document-loading/load-onenote-document/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε αρχεία OneNote με Java χρησιμοποιώντας το Aspose.Note
 
 Σε αυτό το σεμινάριο θα μάθετε **πώς να φορτώνετε** έγγραφα OneNote σε μια εφαρμογή Java χρησιμοποιώντας το Aspose.Note. Είτε δημιουργείτε ένα εργαλείο μετεγκατάστασης, μια αλυσίδα ανάλυσης, είτε μια υπηρεσία εισαγωγής περιεχομένου, τα παρακάτω βήματα σας επιτρέπουν να διαβάζετε γρήγορα αρχεία `.one`, χωρίς να χρειάζεται να είναι εγκατεστημένο το Microsoft Office στον διακομιστή.
@@ -154,11 +150,3 @@ A: Ναι, παρέχετε τον κωδικό πρόσβασης στον κα
 - [Δημιουργία αντικειμένου Notebook Java – Φόρτωση αρχείου OneNote με επιλογές - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Φόρτωση κωδικοπροστατευμένων εγγράφων OneNote – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Αποθήκευση OneNote σε Stream με Aspose.Note – Οδηγός Java](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

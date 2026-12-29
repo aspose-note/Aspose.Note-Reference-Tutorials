@@ -15,10 +15,6 @@ url: /ko/java/onenote-notebook-operations/read-rich-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 텍스트 추출 onenote – Aspose.Note를 사용하여 OneNote 노트북에서 풍부한 텍스트 읽기
 
 ## 소개
@@ -134,10 +130,3 @@ A5: [Aspose.Note forum](https://forum.aspose.com/c/note/28)에서 지원 및 도
 **마지막 업데이트:** 2026-04-24  
 **테스트 환경:** Aspose.Note for Java 26.4  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

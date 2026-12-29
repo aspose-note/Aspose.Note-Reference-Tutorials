@@ -72,10 +72,6 @@ url: /vi/java/onenote-document-loading/distinguish-node-type/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải tệp OneNote và lấy loại nút trong Java
 
 ## Giới thiệu
@@ -194,11 +190,3 @@ A: Có, bạn có thể khám phá các tính năng của Aspose.Note cho Java v
 - [Chuyển đổi OneNote sang Văn bản thuần – Trích xuất toàn bộ văn bản với Aspose.Note cho Java](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Chuyển đổi OneNote sang PDF bằng Cài đặt Trang với Aspose.Note cho Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Chuyển đổi OneNote sang Văn bản và Trích xuất Hình ảnh bằng Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

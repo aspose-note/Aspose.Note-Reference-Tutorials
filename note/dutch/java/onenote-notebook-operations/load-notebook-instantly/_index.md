@@ -11,10 +11,6 @@ url: /nl/java/onenote-notebook-operations/load-notebook-instantly/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbeter OneNote-prestaties – Direct laden van notitieboek met Aspose.Note voor Java
 
 ## Inleiding
@@ -125,10 +121,3 @@ A5: Je kunt een tijdelijke licentie aanvragen via de [pagina voor tijdelijke lic
 **Last Updated:** 2025-12-31  
 **Getest met:** Aspose.Note for Java 26.4 (latest)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

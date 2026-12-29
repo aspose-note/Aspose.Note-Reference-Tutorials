@@ -52,10 +52,6 @@ url: /hu/java/onenote-document-loading/check-document-encrypted/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ellenőrizze, hogy a OneNote dokumentum titkosított-e – Java  
 
 ## Bevezetés  
@@ -190,8 +186,6 @@ Ebben az útmutatóban bemutattuk, **hogyan ellenőrizhetjük a OneNote titkosí
 **Tesztelve a következővel:** Aspose.Note 26.4 for Java  
 **Szerző:** Aspose  
 
-
-
 ## Kapcsolódó oktatóanyagok
 
 - [OneNote dokumentum létrehozása – Jegyzetfüzet betöltése az Aspose.Note segítségével](/note/java/onenote-notebook-operations/loading-notebook/)
@@ -213,10 +207,3 @@ import java.io.FileInputStream;
 import java.io.IOException;
 import java.nio.file.Paths;
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

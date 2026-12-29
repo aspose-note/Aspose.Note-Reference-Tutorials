@@ -62,10 +62,6 @@ url: /ja/java/onenote-notebook-operations/create-notebook/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNoteノートブックの作成方法 – how to create onenote
 
 ## Introduction
@@ -174,16 +170,8 @@ A: このライブラリは Java 8 以降（Java 11、Java 17、その他�
 **Tested With:** Aspose.Note for Java 26.4  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [オプション付きでノートブックオブジェクトを作成し OneNote ファイルをロードする - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [OneNote ノートブックに子ノードを追加する方法 - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
 - [OneNote を PDF に変換 – Aspose.Note でノートブックを PDF に変換](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

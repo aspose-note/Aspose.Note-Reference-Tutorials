@@ -67,10 +67,6 @@ url: /hu/java/onenote-document-loading/convert-page-to-png-image/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk OneNote oldalt PNG formátumba Java-val az Aspose.Note segítségével
 
 Ebben az oktatóanyagban megtanulja, **hogyan exportáljunk OneNote oldalt** PNG képként az Aspose.Note for Java könyvtár használatával. A OneNote oldalak exportálása gyakori igény, amikor a jegyzeteket a OneNote ökoszisztémáján kívül kell megosztani, jelentésekbe beágyazni, vagy képfeldolgozó algoritmusokat futtatni. Kitérünk a környezet beállítására, egy .one fájl betöltésére, egy adott oldal kiválasztására, a képbeállítások konfigurálására, és végül egy nagy felbontású PNG fájl mentésére.
@@ -189,11 +185,3 @@ A7: Igen, használja a `opts.setResolution(int dpi)`‑t a `save` hívása előt
 - [OneNote exportálása BMP képként az Aspose.Note for Java Image Save Options használatával](/note/java/onenote-document-saving/save-to-bmp-image-using-image-save-options/)
 - [OneNote oldalak exportálása – Specifikus oldaltartomány konvertálása PDF‑be Java-val](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [Tanulja meg a JPEG DPI növelését – Kimeneti kép felbontás beállítása OneNote-ban az Aspose.Note segítségével](/note/java/onenote-document-saving/set-output-image-resolution/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

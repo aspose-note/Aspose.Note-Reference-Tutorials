@@ -7,10 +7,6 @@ weight: 16
 url: /sv/net/tag-management/reporting-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rapportering med Taggar i Aspose.Note
 
 ## Introduktion
@@ -139,9 +135,3 @@ S2: Ja, du kan få tillgång till en gratis provversion av Aspose.Note för .NET
 ## F5: Kan jag anpassa rapporteringskriterierna i Aspose.Note för .NET?
 
 S5: Ja, du kan skräddarsy rapporteringskriterierna efter dina specifika krav med hjälp av de medföljande API:erna och exemplen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/notebook-operations/add-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة العقد التابعة في Aspose Note .NET
 
 ## مقدمة
@@ -95,9 +91,3 @@ notebook.Save(dataDir);
 ### س5: هل يأتي Aspose.Note for .NET مزودًا بالوثائق؟
 
  ج5: نعم، يمكنك العثور على وثائق مفصلة[هنا](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

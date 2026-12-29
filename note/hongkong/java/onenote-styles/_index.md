@@ -39,10 +39,6 @@ url: /zh-hant/java/onenote-styles/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note for Java 自訂 OneNote 樣式
 
 在本教學中，您將學習 **如何自訂 OneNote** 記錄。我們將示範變更字型顏色、調整字型大小、套用底色標記，以及設定預設段落樣式，讓您的筆記本呈現完全符合需求的外觀。無論是開發筆記應用程式或自動化報告產生，這些技巧都能讓您對 OneNote 內容進行細緻的控制。
@@ -162,8 +158,3 @@ A: Aspose.Note 可處理含數千頁的筆記本；記憶體使用量保持在 2
 - [設定 OneNote 預設段落樣式 - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [變更 OneNote 文字樣式 - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [在建立 OneNote 文件時設定段落樣式 - Aspose.Note](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

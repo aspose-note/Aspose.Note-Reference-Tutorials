@@ -14,10 +14,6 @@ url: /ru/java/onenote-notebook-operations/save-notebook-to-stream/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить блокнот OneNote в поток с Aspose.Note
 
 В этом руководстве вы узнаете, **как сохранить OneNote в поток** с помощью Aspose.Note Java API. К концу руководства вы сможете экспортировать весь блокнот OneNote, обрабатывать его дочерние документы и передавать полученный байтовый поток в любой последующий процесс — будь то облачное хранилище, веб‑служба или другой продукт Aspose.
@@ -135,10 +131,3 @@ if (notebook.getCount() > 0) {
 **Последнее обновление:** 2026-04-24  
 **Тестировано с:** Aspose.Note for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

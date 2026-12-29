@@ -7,10 +7,6 @@ weight: 15
 url: /nl/net/note-manipulation/modify-page-history/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wijzig de paginageschiedenis in Aspose.Note
 
 ## Invoering
@@ -100,10 +96,3 @@ A4: Ja, ontwikkelaars kunnen hulp en begeleiding zoeken op het Aspose-ondersteun
 ### V5: Kan ik Aspose.Note voor .NET uitproberen voordat ik een aankoop doe?
 
 A5: Absoluut, ontwikkelaars kunnen gebruik maken van een gratis proefversie van Aspose.Note voor .NET om de functies en geschiktheid ervan voor hun projecten te evalueren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

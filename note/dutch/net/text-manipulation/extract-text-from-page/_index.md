@@ -7,10 +7,6 @@ weight: 17
 url: /nl/net/text-manipulation/extract-text-from-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraheer tekst van een pagina in Aspose.Note
 
 ## Invoering
@@ -67,9 +63,3 @@ A: Implementeer mechanismen voor foutafhandeling met behulp van try-catch-blokke
 A: Ja, Aspose.Note biedt uitgebreide bewerkingsmogelijkheden, waardoor u het document na tekstextractie kunt wijzigen en opslaan.
 ### Vraag: Waar kan ik aanvullende ondersteuning of hulp zoeken?
  A: Bezoek de[Aspose.Note-forum](https://forum.aspose.com/c/note/28) voor gemeenschapsgerichte ondersteuning en discussies.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

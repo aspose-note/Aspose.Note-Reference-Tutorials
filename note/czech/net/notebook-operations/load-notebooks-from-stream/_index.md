@@ -7,10 +7,6 @@ weight: 19
 url: /cs/net/notebook-operations/load-notebooks-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtěte notebooky ze streamu v Aspose Note .NET
 
 ## Úvod
@@ -98,9 +94,3 @@ Odpověď 1: Ano, Aspose.Note pro .NET podporuje různé verze souborů OneNote,
 ### Q5: Existuje možnost dočasného licencování?
 
  A5: Ano, můžete získat dočasnou licenci od[tady](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

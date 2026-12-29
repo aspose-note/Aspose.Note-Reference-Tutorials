@@ -73,10 +73,6 @@ url: /tr/java/onenote-document-loading/distinguish-node-type/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da OneNote dosyalarını nasıl yükleyip düğüm tipini alabilirsiniz
 
 ## Giriş
@@ -198,10 +194,3 @@ A: Evet, Aspose.Note for Java özelliklerini [Aspose free trial download](https:
 - [OneNote'u Düz Metne Dönüştür – Aspose.Note for Java ile Tüm Metni Çıkar](/note/java/onenote-text-manipulation/extract-all-text/)
 - [OneNote'u PDF'ye Dönüştür – Sayfa Ayarlarıyla Aspose.Note for Java Kullanarak](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [OneNote'u Metne Dönüştür ve Belge Ziyaretçisi ile Görselleri Çıkar - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

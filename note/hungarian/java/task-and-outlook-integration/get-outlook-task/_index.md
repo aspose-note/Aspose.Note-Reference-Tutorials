@@ -14,10 +14,6 @@ url: /hu/java/task-and-outlook-integration/get-outlook-task/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Outlook feladat lekérése a OneNote-ban - Aspose.Note
 
 ## Bevezetés
@@ -132,10 +128,3 @@ Congratulations! You’ve learned **how to extract tasks** from Outlook in OneNo
 **Utolsó frissítés:** 2026-04-01  
 **Tesztelve:** Aspose.Note for Java 24.12 (latest at time of writing)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 31
 url: /hi/net/loading-and-saving-operations/user-saving-callbacks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note में उपयोगकर्ता-सेविंग कॉलबैक
 
 ## परिचय
@@ -124,9 +120,3 @@ A3: आप होने वाली किसी भी त्रुटि य�
 ### Q5: क्या मैं उपयोगकर्ता इनपुट या अन्य स्थितियों के आधार पर बचत व्यवहार को गतिशील रूप से बदल सकता हूँ?
 
 A5: हाँ, आप विभिन्न कारकों के आधार पर बचत व्यवहार को गतिशील रूप से समायोजित करने के लिए कॉलबैक विधियों के भीतर सशर्त तर्क को शामिल कर सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

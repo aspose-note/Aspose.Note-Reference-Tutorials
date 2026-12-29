@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้สัญลักษณ์แสดงหัวข้อย่อยกับข้อความใน Aspose.Note
 
 ## การแนะนำ
@@ -92,9 +88,3 @@ Aspose.Note รองรับ Microsoft OneNote เวอร์ชันต่�
  ใช่ คุณสามารถดาวน์โหลดรุ่นทดลองใช้ฟรีได้[ที่นี่](https://releases.aspose.com/).
 ### ฉันจะหาการสนับสนุนและแหล่งข้อมูลเพิ่มเติมได้จากที่ไหน?
  คุณสามารถเยี่ยมชมฟอรัมชุมชน Aspose.Note[ที่นี่](https://forum.aspose.com/c/note/28) สำหรับการสนับสนุนและการอภิปราย
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

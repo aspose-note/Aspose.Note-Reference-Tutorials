@@ -16,10 +16,6 @@ url: /it/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incorporare un collegamento ipertestuale in OneNote con Aspose.Note per .NET
 
 ## Introduzione
@@ -137,10 +133,3 @@ Crea documenti visivamente accattivanti con Aspose.Note per .NET! Esplora tutori
 Diventa un esperto di Aspose.Note con la gestione dei tag. Aggiungi immagini, tabelle, nodi di testo e genera note di riunione. Recupera i dettagli dei tag e migliora la manipolazione dei documenti.
 ### [Manipolazione del testo](./text-manipulation/)
 Trasforma i tuoi documenti OneNote con Aspose.Note per .NET! Impara le tecniche di manipolazione del testo, dall'applicazione di elenchi puntati e numerazione al cambiamento degli stili.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

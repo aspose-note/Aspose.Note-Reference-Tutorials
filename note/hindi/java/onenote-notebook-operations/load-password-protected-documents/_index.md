@@ -13,10 +13,6 @@ url: /hi/java/onenote-notebook-operations/load-password-protected-documents/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पासवर्ड संरक्षित OneNote दस्तावेज़ लोड करें
 
 इस ट्यूटोरियल में आप Aspose.Note for Java के साथ प्रोग्रामेटिकली **पासवर्ड संरक्षित onenote** फ़ाइलों को लोड करने का तरीका जानेंगे। चाहे आप माइग्रेशन टूल, रिपोर्टिंग इंजन, या सुरक्षित दस्तावेज़ व्यूअर बना रहे हों, एन्क्रिप्टेड OneNote सेक्शन को खोलने से आप डेटा को गोपनीय रख सकते हैं जबकि नोटबुक की सामग्री तक पूरी पहुंच प्राप्त कर सकते हैं।
@@ -110,10 +106,3 @@ notebook.loadChildDocument(dataDir + "Locked Pass2.one", documentLoadOptions2);
 **अंतिम अपडेट:** 2026-04-24  
 **परीक्षण किया गया:** Aspose.Note 26.4 for Java  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

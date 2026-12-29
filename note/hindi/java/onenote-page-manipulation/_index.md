@@ -51,10 +51,6 @@ url: /hi/java/onenote-page-manipulation/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote पेज हेरफेर
 
 ## परिचय
@@ -153,15 +149,8 @@ Aspose.Note for Java का उपयोग करके OneNote दस्ता
 **Tested With:** Aspose.Note for Java (latest)  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [Conflict Resolution Strategy for OneNote Pages – Aspose.Note](/note/java/onenote-page-manipulation/conflict-page-manipulation/)
 - [Change OneNote Page Background – Aspose.Note for Java](/note/java/onenote-page-manipulation/set-page-background-color/)
 - [Aspose Java Tutorial - Get Information about Pages in OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

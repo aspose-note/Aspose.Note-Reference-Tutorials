@@ -53,10 +53,6 @@ url: /zh-hant/java/onenote-document-saving/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在使用 Aspose.Note 保存 OneNote 時設定影像解析度
 
 ## 介紹
@@ -244,10 +240,3 @@ A: 該函式庫的串流 API 結合 `ImageSaveOptions` 與 Splitting Algorithm�
 - [如何在 Java 中使用 Aspose.Note 匯出 OneNote 頁面為 PNG 影像](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [如何在保存 OneNote 為二值影像時調整閾值](/note/java/onenote-document-saving/save-to-binary-image-using-fixed-threshold/)
 - [如何將 OneNote 保存至串流 – Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

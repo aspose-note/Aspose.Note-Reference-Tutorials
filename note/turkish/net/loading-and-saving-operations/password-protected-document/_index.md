@@ -64,10 +64,6 @@ url: /tr/net/loading-and-saving-operations/password-protected-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şifre korumalı belgeyi Aspose.Note ile nasıl yüklenir
 
 Bu öğreticide Aspose.Note for .NET kullanarak **şifre korumalı belge** dosyalarını nasıl yükleyeceğinizi öğreneceksiniz. Şifre koruması ekstra bir güvenlik katmanı ekler ve Aspose.Note, şifreyi kodunuzda ifşa etmeden bu dosyaları açmak için basit bir API sağlar.
@@ -167,11 +163,3 @@ Aspose.Note for .NET'te şifre korumalı belgeleri işlemek, sağlanan işlevsel
 - [Aspose Note .NET'te Şifre Koruması Olan Belgeler Oluşturma](/note/net/notebook-operations/create-password-protected-documents/)
 - [Aspose Note .NET'te Şifre Koruması Olan Belgeler Yazma](/note/net/notebook-operations/write-password-protected-documents/)
 - [Aspose Note .NET'te Yükleme Seçenekleriyle Defter Dosyalarını Yükleme](/note/net/notebook-operations/load-notebook-files-with-load-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

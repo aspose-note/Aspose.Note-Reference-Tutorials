@@ -47,10 +47,6 @@ url: /id/java/onenote-document-loading/get-file-format-info/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mendeteksi format OneNote dengan Aspose.Note untuk Java
 
 ## Pendahuluan
@@ -168,11 +164,3 @@ A: Ya, Anda dapat membuka file yang dilindungi dengan menyediakan kata sandi saa
 - [Muat File OneNote dengan Java: Gunakan Aspose.Note untuk Memuat Dokumen OneNote](/note/java/onenote-document-loading/load-onenote-document/)
 - [Dapatkan Jumlah Halaman OneNote dengan Aspose.Note untuk Java](/note/java/onenote-page-manipulation/get-page-count/)
 - [Tutorial Java Aspose - Dapatkan Informasi tentang Halaman di OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

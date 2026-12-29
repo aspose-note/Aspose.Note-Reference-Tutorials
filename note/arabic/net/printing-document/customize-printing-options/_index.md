@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/printing-document/customize-printing-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص الطباعة باستخدام خيارات الطباعة Aspose.Note
 
 ## مقدمة
@@ -101,9 +97,3 @@ document.Print(new PrintOptions()
 ### س5: هل يمكنني أتمتة مهام الطباعة باستخدام Aspose.Note؟
 
 ج5: نعم، يسمح Aspose.Note للمطورين بأتمتة مهام الطباعة من خلال دمج خيارات الطباعة في تطبيقات .NET الخاصة بهم.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /nl/java/onenote-java-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote Java-integratie
 
 ## Introductie
@@ -135,9 +131,3 @@ A: Nee, Aspose.Note werkt onafhankelijk van de OneNote‑applicatie; het leest e
 - [OneNote-notebook maken – Operaties met Aspose.Note voor Java](/note/java/onenote-notebook-operations/)
 - [Hoe Aspose te gebruiken om OneNote-documenten op te halen - Aspose.Note](/note/java/onenote-notebook-operations/retrieve-documents-from-onenote-notebook/)
 - [Hoe OneNote-documenten op te slaan met Aspose.Note voor Java](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

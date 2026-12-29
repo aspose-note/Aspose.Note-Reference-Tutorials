@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/notebook-operations/add-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη θυγατρικών κόμβων στο Aspose Note .NET
 
 ## Εισαγωγή
@@ -95,9 +91,3 @@ notebook.Save(dataDir);
 ### Ε5: Το Aspose.Note για .NET συνοδεύεται από τεκμηρίωση;
 
  A5: Ναι, μπορείτε να βρείτε λεπτομερή τεκμηρίωση[εδώ](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /th/net/loading-and-saving-operations/password-protected-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลดเอกสารที่ป้องกันด้วยรหัสผ่านใน Aspose.Note
 
 ## คำตอบอย่างรวดเร็ว
@@ -165,11 +161,3 @@ Handling password‑protected documents in Aspose.Note for .NET is straightforwa
 - [สร้างเอกสารที่ป้องกันด้วยรหัสผ่านใน Aspose Note .NET](/note/net/notebook-operations/create-password-protected-documents/)
 - [เขียนเอกสารที่ป้องกันด้วยรหัสผ่านใน Aspose Note .NET](/note/net/notebook-operations/write-password-protected-documents/)
 - [โหลดไฟล์ Notebook ด้วย Load Options ใน Aspose Note .NET](/note/net/notebook-operations/load-notebook-files-with-load-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

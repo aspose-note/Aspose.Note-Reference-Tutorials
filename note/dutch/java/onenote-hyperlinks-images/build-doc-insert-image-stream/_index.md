@@ -10,10 +10,6 @@ url: /nl/java/onenote-hyperlinks-images/build-doc-insert-image-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je onenote document java – Document bouwen en afbeelding invoegen met stream
 
 ## Introductie
@@ -214,10 +210,3 @@ A5: Ja, je kunt een gratis proefversie downloaden van de Aspose‑releasepagina 
 **Laatst bijgewerkt:** 2025-12-21  
 **Getest met:** Aspose.Note for Java 26.4 (latest at time of writing)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

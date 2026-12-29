@@ -15,10 +15,6 @@ url: /fr/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer un hyperlien dans OneNote avec Aspose.Note pour .NET
 
 ## Introduction
@@ -148,10 +144,3 @@ Create visually appealing documents with Aspose.Note for .NET! Explore tutorials
 Master Aspose.Note with tag management. Add images, tables, text nodes, and generate meeting notes. Retrieve tag details and enhance document manipulation.
 ### [Manipulation de texte](./text-manipulation/)
 Transform your OneNote documents with Aspose.Note for .NET! Learn text manipulation techniques, from applying bullets and numbering to changing styles.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

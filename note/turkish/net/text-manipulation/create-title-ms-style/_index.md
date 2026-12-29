@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/text-manipulation/create-title-ms-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta MS Style ile Başlık Oluşturun
 
 ## giriiş
@@ -86,9 +82,3 @@ Aspose.Note for .NET API'sini kullanarak çeşitli öğeler ekleyerek sayfayı k
 Belge oluşturma işlemi sırasında oluşabilecek olası hataları yakalamak ve işlemek için C#'taki istisna işleme mekanizmalarından yararlanın.
 ### Aspose.Note for .NET için daha fazla örnek ve belgeyi nerede bulabilirim?
  Bakın[.NET belgeleri için Aspose.Note](https://reference.aspose.com/note/net/)ayrıntılı örnekler ve kapsamlı belgeler için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

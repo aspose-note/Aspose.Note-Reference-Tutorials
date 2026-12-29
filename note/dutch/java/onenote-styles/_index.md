@@ -41,10 +41,6 @@ url: /nl/java/onenote-styles/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OneNote-stijlen aan te passen met Aspose.Note voor Java
 
 In deze tutorial ontdek je **hoe je OneNote** notities programmatisch kunt aanpassen met Aspose.Note voor Java. We lopen door het wijzigen van de letterkleur, het aanpassen van de lettergrootte, het toepassen van markeringen, en het instellen van een standaard alinea‑stijl zodat je notitieblokken er precies uitzien zoals je wilt. Of je nu een notitie‑app bouwt of rapportgeneratie automatiseert, deze technieken geven je fijnmazige controle over OneNote‑inhoud.
@@ -167,8 +163,3 @@ Je hebt nu een volledige, productie‑klare gids over **hoe je OneNote** kunt aa
 - [Standaard alinea‑stijl instellen in OneNote - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
 - [Tekststijl wijzigen in OneNote - Aspose.Note](/note/java/onenote-styles/change-text-style/)
 - [Alinea‑stijl instellen bij het maken van OneNote‑document in Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -48,10 +48,6 @@ url: /ko/java/onenote-tag-operations/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote에 태그 추가 – 태그가 지정된 OneNote 문서 만들기
 
 ## 소개
@@ -160,15 +156,8 @@ A: 노드의 태그 컬렉션을 가져와 원하지 않는 태그를 제거하�
 **테스트 환경:** Aspose.Note for Java (latest)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [OneNote에 태그 추가 - Aspose.Note](/note/java/onenote-tag-operations/add-tag/)
 - [OneNote에 태그가 있는 텍스트 노드 추가 - Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Aspose.Note – Java를 사용하여 OneNote 이미지에 태그 추가](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

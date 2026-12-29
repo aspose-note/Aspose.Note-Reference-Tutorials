@@ -14,10 +14,6 @@ url: /fr/java/onenote-notebook-operations/load-password-protected-documents/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger les documents OneNote protégés par mot de passe
 
 Dans ce tutoriel, vous découvrirez **comment charger des fichiers OneNote protégés par mot de passe** de manière programmatique avec Aspose.Note for Java. Que vous construisiez un outil de migration, un moteur de rapports ou un visualiseur de documents sécurisé, pouvoir ouvrir des sections OneNote chiffrées vous permet de garder les données confidentielles tout en ayant un accès complet au contenu du bloc‑notes.
@@ -108,10 +104,3 @@ En suivant les étapes ci‑dessus, vous disposez désormais d’une base solide
 **Dernière mise à jour :** 2026-04-24  
 **Testé avec :** Aspose.Note 26.4 pour Java  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

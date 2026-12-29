@@ -15,10 +15,6 @@ url: /id/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyisipkan Hyperlink di OneNote dengan Aspose.Note untuk .NET
 
 ## Pendahuluan
@@ -147,10 +143,3 @@ Kuasai Aspose.Note dengan manajemen tag. Tambahkan gambar, tabel, node teks, dan
 
 ### [Manipulasi Teks](./text-manipulation/)
 Transformasikan dokumen OneNote Anda dengan Aspose.Note untuk .NET! Pelajari teknik manipulasi teks, mulai dari menerapkan bullet dan penomoran hingga mengubah gaya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

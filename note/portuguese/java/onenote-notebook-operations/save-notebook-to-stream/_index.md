@@ -14,10 +14,6 @@ url: /pt/java/onenote-notebook-operations/save-notebook-to-stream/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Salvar um Caderno OneNote em Stream com Aspose.Note
 
 Neste tutorial você aprenderá **como salvar OneNote em stream** usando a API Aspose.Note para Java. Ao final do guia, você será capaz de exportar um caderno OneNote completo, manipular seus documentos filhos e encaminhar o fluxo de bytes resultante para qualquer processo subsequente — seja armazenamento em nuvem, um serviço web ou outro produto Aspose.
@@ -135,10 +131,3 @@ A: Use `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));
 **Última atualização:** 2026-04-24  
 **Testado com:** Aspose.Note para Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ url: /cs/java/onenote-image-alternative-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Udělejte OneNote přístupný v Javě – Alternativní text obrázku
 
 ## Úvod
@@ -131,15 +127,8 @@ Naučte se přidávat alternativní text k obrázkům v dokumentech OneNote pomo
 **Testováno s:** Aspose.Note Java API (latest stable release)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvořit OneNote dokument s Aspose.Note pro Java – komplexní tutoriály](/note/java/)
 - [Jak uložit OneNote dokumenty s Aspose.Note pro Java](/note/java/onenote-document-saving/)
 - [Jak uložit OneNote jako PDF s Aspose.Note pro Java](/note/java/onenote-document-loading/load-save-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

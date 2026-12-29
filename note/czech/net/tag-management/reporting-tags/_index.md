@@ -7,10 +7,6 @@ weight: 16
 url: /cs/net/tag-management/reporting-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hlášení pomocí značek v Aspose.Note
 
 ## Úvod
@@ -139,9 +135,3 @@ A2: Ano, máte přístup k bezplatné zkušební verzi Aspose.Note pro .NET z[we
 ## Otázka 5: Mohu přizpůsobit kritéria vykazování v Aspose.Note pro .NET?
 
 Odpověď 5: Ano, pomocí poskytnutých rozhraní API a příkladů můžete přizpůsobit kritéria vykazování podle svých konkrétních požadavků.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /tr/java/onenote-document-saving/save-to-stream/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'u Stream'e Kaydetme – Aspose.Note
 
 ## Giriş
@@ -186,14 +182,8 @@ C: Evet, Aspose.Note dönüşüm sırasında resimleri, grafikleri ve diğer gö
 **Test Edilen Versiyon:** Aspose.Note for Java 26.4 (latest)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.Note for Java ile OneNote Belgelerini Kaydetme](/note/java/onenote-document-saving/)
 - [OneSaveOptions Kullanarak OneNote Belgesini Kaydetme - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [Aspose.Note ile OneNote Defterini Stream'e Kaydetme](/note/java/onenote-notebook-operations/save-notebook-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

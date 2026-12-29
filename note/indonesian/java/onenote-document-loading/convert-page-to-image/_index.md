@@ -47,10 +47,6 @@ url: /id/java/onenote-document-loading/convert-page-to-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor halaman OneNote ke gambar secara efisien menggunakan Java
 
 ## Pendahuluan
@@ -189,17 +185,8 @@ A: Pustaka dapat merender gambar hingga 10.000 × 10.000 piksel, terbatas ha
 **Diuji Dengan:** Aspose.Note for Java 26.4  
 **Penulis:** Aspose  
 
-
-
 ## Tutorial terkait
 
 - [Ekspor Halaman OneNote – Konversi Rentang Halaman Spesifik ke PDF dengan Java](/note/java/onenote-document-loading/convert-page-range-to-pdf/)
 - [Konversi Notebook ke Gambar di OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-image/)
 - [Tutorial Java Aspose - Dapatkan Informasi tentang Halaman di OneNote - Aspose.Note](/note/java/onenote-page-manipulation/get-information-about-pages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

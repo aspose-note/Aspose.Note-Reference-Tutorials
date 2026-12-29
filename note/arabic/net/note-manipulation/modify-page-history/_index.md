@@ -7,10 +7,6 @@ weight: 15
 url: /ar/net/note-manipulation/modify-page-history/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعديل سجل الصفحة في Aspose.Note
 
 ## مقدمة
@@ -100,10 +96,3 @@ if (pageHistory.Count > 1)
 ### س5: هل يمكنني تجربة Aspose.Note لـ .NET قبل إجراء عملية الشراء؟
 
 ج5: بالتأكيد، يمكن للمطورين الاستفادة من الإصدار التجريبي المجاني من Aspose.Note لـ .NET لتقييم ميزاته ومدى ملاءمته لمشاريعهم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

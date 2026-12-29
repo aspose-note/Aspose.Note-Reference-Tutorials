@@ -7,10 +7,6 @@ weight: 23
 url: /ko/net/text-manipulation/retrieve-bullet-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note 텍스트에서 글머리 기호 또는 번호 목록 검색
 
 ## 소개
@@ -93,9 +89,3 @@ Aspose.Note는 주로 .NET을 지원하지만 다양한 플랫폼과 언어에 �
 다음에서 탐색하고 도움을 구할 수 있습니다.[Aspose.Note 포럼](https://forum.aspose.com/c/note/28) 귀하가 직면할 수 있는 모든 질문이나 문제에 대해.
 ### .NET용 Aspose.Note의 무료 평가판이 있습니까?
  예, .NET용 Aspose.Note의 무료 평가판 버전에 액세스할 수 있습니다.[여기](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

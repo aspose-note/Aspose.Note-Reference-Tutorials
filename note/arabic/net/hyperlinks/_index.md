@@ -52,10 +52,6 @@ url: /ar/net/hyperlinks/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة ارتباط تشعبي في Aspose.Note لـ .NET
 
 في هذا البرنامج التعليمي ستكتشف **كيفية إضافة ارتباط تشعبي** إلى مستندات Aspose.Note باستخدام .NET API، مما يتيح لك **إنشاء ملاحظات تفاعلية** توجه القراء إلى موارد خارجية، صفحات ذات صلة، أو أقسام OneNote. سنستعرض المفهوم، الخطوات العملية، وأفضل الممارسات حتى تتمكن من تعزيز تفاعلية المستندات في دقائق.
@@ -134,10 +130,3 @@ weight: 22
 - [إضافة روابط تشعبية في مستندات Aspose.Note](/note/net/hyperlinks/add-hyperlinks/)
 - [إدراج صور مع روابط تشعبية في Aspose.Note](/note/net/images/insert-image-hyperlink/)
 - [إنشاء مستند بنص غني في Aspose.Note](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

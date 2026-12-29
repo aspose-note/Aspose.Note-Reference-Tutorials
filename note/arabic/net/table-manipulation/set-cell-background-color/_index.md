@@ -7,10 +7,6 @@ weight: 17
 url: /ar/net/table-manipulation/set-cell-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين لون خلفية الخلية في جداول Aspose.Note
 
 ## مقدمة
@@ -128,9 +124,3 @@ A4: يستهدف Aspose.Note for .NET تنسيقات ملفات OneNote بشكل
 ### س5: أين يمكنني العثور على المزيد من الموارد والدعم لـ Aspose.Note لـ .NET؟
 
  ج5: يمكنك استكشاف[Aspose.Note الوثائق](https://reference.aspose.com/note/net/) للحصول على مراجع وأمثلة تفصيلية لواجهة برمجة التطبيقات. بالإضافة إلى ذلك، يمكنك طلب المساعدة من مجتمع Aspose على[منتدى Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

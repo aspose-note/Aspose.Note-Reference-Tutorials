@@ -7,10 +7,6 @@ weight: 20
 url: /hi/net/text-manipulation/insert-chinese-number-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note टेक्स्ट में चीनी नंबर सूची डालें
 
 ## परिचय
@@ -97,9 +93,3 @@ Console.WriteLine("\nChinese number list inserted successfully.\nFile saved at "
  उत्तर: एक अस्थायी लाइसेंस प्राप्त करें[यहाँ](https://purchase.aspose.com/temporary-license/).
 ### प्रश्न: मैं कहां सहायता मांग सकता हूं या Aspose.Note से संबंधित प्रश्नों पर चर्चा कर सकता हूं?
  ए: पर जाएँ[Aspose.नोट समर्थन मंच](https://forum.aspose.com/c/note/28) सामुदायिक समर्थन के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

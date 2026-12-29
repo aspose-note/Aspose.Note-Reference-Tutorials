@@ -14,10 +14,6 @@ url: /pl/java/onenote-notebook-operations/save-notebook-to-stream/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać notes OneNote do strumienia przy użyciu Aspose.Note
 
 ## Szybkie odpowiedzi
@@ -133,10 +129,3 @@ Wygenerowany strumień może być bezpośrednio przekazany do innych produktów 
 **Ostatnia aktualizacja:** 2026-04-24  
 **Testowano z:** Aspose.Note for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

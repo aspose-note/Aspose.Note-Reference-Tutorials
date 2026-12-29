@@ -7,10 +7,6 @@ weight: 16
 url: /zh-hant/net/table-manipulation/insert-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將表格插入 Aspose.Note 文件
 
 ## 介紹
@@ -137,9 +133,3 @@ A4：整合很簡單；只需將 Aspose.Note DLL 引用添加到您的專案中�
 ### Q5：Aspose.Note 是否支援不同的文件格式？
 
 A5：是的，Aspose.Note 支援各種檔案格式，包括 OneNote (ONE)、PDF、HTML 和映像格式，用於匯出和匯入文件。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

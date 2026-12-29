@@ -86,10 +86,6 @@ url: /zh/java/onenote-document-manipulation/create-onenote-document-simple-rich-
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中创建 OneNote 文档时设置段落样式
 
 ## 介绍
@@ -300,10 +296,3 @@ A: 官方 Aspose.Note 文档和 [support forum](https://forum.aspose.com/c/note/
 - [如何使用 Aspose.Note for Java 将 OneNote 保存为 PDF](/note/java/onenote-document-loading/load-save-format/)
 - [学习使用 Aspose.Note 的 PdfSaveOptions 将 OneNote 转换为 PDF](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [在 OneNote 中设置默认段落样式 - Aspose.Note](/note/java/onenote-styles/set-default-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

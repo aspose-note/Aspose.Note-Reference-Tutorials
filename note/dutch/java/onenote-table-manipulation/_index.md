@@ -38,10 +38,6 @@ url: /nl/java/onenote-table-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmatiche OneNote-tabel maken – OneNote Table Manipulation
 
 ## Introductie
@@ -140,15 +136,8 @@ Transformeer OneNote-documenten moeiteloos met Aspose.Note for Java. Pas celacht
 **Getest met:** Aspose.Note for Java 24.11  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Tabel samenstellen in OneNote - Aspose.Note](/note/java/onenote-table-manipulation/compose-table/)
 - [Tabelstijl wijzigen in OneNote - Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [Tabel maken met vergrendelde kolommen in OneNote - Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

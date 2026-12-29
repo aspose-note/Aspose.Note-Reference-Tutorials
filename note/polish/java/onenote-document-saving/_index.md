@@ -56,10 +56,6 @@ url: /pl/java/onenote-document-saving/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw rozdzielczość obrazu podczas zapisywania OneNote przy użyciu Aspose.Note
 
 ## Wprowadzenie
@@ -231,10 +227,3 @@ A: API strumieniowe biblioteki, połączone z `ImageSaveOptions` i algorytmem Sp
 - [Jak wyeksportować stronę OneNote do obrazu PNG w Javie przy użyciu Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [Jak dostosować próg przy zapisywaniu OneNote do obrazu binarnego](/note/java/onenote-document-saving/save-to-binary-image-using-fixed-threshold/)
 - [Jak zapisać OneNote do strumienia – Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

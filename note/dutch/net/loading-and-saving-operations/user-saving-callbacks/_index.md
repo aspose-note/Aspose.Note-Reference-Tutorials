@@ -7,10 +7,6 @@ weight: 31
 url: /nl/net/loading-and-saving-operations/user-saving-callbacks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruikersbesparende terugbelverzoeken in Aspose.Note
 
 ## Invoering
@@ -124,9 +120,3 @@ A4: Hoewel deze callbacks flexibiliteit bieden, moet u ervoor zorgen dat ze effi
 ### V5: Kan ik het opslaggedrag dynamisch wijzigen op basis van gebruikersinvoer of andere omstandigheden?
 
 A5: Ja, u kunt voorwaardelijke logica in de callback-methoden opnemen om het opslaggedrag dynamisch aan te passen op basis van verschillende factoren.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

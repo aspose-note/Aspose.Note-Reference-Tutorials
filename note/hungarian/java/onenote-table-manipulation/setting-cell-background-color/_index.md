@@ -10,10 +10,6 @@ url: /hu/java/onenote-table-manipulation/setting-cell-background-color/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote táblázat formázása: cella háttérszín beállítása
 
 ## Bevezetés
@@ -124,10 +120,3 @@ Gratulálunk! Sikeresen megtanulta, hogyan végezze el a **onenote table formatt
 **Utoljára frissítve:** 2026-03-05  
 **Tesztelve:** Aspose.Note for Java 24.11 (a cikk írásakor legújabb)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

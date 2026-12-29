@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/tag-management/add-text-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegcsomópont hozzáadása címkével az Aspose.Note-ban
 
 ## Bevezetés
@@ -113,9 +109,3 @@ A3: Igen, testreszabhatja a címke színeit és stílusait az Ön igényei szeri
 ### 5. kérdés: Hol találok további forrásokat és támogatást az Aspose.Note for .NET-hez?
 
  A5: Felfedezheti a[Aspose.Note a .NET dokumentációhoz](https://reference.aspose.com/note/net/)és kérjen segítséget a[Aspose.Note fórum](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

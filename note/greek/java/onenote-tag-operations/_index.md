@@ -50,10 +50,6 @@ url: /el/java/onenote-tag-operations/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη ετικετών στο OneNote – Δημιουργία Εγγράφου OneNote με Ετικέτες
 
 ## Εισαγωγή
@@ -162,15 +158,8 @@ A: Retrieve the node’s tag collection, remove the unwanted tag, and save the d
 **Δοκιμή με:** Aspose.Note for Java (latest)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Add Tag in OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-tag/)
 - [Add Text Node with Tag in OneNote - Aspose.Note](/note/java/onenote-tag-operations/add-text-node-with-tag/)
 - [Add Tag to Image in OneNote with Aspose.Note – Java](/note/java/onenote-tag-operations/add-new-image-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -56,10 +56,6 @@ url: /el/java/onenote-document-loading/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε το OneNote ως HTML, να δημιουργήσετε αρχεία με προστασία κωδικού και να φορτώσετε ή να μετατρέψετε έγγραφα σε Java
 
 Εάν είστε προγραμματιστής Java που αναζητά **πώς να αποθηκεύσετε onenote** αρχεία ως HTML, να τα προστατεύσετε με κωδικό ή να μετατρέψετε σελίδες σε PDF και εικόνες, αυτός ο οδηγός σας παρέχει μια πλήρη, βήμα‑βήμα περιήγηση. Θα καταλάβετε γιατί κάθε κλήση API είναι σημαντική, θα δείτε τον ακριβή κώδικα που χρειάζεστε και θα ανακαλύψετε σχετικές υπο‑οδηγίες για κάθε ροή εργασίας—από τη φόρτωση παλαιών σημειωματάριων OneNote 2007 μέχρι την εξαγωγή μιας μόνο σελίδας ως PNG υψηλής ανάλυσης.
@@ -230,10 +226,3 @@ A: Αποθηκεύστε το έγγραφο με `SaveFormat.HTML` και ορ
 ## Σχετικοί οδηγοί
 - [Πώς να αποθηκεύσετε έγγραφα OneNote με το Aspose.Note για Java](/note/java/onenote-document-saving/)
 - [Πώς να αποθηκεύσετε OneNote ως εικόνα PNG με το Aspose.Note για Java](/note/java/onenote-document-loading/convert-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

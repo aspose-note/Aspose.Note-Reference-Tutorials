@@ -67,10 +67,6 @@ url: /hu/net/loading-and-saving-operations/page-splitting/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote konvertálása PDF-re oldalfelosztással az Aspose.Note-ban
 
 ## Bevezetés
@@ -184,11 +180,3 @@ In this tutorial you learned how to convert OneNote to PDF with page splitting u
 - [Jegyzetfüzetek konvertálása PDF-re az Aspose Note .NET-ben](/note/net/notebook-operations/convert-to-pdf/)
 - [Jegyzetfüzetek konvertálása PDF-re opciókkal az Aspose Note .NET-ben](/note/net/notebook-operations/convert-to-pdf-options/)
 - [Jegyzetfüzetek konvertálása PDF-re (laposított) az Aspose Note .NET-ben](/note/net/notebook-operations/convert-to-pdf-flattened/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,10 +12,6 @@ url: /ja/net/images/extract-images/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note ドキュメントから画像を抽出する方法
 
 ## はじめに
@@ -139,10 +135,3 @@ By following the steps above, you now know **how to extract images** from Aspose
 **最終更新日:** 2026-04-06  
 **テスト環境:** Aspose.Note 24.12 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 30
 url: /pl/net/loading-and-saving-operations/specify-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określ opcje zapisu w Aspose.Note
 
 ## Wstęp
@@ -100,9 +96,3 @@ A4: Aspose.Note jest przeznaczony do obsługi dokumentów OneNote o różnych ro
 ### P5: Czy Aspose.Note oferuje wsparcie i pomoc programistom napotykającym problemy?
 
 Odpowiedź 5: Tak, programiści mogą szukać pomocy i pomocy ze strony zespołu wsparcia Aspose.Note za pośrednictwem forum lub bezpośrednio kontaktując się z Aspose w celu szybkiego rozwiązania wszelkich problemów lub zapytań.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

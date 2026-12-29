@@ -7,10 +7,6 @@ weight: 17
 url: /el/net/note-manipulation/manage-current-page-versions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πιέστε και διαχειριστείτε τις τρέχουσες εκδόσεις σελίδας στο Aspose.Note
 
 ## Εισαγωγή
@@ -96,9 +92,3 @@ A4: Ναι, το Aspose.Note για .NET παρέχει ολοκληρωμένα
 ### Ε5: Μπορώ να αυτοματοποιήσω τη διαδικασία προώθησης εκδόσεων σελίδας χρησιμοποιώντας το Aspose.Note για .NET;
 
 Α5: Απολύτως! Το Aspose.Note για .NET προσφέρει ισχυρές δυνατότητες αυτοματισμού, επιτρέποντάς σας να ενσωματώνετε απρόσκοπτα τον έλεγχο έκδοσης στις εφαρμογές σας.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

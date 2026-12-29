@@ -7,10 +7,6 @@ weight: 23
 url: /hu/net/notebook-operations/read-rich-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Olvasson gazdag szöveget az Aspose Note .NET-ben
 
 ## Bevezetés
@@ -103,9 +99,3 @@ Ebben az oktatóanyagban megtanultuk, hogyan lehet formás szöveget olvasni One
 ### 5. kérdés: Hol találom az Aspose.Note for .NET részletes dokumentációját?
 
  5. válasz: Az Aspose.Note for .NET átfogó dokumentációja a következő helyen található:[hivatkozási oldal](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

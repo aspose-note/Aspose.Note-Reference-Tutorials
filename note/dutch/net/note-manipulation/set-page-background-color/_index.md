@@ -7,10 +7,6 @@ weight: 19
 url: /nl/net/note-manipulation/set-page-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel de achtergrondkleur van pagina's in Aspose.Note in
 
 ## Invoering
@@ -103,9 +99,3 @@ A3: Ja, u kunt een gratis proefversie downloaden van[hier](https://releases.aspo
 ### V5: Waar kan ik aanvullende ondersteuning vinden of vragen stellen over Aspose.Note?
 
  A5: U kunt de bezoeken[Aspose.Note-forum](https://forum.aspose.com/c/note/28) voor ondersteuning en om verbinding te maken met andere gebruikers.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

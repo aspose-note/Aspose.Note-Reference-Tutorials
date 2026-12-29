@@ -41,10 +41,6 @@ url: /id/java/onenote-notebook-operations/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Notebook OneNote Aspose.Note
 
 ## Pendahuluan
@@ -165,10 +161,3 @@ A: Setiap tutorial yang ditautkan berisi contoh Java lengkap yang dapat dijalank
 - [Cara Membaca OneNote - Baca Teks Kaya dari Notebook OneNote - Aspose.Note](/note/java/onenote-notebook-operations/read-rich-text/)
 - [Buat OneNote yang Dilindungi Kata Sandi – Muat & Konversi (Java)](/note/java/onenote-document-loading/)
 - [Cara Menambahkan Node Anak di Notebook OneNote - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

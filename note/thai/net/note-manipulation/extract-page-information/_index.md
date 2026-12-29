@@ -7,10 +7,6 @@ weight: 13
 url: /th/net/note-manipulation/extract-page-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกข้อมูลเพจด้วย Aspose.Note สำหรับ .NET
 
 ## การแนะนำ
@@ -109,9 +105,3 @@ A4: ได้ คุณสามารถแยก แก้ไข และเ�
 ### คำถามที่ 5: ฉันจะค้นหาการสนับสนุนและทรัพยากรเพิ่มเติมสำหรับ Aspose.Note สำหรับ .NET ได้ที่ไหน
 
  A5: คุณสามารถเยี่ยมชมฟอรั่ม Aspose.Note สำหรับ .NET[ที่นี่](https://forum.aspose.com/c/note/28) สำหรับความช่วยเหลือหรือข้อสงสัยใด ๆ ที่คุณอาจมี
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

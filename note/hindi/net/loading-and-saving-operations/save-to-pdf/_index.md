@@ -7,10 +7,6 @@ weight: 26
 url: /hi/net/loading-and-saving-operations/save-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note में PDF में सहेजें
 
 ## परिचय
@@ -39,7 +35,6 @@ using Aspose.Note.Saving;
 अब जब हमने आवश्यक शर्तें पूरी कर ली हैं और नेमस्पेस आयात कर लिया है, तो आइए अलग-अलग पेज लेआउट में दस्तावेज़ों को पीडीएफ में सहेजने के लिए आगे बढ़ें।
 
 ## चरण 1: पत्र पृष्ठ सेटिंग्स का उपयोग करके पीडीएफ में सहेजें
-
 
 ```csharp
 public static void SaveToPdfUsingLetterPageSettings()
@@ -116,9 +111,3 @@ A1: हाँ, Aspose.Note जटिल OneNote फ़ाइलों को प
 ### Q5: अतिरिक्त सहायता की आवश्यकता है?
 
  A5: बेझिझक कोई भी प्रश्न पूछें या Aspose.Note फोरम पर समर्थन मांगें[यहाँ](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

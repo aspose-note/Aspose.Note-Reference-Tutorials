@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/tag-management/add-image-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มโหนดรูปภาพพร้อมแท็กใน Aspose.Note
 
 ## การแนะนำ
@@ -116,9 +112,3 @@ A4: Aspose.Note รองรับการเพิ่มรูปภาพจ�
 ### คำถามที่ 5: มีข้อจำกัดเกี่ยวกับขนาดหรือรูปแบบของภาพที่สามารถเพิ่มได้หรือไม่?
 
 A5: Aspose.Note รองรับรูปแบบภาพที่หลากหลาย และไม่มีข้อจำกัดที่เข้มงวดเกี่ยวกับขนาดภาพ ทำให้คุณสามารถรวมภาพที่หลากหลายลงในเอกสารของคุณได้
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

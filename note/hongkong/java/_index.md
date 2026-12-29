@@ -69,10 +69,6 @@ url: /zh-hant/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 建立 OneNote – 完整教學
 
 ## 介紹
@@ -229,15 +225,8 @@ A: 啟用計量授權、盡可能重複使用 `Document` 實例，並以串流�
 **測試環境:** Aspose.Note for Java latest release  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.Note for Java 儲存 OneNote 文件](/note/java/onenote-document-saving/)
 - [建立 OneNote 筆記本 – 使用 Aspose.Note for Java 的操作](/note/java/onenote-notebook-operations/)
 - [如何在 OneNote 使用 Java 為圖片加入替代文字](/note/java/onenote-image-alternative-text/add-alternative-text-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

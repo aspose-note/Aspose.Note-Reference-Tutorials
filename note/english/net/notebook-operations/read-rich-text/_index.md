@@ -7,10 +7,6 @@ weight: 23
 url: /net/notebook-operations/read-rich-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Rich Text in Aspose Note .NET
 
 ## Introduction
@@ -103,10 +99,3 @@ A4: Yes, you can purchase a temporary license for Aspose.Note for .NET from the 
 ### Q5: Where can I find detailed documentation for Aspose.Note for .NET?
 
 A5: You can find comprehensive documentation for Aspose.Note for .NET on the [reference page](https://reference.aspose.com/note/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

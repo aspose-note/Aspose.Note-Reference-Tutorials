@@ -70,10 +70,6 @@ url: /hu/net/loading-and-saving-operations/save-to-binary-image/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk jegyzetet PNG-re az Aspose.Note segítségével
 
 ## Bevezetés
@@ -203,11 +199,3 @@ Most már rendelkezik egy teljes, termelésre kész módszerrel a **convert note
 - [OneNote oldal kép konvertálása az Aspose.Note segítségével](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Jegyzetfüzetek konvertálása képpé az Aspose Note .NET-ben](/note/net/notebook-operations/convert-to-image/)
 - [Jegyzetfüzetek konvertálása képpé opciókkal az Aspose Note .NET-ben](/note/net/notebook-operations/convert-to-image-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

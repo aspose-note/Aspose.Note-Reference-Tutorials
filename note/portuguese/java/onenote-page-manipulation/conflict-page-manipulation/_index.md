@@ -14,10 +14,6 @@ url: /pt/java/onenote-page-manipulation/conflict-page-manipulation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estratégia de Resolução de Conflitos para Páginas do OneNote – Aspose.Note
 
 ## Introdução
@@ -157,10 +153,3 @@ R: Não. Alterar o indicador de conflito afeta apenas como a página é tratada 
 **Última atualização:** 2026-04-30  
 **Testado com:** Aspose.Note for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

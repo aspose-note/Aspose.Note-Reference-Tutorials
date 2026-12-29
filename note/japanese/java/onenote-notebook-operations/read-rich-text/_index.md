@@ -15,10 +15,6 @@ url: /ja/java/onenote-notebook-operations/read-rich-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote のテキスト抽出 – Aspose.Note を使用して OneNote ノートブックからリッチテキストを読み取る
 
 ## はじめに
@@ -132,10 +128,3 @@ A5: [Aspose.Note forum](https://forum.aspose.com/c/note/28) でサポートと�
 **最終更新日:** 2026-04-24  
 **テスト環境:** Aspose.Note for Java 26.4  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

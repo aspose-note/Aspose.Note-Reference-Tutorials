@@ -69,10 +69,6 @@ url: /ar/net/loading-and-saving-operations/create-doc-with-page-title/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين عنوان الصفحة في مستند OneNote باستخدام Aspose.Note
 
 ## مقدمة
@@ -227,10 +223,3 @@ doc.Save(dataDir);
 - [تغيير نمط عنوان الصفحة في Aspose.Note](/note/net/text-manipulation/change-page-title-style/)
 - [إنشاء عنوان بنمط مايكروسوفت في Aspose.Note](/note/net/text-manipulation/create-title-ms-style/)
 - [تعيين النمط الافتراضي للفقرة في Aspose.Note](/note/net/text-manipulation/set-default-paragraph-style/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

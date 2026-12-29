@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/text-manipulation/extract-all-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegkivonási útmutató a OneNote-hoz az Aspose.Note használatával
 
 ## Bevezetés
@@ -61,9 +57,3 @@ V: A .NET-alkalmazásban a kivonatolt szöveg formázását teljes mértékben �
 V: Nem, az Aspose.Note for .NET korlátozások nélkül képes kezelni a különböző méretű dokumentumokat.
 ### K: Vannak-e teljesítménybeli megfontolások, amikor szöveget nagyméretű dokumentumokból nyer ki?
 V: Az Aspose.Note for .NET teljesítményre optimalizált, így még nagy dokumentumokból is hatékony szövegkivonást biztosít.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

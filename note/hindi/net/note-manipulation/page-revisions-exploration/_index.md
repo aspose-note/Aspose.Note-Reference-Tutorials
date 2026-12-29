@@ -7,10 +7,6 @@ weight: 14
 url: /hi/net/note-manipulation/page-revisions-exploration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note दस्तावेज़ों में पृष्ठ संशोधनों का अन्वेषण करें
 
 ## परिचय
@@ -94,9 +90,3 @@ A2: Aspose.Note .one और .onepkg दोनों फ़ाइल स्वर
 ### Q5: मुझे .NET के लिए Aspose.Note के लिए समर्थन कहां मिल सकता है?
 
  A5: आप यहां सहायता और संसाधन पा सकते हैं[Aspose.नोट फोरम](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

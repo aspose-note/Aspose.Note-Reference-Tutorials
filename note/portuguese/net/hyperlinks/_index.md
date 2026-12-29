@@ -52,10 +52,6 @@ url: /pt/net/hyperlinks/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Adicionar Hyperlink no Aspose.Note para .NET
 
 Neste tutorial, você descobrirá **como adicionar hyperlink** a documentos Aspose.Note usando a API .NET, permitindo que você **crie notas interativas** que orientam os leitores a recursos externos, páginas relacionadas ou seções do OneNote. Vamos percorrer o conceito, os passos práticos e as melhores práticas para que você possa aumentar a interatividade do documento em minutos.
@@ -136,10 +132,3 @@ Seguindo estas etapas, você agora sabe **como adicionar hyperlink** a documento
 - [Adicionar Hyperlinks em Documentos Aspose.Note](/note/net/hyperlinks/add-hyperlinks/)
 - [Inserir Imagens com Hyperlinks no Aspose.Note](/note/net/images/insert-image-hyperlink/)
 - [Criar Documento com Texto Rico no Aspose.Note](/note/net/loading-and-saving-operations/create-doc-with-rich-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /fr/net/loading-and-saving-operations/password-protected-document/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment charger un document protégé par mot de passe dans Aspose.Note
 
 Dans ce tutoriel, vous apprendrez **comment charger des fichiers de document protégés par mot de passe** en utilisant Aspose.Note pour .NET. La protection par mot de passe ajoute une couche de sécurité supplémentaire, et Aspose.Note fournit une API simple pour ouvrir ces fichiers sans exposer le mot de passe dans votre code.
@@ -166,11 +162,3 @@ La gestion des documents protégés par mot de passe dans Aspose.Note pour .NET 
 - [Créer des documents protégés par mot de passe dans Aspose Note .NET](/note/net/notebook-operations/create-password-protected-documents/)
 - [Écrire des documents protégés par mot de passe dans Aspose Note .NET](/note/net/notebook-operations/write-password-protected-documents/)
 - [Charger des fichiers de carnet avec des options de chargement dans Aspose Note .NET](/note/net/notebook-operations/load-notebook-files-with-load-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /ko/java/onenote-notebook-operations/create-notebook/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 노트북 만들기 – how to create onenote
 
 ## 소개
@@ -176,15 +172,8 @@ A: 이 라이브러리는 Java 8 및 이후 버전, Java 11, Java 17 및 �
 **테스트 환경:** Aspose.Note for Java 26.4  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [옵션으로 Notebook 객체 생성 및 OneNote 파일 로드 - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [OneNote Notebook에 자식 노드 추가 방법 - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
 - [convert onenote to pdf – Aspose.Note로 노트북을 PDF로 변환](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

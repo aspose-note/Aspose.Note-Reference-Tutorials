@@ -53,10 +53,6 @@ url: /hi/java/onenote-document-saving/use-splitting-algorithm-method/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्प्लिटिंग एल्गोरिदम के साथ onenote को pdf में निर्यात करें Aspose.Note
 
 ## परिचय
@@ -188,11 +184,3 @@ A: आप उत्पाद को ट्रायल अवधि में �
 - [Aspose.Note for Java के साथ पेज सेटिंग्स का उपयोग करके OneNote को PDF में बदलें](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
 - [Aspose.Note के साथ OneNote को PDF में निर्यात कैसे करें – प्रदर्शन अनुकूलन गाइड](/note/java/onenote-performance-optimization/)
 - [विकल्पों के साथ onenote को pdf में बदलें - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

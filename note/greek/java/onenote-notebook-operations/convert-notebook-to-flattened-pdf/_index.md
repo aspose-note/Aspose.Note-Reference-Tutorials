@@ -10,10 +10,6 @@ url: /el/java/onenote-notebook-operations/convert-notebook-to-flattened-pdf/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξομαλύνουμε PDF από Σημειωματάριο OneNote – Aspose.Note
 
 ## Introduction
@@ -133,10 +129,3 @@ A5: You can find support and assistance for Aspose.Note for Java on the [Aspose.
 **Τελευταία ενημέρωση:** 2026-03-24  
 **Δοκιμάστηκε με:** Aspose.Note for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

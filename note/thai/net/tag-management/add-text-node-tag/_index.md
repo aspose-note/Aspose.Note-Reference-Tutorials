@@ -7,10 +7,6 @@ weight: 12
 url: /th/net/tag-management/add-text-node-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มโหนดข้อความพร้อมแท็กใน Aspose.Note
 
 ## การแนะนำ
@@ -113,9 +109,3 @@ A3: ได้ คุณสามารถปรับแต่งสีและ
 ### คำถามที่ 5: ฉันจะค้นหาแหล่งข้อมูลเพิ่มเติมและการสนับสนุนสำหรับ Aspose.Note สำหรับ .NET ได้ที่ไหน
 
  A5: คุณสามารถสำรวจ[Aspose.Note สำหรับเอกสาร .NET](https://reference.aspose.com/note/net/)และขอความช่วยเหลือจาก[ฟอรั่ม Aspose.Note](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

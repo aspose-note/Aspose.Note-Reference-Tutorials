@@ -71,10 +71,6 @@ url: /cs/net/import/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání PDF souborů – Import do OneNote pomocí Aspose.Note
 
 ## Úvod
@@ -160,9 +156,3 @@ A: Ano, generované .one soubory jsou plně kompatibilní jak s desktopovým kli
 - [Import PDF dokumentů do Aspose.Note](/note/net/import/import-pdf-documents/)
 - [Převod poznámkových bloků do PDF v Aspose Note .NET](/note/net/notebook-operations/convert-to-pdf/)
 - [Manipulace s dokumenty OneNote pomocí Aspose.Note pro .NET](/note/net/loading-and-saving-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

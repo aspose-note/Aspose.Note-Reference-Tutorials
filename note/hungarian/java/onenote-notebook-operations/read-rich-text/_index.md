@@ -18,10 +18,6 @@ url: /hu/java/onenote-notebook-operations/read-rich-text/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése onenote – Rich Text olvasása OneNote jegyzetfüzetből az Aspose.Note segítségével
 
 ## Bevezetés
@@ -137,10 +133,3 @@ A5: Támogatást és segítséget a [Aspose.Note forum](https://forum.aspose.com
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Note for Java 26.4  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

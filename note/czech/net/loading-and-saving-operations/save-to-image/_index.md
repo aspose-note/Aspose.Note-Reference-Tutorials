@@ -67,10 +67,6 @@ url: /cs/net/loading-and-saving-operations/save-to-image/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod OneNote na BMP pomocí Aspose.Note
 
 ## Úvod
@@ -183,11 +179,3 @@ Převod OneNote na BMP s Aspose.Note pro .NET je jednoduchý, rychlý a spolehli
 - [Převod obrázku stránky OneNote pomocí Aspose.Note](/note/net/loading-and-saving-operations/convert-specific-page-to-image/)
 - [Převod zápisníků na obrázek v Aspose Note .NET](/note/net/notebook-operations/convert-to-image/)
 - [Uložení do binárního obrázku v Aspose.Note](/note/net/loading-and-saving-operations/save-to-binary-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

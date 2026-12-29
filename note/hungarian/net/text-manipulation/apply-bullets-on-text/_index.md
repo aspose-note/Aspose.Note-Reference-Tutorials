@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alkalmazzon felsorolásjeleket a szövegre az Aspose.Note-ban
 
 ## Bevezetés
@@ -92,9 +88,3 @@ Az Aspose.Note támogatja a Microsoft OneNote különféle verzióit, így bizto
  Igen, letölthet egy ingyenes próbaverziót[itt](https://releases.aspose.com/).
 ### Hol találhatok további támogatást és forrásokat?
  Látogassa meg az Aspose.Note közösségi fórumot[itt](https://forum.aspose.com/c/note/28) támogatásért és megbeszélésekért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 20
 url: /sv/net/notebook-operations/load-notebook-files-with-load-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda anteckningsbokfiler med laddningsalternativ i Aspose Note .NET
 
 ## Introduktion
@@ -100,9 +96,3 @@ S2: Ja, du kan använda en gratis testversion av Aspose.Note för .NET från[hä
 ### F5: Var kan jag söka hjälp om jag stöter på några problem eller har frågor relaterade till Aspose.Note för .NET?
 
  S5: Du kan besöka Aspose.Note-forumet[här](https://forum.aspose.com/c/note/28) att söka stöd, ställa frågor och samarbeta med andra utvecklare och experter.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

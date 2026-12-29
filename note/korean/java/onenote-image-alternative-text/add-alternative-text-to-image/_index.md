@@ -9,10 +9,6 @@ url: /ko/java/onenote-image-alternative-text/add-alternative-text-to-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote 문서 만들기 및 Java에서 이미지에 대체 텍스트 추가
 
 ## 소개
@@ -169,10 +165,3 @@ A: 예. `new Document(<filePath>)`로 기존 문서를 로드한 뒤 단계 3�
 **마지막 업데이트:** 2025-12-23  
 **테스트 환경:** Aspose.Note for Java 26.4  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

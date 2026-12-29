@@ -7,10 +7,6 @@ weight: 10
 url: /es/net/notebook-operations/add-child-nodes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar nodos secundarios en Aspose Note .NET
 
 ## Introducción
@@ -95,9 +91,3 @@ notebook.Save(dataDir);
 ### P5: ¿Aspose.Note para .NET viene con documentación?
 
  A5: Sí, puede encontrar documentación detallada[aquí](https://reference.aspose.com/note/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

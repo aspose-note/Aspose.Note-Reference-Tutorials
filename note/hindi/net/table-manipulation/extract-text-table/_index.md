@@ -7,10 +7,6 @@ weight: 15
 url: /hi/net/table-manipulation/extract-text-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note में तालिकाओं से पाठ निकालें
 
 ## परिचय
@@ -105,9 +101,3 @@ A4: हां, Aspose.Note जावा और पायथन सहित क�
 ### Q5: Aspose.Note के लिए मुझे अधिक संसाधन और समर्थन कहां मिल सकता है?
 
  A5: आप यहां व्यापक दस्तावेज़, ट्यूटोरियल और सहायता फ़ोरम पा सकते हैं[Aspose.नोट फोरम](https://forum.aspose.com/c/note/28), जो आपको विकास के दौरान सामने आने वाले किसी भी प्रश्न या समस्या का पता लगाने और उसका समाधान करने में सक्षम बनाता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

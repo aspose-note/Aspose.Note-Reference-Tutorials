@@ -79,10 +79,6 @@ url: /hi/java/onenote-document-saving/save-to-pdf-using-page-settings/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में OneNote को PDF में बदलते समय PDF पेज आकार कैसे सेट करें
 
 ## परिचय
@@ -224,11 +220,3 @@ oneFile.save(dst, options);
 - [विकल्पों के साथ onenote को pdf में बदलें - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
 - [स्प्लिटिंग एल्गोरिदम मेथड के साथ OneNote PDF निर्यात करें – Aspose.Note](/note/java/onenote-document-saving/use-splitting-algorithm-method/)
 - [OneNote को स्ट्रीम में सहेजने का तरीका – Aspose.Note](/note/java/onenote-document-saving/save-to-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ja/java/onenote-notebook-operations/convert-notebook-to-image-with-options
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote を PNG として保存（オプション付き） – ノートブックを画像に変換
 
 ## はじめに
@@ -108,13 +104,6 @@ A4: はい、Aspose はフォーラムやドキュメントを通じて開発者
 
 ### Q5: Aspose.Note for Java の無料トライアルはありますか？
 A5: はい、[here](https://releases.aspose.com/) から Aspose.Note for Java の無料トライアルを利用できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

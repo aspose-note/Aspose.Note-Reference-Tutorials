@@ -8,10 +8,6 @@ url: /zh/java/onenote-notebook-operations/load-notebook-instantly/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提升 OneNote 性能 – 使用 Aspose.Note for Java 的即时加载笔记本
 
 ## 介绍
@@ -134,10 +130,3 @@ A7：即时加载会将整个笔记本保存在内存中。对于超过几百兆
 **最后更新：** 2025-12-31  
 **测试环境：** Aspose.Note for Java 26.4（最新）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

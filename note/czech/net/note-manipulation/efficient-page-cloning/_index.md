@@ -7,10 +7,6 @@ weight: 16
 url: /cs/net/note-manipulation/efficient-page-cloning/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonujte stránky efektivně pomocí Aspose.Poznámka
 
 ## Úvod
@@ -96,9 +92,3 @@ Odpověď 4: Ano, před uložením do nového dokumentu můžete s klonovanými 
 ### Q5: Kde mohu získat podporu, pokud při používání Aspose.Note narazím na nějaké problémy?
 
  Odpověď 5: Podporu můžete získat na fóru Aspose.Note[tady](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /el/net/notebook-operations/load-notebooks-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φορτώστε σημειωματάρια από τη ροή στο Aspose Note .NET
 
 ## Εισαγωγή
@@ -98,9 +94,3 @@ A1: Ναι, το Aspose.Note για .NET υποστηρίζει διάφορες
 ### Ε5: Υπάρχει επιλογή για προσωρινή αδειοδότηση;
 
  A5: Ναι, μπορείτε να αποκτήσετε προσωρινή άδεια από[εδώ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

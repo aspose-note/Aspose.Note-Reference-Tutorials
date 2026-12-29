@@ -65,10 +65,6 @@ url: /el/java/onenote-notebook-operations/loading-notebook/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου OneNote Java – Φόρτωση σημειωματάριου με Aspose.Note
 
 ## Εισαγωγή
@@ -187,11 +183,3 @@ for (INotebookChildNode notebookChildNode : notebook) {
 - [Πώς να δημιουργήσετε σημειωματάριο OneNote - Aspose.Note](/note/java/onenote-notebook-operations/create-notebook/)
 - [Δημιουργία αντικειμένου Notebook και φόρτωση αρχείου OneNote με επιλογές - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Άμεση φόρτωση σημειωματάριου OneNote – Aspose.Note for Java](/note/java/onenote-notebook-operations/load-notebook-instantly/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

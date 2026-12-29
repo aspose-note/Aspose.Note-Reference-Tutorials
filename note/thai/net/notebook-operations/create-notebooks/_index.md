@@ -7,10 +7,6 @@ weight: 17
 url: /th/net/notebook-operations/create-notebooks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างสมุดบันทึกใน Aspose Note .NET
 
 ## การแนะนำ
@@ -103,12 +99,3 @@ A4: ได้ คุณสามารถรับใบอนุญาตชั
 ### คำถามที่ 5: ฉันจะหาเอกสารที่ครอบคลุมสำหรับ Aspose.Note สำหรับ .NET ได้ที่ไหน
 
  A5: คุณสามารถดูเอกสารประกอบได้ที่:[เอกสารประกอบ](https://reference.aspose.com/note/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

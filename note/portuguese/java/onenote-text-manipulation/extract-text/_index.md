@@ -15,10 +15,6 @@ weight: 17
 
 Let's produce.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter OneNote para Texto com Aspose.Note
 
 ## Introdução
@@ -149,10 +145,3 @@ Seguindo este tutorial, você agora sabe como **converter OneNote para texto**, 
 **Última atualização:** 2026-03-08  
 **Testado com:** Aspose.Note para Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

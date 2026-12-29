@@ -7,10 +7,6 @@ weight: 26
 url: /ru/net/notebook-operations/write-password-protected-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Написание документов, защищенных паролем, в Aspose Note .NET
 
 ## Введение
@@ -96,9 +92,3 @@ A2: Aspose.Note для .NET поддерживает различные верс
 ### Вопрос 5: Доступна ли техническая поддержка для Aspose.Note для .NET?
 
  A5: Да, техническая поддержка доступна через[Форум Aspose.Note](https://forum.aspose.com/c/note/28), где вы можете обратиться за помощью и рекомендациями к экспертам.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

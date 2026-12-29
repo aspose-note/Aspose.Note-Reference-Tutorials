@@ -14,10 +14,6 @@ url: /zh-hant/net/images/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 OneNote 中插入圖片 – 精通 OneNote 圖像操作
 
 ## 簡介
@@ -96,10 +92,3 @@ weight: 23
 **最後更新：** 2026-04-06  
 **測試環境：** Aspose.Note for .NET (latest release)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

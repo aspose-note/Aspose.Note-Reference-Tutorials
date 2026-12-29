@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note のテキストに箇条書きを適用する
 
 ## 導入
@@ -92,9 +88,3 @@ Aspose.Note は Microsoft OneNote のさまざまなバージョンをサポー�
 はい、無料トライアルをダウンロードできます[ここ](https://releases.aspose.com/).
 ### 追加のサポートやリソースはどこで入手できますか?
  Aspose.Note コミュニティ フォーラムにアクセスしてください。[ここ](https://forum.aspose.com/c/note/28)サポートとディスカッションのため。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 28
 url: /zh/net/loading-and-saving-operations/save-using-specified-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Note 中使用指定字体保存
 
 ## 介绍
@@ -137,9 +133,3 @@ A4：是的，Aspose.Note 允许嵌入字体，以确保文档的可移植性和
 ### Q5：我可以在哪里获得有关 Aspose.Note 的进一步帮助？
 
  A5： 如需进一步帮助或技术支持，您可以访问[Aspose.Note 论坛](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /ar/java/onenote-document-loading/load-onenote-2007/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل مستندات OneNote 2007 في Java
 
 ## مقدمة
@@ -198,10 +194,3 @@ Aspose.Note يدعم **ثلاث** إصدارات من OneNote (2007، 2010، 201
 - [تحويل OneNote إلى نص واستخراج الصور باستخدام Document Visitor - Java](/note/java/onenote-document-loading/extract-content-using-document-visitor/)
 - [كيفية تصدير صفحة OneNote إلى صورة PNG في Java باستخدام Aspose.Note](/note/java/onenote-document-loading/convert-page-to-png-image/)
 - [إنشاء كائن Notebook في Java – تحميل ملف OneNote مع الخيارات - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

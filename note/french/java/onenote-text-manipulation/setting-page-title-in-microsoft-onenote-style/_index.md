@@ -53,10 +53,6 @@ url: /fr/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment automatiser la création de pages OneNote avec un titre de page
 
 ## Introduction
@@ -194,11 +190,3 @@ R : Vous pouvez définir la langue en ajustant la propriété `LanguageId` de 
 - [Créer un document OneNote Java – Tutoriel Aspose Note Java](/note/java/onenote-document-manipulation/)
 - [Ajouter un tableau à OneNote avec Aspose.Note pour Java](/note/java/onenote-table-manipulation/compose-table/)
 - [Convertir OneNote en PDF en utilisant les paramètres de page avec Aspose.Note pour Java](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

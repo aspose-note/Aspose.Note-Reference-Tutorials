@@ -48,10 +48,6 @@ url: /tr/java/onenote-tag-operations/get-node-tags/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote'tan Etiketleri Nasıl Çıkarabilirsiniz Aspose.Note ile
 
 ## Giriş
@@ -194,11 +190,3 @@ Aspose topluluğundan yardım almak için destek forumu [Aspose.Note support for
 - [Java Notebook Nesnesi Oluştur – Seçeneklerle OneNote Dosyasını Yükle - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [OneNote'u Düz Metne Dönüştür – Tüm Metni Aspose.Note for Java ile Çıkar](/note/java/onenote-text-manipulation/extract-all-text/)
 - [Aspose.Note for Java kullanarak OneNote eklerini al](/note/java/onenote-java-integration/retrieve-attachment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

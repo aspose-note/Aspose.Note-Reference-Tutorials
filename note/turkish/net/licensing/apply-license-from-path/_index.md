@@ -38,10 +38,6 @@ url: /tr/net/licensing/apply-license-from-path/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note for .NET ile Yoldan Lisans Uygulama
 
 ## Giriş
@@ -153,15 +149,8 @@ Yukarıdaki adımları izleyerek, artık Aspose.Note kullanarak .NET uygulamanı
 **Test Edilen Versiyon:** Aspose.Note 24.10 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [OneNote Entegrasyonu için Aspose.Note Lisanslamasını Ustalaştırma](/note/net/licensing/)
 - [Gömülü Kaynak'tan Aspose.Note Lisansı Uygulama](/note/net/licensing/apply-license-embedded-resource/)
 - [FileStream Kullanarak Aspose.Note Lisansı Uygulama](/note/net/licensing/apply-license-using-filestream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

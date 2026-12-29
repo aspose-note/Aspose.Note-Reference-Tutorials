@@ -63,10 +63,6 @@ url: /nl/java/onenote-notebook-operations/create-notebook/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OneNote-notitieboek maken – how to create onenote
 
 ## Introductie
@@ -177,15 +173,8 @@ A: De bibliotheek werkt met Java 8 en latere versies, inclusief Java 11, Jav
 **Getest met:** Aspose.Note for Java 26.4  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Maak Notebook‑object en laad OneNote‑bestand met opties - Aspose.Note](/note/java/onenote-notebook-operations/load-notebook-file-with-load-options/)
 - [Hoe een kindknooppunt toe te voegen in OneNote‑notitieboek - Aspose.Note](/note/java/onenote-notebook-operations/add-child-node/)
 - [convert onenote to pdf – Notebook naar PDF converteren met Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

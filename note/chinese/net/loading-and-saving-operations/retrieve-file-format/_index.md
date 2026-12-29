@@ -47,10 +47,6 @@ url: /zh/net/loading-and-saving-operations/retrieve-file-format/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Note 检测 OneNote 文件格式
 
 ## 介绍
@@ -160,10 +156,3 @@ switch (document.FileFormat)
 - [如何使用 Aspose.Note for .NET 加载 OneNote 文档](/note/net/loading-and-saving-operations/)
 - [使用 Aspose.Note for .NET 从 OneNote 提取文本](/note/net/loading-and-saving-operations/extract-content/)
 - [在 Aspose.Note 中将文档保存为 OneNote 格式](/note/net/loading-and-saving-operations/save-doc-to-onenote-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

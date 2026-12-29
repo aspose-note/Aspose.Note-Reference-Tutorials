@@ -7,10 +7,6 @@ weight: 18
 url: /th/net/text-manipulation/generate-document-from-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสารจากเทมเพลตใน Aspose.Note
 
 ## การแนะนำ
@@ -86,9 +82,3 @@ templateDocument.Save(Path.Combine(dataDir, "JobOffer_out.one"));
  ใช่ คุณสามารถขอรับใบอนุญาตชั่วคราวได้[ที่นี่](https://purchase.aspose.com/temporary-license/) เพื่อวัตถุประสงค์ในการทดสอบและประเมินผล
 ### ฉันจะหาเอกสารที่ครอบคลุมสำหรับ Aspose.Note สำหรับ .NET ได้ที่ไหน
  อ้างถึง[เอกสารประกอบ](https://reference.aspose.com/note/net/) สำหรับข้อมูลเชิงลึกเกี่ยวกับการใช้ Aspose.Note for .NET
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

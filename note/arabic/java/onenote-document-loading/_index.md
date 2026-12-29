@@ -55,10 +55,6 @@ url: /ar/java/onenote-document-loading/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ OneNote كملف HTML، وإنشاء ملفات محمية بكلمة مرور، وتحميل أو تحويل المستندات في Java
 
 إذا كنت مطور Java تبحث عن **how to save onenote** كملفات HTML، أو حمايتها بكلمة مرور، أو تحويل الصفحات إلى PDF وصور، فإن هذا الدليل يقدم لك شرحًا كاملاً خطوة بخطوة. ستفهم لماذا كل استدعاء API مهم، وسترى الشيفرة الدقيقة التي تحتاجها، وتكتشف الدروس الفرعية ذات الصلة لكل سير عمل—من تحميل دفاتر OneNote 2007 القديمة إلى تصدير صفحة واحدة كصورة PNG عالية الدقة.
@@ -230,10 +226,3 @@ Aspose.Note يدعم **50+ input and output formats**، يعالج دفاتر ا
 
 - [كيفية حفظ مستندات OneNote باستخدام Aspose.Note لـ Java](/note/java/onenote-document-saving/)
 - [كيفية حفظ OneNote كصورة PNG باستخدام Aspose.Note لـ Java](/note/java/onenote-document-loading/convert-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

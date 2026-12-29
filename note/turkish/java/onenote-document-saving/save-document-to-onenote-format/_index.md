@@ -79,10 +79,6 @@ url: /tr/java/onenote-document-saving/save-document-to-onenote-format/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeyi OneNote formatında kaydet – onenote nasıl kaydedilir
 
 ## Giriş
@@ -206,10 +202,3 @@ Bu rehberde, Aspose.Note for Java kullanarak **export document as onenote** işl
 - [save onenote java: OneSaveOptions Kullanarak OneNote Belgesi Kaydet - Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-onesaveoptions/)
 - [SaveFormat ile OneNote Belgesi Java Kaydet – Aspose.Note](/note/java/onenote-document-saving/save-document-to-onenote-format-using-saveformat/)
 - [OneNote PDF'yi Akışa Kaydet - Aspose.Note](/note/java/onenote-document-saving/save-onenote-document-to-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

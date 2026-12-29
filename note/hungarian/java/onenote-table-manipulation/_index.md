@@ -39,10 +39,6 @@ url: /hu/java/onenote-table-manipulation/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # programozottan létrehozni OneNote táblát – OneNote tábla manipuláció
 
 ## Bevezetés
@@ -140,14 +136,8 @@ V: Igen, a „Create Table with Locked Columns” oktatóanyag tartalmaz egy ké
 **Tesztelve:** Aspose.Note for Java 24.11  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Tábla összeállítása OneNote-ban – Aspose.Note](/note/java/onenote-table-manipulation/compose-table/)
 - [Táblastílus módosítása OneNote-ban – Aspose.Note](/note/java/onenote-table-manipulation/change-table-style/)
 - [Tábla létrehozása zárolt oszlopokkal OneNote-ban – Aspose.Note](/note/java/onenote-table-manipulation/create-table-with-locked-columns/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

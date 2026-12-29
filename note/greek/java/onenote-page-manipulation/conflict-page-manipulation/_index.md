@@ -14,10 +14,6 @@ url: /el/java/onenote-page-manipulation/conflict-page-manipulation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στρατηγική Επίλυσης Συγκρούσεων για Σελίδες OneNote – Aspose.Note
 
 ## Εισαγωγή
@@ -159,10 +155,3 @@ A: Όχι. Η αλλαγή της σημαίας σύγκρουσης επηρε
 **Τελευταία Ενημέρωση:** 2026-04-30  
 **Δοκιμή με:** Aspose.Note for Java 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /ko/java/onenote-text-manipulation/setting-page-title-in-microsoft-onenote-
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 페이지 제목을 사용하여 OneNote 페이지 생성 자동화하는 방법
 
 ## 소개
@@ -188,10 +184,3 @@ A: `RichText` 객체의 `LanguageId` 속성을 조정하여 제목에 할당하�
 - [Java로 OneNote 문서 만들기 – Aspose Note Java 튜토리얼](/note/java/onenote-document-manipulation/)
 - [Aspose.Note for Java로 OneNote에 표 추가](/note/java/onenote-table-manipulation/compose-table/)
 - [Aspose.Note for Java로 페이지 설정을 사용해 OneNote를 PDF로 변환](/note/java/onenote-document-saving/save-to-pdf-using-page-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /tr/java/onenote-notebook-operations/convert-notebook-to-flattened-pdf/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OneNote Defterinden PDF'yi Düzleştirme – Aspose.Note
 
 ## Giriş
@@ -133,10 +129,3 @@ C: Genellikle, düzleştirme etkileşimli nesneler kaldırıldığı için dosya
 **Son Güncelleme:** 2026-03-24  
 **Test Edilen Versiyon:** Aspose.Note for Java 24.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

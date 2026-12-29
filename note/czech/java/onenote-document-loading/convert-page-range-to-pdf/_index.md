@@ -71,10 +71,6 @@ url: /cs/java/onenote-document-loading/convert-page-range-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportovat rozsah stránek OneNote do PDF pomocí Javy
 
 ## Úvod
@@ -185,10 +181,3 @@ A: Rozhodně. Procházejte kolekci souborů `.one`, použijte stejné `PdfSaveOp
 - [Převést OneNote do PDF pomocí Aspose.Note a PdfSaveOptions](/note/java/onenote-document-loading/load-pdf-save-options/)
 - [Uložit konkrétní stránky PDF v OneNote – Aspose.Note](/note/java/onenote-document-saving/specify-save-options/)
 - [převést onenote do pdf – Převést sešit do PDF pomocí Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

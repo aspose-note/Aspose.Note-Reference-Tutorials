@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/table-manipulation/extract-text-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ bảng trong Aspose.Note
 
 ## Giới thiệu
@@ -105,9 +101,3 @@ Câu trả lời 4: Có, Aspose.Note có sẵn cho nhiều nền tảng và ngô
 ### Câu hỏi 5: Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Note ở đâu?
 
  Câu trả lời 5: Bạn có thể tìm thấy các tài liệu, hướng dẫn và diễn đàn hỗ trợ mở rộng trên[Diễn đàn Aspose.Note](https://forum.aspose.com/c/note/28), cho phép bạn khám phá và giải quyết mọi truy vấn hoặc vấn đề bạn gặp phải trong quá trình phát triển.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

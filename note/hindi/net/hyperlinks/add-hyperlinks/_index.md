@@ -16,10 +16,6 @@ url: /hi/net/hyperlinks/add-hyperlinks/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note दस्तावेज़ों में हाइपरलिंक कैसे जोड़ें
 
 ## परिचय
@@ -168,10 +164,3 @@ A: लाइब्रेरी OneNote 2010 और बाद के संस्
 **अंतिम अपडेट:** 2026-04-03  
 **परीक्षण किया गया:** Aspose.Note for .NET 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

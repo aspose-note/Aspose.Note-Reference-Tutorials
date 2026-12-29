@@ -10,10 +10,6 @@ url: /cs/java/onenote-text-manipulation/generate-document-from-template/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování dokumentu ze šablony v OneNote – Aspose.Note
 
 ## Úvod
@@ -138,10 +134,3 @@ Ano, můžete si stáhnout [bezplatnou zkušební verzi](https://releases.aspose
 **Poslední aktualizace:** 2026-03-08  
 **Testováno s:** Aspose.Note pro Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

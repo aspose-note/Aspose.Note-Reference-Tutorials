@@ -10,10 +10,6 @@ url: /tr/java/onenote-hyperlinks-images/extract-images/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract onenote images java – Java kullanarak OneNote Belgesinden Görselleri Nasıl Çıkarılır
 
 ## Giriş
@@ -122,10 +118,3 @@ C: Evet, benzer API'ler kullanarak metin, tablolar, gömülü dosyalar ve diğer
 **Son Güncelleme:** 2025-12-21  
 **Test Edilen Sürüm:** Aspose.Note for Java 26.4  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

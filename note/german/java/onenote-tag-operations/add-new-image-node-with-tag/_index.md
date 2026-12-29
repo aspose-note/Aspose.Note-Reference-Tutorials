@@ -79,10 +79,6 @@ url: /de/java/onenote-tag-operations/add-new-image-node-with-tag/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild in OneNote einfügen und Tag mit Aspose.Note – Java hinzufügen
 
 ## Einleitung
@@ -269,11 +265,3 @@ Das Beherrschen von Aspose.Note für Java eröffnet spannende Möglichkeiten bei
 - [Wie man ein Bild zu OneNote mit Java hinzufügt – Dokument erstellen und Bild einfügen](/note/java/onenote-hyperlinks-images/build-doc-insert-image/)
 - [Wie man OneNote mit Aspose.Note für Java als PDF speichert](/note/java/onenote-document-loading/load-save-format/)
 - [Tabellenzeile in Java einfügen – Tabellenknoten mit Tag in OneNote hinzufügen – Aspose.Note](/note/java/onenote-tag-operations/add-new-table-node-with-tag/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

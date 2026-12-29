@@ -110,10 +110,6 @@ url: /el/java/licensing-java/manage-metered-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε το OneNote ως PDF με μετρημένη άδεια σε Java
 
 ## Εισαγωγή
@@ -256,10 +252,3 @@ A: Κάντε ερωτήσεις στα φόρουμ της κοινότητας
 - [Άδεια Aspose.Note με Java – Πώς να παρακολουθείτε τις πίστωσεις](/note/java/licensing-java/)
 - [μετατροπή onenote σε pdf – Μετατροπή σημειωματάριου σε PDF με Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 - [Μετατροπή σημειωματάριου σε PDF με επιλογές στο OneNote - Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf-with-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

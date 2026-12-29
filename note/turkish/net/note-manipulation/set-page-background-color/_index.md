@@ -7,10 +7,6 @@ weight: 19
 url: /tr/net/note-manipulation/set-page-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Note'ta Sayfaların Arka Plan Rengini Ayarlama
 
 ## giriiş
@@ -103,9 +99,3 @@ C3: Evet, ücretsiz deneme sürümünü şuradan indirebilirsiniz:[Burada](https
 ### S5: Aspose.Note hakkında nereden ek destek bulabilirim veya soru sorabilirim?
 
  A5: ziyaret edebilirsiniz[Aspose.Note forumu](https://forum.aspose.com/c/note/28) Destek için ve diğer kullanıcılarla bağlantı kurmak için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

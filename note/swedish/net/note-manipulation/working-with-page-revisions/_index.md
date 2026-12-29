@@ -7,10 +7,6 @@ weight: 20
 url: /sv/net/note-manipulation/working-with-page-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra sidrevisioner i OneNote-dokument
 
 ## Introduktion
@@ -118,9 +114,3 @@ S4: Aspose.Note är utformad för att hantera ett betydande antal revisioner eff
 ### F5: Kan jag automatisera processen för att hantera sidrevisioner med Aspose.Note?
 
 S5: Ja, Aspose.Note erbjuder omfattande API:er som gör det möjligt för utvecklare att automatisera uppgifter relaterade till sidrevisioner, vilket effektiviserar arbetsflödesprocesser.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

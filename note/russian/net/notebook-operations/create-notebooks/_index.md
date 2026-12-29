@@ -7,10 +7,6 @@ weight: 17
 url: /ru/net/notebook-operations/create-notebooks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание блокнотов в Aspose Note .NET
 
 ## Введение
@@ -103,12 +99,3 @@ Console.WriteLine("\nNotebook created successfully.\nFile saved at " + dataDir);
 ### Вопрос 5: Где я могу найти подробную документацию по Aspose.Note для .NET?
 
  A5: Вы можете обратиться к документации, доступной по адресу:[Документация](https://reference.aspose.com/note/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

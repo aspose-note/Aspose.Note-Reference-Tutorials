@@ -7,10 +7,6 @@ weight: 16
 url: /de/net/note-manipulation/efficient-page-cloning/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonen Sie Seiten effizient mit Aspose.Note
 
 ## Einführung
@@ -96,9 +92,3 @@ A4: Ja, Sie können die geklonten Seiten nach Bedarf bearbeiten, bevor Sie sie i
 ### F5: Wo kann ich Unterstützung erhalten, wenn bei der Verwendung von Aspose.Note Probleme auftreten?
 
  A5: Unterstützung erhalten Sie im Aspose.Note-Forum[Hier](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

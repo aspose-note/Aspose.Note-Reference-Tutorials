@@ -7,10 +7,6 @@ weight: 30
 url: /id/net/loading-and-saving-operations/specify-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan Opsi Simpan di Aspose.Note
 
 ## Perkenalan
@@ -100,9 +96,3 @@ A4: Aspose.Note dirancang untuk menangani dokumen OneNote dengan berbagai ukuran
 ### Q5: Apakah Aspose.Note menawarkan dukungan dan bantuan untuk pengembang yang menghadapi masalah?
 
 A5: Ya, pengembang dapat mencari bantuan dan bantuan dari tim dukungan Aspose.Note melalui forum atau dengan menghubungi Aspose secara langsung untuk penyelesaian masalah atau pertanyaan apa pun secara tepat waktu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

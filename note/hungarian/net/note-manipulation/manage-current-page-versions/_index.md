@@ -7,10 +7,6 @@ weight: 17
 url: /hu/net/note-manipulation/manage-current-page-versions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nyomja meg és kezelje az aktuális oldalverziókat az Aspose.Note-ban
 
 ## Bevezetés
@@ -96,9 +92,3 @@ A dokumentumverziók kezelése elengedhetetlen az adatok integritásának megőr
 ### 5. kérdés: Automatizálhatom az oldalverziók leküldésének folyamatát az Aspose.Note for .NET használatával?
 
 A5: Abszolút! Az Aspose.Note for .NET robusztus automatizálási képességeket kínál, amelyek lehetővé teszik a verziókezelés zökkenőmentes integrálását az alkalmazásaiba.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

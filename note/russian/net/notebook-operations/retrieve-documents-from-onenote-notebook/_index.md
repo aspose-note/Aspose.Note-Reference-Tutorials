@@ -7,10 +7,6 @@ weight: 25
 url: /ru/net/notebook-operations/retrieve-documents-from-onenote-notebook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получение документов из записной книжки OneNote в Aspose Note .NET
 
 ## Введение
@@ -101,9 +97,3 @@ A1: Aspose.Note поддерживает различные версии OneNote
 ### Вопрос 5: Где я могу найти дополнительную поддержку или помощь по Aspose.Note?
 
  О5: По любым вопросам или помощи вы можете посетить форум Aspose.Note по адресу[Форум поддержки](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

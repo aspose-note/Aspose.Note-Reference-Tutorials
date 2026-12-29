@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/table-manipulation/change-table-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi kiểu bảng trong Aspose.Note
 
 ## Giới thiệu
@@ -101,9 +97,3 @@ Câu trả lời 4: Chắc chắn, bạn có thể tự động tạo các bản
 ### Câu hỏi 5: Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Note ở đâu?
 
  Câu trả lời 5: Bạn có thể khám phá tài liệu Aspose.Note[đây](https://reference.aspose.com/note/net/) và tìm kiếm sự trợ giúp từ diễn đàn cộng đồng Aspose.Note[đây](https://forum.aspose.com/c/note/28).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

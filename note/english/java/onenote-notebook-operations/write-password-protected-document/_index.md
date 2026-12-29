@@ -49,10 +49,6 @@ schemas:
       may affect performance. Use a strong, reasonably sized password.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Password protect onenote with Aspose.Note for Java
 
 ## Introduction
@@ -175,16 +171,8 @@ You now have a complete, production‑ready approach to **password protect oneno
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Load Password Protected OneNote Documents – Aspose.Note](/note/java/onenote-notebook-operations/load-password-protected-documents/)
 - [Create OneNote Notebook – Operations with Aspose.Note for Java](/note/java/onenote-notebook-operations/)
 - [How to Save OneNote Documents with Aspose.Note for Java](/note/java/onenote-document-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

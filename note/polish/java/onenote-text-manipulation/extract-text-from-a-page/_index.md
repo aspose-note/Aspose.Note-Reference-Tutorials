@@ -10,16 +10,6 @@ url: /pl/java/onenote-text-manipulation/extract-text-from-a-page/
 weight: 16
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić tekst OneNote z strony – Aspose.Note Java
 
 ## Wprowadzenie
@@ -128,13 +118,6 @@ Produkt możesz kupić [tutaj](https://purchase.aspose.com/buy).
 
 ### Czy potrzebuję tymczasowej licencji dla Aspose.Note dla Javy?
 Jeśli potrzebujesz tymczasowej licencji, możesz ją uzyskać [tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -36,10 +36,6 @@ schemas:
     answer: A valid Aspose.Note license must be applied for commercial deployments.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Working with Page Revisions in OneNote - Aspose.Note
 
 ## Introduction
@@ -143,8 +139,6 @@ By leveraging Aspose.Note for Java you can fully **track changes onenote**, extr
 **Tested With:** Aspose.Note for Java 24.12  
 **Author:** Aspose  
 
-
-
 ```java
 pageRevisionInfo.setAuthorMostRecent("New Author");
 Calendar modifiedDate = Calendar.getInstance();
@@ -178,10 +172,3 @@ System.out.println(String.format("Author:\t%s\nModified:\t%s",
         pageRevisionInfo.getAuthorMostRecent(),
         pageRevisionInfo.getLastModifiedTime().toString()));
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

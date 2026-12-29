@@ -7,10 +7,6 @@ weight: 24
 url: /sv/net/text-manipulation/set-default-paragraph-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in standard styckestil i Aspose.Note
 
 ## Introduktion
@@ -86,9 +82,3 @@ Ja, du kan skapa flera konturer eller sidor med distinkta standardstyckestilar i
 Ja, Aspose.Note uppdateras regelbundet för att säkerställa kompatibilitet med de senaste .NET-ramverken.
 ### Finns tillfälliga licenser tillgängliga för Aspose.Note?
  Ja, du kan få en tillfällig licens för Aspose.Note från[här](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

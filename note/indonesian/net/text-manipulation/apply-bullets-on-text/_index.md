@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/text-manipulation/apply-bullets-on-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Poin pada Teks di Aspose.Note
 
 ## Perkenalan
@@ -92,9 +88,3 @@ Aspose.Note mendukung berbagai versi Microsoft OneNote, memastikan kompatibilita
  Ya, Anda dapat mengunduh uji coba gratis[Di Sini](https://releases.aspose.com/).
 ### Di mana saya dapat menemukan dukungan dan sumber daya tambahan?
  Anda dapat mengunjungi forum komunitas Aspose.Note[Di Sini](https://forum.aspose.com/c/note/28) untuk dukungan dan diskusi.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

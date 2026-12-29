@@ -61,10 +61,6 @@ url: /el/java/onenote-java-integration/attach-file-and-set-icon/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου OneNote Java: Επισύναψη αρχείου και ορισμός εικονιδίου
 
 Το OneNote είναι ένα δημοφιλές εργαλείο για λήψη σημειώσεων και οργάνωση πληροφοριών, και με το **Aspose.Note for Java** μπορείτε να **δημιουργήσετε έγγραφο OneNote Java** προγραμματιστικά. Σε αυτό το tutorial θα σας καθοδηγήσουμε στη διαδικασία επισύναψης αρχείου και ορισμού προσαρμοσμένου εικονιδίου, ώστε οι σημειώσεις σας να φαίνονται τακτοποιημένες και να αναγνωρίζονται αμέσως. Στο τέλος θα καταλάβετε γιατί αυτή η προσέγγιση εξοικονομεί χρόνο και πώς ενσωματώνεται ομαλά σε οποιοδήποτε έργο Java.
@@ -226,11 +222,3 @@ doc.save(dataDir);
 - [Ορισμός στυλ παραγράφου κατά τη δημιουργία εγγράφου OneNote σε Java](/note/java/onenote-document-manipulation/create-onenote-document-simple-rich-text/)
 - [Πώς να αποθηκεύσετε έγγραφα OneNote με Aspose.Note για Java](/note/java/onenote-document-saving/)
 - [Πώς να δημιουργήσετε έγγραφο onenote java – Δημιουργία εγγράφου και εισαγωγή εικόνας με ροή](/note/java/onenote-hyperlinks-images/build-doc-insert-image-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

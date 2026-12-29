@@ -57,10 +57,6 @@ url: /vi/java/onenote-notebook-operations/remove-child-node/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java delete onenote page – Xóa nút con trong Sổ OneNote
 
 ## Giới thiệu
@@ -187,11 +183,6 @@ Trong hướng dẫn này, chúng tôi đã trình bày **how to java delete one
 - [Lấy Số Trang OneNote với Aspose.Note cho Java](/note/java/onenote-page-manipulation/get-page-count/)
 - [chuyển đổi onenote sang pdf – Chuyển Đổi Sổ sang PDF với Aspose.Note](/note/java/onenote-notebook-operations/convert-notebook-to-pdf/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 import java.io.IOException;
 
@@ -219,6 +210,3 @@ for (INotebookChildNode child : new List<>(notebook)) {
 dataDir = dataDir + "RemoveChildNodeFromOneNoteNotebook_out.onetoc2";
 notebook.save(dataDir);
 ```
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

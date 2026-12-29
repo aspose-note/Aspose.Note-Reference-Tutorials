@@ -14,10 +14,6 @@ url: /el/java/onenote-notebook-operations/load-password-protected-documents/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση Προστατευμένων με Κωδικό OneNote Εγγράφων
 
 Σε αυτό το tutorial θα ανακαλύψετε **πώς να φορτώνετε onenote προστατευμένο με κωδικό** προγραμματιστικά με το Aspose.Note for Java. Είτε δημιουργείτε ένα εργαλείο μετεγκατάστασης, μια μηχανή αναφορών ή έναν ασφαλή προβολέα εγγράφων, η δυνατότητα ανοίγματος κρυπτογραφημένων ενοτήτων OneNote σας επιτρέπει να διατηρείτε τα δεδομένα εμπιστευτικά ενώ έχετε πλήρη πρόσβαση στο περιεχόμενο του σημειωματάριου.
@@ -108,10 +104,3 @@ notebook.loadChildDocument(dataDir + "Locked Pass2.one", documentLoadOptions2);
 **Τελευταία ενημέρωση:** 2026-04-24  
 **Δοκιμασμένο με:** Aspose.Note 26.4 for Java  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

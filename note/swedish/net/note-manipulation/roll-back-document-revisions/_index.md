@@ -7,10 +7,6 @@ weight: 18
 url: /sv/net/note-manipulation/roll-back-document-revisions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Återställ ändringar i Aspose.Note-dokument
 
 ## Introduktion
@@ -105,9 +101,3 @@ S4: Ja, du kan integrera återställningsfunktionen i dina applikationer och aut
 ### F5: Ger Aspose.Note support om jag stöter på några problem under återställningsprocessen?
 
  S5: Ja, Aspose ger dedikerad support genom sina forum. Du kan besöka[Aspose.Note forum](https://forum.aspose.com/c/note/28) för assistens.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
