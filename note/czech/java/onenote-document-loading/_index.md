@@ -101,7 +101,7 @@ Aspose.Note podporuje **více než 50 vstupních a výstupních formátů**, zpr
 [Převést stránku na obrázek](./convert-page-to-image/) – Naučte se převést konkrétní stránku na obrázek v OneNote pomocí Javy a Aspose.Note. Postupujte podle našeho krok‑za‑krokem návodu pro plynulou integraci.
 
 ### Převést konkrétní stránku na PNG obrázek v OneNote – Java
-[Převést stránku na PNG obrázek](./convert-to-png-image/) – Ovládněte umění převodu konkrétních stránek z OneNote dokumentů na PNG obrázky v Javě pomocí Aspose.Note.
+[Převést stránku na PNG obrázek](./convert-page-to-png-image/) – Ovládněte umění převodu konkrétních stránek z OneNote dokumentů na PNG obrázky v Javě pomocí Aspose.Note.
 
 ### Převést OneNote dokument na obrázek – Java
 [Převést OneNote na obrázek](./convert-to-image/) – Jednoduše převádějte OneNote dokumenty na obrázky pomocí Aspose.Note pro Javu. Postupujte podle tohoto krok‑za‑krokem tutoriálu pro plynulou integraci.
@@ -153,7 +153,7 @@ Naučte se převádět konkrétní rozsahy stránek z OneNote do PDF bez problé
 ### [Převést konkrétní stránku na obrázek v OneNote pomocí Javy](./convert-page-to-image/)
 Naučte se převést konkrétní stránku na obrázek v OneNote pomocí Javy a Aspose.Note. Postupujte podle našeho krok‑za‑krokem návodu pro plynulou integraci.
 
-### [Převést konkrétní stránku na PNG obrázek v OneNote – Java](./convert-to-png-image/)
+### [Převést konkrétní stránku na PNG obrázek v OneNote – Java](./convert-page-to-png-image/)
 Naučte se převádět konkrétní stránky z OneNote dokumentů na PNG obrázky v Javě pomocí Aspose.Note.
 
 ### [Převést OneNote dokument na obrázek – Java](./convert-to-image/)

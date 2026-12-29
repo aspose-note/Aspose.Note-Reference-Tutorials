@@ -120,7 +120,7 @@ Aspose.Note for Java ile OneNote'ta yeni olasılıkların kapısını açın. Re
 Aspose.Note for Java kullanarak OneNote'ta metin düğümlerine etiket eklemenin kolaylığını keşfedin. Bu eğitim, kolay, verimli ve geliştirici‑dostu bir yaklaşım sunar; kütüphaneyi indirip belge organizasyonunuzu sorunsuzca geliştirebilirsiniz. [Explore more](./add-text-node-with-tag/)
 
 ### OneNote'ta Toplantı Notları Şablonu Oluştur - Aspose.Note
-Aspose.Note for Java ile iş birliğini artırın! Dinamik toplantı notları şablonları oluşturmanın sanatını adım adım öğrenin. Kütüphaneyi şimdi indirin ve toplantı notları alma deneyiminizi devrim yaratın. [Explore more](./generate-template-for-meeting-nots/)
+Aspose.Note for Java ile iş birliğini artırın! Dinamik toplantı notları şablonları oluşturmanın sanatını adım adım öğrenin. Kütüphaneyi şimdi indirin ve toplantı notları alma deneyiminizi devrim yaratın. [Explore more](./generate-template-for-meeting-notes/)
 
 ### OneNote'ta Düğüm Etiketlerini Al - Aspose.Note
 Aspose.Note for Java ile OneNote'un sırlarını keşfedin. Bu rehber, düğüm etiketlerini zahmetsizce çıkarmanızı sağlar ve belge manipülasyonunun geleceğine dalmanızı sağlar. Belge yönetimi becerilerinizi şimdi yükseltin! [Explore more](./get-node-tags/)
@@ -134,7 +134,7 @@ Aspose.Note for Java ile OneNote'ta etiketli dinamik tablo düğümleri eklemeyi
 Aspose.Note for Java ile OneNote'u yükseltin. Adım adım rehberimizle etiketleri zahmetsizce ekleyin. Organizasyon ve iş birliğini şimdi geliştirin!
 ### [OneNote'ta Metin Düğüm Etiketi Ekle - Aspose.Note](./add-text-node-with-tag/)
 Aspose.Note for Java kullanarak OneNote'ta metin düğümlerine etiket eklemeyi keşfedin. Kolay, verimli ve geliştirici‑dostu. Kütüphaneyi şimdi indirin!
-### [OneNote'ta Toplantı Notları Şablonu Oluştur - Aspose.Note](./generate-template-for-meeting-nots/)
+### [OneNote'ta Toplantı Notları Şablonu Oluştur - Aspose.Note](./generate-template-for-meeting-notes/)
 Aspose.Note for Java ile iş birliğini artırın! Dinamik toplantı notları şablonları oluşturmayı adım adım öğrenin. Kütüphaneyi şimdi indirin!
 ### [OneNote'ta Düğüm Etiketlerini Al - Aspose.Note](./get-node-tags/)
 Aspose.Note for Java ile OneNote'un sırlarını keşfedin. Bu rehber, düğüm etiketlerini zahmetsizce çıkarmanızı sağlar. Belge manipülasyonunun geleceğine dalın!

@@ -98,7 +98,7 @@ Aspose.Note 支援 **50+ 種輸入與輸出格式**，可在不將整個檔案�
 [Convert Page to Image](./convert-page-to-image/) – 了解如何使用 Java 與 Aspose.Note 將 OneNote 的特定頁面轉換為影像。遵循我們的逐步指南以無縫整合。
 
 ### 使用 Java 在 OneNote 中將特定頁面轉換為 PNG 影像
-[Convert Page to PNG Image](./convert-to-png-image/) – 精通使用 Java 與 Aspose.Note 將 OneNote 文件的特定頁面轉換為 PNG 影像的技巧。
+[Convert Page to PNG Image](./convert-page-to-png-image/) – 精通使用 Java 與 Aspose.Note 將 OneNote 文件的特定頁面轉換為 PNG 影像的技巧。
 
 ### 將 OneNote 文件轉換為影像 - Java
 [Convert OneNote to Image](./convert-to-image/) – 使用 Aspose.Note for Java 輕鬆將 OneNote 文件轉換為影像。遵循此逐步教學以無縫整合。

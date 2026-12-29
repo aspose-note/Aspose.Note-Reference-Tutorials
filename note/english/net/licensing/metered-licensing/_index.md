@@ -160,6 +160,6 @@ Console.WriteLine($"Consumption quantity before operation: {Metered.GetConsumpti
 
 ## Related Tutorials
 
-- [Metered Licensing with Aspose.Note](../../net/licensing/metered-licensing/)
-- [Save to PDF in Aspose.Note](../../net/loading-and-saving-operations/save-to-pdf/)
-- [Convert Notebooks to PDF in Aspose Note .NET](../../net/notebook-operations/convert-to-pdf/)
+- [Metered Licensing with Aspose.Note](../../licensing/metered-licensing/)
+- [Save to PDF in Aspose.Note](../../loading-and-saving-operations/save-to-pdf/)
+- [Convert Notebooks to PDF in Aspose Note .NET](../../notebook-operations/convert-to-pdf/)
