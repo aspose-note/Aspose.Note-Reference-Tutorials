@@ -94,27 +94,17 @@ Wiederholen Sie diese Schritte für jedes Dokument, und Sie haben erfolgreich ei
 - **Leistung bei großen Notizbüchern:** Verarbeiten Sie Seiten stapelweise oder erhöhen Sie die JVM‑Heap‑Größe, um `OutOfMemoryError` zu vermeiden.
 
 ## FAQs
-### Can I apply a dark theme to specific sections only?
-
 ### Kann ich ein dunkles Design nur auf bestimmte Abschnitte anwenden?
 Ja, Sie können den Code anpassen, um das dunkle Design selektiv auf bestimmte Abschnitte Ihres Dokuments anzuwenden.
-
-### Are there predefined dark themes available in Aspose.Note for Java?
 
 ### Gibt es vordefinierte dunkle Designs in Aspose.Note for Java?
 Derzeit ermöglicht Aspose.Note for Java die Anpassung von Designs, es gibt jedoch keine vordefinierten dunklen Designs.
 
-### Does Aspose.Note for Java support other document formats?
-
 ### Unterstützt Aspose.Note for Java weitere Dokumentformate?
 Ja, Aspose.Note for Java unterstützt verschiedene Dokumentformate, darunter PDF, DOCX und HTML.
 
-### Is there a trial version available for Aspose.Note for Java?
-
 ### Gibt es eine Testversion von Aspose.Note for Java?
 Ja, Sie können die kostenlose Testversion [hier](https://releases.aspose.com/) abrufen.
-
-### How can I get support for Aspose.Note for Java?
 
 ### Wie kann ich Support für Aspose.Note for Java erhalten?
 Besuchen Sie das [Aspose.Note‑Forum](https://forum.aspose.com/c/note/28) für Community‑Support oder erkunden Sie Premium‑Support‑Optionen [hier](https://purchase.aspose.com/temporary-license/).
