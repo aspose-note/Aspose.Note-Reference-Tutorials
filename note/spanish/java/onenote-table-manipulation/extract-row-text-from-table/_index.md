@@ -131,8 +131,6 @@ for (Table table : nodes) {
 ## Paso 4: Iterar a través de tablas y filas
 Recorre cada `Table`, luego cada `Row` y finalmente cada `Cell`. Llama a `cell.getText()` para extraer la cadena simple de la celda. Recoge estas cadenas en una lista o escríbelas directamente en el formato de destino.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ### Casos de uso comunes
 - **Migración de datos** – Mueve los datos de la tabla de OneNote a Excel o a una base de datos.  
 - **Generación de informes** – Extrae filas a informes PDF o HTML sin copiar‑pegar manualmente.  

@@ -131,8 +131,6 @@ for (Table table : nodes) {
 ## Krok 4: Procházejte tabulky a řádky
 Procházejte každou `Table`, poté každou `Row` a nakonec každou `Cell`. Zavolejte `cell.getText()`, abyste získali prostý řetězec z buňky. Shromážděte tyto řetězce do seznamu nebo je přímo zapište do cílového formátu.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ### Běžné případy použití
 - **Data Migration** – Přesuňte data tabulky z OneNote do Excelu nebo databáze.  
 - **Report Generation** – Přeneste řádky do PDF nebo HTML zpráv bez ručního kopírování.  

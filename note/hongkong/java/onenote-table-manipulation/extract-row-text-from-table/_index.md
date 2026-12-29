@@ -129,8 +129,6 @@ for (Table table : nodes) {
 ## 步驟 4：遍歷表格與行
 遍歷每個 `Table`，接著每個 `Row`，最後每個 `Cell`。呼叫 `cell.getText()` 以從儲存格中提取純字串。將這些字串收集於清單中，或直接寫入目標格式。
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ### 常見使用情境
 - **資料遷移** – 將表格資料從 OneNote 移至 Excel 或資料庫。  
 - **報告產生** – 將行資料匯入 PDF 或 HTML 報告，無需手動複製貼上。  

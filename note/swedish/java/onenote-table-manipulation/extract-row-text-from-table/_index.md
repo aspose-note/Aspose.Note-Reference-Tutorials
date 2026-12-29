@@ -131,8 +131,6 @@ for (Table table : nodes) {
 ## Steg 4: Iterera genom tabeller och rader
 Loopa igenom varje `Table`, sedan varje `Row` och slutligen varje `Cell`. Anropa `cell.getText()` för att extrahera den rena strängen från cellen. Samla dessa strängar i en lista eller skriv dem direkt till ditt målformat.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ### Vanliga användningsfall
 - **Data Migration** – Flytta tabelldata från OneNote till Excel eller en databas.  
 - **Report Generation** – Hämta rader till PDF‑ eller HTML‑rapporter utan manuell kopiering‑och‑klistra.  

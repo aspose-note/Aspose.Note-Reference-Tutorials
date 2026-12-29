@@ -129,8 +129,6 @@ for (Table table : nodes) {
 ## Bước 4: Lặp qua các bảng và hàng
 Lặp qua mỗi `Table`, sau đó mỗi `Row`, và cuối cùng mỗi `Cell`. Gọi `cell.getText()` để trích xuất chuỗi thuần từ ô. Thu thập các chuỗi này vào một danh sách hoặc ghi trực tiếp vào định dạng đích của bạn.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ### Các trường hợp sử dụng phổ biến
 - **Data Migration** – Di chuyển dữ liệu bảng từ OneNote sang Excel hoặc cơ sở dữ liệu.  
 - **Report Generation** – Kéo các hàng vào báo cáo PDF hoặc HTML mà không cần sao chép‑dán thủ công.  

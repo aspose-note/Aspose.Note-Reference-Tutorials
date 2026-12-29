@@ -131,8 +131,6 @@ for (Table table : nodes) {
 ## Schritt 4: Durch Tabellen und Zeilen iterieren
 Durchlaufen Sie jede `Table`, dann jede `Row` und schließlich jede `Cell`. Rufen Sie `cell.getText()` auf, um die reine Zeichenkette aus der Zelle zu extrahieren. Sammeln Sie diese Zeichenketten in einer Liste oder schreiben Sie sie direkt in Ihr Zielformat.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ### Häufige Anwendungsfälle
 - **Datenmigration** – Tabelleninhalte von OneNote nach Excel oder in eine Datenbank übertragen.  
 - **Berichtserstellung** – Zeilen in PDF‑ oder HTML‑Berichte einbinden, ohne manuelles Kopieren.  

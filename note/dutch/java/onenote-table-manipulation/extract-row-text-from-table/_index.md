@@ -130,8 +130,6 @@ for (Table table : nodes) {
 ## Stap 4: Door tabellen en rijen itereren
 Loop door elke `Table`, vervolgens elke `Row`, en ten slotte elke `Cell`. Roep `cell.getText()` aan om de platte string uit de cel te extraheren. Verzamel deze strings in een lijst of schrijf ze direct naar je doelformaat.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ### Veelvoorkomende use‑cases
 - **Data‑migratie** – Verplaats tabelgegevens van OneNote naar Excel of een database.  
 - **Rapportgeneratie** – Haal rijen op in PDF‑ of HTML‑rapporten zonder handmatig copy‑paste.  

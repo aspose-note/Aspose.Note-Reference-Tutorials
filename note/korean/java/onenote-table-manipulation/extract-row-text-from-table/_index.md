@@ -130,8 +130,6 @@ for (Table table : nodes) {
 ## 단계 4: 테이블 및 행 순회
 `Table`마다, 그 다음 `Row`마다, 마지막으로 `Cell`마다 순회합니다. `cell.getText()`를 호출하여 셀에서 평문 문자열을 추출합니다. 이러한 문자열을 리스트에 수집하거나 대상 형식으로 직접 기록하십시오.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ### 일반 사용 사례
 - **Data Migration** – OneNote의 테이블 데이터를 Excel 또는 데이터베이스로 이동합니다.  
 - **Report Generation** – 수동 복사‑붙여넣기 없이 행을 PDF 또는 HTML 보고서에 삽입합니다.  

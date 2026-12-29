@@ -130,8 +130,6 @@ for (Table table : nodes) {
 ## Étape 4 : Parcourir les tables et les lignes
 Parcourez chaque `Table`, puis chaque `Row` et enfin chaque `Cell`. Appelez `cell.getText()` pour extraire la chaîne simple de la cellule. Collectez ces chaînes dans une liste ou écrivez‑les directement dans le format cible.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ### Cas d'utilisation courants
 - **Data Migration** – Déplacer les données du tableau de OneNote vers Excel ou une base de données.  
 - **Report Generation** – Extraire les lignes dans des rapports PDF ou HTML sans copier‑coller manuel.  

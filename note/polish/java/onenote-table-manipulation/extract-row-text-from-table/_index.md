@@ -131,8 +131,6 @@ for (Table table : nodes) {
 ## Krok 4: Iteruj przez tabele i wiersze
 Iteruj przez każdy `Table`, następnie każdy `Row` i w końcu każdy `Cell`. Wywołaj `cell.getText()`, aby wyodrębnić zwykły ciąg znaków z komórki. Zbierz te ciągi w liście lub zapisz je bezpośrednio do docelowego formatu.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ### Typowe przypadki użycia
 - **Data Migration** – Przenieś dane tabeli z OneNote do Excela lub bazy danych.  
 - **Report Generation** – Pobierz wiersze do raportów PDF lub HTML bez ręcznego kopiowania‑wklejania.  

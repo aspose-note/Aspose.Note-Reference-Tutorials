@@ -131,8 +131,6 @@ for (Table table : nodes) {
 ## Langkah 4: Iterasi Melalui Tabel dan Baris
 Lakukan loop melalui setiap `Table`, kemudian setiap `Row`, dan akhirnya setiap `Cell`. Panggil `cell.getText()` untuk mengekstrak string biasa dari sel. Kumpulkan string-string ini dalam sebuah daftar atau tulis langsung ke format target Anda.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ### Kasus Penggunaan Umum
 - **Data Migration** – Pindahkan data tabel dari OneNote ke Excel atau basis data.  
 - **Report Generation** – Tarik baris ke laporan PDF atau HTML tanpa menyalin‑tempel manual.  

@@ -130,8 +130,6 @@ for (Table table : nodes) {
 ## 步骤 4：遍历表格和行
 遍历每个 `Table`，随后遍历每个 `Row`，最后遍历每个 `Cell`。调用 `cell.getText()` 提取单元格的纯字符串。将这些字符串收集到列表中或直接写入目标格式。
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ### 常见用例
 - **Data Migration** – 将表格数据从 OneNote 移动到 Excel 或数据库。  
 - **Report Generation** – 将行提取到 PDF 或 HTML 报告中，无需手动复制粘贴。  

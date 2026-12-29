@@ -131,8 +131,6 @@ for (Table table : nodes) {
 ## 4. lépés: Táblázatok és sorok bejárása
 Iteráljon minden `Table`-on, majd minden `Row`-on, végül minden `Cell`-on. Hívja meg a `cell.getText()` metódust a cella egyszerű karakterláncának kinyeréséhez. Gyűjtse össze ezeket a karakterláncokat egy listába, vagy írja közvetlenül a célformátumba.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ### Gyakori felhasználási esetek
 - **Data Migration** – Táblázat adatok áthelyezése OneNote-ból Excel-be vagy adatbázisba.  
 - **Report Generation** – Sorok átvétele PDF vagy HTML jelentésekbe manuális másolás‑beillesztés nélkül.  

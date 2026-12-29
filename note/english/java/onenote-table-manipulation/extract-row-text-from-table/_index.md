@@ -129,8 +129,6 @@ for (Table table : nodes) {
 ## Step 4: Iterate Through Tables and Rows
 Loop through each `Table`, then each `Row`, and finally each `Cell`. Call `cell.getText()` to extract the plain string from the cell. Collect these strings in a list or write them directly to your target format.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ### Common Use Cases
 - **Data Migration** – Move table data from OneNote to Excel or a database.  
 - **Report Generation** – Pull rows into PDF or HTML reports without manual copy‑paste.  

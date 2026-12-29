@@ -131,8 +131,6 @@ for (Table table : nodes) {
 ## Etapa 4: Iterar Através de Tabelas e Linhas
 Percorra cada `Table`, depois cada `Row` e, finalmente, cada `Cell`. Chame `cell.getText()` para extrair a string simples da célula. Colete essas strings em uma lista ou escreva‑as diretamente no formato de destino.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ### Casos de Uso Comuns
 - **Data Migration** – Mova os dados da tabela do OneNote para Excel ou um banco de dados.  
 - **Report Generation** – Extraia linhas para relatórios PDF ou HTML sem copiar e colar manualmente.  

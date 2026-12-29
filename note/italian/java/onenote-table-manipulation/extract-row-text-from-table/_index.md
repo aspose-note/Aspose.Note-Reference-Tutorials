@@ -132,8 +132,6 @@ for (Table table : nodes) {
 ## Passo 4: Itera attraverso tabelle e righe
 Itera su ogni `Table`, poi su ogni `Row` e infine su ogni `Cell`. Chiama `cell.getText()` per estrarre la stringa semplice dalla cella. Raccogli queste stringhe in una lista o scrivile direttamente nel formato di destinazione.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ### Casi d'uso comuni
 - **Data Migration** – Sposta i dati della tabella da OneNote a Excel o a un database.  
 - **Report Generation** – Estrai le righe in report PDF o HTML senza copia‑incolla manuale.  
