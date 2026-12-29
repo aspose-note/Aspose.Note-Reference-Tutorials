@@ -220,27 +220,20 @@ A: Igen, közvetlenül a `Document` objektumból exportálhat PDF, HTML vagy ké
 **Q: Elérhető a technikai támogatás?**  
 A: Az Aspose dedikált fórumtámogatást és e‑mailes segítséget nyújt a licencelt felhasználóknak.
 
-## GYIK
+**Q: Kezelni tudja az Aspose.Note a komplex dokumentumstruktúrákat?**  
+A: Igen, az Aspose.Note robusztus API‑kat biztosít a komplex OneNote dokumentumok hatékony kezeléséhez.
 
-### Q1: Kezelni tudja az Aspose.Note a komplex dokumentumstruktúrákat?
+**Q: Alkalmas-e az Aspose.Note több dokumentum kötegelt feldolgozására?**  
+A: Teljes mértékben, az Aspose.Note támogatja a kötegelt feldolgozást, lehetővé téve a feladatok automatizálását több dokumentumon.
 
-A1: Igen, az Aspose.Note robusztus API‑kat biztosít a komplex OneNote dokumentumok hatékony kezeléséhez.
+**Q: Kinyerhetek specifikus tartalomtípusokat, például képeket vagy táblázatokat?**  
+A: Igen, testreszabhatja a bejárási folyamatot, hogy a követelményeknek megfelelően kinyerje a specifikus tartalomtípusokat.
 
-### Q2: Alkalmas-e az Aspose.Note több dokumentum kötegelt feldolgozására?
+**Q: Támogatja-e az Aspose.Note más formátumokba való konvertálást?**  
+A: Igen, az Aspose.Note támogatja a konvertálást különböző formátumokra, beleértve a PDF-et, HTML-t és képeket.
 
-A2: Teljes mértékben, az Aspose.Note támogatja a kötegelt feldolgozást, lehetővé téve a feladatok automatizálását több dokumentumon.
-
-### Q3: Kinyerhetek specifikus tartalomtípusokat, például képeket vagy táblázatokat?
-
-A3: Igen, testreszabhatja a bejárási folyamatot, hogy a követelményeknek megfelelően kinyerje a specifikus tartalomtípusokat.
-
-### Q4: Támogatja-e az Aspose.Note más formátumokba való konvertálást?
-
-A5: Igen, az Aspose.Note támogatja a konvertálást különböző formátumokra, beleértve a PDF-et, HTML-t és képeket.
-
-### Q5: Elérhető-e technikai támogatás az Aspose.Note felhasználók számára?
-
-A5: Igen, az Aspose dedikált technikai támogatást nyújt a fórumukon keresztül, hogy segítsen a felhasználóknak bármilyen problémával vagy kérdéssel kapcsolatban.
+**Q: Elérhető-e technikai támogatás az Aspose.Note felhasználók számára?**  
+A: Igen, az Aspose dedikált technikai támogatást nyújt a fórumukon keresztül, hogy segítsen a felhasználóknak bármilyen problémával vagy kérdéssel kapcsolatban.
 
 ---
 

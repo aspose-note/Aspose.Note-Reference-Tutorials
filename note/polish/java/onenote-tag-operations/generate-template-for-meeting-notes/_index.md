@@ -221,21 +221,20 @@ Zapoznaj się z [dokumentacją Aspose.Note](https://reference.aspose.com/note/ja
 ### Czy dostępna jest wersja próbna Aspose.Note?
 Tak, możesz uzyskać dostęp do **bezpłatnej strony pobierania wersji próbnej Aspose.Note**: [Aspose.Note trial download page](https://releases.aspose.com/).
 
-## FAQ
-**Q: Jak dodać listę kontrolną do OneNote bez użycia pól wyboru?**  
-A: Możesz stworzyć listę punktowaną i ręcznie oznaczać pozycje, ale użycie `NoteCheckBox` zapewnia interaktywne pola wyboru, które synchronizują się z interfejsem OneNote.
+### Jak dodać listę kontrolną do OneNote bez użycia pól wyboru?
+Możesz stworzyć listę punktowaną i ręcznie oznaczać pozycje, ale użycie `NoteCheckBox` zapewnia interaktywne pola wyboru, które synchronizują się z interfejsem OneNote.
 
-**Q: Czy mogę użyć tego szablonu do tworzenia szablonu agendy spotkania na cotygodniowe powtórzenia?**  
-A: Oczywiście. Wystarczy zmienić formatowanie daty lub przekazać własny ciąg tytułu, aby ponownie używać tej samej struktury co tydzień.
+### Czy mogę użyć tego szablonu do tworzenia szablonu agendy spotkania na cotygodniowe powtórzenia?
+Oczywiście. Wystarczy zmienić formatowanie daty lub przekazać własny ciąg tytułu, aby ponownie używać tej samej struktury co tydzień.
 
-**Q: Jaki jest najlepszy sposób dostosowania stylu czcionki onenote pod kątem brandingu?**  
-A: Zdefiniuj obiekty `ParagraphStyle` z nazwą, rozmiarem i kolorem czcionki korporacyjnej, a następnie zastosuj je do każdego elementu `RichText`, jak pokazano w Kroku 1.
+### Jaki jest najlepszy sposób dostosowania stylu czcionki onenote pod kątem brandingu?
+Zdefiniuj obiekty `ParagraphStyle` z nazwą, rozmiarem i kolorem czcionki korporacyjnej, a następnie zastosuj je do każdego elementu `RichText`, jak pokazano w Kroku 1.
 
-**Q: Czy Aspose.Note obsługuje eksportowanie konspektu do PDF?**  
-A: Tak. Po zapisaniu pliku OneNote możesz go wczytać przy pomocy Aspose.Note i wyeksportować do PDF używając `Document.save("output.pdf", SaveFormat.Pdf)`.
+### Czy Aspose.Note obsługuje eksportowanie konspektu do PDF?
+Tak. Po zapisaniu pliku OneNote możesz go wczytać przy pomocy Aspose.Note i wyeksportować do PDF używając `Document.save("output.pdf", SaveFormat.Pdf)`.
 
-**Q: Czy istnieje sposób, aby programowo oznaczyć pole wyboru jako ukończone?**  
-A: Możesz ustawić stan pola wyboru, dodając znacznik `NoteCheckBox` z właściwością `Checked` ustawioną na `true`.
+### Czy istnieje sposób, aby programowo oznaczyć pole wyboru jako ukończone?
+Możesz ustawić stan pola wyboru, dodając znacznik `NoteCheckBox` z właściwością `Checked` ustawioną na `true`.
 
 **Ostatnia aktualizacja:** 2026-10-26  
 **Testowano z:** Aspose.Note for Java 24.11 (najnowsza w momencie pisania)  

@@ -100,31 +100,29 @@ Le flux que vous générez peut être injecté directement dans d'autres produit
 
 ## FAQ
 
-### Q1 : Puis‑je enregistrer plusieurs carnets en utilisant cette méthode ?
-**R :** Oui, vous pouvez enregistrer plusieurs carnets en répétant le processus pour chaque carnet.
+### Q1: Puis‑je enregistrer plusieurs carnets en utilisant cette méthode ?
+**R 1:** Oui, vous pouvez enregistrer plusieurs carnets en répétant le processus pour chaque carnet.
 
-### Q2 : Aspose.Note pour Java est‑il compatible avec toutes les versions de OneNote ?
-**R :** Aspose.Note pour Java est compatible avec diverses versions de OneNote, garantissant une flexibilité dans votre développement.
+### Q2: Aspose.Note pour Java est‑il compatible avec toutes les versions de OneNote ?
+**R 2:** Aspose.Note pour Java est compatible avec diverses versions de OneNote, garantissant une flexibilité dans votre développement.
 
-### Q3 : Puis‑je intégrer cette fonctionnalité dans mon application Java existante ?
-**R :** Absolument ! Aspose.Note pour Java offre des capacités d’intégration transparentes, vous permettant d’enrichir vos applications Java avec des fonctionnalités de gestion de carnets.
+### Q3: Puis‑je intégrer cette fonctionnalité dans mon application Java existante ?
+**R 3:** Absolument ! Aspose.Note pour Java offre des capacités d’intégration transparentes, vous permettant d’enrichir vos applications Java avec des fonctionnalités de gestion de carnets.
 
-### Q4 : Aspose fournit‑il un support pour le dépannage et l’assistance technique ?
-**R :** Oui, Aspose propose un support dédié via son forum. Vous pouvez trouver de l’aide [ici](https://forum.aspose.com/c/note/28).
+### Q4: Aspose fournit‑il un support pour le dépannage et l’assistance technique ?
+**R 4:** Oui, Aspose propose un support dédié via son forum. Vous pouvez trouver de l’aide [ici](https://forum.aspose.com/c/note/28).
 
-### Q5 : Existe‑t‑il une version d’essai disponible pour Aspose.Note pour Java ?
-**R :** Oui, vous pouvez accéder à la version d’essai [ici](https://releases.aspose.com/).
+### Q5: Existe‑t‑il une version d’essai disponible pour Aspose.Note pour Java ?
+**R 5:** Oui, vous pouvez accéder à la version d’essai [ici](https://releases.aspose.com/).
 
-## Questions fréquemment posées
+### Q6: Comment gérer de gros carnets sans épuiser la mémoire ?
+**R 6:** Diffusez le carnet directement vers un fichier ou une socket réseau au lieu de charger tout le contenu en mémoire. La méthode `save(OutputStream)` écrit de façon incrémentale.
 
-**Q : Comment gérer de gros carnets sans épuiser la mémoire ?**  
-**R :** Diffusez le carnet directement vers un fichier ou une socket réseau au lieu de charger tout le contenu en mémoire. La méthode `save(OutputStream)` écrit de façon incrémentale.
+### Q7: Puis‑je chiffrer le flux pour un stockage sécurisé ?
+**R 7:** Oui. Enveloppez le `FileOutputStream` dans un `CipherOutputStream` puis transmettez‑le à `notebook.save()`.
 
-**Q : Puis‑je chiffrer le flux pour un stockage sécurisé ?**  
-**R :** Oui. Enveloppez le `FileOutputStream` dans un `CipherOutputStream` puis transmettez‑le à `notebook.save()`.
-
-**Q : Est‑il possible de reconvertir le flux enregistré en carnet ?**  
-**R :** Utilisez `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` pour charger depuis le flux enregistré.
+### Q8: Est‑il possible de reconvertir le flux enregistré en carnet ?
+**R 8:** Utilisez `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` pour charger depuis le flux enregistré.
 
 ---
 

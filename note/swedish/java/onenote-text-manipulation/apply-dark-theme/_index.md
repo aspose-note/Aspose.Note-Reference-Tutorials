@@ -112,22 +112,20 @@ Ja, du kan komma åt den kostnadsfria provversionen [here](https://releases.aspo
 ### How can I get support for Aspose.Note for Java?
 Besök [Aspose.Note forum](https://forum.aspose.com/c/note/28) för community‑support eller utforska premium‑supportalternativ [here](https://purchase.aspose.com/temporary-license/).
 
-## Additional Frequently Asked Questions
+### How does the dark theme affect searchable text in the PDF?
+Texten förblir sökbar eftersom de underliggande tecknen är oförändrade; endast den visuella färgen ändras.
 
-**Q: How does the dark theme affect searchable text in the PDF?**  
-A: Texten förblir sökbar eftersom de underliggande tecknen är oförändrade; endast den visuella färgen ändras.
+### Can I automate this conversion for multiple files?
+Absolut. Packa in den visade koden i en loop som itererar över en katalog med `.one`‑filer och sparar varje som en mörkt tematiserad PDF.
 
-**Q: Can I automate this conversion for multiple files?**  
-A: Absolut. Packa in den visade koden i en loop som itererar över en katalog med `.one`‑filer och sparar varje som en mörkt tematiserad PDF.
+### Is it possible to keep some sections with a light background?
+Ja. Lägg till en villkorlig kontroll på sid- eller sektionsrubriker och hoppa över `setBackgroundColor(Color.BLACK)` för de du vill hålla ljusa.
 
-**Q: Is it possible to keep some sections with a light background?**  
-A: Ja. Lägg till en villkorlig kontroll på sid- eller sektionsrubriker och hoppa över `setBackgroundColor(Color.BLACK)` för de du vill hålla ljusa.
+### Does this approach work on macOS/Linux environments?
+Aspose.Note Java API är plattformsoberoende, så samma kod körs på alla OS med en kompatibel JDK.
 
-**Q: Does this approach work on macOS/Linux environments?**  
-A: Aspose.Note Java API är plattformsoberoende, så samma kod körs på alla OS med en kompatibel JDK.
-
-**Q: Will the generated PDF retain the original OneNote hierarchy (sections, pages)?**  
-A: Konverteringen bevarar sidordningen och grundläggande formatering, men komplexa OneNote‑funktioner som bläckanteckningar kan bli plattade.
+### Will the generated PDF retain the original OneNote hierarchy (sections, pages)?
+Konverteringen bevarar sidordningen och grundläggande formatering, men komplexa OneNote‑funktioner som bläckanteckningar kan bli plattade.
 
 ## Conclusion
 Genom att följa denna steg‑för‑steg‑guide kan du enkelt **convert OneNote to PDF** med ett professionellt mörkt tema, ändra textfärg och kontrollera sidbakgrund – allt med Aspose.Note for Java. Denna teknik förbättrar inte bara det visuella intrycket utan förbereder också dina anteckningar för säker, delbar distribution.

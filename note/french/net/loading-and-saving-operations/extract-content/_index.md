@@ -221,27 +221,20 @@ R : Oui, vous pouvez exporter en PDF, HTML ou formats d'image directement depu
 **Q : Un support technique est‑il disponible ?**  
 R : Aspose offre un support dédié via le forum et une assistance par e‑mail pour les utilisateurs licenciés.
 
-## FAQ
+**Q: Aspose.Note peut‑il gérer des structures de documents complexes ?**  
+R: Oui, Aspose.Note fournit des API robustes pour travailler efficacement avec des documents OneNote complexes.
 
-### Q1 : Aspose.Note peut‑il gérer des structures de documents complexes ?
+**Q: Aspose.Note est‑il adapté au traitement par lots de plusieurs documents ?**  
+R: Absolument, Aspose.Note prend en charge le traitement par lots, vous permettant d'automatiser des tâches sur plusieurs documents.
 
-R1 : Oui, Aspose.Note fournit des API robustes pour travailler efficacement avec des documents OneNote complexes.
+**Q: Puis‑je extraire des types de contenu spécifiques, comme des images ou des tableaux ?**  
+R: Oui, vous pouvez personnaliser le processus de visite pour extraire des types de contenu spécifiques selon vos besoins.
 
-### Q2 : Aspose.Note est‑il adapté au traitement par lots de plusieurs documents ?
+**Q: Aspose.Note prend‑il en charge la conversion vers d'autres formats ?**  
+R: Oui, Aspose.Note prend en charge la conversion vers divers formats, y compris PDF, HTML et images.
 
-R2 : Absolument, Aspose.Note prend en charge le traitement par lots, vous permettant d'automatiser des tâches sur plusieurs documents.
-
-### Q3 : Puis‑je extraire des types de contenu spécifiques, comme des images ou des tableaux ?
-
-R3 : Oui, vous pouvez personnaliser le processus de visite pour extraire des types de contenu spécifiques selon vos besoins.
-
-### Q4 : Aspose.Note prend‑il en charge la conversion vers d'autres formats ?
-
-R5 : Oui, Aspose.Note prend en charge la conversion vers divers formats, y compris PDF, HTML et images.
-
-### Q5 : Un support technique est‑il disponible pour les utilisateurs d'Aspose.Note ?
-
-R5 : Oui, Aspose fournit un support technique dédié via son forum pour aider les utilisateurs avec tout problème ou question.
+**Q: Un support technique est‑il disponible pour les utilisateurs d'Aspose.Note ?**  
+R: Oui, Aspose fournit un support technique dédié via son forum pour aider les utilisateurs avec tout problème ou question.
 
 ---
 

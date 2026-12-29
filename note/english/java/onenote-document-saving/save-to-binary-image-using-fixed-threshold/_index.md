@@ -173,22 +173,25 @@ Yes, you can batch process multiple OneNote documents by iterating over each fil
 
 Yes, technical support is available through the [Aspose.Note forum](https://forum.aspose.com/c/note/28), where you can ask questions and seek assistance from experts.
 
-## Frequently asked questions
+### Q6: What happens if I set the threshold too low?
 
-**Q: What happens if I set the threshold too low?**  
-A: The resulting image may appear washed out, with many gray tones retained instead of crisp black‑and‑white contrast.
+The resulting image may appear washed out, with many gray tones retained instead of crisp black‑and‑white contrast.
 
-**Q: Can I use a different binarization method?**  
-A: Yes, Aspose.Note also supports adaptive thresholding; simply replace `BinarizationMethod.FixedThreshold` with `BinarizationMethod.Adaptive`.
+### Q7: Can I use a different binarization method?
 
-**Q: Is it possible to export directly to other formats like JPEG?**  
-A: Absolutely—change `SaveFormat.Png` to `SaveFormat.Jpeg` in the `ImageSaveOptions` constructor.
+Yes, Aspose.Note also supports adaptive thresholding; simply replace `BinarizationMethod.FixedThreshold` with `BinarizationMethod.Adaptive`.
 
-**Q: How do I handle password‑protected OneNote files?**  
-A: Load the document with the appropriate overload that accepts a password string before applying the binarization steps.
+### Q8: Is it possible to export directly to other formats like JPEG?
 
-**Q: Does this approach work on Linux/macOS?**  
-A: The Aspose.Note Java library is platform‑independent, so the same code runs on any OS with a compatible JDK.
+Absolutely—change `SaveFormat.Png` to `SaveFormat.Jpeg` in the `ImageSaveOptions` constructor.
+
+### Q9: How do I handle password‑protected OneNote files?
+
+Load the document with the appropriate overload that accepts a password string before applying the binarization steps.
+
+### Q10: Does this approach work on Linux/macOS?
+
+The Aspose.Note Java library is platform‑independent, so the same code runs on any OS with a compatible JDK.
 
 ## Conclusion
 

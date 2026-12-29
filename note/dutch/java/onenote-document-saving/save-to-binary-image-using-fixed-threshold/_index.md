@@ -174,22 +174,25 @@ Ja, je kunt meerdere OneNote‑documenten batchgewijs verwerken door over elk be
 
 Ja, technische ondersteuning is beschikbaar via het [Aspose.Note forum](https://forum.aspose.com/c/note/28), waar je vragen kunt stellen en hulp kunt krijgen van experts.
 
-## Veelgestelde vragen
+### V6: Wat gebeurt er als ik de drempel te laag zet?
 
-**V: Wat gebeurt er als ik de drempel te laag zet?**  
-**A:** Het resulterende beeld kan er vaag uitzien, met veel grijstinten behouden in plaats van scherp zwart‑wit contrast.
+Het resulterende beeld kan er vaag uitzien, met veel grijstinten behouden in plaats van scherp zwart‑wit contrast.
 
-**V: Kan ik een andere binarisatiemethode gebruiken?**  
-**A:** Ja, Aspose.Note ondersteunt ook adaptieve drempelbepaling; vervang simpelweg `BinarizationMethod.FixedThreshold` door `BinarizationMethod.Adaptive`.
+### V7: Kan ik een andere binarisatiemethode gebruiken?
 
-**V: Is het mogelijk om direct naar andere formaten zoals JPEG te exporteren?**  
-**A:** Absoluut—verander `SaveFormat.Png` naar `SaveFormat.Jpeg` in de `ImageSaveOptions`‑constructor.
+Ja, Aspose.Note ondersteunt ook adaptieve drempelbepaling; vervang simpelweg `BinarizationMethod.FixedThreshold` door `BinarizationMethod.Adaptive`.
 
-**V: Hoe ga ik om met wachtwoord‑beveiligde OneNote‑bestanden?**  
-**A:** Laad het document met de juiste overload die een wachtwoord‑string accepteert voordat je de binarisatiestappen toepast.
+### V8: Is het mogelijk om direct naar andere formaten zoals JPEG te exporteren?
 
-**V: Werkt deze aanpak op Linux/macOS?**  
-**A:** De Aspose.Note Java‑bibliotheek is platform‑onafhankelijk, dus dezelfde code draait op elk OS met een compatibele JDK.
+Absoluut—verander `SaveFormat.Png` naar `SaveFormat.Jpeg` in de `ImageSaveOptions`‑constructor.
+
+### V9: Hoe ga ik om met wachtwoord‑beveiligde OneNote‑bestanden?
+
+Laad het document met de juiste overload die een wachtwoord‑string accepteert voordat je de binarisatiestappen toepast.
+
+### V10: Werkt deze aanpak op Linux/macOS?
+
+De Aspose.Note Java‑bibliotheek is platform‑onafhankelijk, dus dezelfde code draait op elk OS met een compatibele JDK.
 
 ## Conclusie
 

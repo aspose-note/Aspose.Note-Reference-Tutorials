@@ -107,22 +107,20 @@ A4: Yes, you can access a free trial of Aspose.Note for Java from [here](https:/
 ### Ε5: Πού μπορώ να βρω υποστήριξη για το Aspose.Note for Java;
 A5: You can find support and assistance for Aspose.Note for Java on the [Aspose.Note forum](https://forum.aspose.com/c/note/28).
 
-## Frequently Asked Questions
+### Ε6: Πώς μπορώ να εξομαλύνω ένα PDF διατηρώντας την ποιότητα της εικόνας;
+A6: The `NotebookPdfSaveOptions` class retains the original image resolution; just ensure you do not downscale images before saving.
 
-**Ε: Πώς μπορώ να εξομαλύνω ένα PDF διατηρώντας την ποιότητα της εικόνας;**  
-Α: The `NotebookPdfSaveOptions` class retains the original image resolution; just ensure you do not downscale images before saving.
+### Ε7: Μπορώ να προσθέσω κωδικό πρόσβασης στο εξομαλυνμένο PDF;
+A7: Yes, set the `setPassword` property on `NotebookPdfSaveOptions` before calling `save`.
 
-**Ε: Μπορώ να προσθέσω κωδικό πρόσβασης στο εξομαλυνμένο PDF;**  
-Α: Yes, set the `setPassword` property on `NotebookPdfSaveOptions` before calling `save`.
+### Ε8: Είναι δυνατόν να ενσωματώσω προσαρμοσμένα μεταδεδομένα στο PDF;
+A8: Use the `setMetadata` method on `NotebookPdfSaveOptions` to add title, author, and other PDF metadata fields.
 
-**Ε: Είναι δυνατόν να ενσωματώσω προσαρμοσμένα μεταδεδομένα στο PDF;**  
-Α: Use the `setMetadata` method on `NotebookPdfSaveOptions` to add title, author, and other PDF metadata fields.
+### Ε9: Θα είναι ορατές οι σημειώσεις μετά την εξομάλυνση;
+A9: Annotations become part of the page graphics, so they remain visible but are no longer editable.
 
-**Ε: Θα είναι ορατές οι σημειώσεις μετά την εξομάλυνση;**  
-Α: Annotations become part of the page graphics, so they remain visible but are no longer editable.
-
-**Ε: Επηρεάζει η εξομάλυνση το μέγεθος του αρχείου;**  
-Α: Typically, flattening reduces file size because interactive objects are removed, but large embedded images may keep the size high.
+### Ε10: Επηρεάζει η εξομάλυνση το μέγεθος του αρχείου;
+A10: Typically, flattening reduces file size because interactive objects are removed, but large embedded images may keep the size high.
 
 ---
 

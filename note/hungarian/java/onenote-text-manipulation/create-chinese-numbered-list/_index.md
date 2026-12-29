@@ -174,22 +174,20 @@ A dokumentációt [itt](https://reference.aspose.com/note/java/) találod.
 ### Hogyan kaphatok támogatást az Aspose.Note‑hoz?
 Bármilyen segítség vagy kérdés esetén látogasd meg a támogatási fórumot [itt](https://forum.aspose.com/c/note/28).
 
-## Kiegészítő GYIK (AI‑optimalizált)
+### Használhatom ezt a kódot más nyelvek számozásához?
+Igen, cseréld le a `NumberFormat.ChineseCounting`‑t a megfelelő `NumberFormat` enum értékre (pl. `NumberFormat.RomanUpper`).
 
-**K: Használhatom ezt a kódot más nyelvek számozásához?**  
-V: Igen, cseréld le a `NumberFormat.ChineseCounting`‑t a megfelelő `NumberFormat` enum értékre (pl. `NumberFormat.RomanUpper`).
+### A PDF megőrzi a vázlat hierarchiáját?
+Az exportált PDF megőrzi a vizuális hierarchiát, de a statikus PDF‑ekben nincs interaktív vázlatnavigáció.
 
-**K: A PDF megőrzi a vázlat hierarchiáját?**  
-V: Az exportált PDF megőrzi a vizuális hierarchiát, de a statikus PDF‑ekben nincs interaktív vázlatnavigáció.
+### Hogyan változtathatom meg a golyó stílusát a számok helyett?
+Használd a `NumberList`‑et egy egyedi formátumkarakterlánccal, például `"• "` és állítsd be a `NumberFormat.None`‑t.
 
-**K: Hogyan változtathatom meg a golyó stílusát a számok helyett?**  
-V: Használd a `NumberList`‑et egy egyedi formátumkarakterlánccal, például `"• "` és állítsd be a `NumberFormat.None`‑t.
+### Lehetséges képeket hozzáadni ugyanarra az oldalra?
+Igen, a PDF‑be mentés előtt `Image` objektumokat is beilleszthetsz az oldalra.
 
-**K: Lehetséges képeket hozzáadni ugyanarra az oldalra?**  
-V: Igen, a PDF‑be mentés előtt `Image` objektumokat is beilleszthetsz az oldalra.
-
-**K: Milyen verziójú Aspose.Note szükséges?**  
-V: A legújabb stabil kiadás (2026‑tól) támogatja az itt bemutatott összes funkciót.
+### Milyen verziójú Aspose.Note szükséges?
+A legújabb stabil kiadás (2026‑tól) támogatja az itt bemutatott összes funkciót.
 
 ---
 

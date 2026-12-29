@@ -174,22 +174,20 @@ Detaylı belgelere [buradan](https://reference.aspose.com/note/java/) ulaşabili
 ### How can I get support for Aspose.Note?
 Herhangi bir yardım veya soru için destek forumunu [buradan](https://forum.aspose.com/c/note/28) ziyaret edin.
 
-## Additional FAQ (AI‑Optimized)
+### Bu kodu başka dillerin numaralandırması için kullanabilir miyim?
+Evet, `NumberFormat.ChineseCounting` yerine uygun `NumberFormat` enum değerini (ör. `NumberFormat.RomanUpper`) kullanın.
 
-**Q: Bu kodu başka dillerin numaralandırması için kullanabilir miyim?**  
-A: Evet, `NumberFormat.ChineseCounting` yerine uygun `NumberFormat` enum değerini (ör. `NumberFormat.RomanUpper`) kullanın.
+### PDF taslak hiyerarşisini korur mu?
+Dışa aktarılan PDF görsel hiyerarşiyi korur, ancak statik PDF'lerde etkileşimli taslak gezinmesi mevcut değildir.
 
-**Q: PDF taslak hiyerarşisini korur mu?**  
-A: Dışa aktarılan PDF görsel hiyerarşiyi korur, ancak statik PDF'lerde etkileşimli taslak gezinmesi mevcut değildir.
+### Numaralar yerine madde işareti stilini nasıl değiştiririm?
+`"• "` gibi özel bir format dizesiyle `NumberList` kullanın ve `NumberFormat.None` ayarlayın.
 
-**Q: Numaralar yerine madde işareti stilini nasıl değiştiririm?**  
-A: `"• "` gibi özel bir format dizesiyle `NumberList` kullanın ve `NumberFormat.None` ayarlayın.
+### Aynı sayfaya resim eklemek mümkün mü?
+Evet, PDF'ye kaydetmeden önce sayfaya `Image` nesneleri ekleyebilirsiniz.
 
-**Q: Aynı sayfaya resim eklemek mümkün mü?**  
-A: Evet, PDF'ye kaydetmeden önce sayfaya `Image` nesneleri ekleyebilirsiniz.
-
-**Q: Hangi Aspose.Note sürümü gereklidir?**  
-A: En son kararlı sürüm (2026 itibarıyla) burada gösterilen tüm özellikleri destekler.
+### Hangi Aspose.Note sürümü gereklidir?
+En son kararlı sürüm (2026 itibarıyla) burada gösterilen tüm özellikleri destekler.
 
 ---
 

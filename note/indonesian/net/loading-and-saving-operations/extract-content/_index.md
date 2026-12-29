@@ -219,22 +219,20 @@ A: Ya, Anda dapat mengekspor ke PDF, HTML, atau format gambar langsung dari obje
 **Q: Apakah dukungan teknis tersedia?**  
 A: Aspose menyediakan dukungan forum khusus dan bantuan email untuk pengguna berlisensi.
 
-## FAQ
+**Q: Apakah Aspose.Note dapat menangani struktur dokumen yang kompleks?**  
+A: Ya, Aspose.Note menyediakan API yang kuat untuk bekerja dengan dokumen OneNote yang kompleks secara efektif.
 
-### Q1: Apakah Aspose.Note dapat menangani struktur dokumen yang kompleks?
-A1: Ya, Aspose.Note menyediakan API yang kuat untuk bekerja dengan dokumen OneNote yang kompleks secara efektif.
+**Q: Apakah Aspose.Note cocok untuk pemrosesan batch banyak dokumen?**  
+A: Tentu saja, Aspose.Note mendukung pemrosesan batch, memungkinkan Anda mengotomatisasi tugas di banyak dokumen.
 
-### Q2: Apakah Aspose.Note cocok untuk pemrosesan batch banyak dokumen?
-A2: Tentu saja, Aspose.Note mendukung pemrosesan batch, memungkinkan Anda mengotomatisasi tugas di banyak dokumen.
+**Q: Bisakah saya mengekstrak tipe konten tertentu, seperti gambar atau tabel?**  
+A: Ya, Anda dapat menyesuaikan proses kunjungan untuk mengekstrak tipe konten tertentu berdasarkan kebutuhan Anda.
 
-### Q3: Bisakah saya mengekstrak tipe konten tertentu, seperti gambar atau tabel?
-A3: Ya, Anda dapat menyesuaikan proses kunjungan untuk mengekstrak tipe konten tertentu berdasarkan kebutuhan Anda.
+**Q: Apakah Aspose.Note mendukung konversi ke format lain?**  
+A: Ya, Aspose.Note mendukung konversi ke berbagai format termasuk PDF, HTML, dan gambar.
 
-### Q4: Apakah Aspose.Note mendukung konversi ke format lain?
-A5: Ya, Aspose.Note mendukung konversi ke berbagai format termasuk PDF, HTML, dan gambar.
-
-### Q5: Apakah dukungan teknis tersedia untuk pengguna Aspose.Note?
-A5: Ya, Aspose menyediakan dukungan teknis khusus melalui forum mereka untuk membantu pengguna dengan masalah atau pertanyaan apa pun.
+**Q: Apakah dukungan teknis tersedia untuk pengguna Aspose.Note?**  
+A: Ya, Aspose menyediakan dukungan teknis khusus melalui forum mereka untuk membantu pengguna dengan masalah atau pertanyaan apa pun.
 
 ---
 

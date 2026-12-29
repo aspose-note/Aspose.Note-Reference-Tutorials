@@ -172,22 +172,25 @@ Igen, több OneNote dokumentumot is kötegelt módon feldolgozhat, ha végigiter
 
 Igen, technikai támogatás elérhető az [Aspose.Note fórumon](https://forum.aspose.com/c/note/28), ahol kérdéseket tehet fel és szakértőktől kaphat segítséget.
 
-## Gyakran ismételt kérdések
+### Q6: Mi történik, ha túl alacsonyra állítom a küszöböt?
 
-**Q: Mi történik, ha túl alacsonyra állítom a küszöböt?**  
-A: Az eredményül kapott kép kifakultnak tűnhet, sok szürke árnyalattal, ahelyett, hogy éles fekete‑fehér kontrasztot mutatna.
+Az eredményül kapott kép kifakultnak tűnhet, sok szürke árnyalattal, ahelyett, hogy éles fekete‑fehér kontrasztot mutatna.
 
-**Q: Használhatok másik binarizációs módszert?**  
-A: Igen, az Aspose.Note támogatja az adaptív küszöbölést is; egyszerűen cserélje le a `BinarizationMethod.FixedThreshold`-t `BinarizationMethod.Adaptive`-ra.
+### Q7: Használhatok másik binarizációs módszert?
 
-**Q: Lehetséges közvetlenül más formátumokba, például JPEG-be exportálni?**  
-A: Természetesen—cserélje a `SaveFormat.Png`-t `SaveFormat.Jpeg`-re az `ImageSaveOptions` konstruktorában.
+Igen, az Aspose.Note támogatja az adaptív küszöbölést is; egyszerűen cserélje le a `BinarizationMethod.FixedThreshold`-t `BinarizationMethod.Adaptive`-ra.
 
-**Q: Hogyan kezeljem a jelszóval védett OneNote fájlokat?**  
-A: Töltse be a dokumentumot a megfelelő túlterheléssel, amely jelszó karakterláncot fogad, mielőtt a binarizációs lépéseket alkalmazná.
+### Q8: Lehetséges közvetlenül más formátumokba, például JPEG-be exportálni?
 
-**Q: Működik ez a megközelítés Linuxon/macOS-en?**  
-A: Az Aspose.Note Java könyvtár platform‑független, így ugyanaz a kód bármely, kompatibilis JDK-val rendelkező operációs rendszeren fut.
+Természetesen—cserélje a `SaveFormat.Png`-t `SaveFormat.Jpeg`-re az `ImageSaveOptions` konstruktorában.
+
+### Q9: Hogyan kezeljem a jelszóval védett OneNote fájlokat?
+
+Töltse be a dokumentumot a megfelelő túlterheléssel, amely jelszó karakterláncot fogad, mielőtt a binarizációs lépéseket alkalmazná.
+
+### Q10: Működik ez a megközelítés Linuxon/macOS-en?
+
+Az Aspose.Note Java könyvtár platform‑független, így ugyanaz a kód bármely, kompatibilis JDK-val rendelkező operációs rendszeren fut.
 
 ## Következtetés
 

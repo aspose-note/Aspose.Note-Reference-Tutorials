@@ -141,22 +141,20 @@ Aspose.Note rend chaque page en bitmap, puis l'encode en utilisant le codec d'im
 **Q : Quel format d'image donne la taille de fichier la plus petite ?**  
 **A : GIF et JPEG produisent généralement des fichiers plus petits que PNG, mais choisissez en fonction des besoins de qualité — PNG est sans perte, tandis que JPEG est avec perte.**
 
-## Questions fréquentes supplémentaires
+**Q: Aspose.Note pour Java peut‑il gérer des documents OneNote complexes ?**  
+**A:** Oui, Aspose.Note pour Java peut gérer efficacement des documents OneNote complexes, assurant une conversion précise vers divers formats.**
 
-**Q : Aspose.Note pour Java peut‑il gérer des documents OneNote complexes ?**  
-**A : Oui, Aspose.Note pour Java peut gérer efficacement des documents OneNote complexes, assurant une conversion précise vers divers formats.**
+**Q: Existe‑t‑il un essai gratuit disponible pour Aspose.Note pour Java ?**  
+**A:** Oui, vous pouvez obtenir un essai gratuit d'Aspose.Note pour Java depuis le [site web](https://releases.aspose.com/).**
 
-**Q : Existe‑t‑il un essai gratuit disponible pour Aspose.Note pour Java ?**  
-**A : Oui, vous pouvez obtenir un essai gratuit d'Aspose.Note pour Java depuis le [site web](https://releases.aspose.com/).**
+**Q: Où puis‑je trouver une documentation complète pour Aspose.Note pour Java ?**  
+**A:** Vous pouvez consulter la documentation détaillée disponible sur [Aspose.Note for Java Documentation](https://reference.aspose.com/note/java/).**
 
-**Q : Où puis‑je trouver une documentation complète pour Aspose.Note pour Java ?**  
-**A : Vous pouvez consulter la documentation détaillée disponible sur [Aspose.Note for Java Documentation](https://reference.aspose.com/note/java/).**
+**Q: Comment obtenir une licence temporaire pour Aspose.Note pour Java ?**  
+**A:** Vous pouvez acquérir une licence temporaire depuis la [page de licence temporaire](https://purchase.aspose.com/temporary-license/) sur le site Aspose.**
 
-**Q : Comment obtenir une licence temporaire pour Aspose.Note pour Java ?**  
-**A : Vous pouvez acquérir une licence temporaire depuis la [page de licence temporaire](https://purchase.aspose.com/temporary-license/) sur le site Aspose.**
-
-**Q : Existe‑t‑il un forum communautaire où je peux chercher du support pour Aspose.Note pour Java ?**  
-**A : Oui, vous pouvez rejoindre le forum communautaire à [Aspose.Note for Java Support](https://forum.aspose.com/c/note/28) pour demander de l'aide et interagir avec d'autres utilisateurs.**
+**Q: Existe‑t‑il un forum communautaire où je peux chercher du support pour Aspose.Note pour Java ?**  
+**A:** Oui, vous pouvez rejoindre le forum communautaire à [Aspose.Note for Java Support](https://forum.aspose.com/c/note/28) pour demander de l'aide et interagir avec d'autres utilisateurs.**
 
 ## Conclusion
 En suivant ces étapes concises, vous savez maintenant **comment convertir OneNote en PNG** en utilisant Aspose.Note pour Java avec les paramètres par défaut. Cette capacité vous permet d'intégrer le contenu OneNote dans des galeries web, de générer des miniatures ou d'archiver des pages en images statiques—le tout sans nécessiter l'installation de Microsoft Office. Vous pouvez également étendre le flux de travail pour convertir en PDF ou contrôler la résolution d'image, vous offrant une flexibilité totale pour vos projets Java.

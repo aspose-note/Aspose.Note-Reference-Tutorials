@@ -144,8 +144,6 @@ Aspose.Note merender setiap halaman menjadi bitmap, kemudian mengenkodenya mengg
 **Q: Format gambar mana yang menghasilkan ukuran file terkecil?**  
 **A:** GIF dan JPEG biasanya menghasilkan file lebih kecil dibandingkan PNG, tetapi pilih berdasarkan kebutuhan kualitas—PNG bersifat lossless, sementara JPEG bersifat lossy.
 
-## Pertanyaan tambahan yang sering diajukan
-
 **Q: Bisakah Aspose.Note untuk Java menangani dokumen OneNote yang kompleks?**  
 **A:** Ya, Aspose.Note untuk Java dapat menangani dokumen OneNote yang kompleks secara efisien, memastikan konversi yang akurat ke berbagai format.
 

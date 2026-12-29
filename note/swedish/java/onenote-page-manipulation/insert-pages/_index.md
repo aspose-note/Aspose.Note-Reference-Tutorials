@@ -211,8 +211,6 @@ A: Exportera till PNG eller TIFF (`SaveFormat.Png` / `SaveFormat.Tiff`) för att
 **Q: Hanterar Aspose.Note krypterade OneNote‑filer?**  
 A: Ja. Ange lösenordet när du konstruerar `Document`‑objektet med den överlagring som accepterar en `PasswordProvider`.
 
-## Ytterligare vanliga frågor
-
 **Q: Kan jag infoga bilder i OneNote‑dokumentet med Aspose.Note för Java?**  
 A: Ja. Använd `Image`‑klassen för att läsa in en bildfil och lägga till den i sidans nodsamling.
 

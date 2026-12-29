@@ -209,8 +209,6 @@ A: 특히 스크린샷이나 스캔한 콘텐츠의 무손실 품질을 유지�
 **Q: Aspose.Note가 암호화된 OneNote 파일을 처리하나요?**  
 A: 예. `PasswordProvider`를 받는 오버로드를 사용해 `Document` 객체를 생성할 때 비밀번호를 제공하면 됩니다.
 
-## 추가 FAQ
-
 **Q: Aspose.Note for Java를 사용해 OneNote 문서에 이미지를 삽입할 수 있나요?**  
 A: 예. `Image` 클래스를 사용해 이미지 파일을 로드하고 페이지의 노드 컬렉션에 추가합니다.
 

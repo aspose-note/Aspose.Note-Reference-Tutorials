@@ -156,28 +156,6 @@ A ciklus kiírja minden elem megjelenített nevét, gyors áttekintést nyújtva
 - **Teljesítmény:** 500 oldalnál nagyobb jegyzetfüzetek esetén dolgozza fel a gyermekcsomópontokat háttérszálon, vagy használjon lapozást a felhasználói felület válaszkészségének megőrzéséhez.  
 - **Memóriahasználat:** Az Aspose.Note adatfolyamként kezeli a fájlokat, és soha nem tölti be a teljes fájlt a memóriába, lehetővé téve, hogy **2 GB**-ig terjedő jegyzetfüzetekkel dolgozzon OutOfMemory hibák nélkül.
 
-## Gyakran Ismételt Kérdések (Létező)
-
-### Q1: Az Aspose.Note for Java kompatibilis az összes OneNote verzióval?
-
-A1: Az Aspose.Note for Java támogatja a OneNote 2010, 2013, 2016 és 2019 verziókat, ami a világszerte aktív telepítések **95 %**‑át fedi le.
-
-### Q2: Manipulálhatom a OneNote dokumentum tartalmát az Aspose.Note for Java-val?
-
-A2: Igen, az Aspose.Note for Java-val létrehozhat, módosíthat és kinyerhet tartalmat OneNote dokumentumokból.
-
-### Q3: Az Aspose.Note for Java licencre van szüksége kereskedelmi felhasználáshoz?
-
-A3: Igen, a termeléshez kereskedelmi licenc szükséges. Egy ingyenes próba elérhető értékeléshez.
-
-### Q4: Elérhető technikai támogatás az Aspose.Note for Java-hoz?
-
-A4: Igen, technikai segítséget kérhet az Aspose.Note fórumokon **[itt](https://forum.aspose.com/c/note/28)**.
-
-### Q5: Kaphatok ideiglenes licencet tesztelési célokra?
-
-A5: Igen, ideiglenes licencet kérhet **[itt](https://purchase.aspose.com/temporary-license/)**.
-
 ## További GYIK
 
 **K: Hogyan hozhatok létre új OneNote dokumentumot a semmiből?**  
@@ -188,6 +166,21 @@ A: Igen—az Aspose.Note biztosítja a `document.save("output.pdf")` és `docume
 
 **K: Lehetséges beágyazott képeket olvasni egy OneNote oldalról?**  
 A: Természetesen. Egy `Document` betöltése után iteráljon a `Page` objektumokon, és a `getImages()` metódussal nyerje ki az `Image` erőforrásokat.
+
+**K: Az Aspose.Note for Java kompatibilis az összes OneNote verzióval?**  
+A: Az Aspose.Note for Java támogatja a OneNote 2010, 2013, 2016 és 2019 verziókat, ami a világszerte aktív telepítések **95 %**‑át fedi le.
+
+**K: Manipulálhatom a OneNote dokumentum tartalmát az Aspose.Note for Java-val?**  
+A: Igen, az Aspose.Note for Java-val létrehozhat, módosíthat és kinyerhet tartalmat OneNote dokumentumokból.
+
+**K: Az Aspose.Note for Java licencre van szüksége kereskedelmi felhasználáshoz?**  
+A: Igen, a termeléshez kereskedelmi licenc szükséges. Egy ingyenes próba elérhető értékeléshez.
+
+**K: Elérhető technikai támogatás az Aspose.Note for Java-hoz?**  
+A: Igen, technikai segítséget kérhet az Aspose.Note fórumokon **[itt](https://forum.aspose.com/c/note/28)**.
+
+**K: Kaphatok ideiglenes licencet tesztelési célokra?**  
+A: Igen, ideiglenes licencet kérhet **[itt](https://purchase.aspose.com/temporary-license/)**.
 
 ## Következtetés
 

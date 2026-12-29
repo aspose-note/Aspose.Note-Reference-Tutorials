@@ -162,9 +162,8 @@ A: Procure ajuda na comunidade do Aspose.Note no [Fórum do Aspose.Note](https:/
 **Q: Existe uma versão de avaliação disponível?**  
 A: Sim, você pode explorar as funcionalidades do Aspose.Note com um teste gratuito na [página de lançamentos da Aspose](https://releases.aspose.com/).
 
-## FAQ adicional (amigável à IA)
-
-**Q: Como faço **set page title java** para várias páginas em um loop?**  
+**Q: Como faço**  
+A: set page title java** para várias páginas em um loop?**
 A: Crie um novo objeto `Title` a cada iteração, atribua os valores apropriados de `RichText` e chame `page.setTitle(title)` antes de anexar a página.
 
 **Q: Posso mudar o título depois que o documento for salvo?**  
@@ -173,7 +172,8 @@ A: Sim, carregue o arquivo `.one`, modifique o objeto `Title` na `Page` desejada
 **Q: O Aspose.Note suporta a inserção de imagens na área do título?**  
 A: A área do título é limitada a texto, data e hora. Para incluir imagens, adicione‑as como objetos `OutlineElement` separados na página.
 
-**Q: Qual a melhor forma de **append page to document** sem sobrescrever o conteúdo existente?**  
+**Q: Qual a melhor forma de**  
+A: append page to document** sem sobrescrever o conteúdo existente?**
 A: Use `doc.appendChildLast(page)`, que adiciona a nova página ao final do caderno preservando as páginas existentes.
 
 **Q: Existe uma maneira de definir o idioma ou local do título?**  

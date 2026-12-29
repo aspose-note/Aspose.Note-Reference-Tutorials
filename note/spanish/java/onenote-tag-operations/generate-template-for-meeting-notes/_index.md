@@ -223,21 +223,20 @@ Consulta la [documentación de Aspose.Note](https://reference.aspose.com/note/ja
 ### ¿Hay una versión de prueba disponible para Aspose.Note?
 Sí, puedes acceder a la **página de descarga de prueba gratuita de Aspose.Note**: [Aspose.Note trial download page](https://releases.aspose.com/).
 
-## Preguntas frecuentes
-**Q: ¿Cómo agrego una lista de verificación a OneNote sin usar casillas de verificación?**  
-A: Puedes crear una lista con viñetas y marcar los elementos manualmente, pero usar `NoteCheckBox` proporciona casillas de verificación interactivas que se sincronizan con la UI de OneNote.
+### ¿Cómo agrego una lista de verificación a OneNote sin usar casillas de verificación?
+Puedes crear una lista con viñetas y marcar los elementos manualmente, pero usar `NoteCheckBox` proporciona casillas de verificación interactivas que se sincronizan con la UI de OneNote.
 
-**Q: ¿Puedo usar esta plantilla para crear una agenda de reunión semanalmente?**  
-A: Absolutamente. Simplemente cambia el formato de la fecha o pasa una cadena de título personalizada para reutilizar la misma estructura cada semana.
+### ¿Puedo usar esta plantilla para crear una agenda de reunión semanalmente?
+Absolutamente. Simplemente cambia el formato de la fecha o pasa una cadena de título personalizada para reutilizar la misma estructura cada semana.
 
-**Q: ¿Cuál es la mejor manera de personalizar el estilo de fuente onenote para la marca?**  
-A: Define objetos `ParagraphStyle` con el nombre, tamaño y color de fuente corporativos, luego aplícalos a cada elemento `RichText` como se muestra en el Paso 1.
+### ¿Cuál es la mejor manera de personalizar el estilo de fuente onenote para la marca?
+Define objetos `ParagraphStyle` con el nombre, tamaño y color de fuente corporativos, luego aplícalos a cada elemento `RichText` como se muestra en el Paso 1.
 
-**Q: ¿Aspose.Note admite exportar el esquema a PDF?**  
-A: Sí. Después de guardar el archivo OneNote, puedes cargarlo con Aspose.Note y exportarlo a PDF usando `Document.save("output.pdf", SaveFormat.Pdf)`.
+### ¿Aspose.Note admite exportar el esquema a PDF?
+Sí. Después de guardar el archivo OneNote, puedes cargarlo con Aspose.Note y exportarlo a PDF usando `Document.save("output.pdf", SaveFormat.Pdf)`.
 
-**Q: ¿Existe una forma de marcar programáticamente una casilla como completada?**  
-A: Puedes establecer el estado de la casilla añadiendo una etiqueta `NoteCheckBox` con la propiedad `Checked` establecida en `true`.
+### ¿Existe una forma de marcar programáticamente una casilla como completada?
+Puedes establecer el estado de la casilla añadiendo una etiqueta `NoteCheckBox` con la propiedad `Checked` establecida en `true`.
 
 ---
 

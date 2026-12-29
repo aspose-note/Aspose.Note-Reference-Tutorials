@@ -162,22 +162,22 @@ R : Demandez de l’aide à la communauté Aspose.Note sur le [forum Aspose.No
 **Q : Existe‑t‑il une version d’essai disponible ?**  
 R : Oui, vous pouvez explorer les capacités d’Aspose.Note avec un essai gratuit depuis la [page des versions Aspose](https://releases.aspose.com/).
 
-## FAQ supplémentaire (compatible IA)
-
-**Q : Comment **définir le titre de la page java** pour plusieurs pages dans une boucle ?**  
+**Q: Comment**  
+R: définir le titre de la page java** pour plusieurs pages dans une boucle ?**
 R : Créez un nouvel objet `Title` à chaque itération, affectez les valeurs `RichText` appropriées, puis appelez `page.setTitle(title)` avant d’ajouter la page.
 
-**Q : Puis‑je changer le titre après que le document a été enregistré ?**  
-R : Oui, chargez le fichier `.one`, modifiez l’objet `Title` de la `Page` souhaitée, puis enregistrez à nouveau le document.
+**Q: Puis‑je changer le titre après que le document a été enregistré ?**  
+R: Oui, chargez le fichier `.one`, modifiez l’objet `Title` de la `Page` souhaitée, puis enregistrez à nouveau le document.
 
-**Q : Aspose.Note prend‑il en charge l’ajout d’images dans la zone du titre ?**  
-R : La zone du titre est limitée au texte, à la date et à l’heure. Pour inclure des images, ajoutez‑les comme objets `OutlineElement` séparés sur la page.
+**Q: Aspose.Note prend‑il en charge l’ajout d’images dans la zone du titre ?**  
+R: La zone du titre est limitée au texte, à la date et à l’heure. Pour inclure des images, ajoutez‑les comme objets `OutlineElement` séparés sur la page.
 
-**Q : Quelle est la meilleure façon d’**ajouter la page au document** sans écraser le contenu existant ?**  
+**Q: Quelle est la meilleure façon d’**  
+R: ajouter la page au document** sans écraser le contenu existant ?**
 R : Utilisez `doc.appendChildLast(page)` qui ajoute la nouvelle page à la fin du carnet tout en préservant les pages existantes.
 
-**Q : Existe‑t‑il un moyen de définir la langue ou la locale du titre ?**  
-R : Vous pouvez définir la langue en ajustant la propriété `LanguageId` de l’objet `RichText` avant de l’affecter au titre.
+**Q: Existe‑t‑il un moyen de définir la langue ou la locale du titre ?**  
+R: Vous pouvez définir la langue en ajustant la propriété `LanguageId` de l’objet `RichText` avant de l’affecter au titre.
 
 ---
 

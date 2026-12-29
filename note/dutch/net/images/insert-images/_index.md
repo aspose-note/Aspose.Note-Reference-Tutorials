@@ -123,22 +123,25 @@ A4: Zeker! Je kunt zoveel afbeeldingen invoegen als je nodig hebt op één pagin
 
 A5: Aspose.Note legt geen strikte beperkingen op aan de bestandsgrootte van afbeeldingen, maar het wordt aanbevolen om afbeeldingen te optimaliseren voor betere prestaties.
 
-## Veelgestelde vragen
+### Q6: Hoe laad ik een afbeelding vanuit een stream in plaats van een bestandspad?
 
-**Q: Hoe laad ik een afbeelding vanuit een stream in plaats van een bestandspad?**  
-A: Gebruik de Image(Stream, Document)‑constructor en geef een MemoryStream mee die de afbeeldingsbytes bevat.
+A6: Gebruik de Image(Stream, Document)‑constructor en geef een MemoryStream mee die de afbeeldingsbytes bevat.
 
-**Q: Kan ik de afbeelding wijzigen nadat deze aan de pagina is toegevoegd?**  
-A: Ja, je kunt de Width, Height, HorizontalOffset, VerticalOffset, en Alignment‑eigenschappen van het bestaande Image‑object aanpassen en vervolgens page.Update() aanroepen.
+### Q7: Kan ik de afbeelding wijzigen nadat deze aan de pagina is toegevoegd?
 
-**Q: Is het mogelijk om een bijschrift onder de afbeelding toe te voegen?**  
-A: Voeg een RichText‑element toe na de afbeelding en stel de tekst in als bijschrift.
+A7: Ja, je kunt de Width, Height, HorizontalOffset, VerticalOffset, en Alignment‑eigenschappen van het bestaande Image‑object aanpassen en vervolgens page.Update() aanroepen.
 
-**Q: Ondersteunt Aspose.Note geanimeerde GIF's?**  
-A: Geanimeerde GIF's worden behandeld als statische afbeeldingen; alleen het eerste frame wordt weergegeven.
+### Q8: Is het mogelijk om een bijschrift onder de afbeelding toe te voegen?
 
-**Q: Wat moet ik doen als de afbeelding onscherp lijkt?**  
-A: Zorg ervoor dat de bronafbeelding voldoende resolutie heeft en vermijd het opschalen boven de oorspronkelijke grootte.
+A8: Voeg een RichText‑element toe na de afbeelding en stel de tekst in als bijschrift.
+
+### Q9: Ondersteunt Aspose.Note geanimeerde GIF's?
+
+A9: Geanimeerde GIF's worden behandeld als statische afbeeldingen; alleen het eerste frame wordt weergegeven.
+
+### Q10: Wat moet ik doen als de afbeelding onscherp lijkt?
+
+A10: Zorg ervoor dat de bronafbeelding voldoende resolutie heeft en vermijd het opschalen boven de oorspronkelijke grootte.
 
 ---
 

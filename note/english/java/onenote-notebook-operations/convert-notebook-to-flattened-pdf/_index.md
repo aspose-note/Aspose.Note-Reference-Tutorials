@@ -104,22 +104,20 @@ A4: Yes, you can access a free trial of Aspose.Note for Java from the [Aspose tr
 ### Q5: Where can I find support for Aspose.Note for Java?
 A5: You can find support and assistance for Aspose.Note for Java on the [Aspose.Note forum](https://forum.aspose.com/c/note/28).
 
-## Frequently asked questions
+### Q6: How do I flatten a PDF while preserving image quality?
+A6: The `NotebookPdfSaveOptions` class retains the original image resolution; just ensure you do not downscale images before saving.
 
-**Q: How do I flatten a PDF while preserving image quality?**  
-A: The `NotebookPdfSaveOptions` class retains the original image resolution; just ensure you do not downscale images before saving.
+### Q7: Can I add a password to the flattened PDF?
+A7: Yes, set the `setPassword` property on `NotebookPdfSaveOptions` before calling `save`.
 
-**Q: Can I add a password to the flattened PDF?**  
-A: Yes, set the `setPassword` property on `NotebookPdfSaveOptions` before calling `save`.
+### Q8: Is it possible to embed custom metadata into the PDF?
+A8: Use the `setMetadata` method on `NotebookPdfSaveOptions` to add title, author, and other PDF metadata fields.
 
-**Q: Is it possible to embed custom metadata into the PDF?**  
-A: Use the `setMetadata` method on `NotebookPdfSaveOptions` to add title, author, and other PDF metadata fields.
+### Q9: Will annotations be visible after flattening?
+A9: Annotations become part of the page graphics, so they remain visible but are no longer editable.
 
-**Q: Will annotations be visible after flattening?**  
-A: Annotations become part of the page graphics, so they remain visible but are no longer editable.
-
-**Q: Does flattening affect file size?**  
-A: Typically, flattening reduces file size because interactive objects are removed, but large embedded images may keep the size high.
+### Q10: Does flattening affect file size?
+A10: Typically, flattening reduces file size because interactive objects are removed, but large embedded images may keep the size high.
 
 ---
 

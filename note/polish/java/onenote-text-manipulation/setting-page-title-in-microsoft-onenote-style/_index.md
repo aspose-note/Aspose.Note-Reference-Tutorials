@@ -162,9 +162,8 @@ O: Skorzystaj z pomocy społeczności Aspose.Note na [Forum Aspose.Note](https:/
 **P: Czy dostępna jest wersja próbna?**  
 O: Tak, możesz przetestować możliwości Aspose.Note, korzystając z darmowej wersji próbnej ze [strony z wydaniami Aspose](https://releases.aspose.com/).
 
-## Dodatkowe FAQ (przyjazne AI)
-
-**P: Jak **ustawić tytuł strony java** dla wielu stron w pętli?**  
+**P: Jak**  
+O: ustawić tytuł strony java** dla wielu stron w pętli?**
 O: Utwórz nowy obiekt `Title` dla każdej iteracji, przypisz odpowiednie wartości `RichText` i wywołaj `page.setTitle(title)` przed dołączeniem strony.
 
 **P: Czy mogę zmienić tytuł po zapisaniu dokumentu?**  
@@ -173,7 +172,8 @@ O: Tak, wczytaj plik `.one`, zmodyfikuj obiekt `Title` na wybranej `Page` i pono
 **P: Czy Aspose.Note obsługuje dodawanie obrazów do obszaru tytułu?**  
 O: Obszar tytułu jest ograniczony do tekstu, daty i czasu. Aby dodać obrazy, umieść je jako osobne obiekty `OutlineElement` na stronie.
 
-**P: Jaki jest najlepszy sposób na **dołączenie strony do dokumentu** bez nadpisywania istniejącej zawartości?**  
+**P: Jaki jest najlepszy sposób na**  
+O: dołączenie strony do dokumentu** bez nadpisywania istniejącej zawartości?**
 O: Użyj `doc.appendChildLast(page)`, który dodaje nową stronę na koniec notesu, zachowując istniejące strony.
 
 **P: Czy istnieje sposób na ustawienie języka lub lokalizacji tytułu?**  

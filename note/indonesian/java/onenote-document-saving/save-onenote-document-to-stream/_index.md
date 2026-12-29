@@ -133,16 +133,14 @@ A4: Anda dapat membeli lisensi dari [Aspose purchase page](https://purchase.aspo
 ### Q5: Apakah saya memerlukan lisensi sementara untuk tujuan evaluasi?
 A5: Ya, Anda dapat memperoleh lisensi sementara dari [temporary license request page](https://purchase.aspose.com/temporary-license/).
 
-## Pertanyaan yang sering diajukan
+### Q6: Bisakah saya men‑stream PDF langsung ke respons HTTP?
+A6: Ya—ambil array byte dengan `dstStream.toByteArray()` dan tulis ke `OutputStream` servlet dengan header `Content-Type: application/pdf`.
 
-**Q: Bisakah saya men‑stream PDF langsung ke respons HTTP?**  
-A: Ya—ambil array byte dengan `dstStream.toByteArray()` dan tulis ke `OutputStream` servlet dengan header `Content-Type: application/pdf`.
+### Q7: Apakah memungkinkan mengenkripsi PDF yang diekspor?
+A7: Aspose.Note tidak menyediakan enkripsi bawaan, tetapi Anda dapat memproses ulang array byte dengan Aspose.PDF atau perpustakaan lain untuk menerapkan perlindungan kata sandi.
 
-**Q: Apakah memungkinkan mengenkripsi PDF yang diekspor?**  
-A: Aspose.Note tidak menyediakan enkripsi bawaan, tetapi Anda dapat memproses ulang array byte dengan Aspose.PDF atau perpustakaan lain untuk menerapkan perlindungan kata sandi.
-
-**Q: Apakah perpustakaan ini mendukung konversi file OneNote yang dilindungi kata sandi?**  
-A: Ya—gunakan konstruktor `Document` yang menerima parameter kata sandi untuk membuka file yang dilindungi sebelum mengekspor.
+### Q8: Apakah perpustakaan ini mendukung konversi file OneNote yang dilindungi kata sandi?
+A8: Ya—gunakan konstruktor `Document` yang menerima parameter kata sandi untuk membuka file yang dilindungi sebelum mengekspor.
 
 ## Kesimpulan
 

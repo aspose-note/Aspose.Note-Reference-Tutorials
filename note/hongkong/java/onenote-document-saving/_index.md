@@ -214,8 +214,6 @@ A: 不需要。Aspose.Note 是純 Java 函式庫，可在任何支援 Java 的�
 **Q: 在哪裡可以取得最新版本的 Aspose.Note for Java？**  
 A: 前往官方 Aspose 網站或 Maven Central Repository 取得最新發行版。
 
-## FAQ – 其他快速問題
-
 **Q: 如何在保存 OneNote 頁面時設定影像解析度？**  
 A: 在呼叫 `document.save(...)` 之前使用 `ImageSaveOptions.setResolution(int dpi)`。此設定可控制影像格式的輸出 DPI。
 

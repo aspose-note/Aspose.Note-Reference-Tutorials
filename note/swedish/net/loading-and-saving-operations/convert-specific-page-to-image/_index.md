@@ -173,8 +173,6 @@ A: Absolut – sätt `Quality`‑egenskapen på `JpegOptions` inom `ImageSaveOpt
 **Q: Var kan jag få support för Aspose.Note för .NET?**  
 A: Du kan få support från Aspose.Note för .NET‑gemenskapens [forum](https://forum.aspose.com/c/note/28).
 
-## Ytterligare FAQ (Utökad)
-
 **Q: Kräver konverteringen en licensierad version av OneNote?**  
 A: Nej, API:et fungerar oberoende; en licens för Aspose.Note behövs endast för produktionsbruk.
 

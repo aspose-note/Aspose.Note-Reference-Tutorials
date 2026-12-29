@@ -165,21 +165,20 @@ Ayrıntılı belgeleri [Aspose.Note Java API documentation](https://reference.as
 ### Herhangi bir sorun veya soru için nasıl destek alabilirim?
 Aspose topluluğundan yardım almak için destek forumu [Aspose.Note support forum](https://forum.aspose.com/c/note/28) adresine gidin.
 
-## Sıkça Sorulan Sorular
-**Q:** *Şifre korumalı OneNote dosyalarından etiketleri çıkarabilir miyim?*  
-**A:** Evet, `Document` nesnesini oluştururken şifreyi sağlayın.
+### *Şifre korumalı OneNote dosyalarından etiketleri çıkarabilir miyim?*
+Evet, `Document` nesnesini oluştururken şifreyi sağlayın.
 
-**Q:** *Etiketleri değiştirdikten sonra bir kaydetme metodunu çağırmam gerekiyor mu?*  
-**A:** Kesinlikle. Değişiklikleri kalıcı hale getirmek için `doc.save("UpdatedSample.one");` kullanın.
+### *Etiketleri değiştirdikten sonra bir kaydetme metodunu çağırmam gerekiyor mu?*
+Kesinlikle. Değişiklikleri kalıcı hale getirmek için `doc.save("UpdatedSample.one");` kullanın.
 
-**Q:** *Etiketleri durumuna göre filtrelemek mümkün mü?*  
-**A:** Döngü içinde `noteTag.getStatus()` kontrol ederek yalnızca istenen durumları işleyebilirsiniz.
+### *Etiketleri durumuna göre filtrelemek mümkün mü?*
+Döngü içinde `noteTag.getStatus()` kontrol ederek yalnızca istenen durumları işleyebilirsiniz.
 
-**Q:** *Bir RichText düğümünün etiketi yoksa ne olur?*  
-**A:** `richText.getTags()` boş bir koleksiyon döndürür; döngü sadece onu atlar.
+### *Bir RichText düğümünün etiketi yoksa ne olur?*
+`richText.getTags()` boş bir koleksiyon döndürür; döngü sadece onu atlar.
 
-**Q:** *Birden fazla OneNote dosyasını toplu olarak işleyebilir miyim?*  
-**A:** Yukarıdaki mantığı bir dosya yineleme rutinine sarın ve her belgeyi sırasıyla işleyin.
+### *Birden fazla OneNote dosyasını toplu olarak işleyebilir miyim?*
+Yukarıdaki mantığı bir dosya yineleme rutinine sarın ve her belgeyi sırasıyla işleyin.
 
 **Last Updated:** 2026-10-26  
 **Tested With:** Aspose.Note for Java 24.12  

@@ -161,9 +161,8 @@ J: Dapatkan bantuan dari komunitas Aspose.Note di [Forum Aspose.Note](https://fo
 **T: Apakah ada versi percobaan yang tersedia?**  
 J: Ya, Anda dapat menjelajahi kemampuan Aspose.Note dengan percobaan gratis dari [halaman rilis Aspose](https://releases.aspose.com/).
 
-## FAQ Tambahan (AI‑friendly)
-
-**T: Bagaimana cara **set page title java** untuk beberapa halaman dalam loop?**  
+**T: Bagaimana cara**  
+J: set page title java** untuk beberapa halaman dalam loop?**
 J: Buat objek `Title` baru untuk setiap iterasi, tetapkan nilai `RichText` yang sesuai, dan panggil `page.setTitle(title)` sebelum menambahkan halaman.
 
 **T: Bisakah saya mengubah judul setelah dokumen disimpan?**  
@@ -172,7 +171,8 @@ J: Ya, muat file `.one`, ubah objek `Title` pada `Page` yang diinginkan, dan sim
 **T: Apakah Aspose.Note mendukung penambahan gambar ke area judul?**  
 J: Area judul terbatas pada teks, tanggal, dan waktu. Untuk menyertakan gambar, tambahkan sebagai objek `OutlineElement` terpisah pada halaman.
 
-**T: Apa cara terbaik untuk **append page to document** tanpa menimpa konten yang ada?**  
+**T: Apa cara terbaik untuk**  
+J: append page to document** tanpa menimpa konten yang ada?**
 J: Gunakan `doc.appendChildLast(page)` yang menambahkan halaman baru ke akhir notebook sambil mempertahankan halaman yang sudah ada.
 
 **T: Apakah ada cara mengatur bahasa atau locale judul?**  

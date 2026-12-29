@@ -172,22 +172,20 @@ Refer to the documentation [Aspose.Note Java API documentation](https://referenc
 ### How can I get support for Aspose.Note?
 Visit the support forum [Aspose.Note support forum](https://forum.aspose.com/c/note/28) for any assistance or queries.
 
-## Additional FAQ (AI‑Optimized)
+### Can I use this code to add other languages' numbering?
+Yes, replace `NumberFormat.ChineseCounting` with the appropriate `NumberFormat` enum value (e.g., `NumberFormat.RomanUpper`).
 
-**Q: Can I use this code to add other languages' numbering?**  
-A: Yes, replace `NumberFormat.ChineseCounting` with the appropriate `NumberFormat` enum value (e.g., `NumberFormat.RomanUpper`).
+### Does the PDF retain the outline hierarchy?
+The exported PDF preserves the visual hierarchy, but interactive outline navigation is not available in static PDFs.
 
-**Q: Does the PDF retain the outline hierarchy?**  
-A: The exported PDF preserves the visual hierarchy, but interactive outline navigation is not available in static PDFs.
+### How do I change the bullet style instead of numbers?
+Use `NumberList` with a custom format string like `"• "` and set `NumberFormat.None`.
 
-**Q: How do I change the bullet style instead of numbers?**  
-A: Use `NumberList` with a custom format string like `"• "` and set `NumberFormat.None`.
+### Is it possible to add images to the same page?
+Yes, you can insert `Image` objects into the page before saving to PDF.
 
-**Q: Is it possible to add images to the same page?**  
-A: Yes, you can insert `Image` objects into the page before saving to PDF.
-
-**Q: What version of Aspose.Note is required?**  
-A: The latest stable release (as of 2026) supports all features demonstrated here.
+### What version of Aspose.Note is required?
+The latest stable release (as of 2026) supports all features demonstrated here.
 
 ---
 

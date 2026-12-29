@@ -200,8 +200,6 @@ Si necesitas dividir un cuaderno OneNote grande en piezas más pequeñas y manej
 **Q: ¿Dónde puedo encontrar la última versión de Aspose.Note para Java?**  
 **A:** Visita el sitio web oficial de Aspose o el repositorio Maven Central para la versión más reciente.
 
-## FAQ – consultas rápidas adicionales
-
 **Q: ¿Cómo puedo establecer la resolución de imagen al guardar páginas OneNote?**  
 **A:** Usa `ImageSaveOptions.setResolution(int dpi)` antes de llamar a `document.save(...)`. Esto te permite controlar el DPI de salida para formatos de imagen.
 

@@ -209,8 +209,6 @@ A: 匯出為 PNG 或 TIFF（`SaveFormat.Png` / `SaveFormat.Tiff`）以保留無�
 **Q: Aspose.Note 能處理加密的 OneNote 檔案嗎？**  
 A: 能。建立 `Document` 物件時，使用接受 `PasswordProvider` 的重載並提供密碼。
 
-## 其他常見問題
-
 **Q: 我可以使用 Aspose.Note for Java 在 OneNote 文件中插入影像嗎？**  
 A: 可以。使用 `Image` 類別載入影像檔案，並將其加入頁面的節點集合。
 

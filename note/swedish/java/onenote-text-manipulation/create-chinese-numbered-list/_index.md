@@ -174,22 +174,20 @@ Se dokumentationen [here](https://reference.aspose.com/note/java/).
 ### Hur kan jag få support för Aspose.Note?
 Besök supportforumet [here](https://forum.aspose.com/c/note/28) för hjälp eller frågor.
 
-## Ytterligare FAQ (AI‑Optimerad)
+### Kan jag använda den här koden för att lägga till numrering på andra språk?
+Ja, ersätt `NumberFormat.ChineseCounting` med lämpligt `NumberFormat`‑enum‑värde (t.ex. `NumberFormat.RomanUpper`).
 
-**Q: Kan jag använda den här koden för att lägga till numrering på andra språk?**  
-A: Ja, ersätt `NumberFormat.ChineseCounting` med lämpligt `NumberFormat`‑enum‑värde (t.ex. `NumberFormat.RomanUpper`).
+### Behåller PDF‑filen outline‑hierarkin?
+Den exporterade PDF‑filen bevarar den visuella hierarkin, men interaktiv outline‑navigering är inte tillgänglig i statiska PDF‑filer.
 
-**Q: Behåller PDF‑filen outline‑hierarkin?**  
-A: Den exporterade PDF‑filen bevarar den visuella hierarkin, men interaktiv outline‑navigering är inte tillgänglig i statiska PDF‑filer.
+### Hur ändrar jag punktstilen istället för siffror?
+Använd `NumberList` med en anpassad formatsträng som `"• "` och sätt `NumberFormat.None`.
 
-**Q: Hur ändrar jag punktstilen istället för siffror?**  
-A: Använd `NumberList` med en anpassad formatsträng som `"• "` och sätt `NumberFormat.None`.
+### Är det möjligt att lägga till bilder på samma sida?
+Ja, du kan infoga `Image`‑objekt i sidan innan du sparar till PDF.
 
-**Q: Är det möjligt att lägga till bilder på samma sida?**  
-A: Ja, du kan infoga `Image`‑objekt i sidan innan du sparar till PDF.
-
-**Q: Vilken version av Aspose.Note krävs?**  
-A: Den senaste stabila releasen (per 2026) stödjer alla funktioner som demonstreras här.
+### Vilken version av Aspose.Note krävs?
+Den senaste stabila releasen (per 2026) stödjer alla funktioner som demonstreras här.
 
 ---
 

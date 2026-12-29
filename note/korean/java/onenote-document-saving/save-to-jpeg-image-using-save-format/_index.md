@@ -130,28 +130,6 @@ oneFile.save(dataDir, SaveFormat.Jpeg);
 | **Blank image output** | Document contains only ink objects not supported by default | `ImageSaveOptions`를 사용하고 `setRenderInk(true)`를 활성화하십시오. |
 | **OutOfMemoryError** on large notebooks | Trying to render a very large page in one go | 페이지를 개별적으로 처리하거나 JVM 힙 크기(`-Xmx2g`)를 늘리십시오. |
 
-## 자주 묻는 질문 (원본)
-
-### Q1: Aspose.Note가 복잡한 OneNote 파일을 처리할 수 있나요?
-
-A1: 예, Aspose.Note는 복잡한 OneNote 파일을 효율적으로 처리하도록 설계되어 정확한 변환 및 조작을 보장합니다.
-
-### Q2: Aspose.Note for Java에 대한 체험판이 있나요?
-
-A2: 예, [Aspose.Note 무료 체험 다운로드 페이지](https://releases.aspose.com/)에서 Aspose.Note for Java의 무료 체험 버전을 얻을 수 있습니다.
-
-### Q3: Aspose.Note for Java에 대한 지원을 어떻게 받을 수 있나요?
-
-A3: [Aspose.Note 포럼](https://forum.aspose.com/c/note/28)을 방문하면 Aspose.Note for Java에 대한 지원을 받을 수 있습니다.
-
-### Q4: Aspose.Note for Java에 대한 임시 라이선스를 구매할 수 있나요?
-
-A4: 예, [Aspose 임시 라이선스 구매 페이지](https://purchase.aspose.com/temporary-license/)에서 임시 라이선스를 구매할 수 있습니다.
-
-### Q5: Aspose.Note for Java에 대한 자세한 문서는 어디에서 찾을 수 있나요?
-
-A5: 자세한 문서는 [Aspose.Note Java API 레퍼런스](https://reference.aspose.com/note/java/)에서 확인할 수 있습니다.
-
 ## 추가 FAQ – OneNote 변환 방법
 
 **Q: OneNote를 다른 이미지 형식(PNG, BMP)으로 변환하려면 어떻게 해야 하나요?**  
@@ -162,6 +140,21 @@ A: 예, `.one` 파일이 있는 디렉터리를 순회하면서 각 파일을 `n
 
 **Q: 전체 노트북이 아니라 특정 페이지만 변환할 수 있나요?**  
 A: `Document`에서 원하는 `Page` 객체를 가져온 뒤 `page.save(outputPath, SaveFormat.Jpeg)`를 호출하면 됩니다.
+
+**Q: Aspose.Note가 복잡한 OneNote 파일을 처리할 수 있나요?**  
+A: 예, Aspose.Note는 복잡한 OneNote 파일을 효율적으로 처리하도록 설계되어 정확한 변환 및 조작을 보장합니다.
+
+**Q: Aspose.Note for Java에 대한 체험판이 있나요?**  
+A: 예, [Aspose.Note 무료 체험 다운로드 페이지](https://releases.aspose.com/)에서 Aspose.Note for Java의 무료 체험 버전을 얻을 수 있습니다.
+
+**Q: Aspose.Note for Java에 대한 지원을 어떻게 받을 수 있나요?**  
+A: [Aspose.Note 포럼](https://forum.aspose.com/c/note/28)을 방문하면 Aspose.Note for Java에 대한 지원을 받을 수 있습니다.
+
+**Q: Aspose.Note for Java에 대한 임시 라이선스를 구매할 수 있나요?**  
+A: 예, [Aspose 임시 라이선스 구매 페이지](https://purchase.aspose.com/temporary-license/)에서 임시 라이선스를 구매할 수 있습니다.
+
+**Q: Aspose.Note for Java에 대한 자세한 문서는 어디에서 찾을 수 있나요?**  
+A: 자세한 문서는 [Aspose.Note Java API 레퍼런스](https://reference.aspose.com/note/java/)에서 확인할 수 있습니다.
 
 ## 결론
 

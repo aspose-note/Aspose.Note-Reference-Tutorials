@@ -177,8 +177,6 @@ A: Chắc chắn – đặt thuộc tính `Quality` trên `JpegOptions` trong `I
 **Q: Tôi có thể nhận hỗ trợ cho Aspose.Note cho .NET ở đâu?**  
 A: Bạn có thể nhận hỗ trợ từ cộng đồng Aspose.Note cho .NET trên [diễn đàn](https://forum.aspose.com/c/note/28).
 
-## Câu hỏi thường gặp bổ sung (Mở rộng)
-
 **Q: Việc chuyển đổi có yêu cầu phiên bản OneNote có giấy phép không?**  
 A: Không, API hoạt động độc lập; giấy phép cho Aspose.Note chỉ cần thiết cho việc sử dụng trong môi trường sản xuất.
 

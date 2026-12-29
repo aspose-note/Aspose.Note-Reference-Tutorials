@@ -148,28 +148,6 @@ for (INotebookChildNode notebookChildNode : notebook) {
 - **性能：** 对于超过 500 页的笔记本，建议在后台线程中处理子节点或使用分页，以保持 UI 响应。  
 - **内存占用：** Aspose.Note 采用流式处理，永不一次性将整个文件加载到内存，可处理高达 **2 GB** 的笔记本而不会出现 OutOfMemory 错误。
 
-## 常见问题（已存在）
-
-### Q1: Aspose.Note for Java 是否兼容所有版本的 OneNote？
-
-A1: Aspose.Note for Java 支持 OneNote 2010、2013、2016 和 2019，覆盖全球活跃安装的 **95 %** 以上。
-
-### Q2: 我可以使用 Aspose.Note for Java 操作 OneNote 文档的内容吗？
-
-A2: 可以，您可以使用 Aspose.Note for Java 创建、修改和提取 OneNote 文档的内容。
-
-### Q3: Aspose.Note for Java 商业使用是否需要许可证？
-
-A3: 是的，生产环境需要商业许可证。评估阶段可使用免费试用版。
-
-### Q4: 是否提供 Aspose.Note for Java 的技术支持？
-
-A4: 可以在 Aspose.Note 论坛 **[here](https://forum.aspose.com/c/note/28)** 获取技术帮助。
-
-### Q5: 我可以申请临时许可证用于测试吗？
-
-A5: 可以，临时许可证申请地址 **[here](https://purchase.aspose.com/temporary-license/)**。
-
 ## 附加常见问题
 
 **Q: 如何从头创建一个新的 OneNote 文档？**  
@@ -180,6 +158,21 @@ A: 可以——Aspose.Note 提供 `document.save("output.pdf")` 和 `document.sa
 
 **Q: 能否读取 OneNote 页面中的嵌入图像？**  
 A: 完全可以。加载 `Document` 后，遍历其 `Page` 对象并通过 `getImages()` 方法提取 `Image` 资源。
+
+**Q: Aspose.Note for Java 是否兼容所有版本的 OneNote？**  
+A: Aspose.Note for Java 支持 OneNote 2010、2013、2016 和 2019，覆盖全球活跃安装的 **95 %** 以上。
+
+**Q: 我可以使用 Aspose.Note for Java 操作 OneNote 文档的内容吗？**  
+A: 可以，您可以使用 Aspose.Note for Java 创建、修改和提取 OneNote 文档的内容。
+
+**Q: Aspose.Note for Java 商业使用是否需要许可证？**  
+A: 是的，生产环境需要商业许可证。评估阶段可使用免费试用版。
+
+**Q: 是否提供 Aspose.Note for Java 的技术支持？**  
+A: 可以在 Aspose.Note 论坛 **[here](https://forum.aspose.com/c/note/28)** 获取技术帮助。
+
+**Q: 我可以申请临时许可证用于测试吗？**  
+A: 可以，临时许可证申请地址 **[here](https://purchase.aspose.com/temporary-license/)**。
 
 ## 结论
 

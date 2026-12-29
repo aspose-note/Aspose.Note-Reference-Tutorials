@@ -95,41 +95,44 @@ Wiederholen Sie diese Schritte für jedes Dokument, und Sie haben erfolgreich ei
 
 ## FAQs
 ### Can I apply a dark theme to specific sections only?
+
 ### Kann ich ein dunkles Design nur auf bestimmte Abschnitte anwenden?
 Ja, Sie können den Code anpassen, um das dunkle Design selektiv auf bestimmte Abschnitte Ihres Dokuments anzuwenden.
 
 ### Are there predefined dark themes available in Aspose.Note for Java?
+
 ### Gibt es vordefinierte dunkle Designs in Aspose.Note for Java?
 Derzeit ermöglicht Aspose.Note for Java die Anpassung von Designs, es gibt jedoch keine vordefinierten dunklen Designs.
 
 ### Does Aspose.Note for Java support other document formats?
+
 ### Unterstützt Aspose.Note for Java weitere Dokumentformate?
 Ja, Aspose.Note for Java unterstützt verschiedene Dokumentformate, darunter PDF, DOCX und HTML.
 
 ### Is there a trial version available for Aspose.Note for Java?
+
 ### Gibt es eine Testversion von Aspose.Note for Java?
 Ja, Sie können die kostenlose Testversion [hier](https://releases.aspose.com/) abrufen.
 
 ### How can I get support for Aspose.Note for Java?
+
 ### Wie kann ich Support für Aspose.Note for Java erhalten?
 Besuchen Sie das [Aspose.Note‑Forum](https://forum.aspose.com/c/note/28) für Community‑Support oder erkunden Sie Premium‑Support‑Optionen [hier](https://purchase.aspose.com/temporary-license/).
 
-## Additional Frequently Asked Questions
+### Wie wirkt sich das dunkle Design auf durchsuchbaren Text im PDF aus?
+Der Text bleibt durchsuchbar, da die zugrunde liegenden Zeichen unverändert bleiben; nur die visuelle Farbe wird geändert.
 
-**Q: Wie wirkt sich das dunkle Design auf durchsuchbaren Text im PDF aus?**  
-A: Der Text bleibt durchsuchbar, da die zugrunde liegenden Zeichen unverändert bleiben; nur die visuelle Farbe wird geändert.
+### Kann ich diese Konvertierung für mehrere Dateien automatisieren?
+Absolut. Verpacken Sie den gezeigten Code in einer Schleife, die ein Verzeichnis von `.one`‑Dateien durchläuft und jede als PDF mit dunklem Design speichert.
 
-**Q: Kann ich diese Konvertierung für mehrere Dateien automatisieren?**  
-A: Absolut. Verpacken Sie den gezeigten Code in einer Schleife, die ein Verzeichnis von `.one`‑Dateien durchläuft und jede als PDF mit dunklem Design speichert.
+### Ist es möglich, einige Abschnitte mit hellem Hintergrund zu behalten?
+Ja. Fügen Sie eine Bedingungsprüfung für Seiten‑ oder Abschnittstitel hinzu und überspringen Sie `setBackgroundColor(Color.BLACK)` für diejenigen, die hell bleiben sollen.
 
-**Q: Ist es möglich, einige Abschnitte mit hellem Hintergrund zu behalten?**  
-A: Ja. Fügen Sie eine Bedingungsprüfung für Seiten‑ oder Abschnittstitel hinzu und überspringen Sie `setBackgroundColor(Color.BLACK)` für diejenigen, die hell bleiben sollen.
+### Funktioniert dieser Ansatz in macOS/Linux‑Umgebungen?
+Die Aspose.Note‑Java‑API ist plattformunabhängig, sodass derselbe Code auf jedem Betriebssystem mit kompatiblem JDK läuft.
 
-**Q: Funktioniert dieser Ansatz in macOS/Linux‑Umgebungen?**  
-A: Die Aspose.Note‑Java‑API ist plattformunabhängig, sodass derselbe Code auf jedem Betriebssystem mit kompatiblem JDK läuft.
-
-**Q: Wird das erzeugte PDF die ursprüngliche OneNote‑Hierarchie (Abschnitte, Seiten) beibehalten?**  
-A: Die Konvertierung bewahrt die Seitenreihenfolge und grundlegende Formatierung, jedoch können komplexe OneNote‑Funktionen wie Tinten‑Anmerkungen abgeflacht werden.
+### Wird das erzeugte PDF die ursprüngliche OneNote‑Hierarchie (Abschnitte, Seiten) beibehalten?
+Die Konvertierung bewahrt die Seitenreihenfolge und grundlegende Formatierung, jedoch können komplexe OneNote‑Funktionen wie Tinten‑Anmerkungen abgeflacht werden.
 
 ## Conclusion
 Indem Sie dieser Schritt‑für‑Schritt‑Anleitung folgen, können Sie mühelos **OneNote in PDF** mit einem professionellen dunklen Design konvertieren, die Textfarbe ändern und den Seitenhintergrund steuern – alles mit Aspose.Note for Java. Diese Technik verbessert nicht nur die visuelle Attraktivität, sondern bereitet Ihre Notizen auch für eine sichere, teilbare Verteilung vor.

@@ -165,21 +165,20 @@ Explore the detailed documentation [Aspose.Note Java API documentation](https://
 ### How can I get support for any issues or queries?
 Head to the support forum [Aspose.Note support forum](https://forum.aspose.com/c/note/28) for assistance from the Aspose community.
 
-## Frequently Asked Questions
-**Q:** *Can I extract tags from password‑protected OneNote files?*  
-**A:** Yes, provide the password when constructing the `Document` object.
+### *Can I extract tags from password‑protected OneNote files?*
+Yes, provide the password when constructing the `Document` object.
 
-**Q:** *Do I need to call a save method after modifying tags?*  
-**A:** Absolutely. Use `doc.save("UpdatedSample.one");` to persist changes.
+### *Do I need to call a save method after modifying tags?*
+Absolutely. Use `doc.save("UpdatedSample.one");` to persist changes.
 
-**Q:** *Is it possible to filter tags by status?*  
-**A:** You can check `noteTag.getStatus()` inside the loop and process only the desired statuses.
+### *Is it possible to filter tags by status?*
+You can check `noteTag.getStatus()` inside the loop and process only the desired statuses.
 
-**Q:** *What happens if a RichText node has no tags?*  
-**A:** `richText.getTags()` returns an empty collection; the loop simply skips it.
+### *What happens if a RichText node has no tags?*
+`richText.getTags()` returns an empty collection; the loop simply skips it.
 
-**Q:** *Can I batch‑process multiple OneNote files?*  
-**A:** Wrap the above logic in a file‑iteration routine and handle each document sequentially.
+### *Can I batch‑process multiple OneNote files?*
+Wrap the above logic in a file‑iteration routine and handle each document sequentially.
 
 ---
 

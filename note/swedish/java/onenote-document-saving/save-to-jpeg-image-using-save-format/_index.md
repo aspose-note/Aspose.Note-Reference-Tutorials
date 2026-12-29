@@ -132,28 +132,6 @@ oneFile.save(dataDir, SaveFormat.Jpeg);
 | **Tom bildutdata** | Dokumentet innehåller endast bläckobjekt som inte stöds som standard | Använd `ImageSaveOptions` och aktivera `setRenderInk(true)`. |
 | **OutOfMemoryError** på stora anteckningsböcker | Försök att rendera en mycket stor sida på en gång | Bearbeta sidor individuellt eller öka JVM‑heap‑storleken (`-Xmx2g`). |
 
-## Vanliga frågor (original)
-
-### Q1: Kan Aspose.Note hantera komplexa OneNote‑filer?
-
-A1: Ja, Aspose.Note är designat för att effektivt hantera komplexa OneNote‑filer och säkerställer exakt konvertering och manipulation.
-
-### Q2: Finns en provversion tillgänglig för Aspose.Note för Java?
-
-A2: Ja, du kan få en gratis provversion av Aspose.Note för Java från [Aspose.Note gratis provnedladdningssida](https://releases.aspose.com/).
-
-### Q3: Hur kan jag få support för Aspose.Note för Java?
-
-A3: Du kan få support för Aspose.Note för Java genom att besöka [Aspose.Note‑forumet](https://forum.aspose.com/c/note/28).
-
-### Q4: Kan jag köpa en tillfällig licens för Aspose.Note för Java?
-
-A4: Ja, du kan köpa en tillfällig licens från [Aspose tillfällig licens köpsida](https://purchase.aspose.com/temporary-license/).
-
-### Q5: Var kan jag hitta detaljerad dokumentation för Aspose.Note för Java?
-
-A5: Du kan hitta detaljerad dokumentation för Aspose.Note för Java på [Aspose.Note Java API‑referens](https://reference.aspose.com/note/java/).
-
 ## Ytterligare FAQ – hur man konverterar OneNote
 
 **Q: Hur konverterar jag OneNote till andra bildformat (PNG, BMP)?**  
@@ -164,6 +142,21 @@ A: Ja, loopa igenom en katalog med `.one`‑filer, ladda varje med `new Document
 
 **Q: Är det möjligt att konvertera en specifik sida snarare än hela anteckningsboken?**  
 A: Hämta önskat `Page`‑objekt från `Document` och anropa `page.save(outputPath, SaveFormat.Jpeg)`.
+
+**Q: Kan Aspose.Note hantera komplexa OneNote‑filer?**  
+A: Ja, Aspose.Note är designat för att effektivt hantera komplexa OneNote‑filer och säkerställer exakt konvertering och manipulation.
+
+**Q: Finns en provversion tillgänglig för Aspose.Note för Java?**  
+A: Ja, du kan få en gratis provversion av Aspose.Note för Java från [Aspose.Note gratis provnedladdningssida](https://releases.aspose.com/).
+
+**Q: Hur kan jag få support för Aspose.Note för Java?**  
+A: Du kan få support för Aspose.Note för Java genom att besöka [Aspose.Note‑forumet](https://forum.aspose.com/c/note/28).
+
+**Q: Kan jag köpa en tillfällig licens för Aspose.Note för Java?**  
+A: Ja, du kan köpa en tillfällig licens från [Aspose tillfällig licens köpsida](https://purchase.aspose.com/temporary-license/).
+
+**Q: Var kan jag hitta detaljerad dokumentation för Aspose.Note för Java?**  
+A: Du kan hitta detaljerad dokumentation för Aspose.Note för Java på [Aspose.Note Java API‑referens](https://reference.aspose.com/note/java/).
 
 ## Slutsats
 

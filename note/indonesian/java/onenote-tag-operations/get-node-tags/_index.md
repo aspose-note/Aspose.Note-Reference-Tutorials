@@ -165,21 +165,20 @@ Jelajahi dokumentasi terperinci [Aspose.Note Java API documentation](https://ref
 ### Bagaimana saya dapat mendapatkan dukungan untuk masalah atau pertanyaan apa pun?
 Kunjungi forum dukungan [Aspose.Note support forum](https://forum.aspose.com/c/note/28) untuk bantuan dari komunitas Aspose.
 
-## Pertanyaan yang Sering Diajukan
-**Q:** *Apakah saya dapat mengekstrak tag dari file OneNote yang dilindungi kata sandi?*  
-**A:** Ya, berikan kata sandi saat membuat objek `Document`.
+### *Apakah saya dapat mengekstrak tag dari file OneNote yang dilindungi kata sandi?*
+Ya, berikan kata sandi saat membuat objek `Document`.
 
-**Q:** *Apakah saya perlu memanggil metode save setelah memodifikasi tag?*  
-**A:** Tentu saja. Gunakan `doc.save("UpdatedSample.one");` untuk menyimpan perubahan.
+### *Apakah saya perlu memanggil metode save setelah memodifikasi tag?*
+Tentu saja. Gunakan `doc.save("UpdatedSample.one");` untuk menyimpan perubahan.
 
-**Q:** *Apakah memungkinkan untuk menyaring tag berdasarkan status?*  
-**A:** Anda dapat memeriksa `noteTag.getStatus()` di dalam loop dan memproses hanya status yang diinginkan.
+### *Apakah memungkinkan untuk menyaring tag berdasarkan status?*
+Anda dapat memeriksa `noteTag.getStatus()` di dalam loop dan memproses hanya status yang diinginkan.
 
-**Q:** *Apa yang terjadi jika node RichText tidak memiliki tag?*  
-**A:** `richText.getTags()` mengembalikan koleksi kosong; loop cukup melewatinya.
+### *Apa yang terjadi jika node RichText tidak memiliki tag?*
+`richText.getTags()` mengembalikan koleksi kosong; loop cukup melewatinya.
 
-**Q:** *Apakah saya dapat memproses batch beberapa file OneNote?*  
-**A:** Bungkus logika di atas dalam rutinitas iterasi file dan tangani setiap dokumen secara berurutan.
+### *Apakah saya dapat memproses batch beberapa file OneNote?*
+Bungkus logika di atas dalam rutinitas iterasi file dan tangani setiap dokumen secara berurutan.
 
 ---
 

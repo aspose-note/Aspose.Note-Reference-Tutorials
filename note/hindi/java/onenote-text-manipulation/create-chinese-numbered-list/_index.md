@@ -174,22 +174,20 @@ System.out.printf("File saved: %s\n", dataDir + "CreateChineseNumberedList_out.p
 ### How can I get support for Aspose.Note?
 किसी भी सहायता या प्रश्न के लिए सपोर्ट फ़ोरम [here](https://forum.aspose.com/c/note/28) पर जाएँ।
 
-## Additional FAQ (AI‑Optimized)
+### Can I use this code to add other languages' numbering?
+हाँ, `NumberFormat.ChineseCounting` को उपयुक्त `NumberFormat` enum मान (जैसे `NumberFormat.RomanUpper`) से बदलें।
 
-**Q: Can I use this code to add other languages' numbering?**  
-A: हाँ, `NumberFormat.ChineseCounting` को उपयुक्त `NumberFormat` enum मान (जैसे `NumberFormat.RomanUpper`) से बदलें।
+### Does the PDF retain the outline hierarchy?
+निर्यात किया गया PDF दृश्यात्मक पदानुक्रम को बनाए रखता है, लेकिन स्थैतिक PDFs में इंटरैक्टिव outline नेविगेशन उपलब्ध नहीं है।
 
-**Q: Does the PDF retain the outline hierarchy?**  
-A: निर्यात किया गया PDF दृश्यात्मक पदानुक्रम को बनाए रखता है, लेकिन स्थैतिक PDFs में इंटरैक्टिव outline नेविगेशन उपलब्ध नहीं है।
+### How do I change the bullet style instead of numbers?
+`"• "` जैसे कस्टम फ़ॉर्मेट स्ट्रिंग के साथ `NumberList` उपयोग करें और `NumberFormat.None` सेट करें।
 
-**Q: How do I change the bullet style instead of numbers?**  
-A: `"• "` जैसे कस्टम फ़ॉर्मेट स्ट्रिंग के साथ `NumberList` उपयोग करें और `NumberFormat.None` सेट करें।
+### Is it possible to add images to the same page?
+हाँ, आप PDF में सहेजने से पहले पेज में `Image` ऑब्जेक्ट्स डाल सकते हैं।
 
-**Q: Is it possible to add images to the same page?**  
-A: हाँ, आप PDF में सहेजने से पहले पेज में `Image` ऑब्जेक्ट्स डाल सकते हैं।
-
-**Q: What version of Aspose.Note is required?**  
-A: नवीनतम स्थिर रिलीज़ (2026 तक) यहाँ दर्शाए सभी फीचर्स को सपोर्ट करती है।
+### What version of Aspose.Note is required?
+नवीनतम स्थिर रिलीज़ (2026 तक) यहाँ दर्शाए सभी फीचर्स को सपोर्ट करती है।
 
 ---
 

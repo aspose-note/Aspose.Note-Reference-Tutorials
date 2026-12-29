@@ -165,21 +165,20 @@ Fedezze fel a részletes dokumentációt a [Aspose.Note Java API dokumentációb
 ### Hogyan kaphatok támogatást bármilyen problémához vagy kérdéshez?
 Látogasson el a támogatási fórumra: [Aspose.Note támogatási fórum](https://forum.aspose.com/c/note/28), ahol az Aspose közösség segíthet.
 
-## Gyakran Ismételt Kérdések
-**Q:** *Kinyerhetek címkéket jelszóval védett OneNote fájlokból?*  
-**A:** Igen, adja meg a jelszót a `Document` objektum létrehozásakor.
+### *Kinyerhetek címkéket jelszóval védett OneNote fájlokból?*
+Igen, adja meg a jelszót a `Document` objektum létrehozásakor.
 
-**Q:** *Meg kell hívnom egy mentési metódust a címkék módosítása után?*  
-**A:** Teljesen igaz. Használja a `doc.save("UpdatedSample.one");` parancsot a változások mentéséhez.
+### *Meg kell hívnom egy mentési metódust a címkék módosítása után?*
+Teljesen igaz. Használja a `doc.save("UpdatedSample.one");` parancsot a változások mentéséhez.
 
-**Q:** *Lehet szűrni a címkéket állapot szerint?*  
-**A:** A ciklusban ellenőrizheti a `noteTag.getStatus()` értékét, és csak a kívánt állapotokat dolgozhatja fel.
+### *Lehet szűrni a címkéket állapot szerint?*
+A ciklusban ellenőrizheti a `noteTag.getStatus()` értékét, és csak a kívánt állapotokat dolgozhatja fel.
 
-**Q:** *Mi történik, ha egy RichText csomópontnak nincs címkéje?*  
-**A:** A `richText.getTags()` egy üres gyűjteményt ad vissza; a ciklus egyszerűen átugorja azt.
+### *Mi történik, ha egy RichText csomópontnak nincs címkéje?*
+A `richText.getTags()` egy üres gyűjteményt ad vissza; a ciklus egyszerűen átugorja azt.
 
-**Q:** *Tömegesen feldolgozhatok több OneNote fájlt?*  
-**A:** Csomagolja be a fenti logikát egy fájl‑iterációs rutinba, és kezelje a dokumentumokat sorban.
+### *Tömegesen feldolgozhatok több OneNote fájlt?*
+Csomagolja be a fenti logikát egy fájl‑iterációs rutinba, és kezelje a dokumentumokat sorban.
 
 ---
 

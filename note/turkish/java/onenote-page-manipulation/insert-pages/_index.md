@@ -210,8 +210,6 @@ C: Kayıpsız kaliteyi korumak için PNG veya TIFF (`SaveFormat.Png` / `SaveForm
 **S: Aspose.Note şifreli OneNote dosyalarını işleyebilir mi?**  
 C: Evet. `PasswordProvider` kabul eden `Document` yapıcı overload'ı ile belgeyi oluştururken şifreyi sağlayın.
 
-## Ek SSS
-
 **S: Aspose.Note for Java kullanarak OneNote belgesine görüntü ekleyebilir miyim?**  
 C: Evet. Görüntü dosyasını yüklemek ve sayfanın düğüm koleksiyonuna eklemek için `Image` sınıfını kullanın.
 

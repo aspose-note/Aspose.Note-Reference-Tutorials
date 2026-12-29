@@ -132,28 +132,6 @@ oneFile.save(dataDir, SaveFormat.Jpeg);
 | **Blank image output** | Tài liệu chỉ chứa các đối tượng mực không được hỗ trợ mặc định | Sử dụng `ImageSaveOptions` và bật `setRenderInk(true)`. |
 | **OutOfMemoryError** on large notebooks | Cố gắng render một trang rất lớn trong một lần | Xử lý các trang riêng lẻ hoặc tăng kích thước heap JVM (`-Xmx2g`). |
 
-## Câu hỏi thường gặp (gốc)
-
-### Q1: Aspose.Note có thể xử lý các tệp OneNote phức tạp không?
-
-A1: Có, Aspose.Note được thiết kế để xử lý các tệp OneNote phức tạp một cách hiệu quả, đảm bảo chuyển đổi và thao tác chính xác.
-
-### Q2: Có phiên bản dùng thử cho Aspose.Note cho Java không?
-
-A2: Có, bạn có thể tải phiên bản dùng thử miễn phí của Aspose.Note cho Java từ [trang tải xuống dùng thử Aspose.Note](https://releases.aspose.com/).
-
-### Q3: Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Note cho Java?
-
-A3: Bạn có thể nhận hỗ trợ cho Aspose.Note cho Java bằng cách truy cập [diễn đàn Aspose.Note](https://forum.aspose.com/c/note/28).
-
-### Q4: Tôi có thể mua giấy phép tạm thời cho Aspose.Note cho Java không?
-
-A4: Có, bạn có thể mua giấy phép tạm thời từ [trang mua giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/).
-
-### Q5: Tôi có thể tìm tài liệu chi tiết cho Aspose.Note cho Java ở đâu?
-
-A5: Bạn có thể tìm tài liệu chi tiết cho Aspose.Note cho Java tại [tham chiếu API Java của Aspose.Note](https://reference.aspose.com/note/java/).
-
 ## Câu hỏi thường gặp bổ sung – cách chuyển đổi OneNote
 
 **Q: Làm thế nào để tôi chuyển đổi OneNote sang các định dạng ảnh khác (PNG, BMP)?**  
@@ -164,6 +142,21 @@ A: Có, lặp qua một thư mục chứa các tệp `.one`, tải mỗi tệp b
 
 **Q: Có thể chuyển đổi một trang cụ thể thay vì toàn bộ sổ ghi chú không?**  
 A: Lấy đối tượng `Page` mong muốn từ `Document` và gọi `page.save(outputPath, SaveFormat.Jpeg)`.
+
+**Q: Aspose.Note có thể xử lý các tệp OneNote phức tạp không?**  
+A: Có, Aspose.Note được thiết kế để xử lý các tệp OneNote phức tạp một cách hiệu quả, đảm bảo chuyển đổi và thao tác chính xác.
+
+**Q: Có phiên bản dùng thử cho Aspose.Note cho Java không?**  
+A: Có, bạn có thể tải phiên bản dùng thử miễn phí của Aspose.Note cho Java từ [trang tải xuống dùng thử Aspose.Note](https://releases.aspose.com/).
+
+**Q: Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Note cho Java?**  
+A: Bạn có thể nhận hỗ trợ cho Aspose.Note cho Java bằng cách truy cập [diễn đàn Aspose.Note](https://forum.aspose.com/c/note/28).
+
+**Q: Tôi có thể mua giấy phép tạm thời cho Aspose.Note cho Java không?**  
+A: Có, bạn có thể mua giấy phép tạm thời từ [trang mua giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Q: Tôi có thể tìm tài liệu chi tiết cho Aspose.Note cho Java ở đâu?**  
+A: Bạn có thể tìm tài liệu chi tiết cho Aspose.Note cho Java tại [tham chiếu API Java của Aspose.Note](https://reference.aspose.com/note/java/).
 
 ## Kết luận
 

@@ -161,9 +161,8 @@ A: Sök hjälp från Aspose.Note‑gemenskapen på [Aspose.Note Forum](https://f
 **Q: Finns det en provversion tillgänglig?**  
 A: Ja, du kan utforska funktionerna i Aspose.Note med en gratis provversion från [Aspose releases page](https://releases.aspose.com/).
 
-## Ytterligare FAQ (AI‑vänlig)
-
-**Q: Hur gör jag **set page title java** för flera sidor i en loop?**  
+**Q: Hur gör jag**  
+A: set page title java** för flera sidor i en loop?**
 A: Skapa ett nytt `Title`‑objekt för varje iteration, tilldela lämpliga `RichText`‑värden och anropa `page.setTitle(title)` innan du lägger till sidan.
 
 **Q: Kan jag ändra titeln efter att dokumentet har sparats?**  
@@ -172,7 +171,8 @@ A: Ja, ladda `.one`‑filen, ändra `Title`‑objektet på den önskade `Page` o
 **Q: Stöder Aspose.Note att lägga till bilder i titelområdet?**  
 A: Titelområdet är begränsat till text, datum och tid. För att inkludera bilder, lägg till dem som separata `OutlineElement`‑objekt på sidan.
 
-**Q: Vad är det bästa sättet att **append page to document** utan att skriva över befintligt innehåll?**  
+**Q: Vad är det bästa sättet att**  
+A: append page to document** utan att skriva över befintligt innehåll?**
 A: Använd `doc.appendChildLast(page)` som lägger till den nya sidan i slutet av anteckningsboken samtidigt som befintliga sidor bevaras.
 
 **Q: Finns det ett sätt att ange titelspråk eller -lokal?**  

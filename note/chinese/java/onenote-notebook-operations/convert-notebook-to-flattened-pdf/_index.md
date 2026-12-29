@@ -105,22 +105,20 @@ A4: 有，您可以从 [here](https://releases.aspose.com/) 获取 Aspose.Note f
 ### Q5: 在哪里可以获取 Aspose.Note for Java 的支持？
 A5: 您可以在 [Aspose.Note 论坛](https://forum.aspose.com/c/note/28) 上找到支持与帮助。
 
-## 常见问答
+### Q6: 如何在保持图像质量的前提下扁平化 PDF？
+A6: `NotebookPdfSaveOptions` 类会保留原始图像分辨率，只需确保在保存前不要对图像进行降采样。
 
-**问：如何在保持图像质量的前提下扁平化 PDF？**  
-答：`NotebookPdfSaveOptions` 类会保留原始图像分辨率，只需确保在保存前不要对图像进行降采样。
+### Q7: 我可以为扁平化的 PDF 添加密码吗？
+A7: 可以，在调用 `save` 之前对 `NotebookPdfSaveOptions` 设置 `setPassword` 属性。
 
-**问：我可以为扁平化的 PDF 添加密码吗？**  
-答：可以，在调用 `save` 之前对 `NotebookPdfSaveOptions` 设置 `setPassword` 属性。
+### Q8: 是否可以在 PDF 中嵌入自定义元数据？
+A8: 使用 `NotebookPdfSaveOptions` 的 `setMetadata` 方法即可添加标题、作者等 PDF 元数据字段。
 
-**问：是否可以在 PDF 中嵌入自定义元数据？**  
-答：使用 `NotebookPdfSaveOptions` 的 `setMetadata` 方法即可添加标题、作者等 PDF 元数据字段。
+### Q9: 扁平化后注释会显示吗？
+A9: 注释会成为页面图形的一部分，仍然可见，但不再可编辑。
 
-**问：扁平化后注释会显示吗？**  
-答：注释会成为页面图形的一部分，仍然可见，但不再可编辑。
-
-**问：扁平化会影响文件大小吗？**  
-答：通常会减小文件大小，因为交互对象被移除，但如果嵌入了大尺寸图像，文件大小仍可能保持较大。
+### Q10: 扁平化会影响文件大小吗？
+A10: 通常会减小文件大小，因为交互对象被移除，但如果嵌入了大尺寸图像，文件大小仍可能保持较大。
 
 ---
 

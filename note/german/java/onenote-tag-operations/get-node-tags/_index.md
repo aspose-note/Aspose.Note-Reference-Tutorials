@@ -165,21 +165,20 @@ Entdecken Sie die ausführliche Dokumentation unter [Aspose.Note Java API docume
 ### Wie kann ich Unterstützung für Probleme oder Fragen erhalten?
 Besuchen Sie das Support‑Forum [Aspose.Note support forum](https://forum.aspose.com/c/note/28) für Hilfe von der Aspose‑Community.
 
-## Häufig gestellte Fragen
-**Q:** *Kann ich Tags aus passwortgeschützten OneNote‑Dateien extrahieren?*  
-**A:** Ja, geben Sie das Passwort beim Erstellen des `Document`‑Objekts an.
+### *Kann ich Tags aus passwortgeschützten OneNote‑Dateien extrahieren?*
+Ja, geben Sie das Passwort beim Erstellen des `Document`‑Objekts an.
 
-**Q:** *Muss ich nach dem Modifizieren von Tags eine Save‑Methode aufrufen?*  
-**A:** Absolut. Verwenden Sie `doc.save("UpdatedSample.one");`, um Änderungen zu speichern.
+### *Muss ich nach dem Modifizieren von Tags eine Save‑Methode aufrufen?*
+Absolut. Verwenden Sie `doc.save("UpdatedSample.one");`, um Änderungen zu speichern.
 
-**Q:** *Ist es möglich, Tags nach Status zu filtern?*  
-**A:** Sie können `noteTag.getStatus()` innerhalb der Schleife prüfen und nur die gewünschten Status verarbeiten.
+### *Ist es möglich, Tags nach Status zu filtern?*
+Sie können `noteTag.getStatus()` innerhalb der Schleife prüfen und nur die gewünschten Status verarbeiten.
 
-**Q:** *Was passiert, wenn ein RichText‑Knoten keine Tags hat?*  
-**A:** `richText.getTags()` gibt eine leere Sammlung zurück; die Schleife überspringt ihn einfach.
+### *Was passiert, wenn ein RichText‑Knoten keine Tags hat?*
+`richText.getTags()` gibt eine leere Sammlung zurück; die Schleife überspringt ihn einfach.
 
-**Q:** *Kann ich mehrere OneNote‑Dateien stapelweise verarbeiten?*  
-**A:** Umwickeln Sie die obige Logik in einer Dateischleife und verarbeiten Sie jedes Dokument nacheinander.
+### *Kann ich mehrere OneNote‑Dateien stapelweise verarbeiten?*
+Umwickeln Sie die obige Logik in einer Dateischleife und verarbeiten Sie jedes Dokument nacheinander.
 
 **Last Updated:** 2026-10-26  
 **Tested With:** Aspose.Note für Java 24.12  

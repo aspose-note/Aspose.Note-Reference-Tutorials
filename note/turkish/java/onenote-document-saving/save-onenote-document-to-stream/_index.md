@@ -123,15 +123,14 @@ A4: Lisansı [Aspose satın alma sayfasından](https://purchase.aspose.com/buy) 
 ### S5: Değerlendirme amaçları için geçici bir lisansa ihtiyacım var mı?
 A5: Evet, geçici bir lisansı [geçici lisans talep sayfasından](https://purchase.aspose.com/temporary-license/) alabilirsiniz.
 
-## Sıkça Sorulan Sorular
-**S: PDF'yi doğrudan bir HTTP yanıtına akıtabilir miyim?**  
-C: Evet—bayt dizisini `dstStream.toByteArray()` ile alın ve servlet'in `OutputStream`'ına `Content-Type: application/pdf` başlığıyla yazın.
+### S6: PDF'yi doğrudan bir HTTP yanıtına akıtabilir miyim?
+A6: Evet—bayt dizisini `dstStream.toByteArray()` ile alın ve servlet'in `OutputStream`'ına `Content-Type: application/pdf` başlığıyla yazın.
 
-**S: Dışa aktarılan PDF'yi şifrelemek mümkün mü?**  
-C: Aspose.Note yerleşik şifreleme sağlamaz, ancak bayt dizisini Aspose.PDF veya başka bir kütüphane ile işleyerek parola koruması ekleyebilirsiniz.
+### S7: Dışa aktarılan PDF'yi şifrelemek mümkün mü?
+A7: Aspose.Note yerleşik şifreleme sağlamaz, ancak bayt dizisini Aspose.PDF veya başka bir kütüphane ile işleyerek parola koruması ekleyebilirsiniz.
 
-**S: Kütüphane şifre korumalı OneNote dosyalarını dönüştürmeyi destekliyor mu?**  
-C: Evet—korumalı dosyaları dışa aktarmadan önce açmak için şifre parametresi kabul eden `Document` yapıcısını kullanın.
+### S8: Kütüphane şifre korumalı OneNote dosyalarını dönüştürmeyi destekliyor mu?
+A8: Evet—korumalı dosyaları dışa aktarmadan önce açmak için şifre parametresi kabul eden `Document` yapıcısını kullanın.
 
 ## Sonuç
 Artık Aspose.Note for Java kullanarak **.one dosyasını pdf'ye dönüştürmek** ve PDF'yi bir akışa kaydetmek için eksiksiz, üretim‑hazır bir yönteme sahipsiniz. Bu adımları izleyerek OneNote‑to‑PDF dönüşümünü web servislerine, mikro‑servislere veya ara dosya oluşturmadan belge üretimi gerektiren herhangi bir Java arka ucuna sorunsuz bir şekilde entegre edebilirsiniz.

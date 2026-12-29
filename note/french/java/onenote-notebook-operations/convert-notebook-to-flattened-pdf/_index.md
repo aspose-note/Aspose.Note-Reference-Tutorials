@@ -93,37 +93,35 @@ Si vous avez besoin d'un PDF ordinaire (non aplati), il suffit de définir `setF
 
 ## FAQ's
 
-### Q1 : Aspose.Note pour Java est‑il compatible avec différentes versions de OneNote ?
-**R1 :** Oui, Aspose.Note pour Java prend en charge diverses versions de OneNote, garantissant la compatibilité sur différents environnements.
+### Q1: Aspose.Note pour Java est‑il compatible avec différentes versions de OneNote ?
+**R1:** Oui, Aspose.Note pour Java prend en charge diverses versions de OneNote, garantissant la compatibilité sur différents environnements.
 
-### Q2 : Puis‑je personnaliser la sortie PDF en utilisant Aspose.Note pour Java ?
-**R2 :** Absolument, vous pouvez personnaliser la sortie PDF selon vos besoins, y compris la mise en page, les styles de police, etc.
+### Q2: Puis‑je personnaliser la sortie PDF en utilisant Aspose.Note pour Java ?
+**R2:** Absolument, vous pouvez personnaliser la sortie PDF selon vos besoins, y compris la mise en page, les styles de police, etc.
 
-### Q3 : Aspose.Note pour Java prend‑il en charge la conversion par lots de carnets ?
-**R3 :** Oui, vous pouvez convertir par lots plusieurs carnets en PDF de manière efficace avec Aspose.Note pour Java.
+### Q3: Aspose.Note pour Java prend‑il en charge la conversion par lots de carnets ?
+**R3:** Oui, vous pouvez convertir par lots plusieurs carnets en PDF de manière efficace avec Aspose.Note pour Java.
 
-### Q4 : Existe‑t‑il une version d'essai disponible pour Aspose.Note pour Java ?
-**R4 :** Oui, vous pouvez accéder à une version d'essai gratuite d'Aspose.Note pour Java depuis [here](https://releases.aspose.com/).
+### Q4: Existe‑t‑il une version d'essai disponible pour Aspose.Note pour Java ?
+**R4:** Oui, vous pouvez accéder à une version d'essai gratuite d'Aspose.Note pour Java depuis [here](https://releases.aspose.com/).
 
-### Q5 : Où puis‑je trouver du support pour Aspose.Note pour Java ?
-**R5 :** Vous pouvez trouver du support et de l'aide pour Aspose.Note pour Java sur le [forum Aspose.Note](https://forum.aspose.com/c/note/28).
+### Q5: Où puis‑je trouver du support pour Aspose.Note pour Java ?
+**R5:** Vous pouvez trouver du support et de l'aide pour Aspose.Note pour Java sur le [forum Aspose.Note](https://forum.aspose.com/c/note/28).
 
-## Frequently Asked Questions
+### Q6: Comment aplatir un PDF tout en préservant la qualité de l'image ?
+**R6:** La classe `NotebookPdfSaveOptions` conserve la résolution d'image originale ; assurez‑vous simplement de ne pas réduire les images avant l'enregistrement.
 
-**Q : Comment aplatir un PDF tout en préservant la qualité de l'image ?**  
-**R :** La classe `NotebookPdfSaveOptions` conserve la résolution d'image originale ; assurez‑vous simplement de ne pas réduire les images avant l'enregistrement.
+### Q7: Puis‑je ajouter un mot de passe au PDF aplati ?
+**R7:** Oui, définissez la propriété `setPassword` sur `NotebookPdfSaveOptions` avant d'appeler `save`.
 
-**Q : Puis‑je ajouter un mot de passe au PDF aplati ?**  
-**R :** Oui, définissez la propriété `setPassword` sur `NotebookPdfSaveOptions` avant d'appeler `save`.
+### Q8: Est‑il possible d'intégrer des métadonnées personnalisées dans le PDF ?
+**R8:** Utilisez la méthode `setMetadata` sur `NotebookPdfSaveOptions` pour ajouter le titre, l'auteur et d'autres champs de métadonnées PDF.
 
-**Q : Est‑il possible d'intégrer des métadonnées personnalisées dans le PDF ?**  
-**R :** Utilisez la méthode `setMetadata` sur `NotebookPdfSaveOptions` pour ajouter le titre, l'auteur et d'autres champs de métadonnées PDF.
+### Q9: Les annotations seront‑elles visibles après l'aplatissement ?
+**R9:** Les annotations deviennent partie des graphiques de la page, elles restent visibles mais ne sont plus modifiables.
 
-**Q : Les annotations seront‑elles visibles après l'aplatissement ?**  
-**R :** Les annotations deviennent partie des graphiques de la page, elles restent visibles mais ne sont plus modifiables.
-
-**Q : L'aplatissement affecte‑t‑il la taille du fichier ?**  
-**R :** En général, l'aplatissement réduit la taille du fichier car les objets interactifs sont supprimés, mais de grandes images intégrées peuvent maintenir une taille élevée.
+### Q10: L'aplatissement affecte‑t‑il la taille du fichier ?
+**R10:** En général, l'aplatissement réduit la taille du fichier car les objets interactifs sont supprimés, mais de grandes images intégrées peuvent maintenir une taille élevée.
 
 ---
 

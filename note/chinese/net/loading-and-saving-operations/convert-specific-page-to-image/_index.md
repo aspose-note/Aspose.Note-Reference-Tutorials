@@ -172,8 +172,6 @@ A: 当然可以——在 `ImageSaveOptions` 中的 `JpegOptions` 上设置 `Qual
 **Q: 我可以在哪里获得 Aspose.Note for .NET 的支持？**  
 A: 您可以在 Aspose.Note for .NET 社区的 [论坛](https://forum.aspose.com/c/note/28) 获取支持。
 
-## 附加常见问题（扩展）
-
 **Q: 转换是否需要 OneNote 的授权版本？**  
 A: 不需要，API 可独立工作；仅在生产使用时需要 Aspose.Note 的许可证。
 

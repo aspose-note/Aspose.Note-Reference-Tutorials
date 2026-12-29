@@ -114,22 +114,20 @@ Topluluk desteği için [Aspose.Note forumunu](https://forum.aspose.com/c/note/2
 ### Aspose.Note for Java için geçici lisanslar mevcut mu?
 Evet, test amaçlı geçici lisansları [buradan](https://purchase.aspose.com/temporary-license/) alabilirsiniz.
 
-## SSS
+### OneNote’u metne dönüştürürken madde işaretlerini kaybetmemek için ne yapmalıyım?
+`RichText` nesnelerini kullanın; paragraf ve liste bilgilerini korur, bunları son dizeyi oluştururken istediğiniz gibi biçimlendirebilirsiniz.
 
-**S: OneNote’u metne dönüştürürken madde işaretlerini kaybetmemek için ne yapmalıyım?**  
-C: `RichText` nesnelerini kullanın; paragraf ve liste bilgilerini korur, bunları son dizeyi oluştururken istediğiniz gibi biçimlendirebilirsiniz.
+### OneNote sayfalarını eşzamanlı olarak okuyabilir miyim?
+Evet—çıkarma döngüsünü bir `CompletableFuture` içinde çalıştırabilir veya sayfaları paralel işlemek için bir iş parçacığı havuzu kullanabilirsiniz.
 
-**S: OneNote sayfalarını eşzamanlı olarak okuyabilir miyim?**  
-C: Evet—çıkarma döngüsünü bir `CompletableFuture` içinde çalıştırabilir veya sayfaları paralel işlemek için bir iş parçacığı havuzu kullanabilirsiniz.
+### Aspose.Note şifre korumalı OneNote dosyalarını destekliyor mu?
+Şu anda OneNote dosyaları şifre korumayı desteklemediği için ekstra bir işlem gerekmez.
 
-**S: Aspose.Note şifre korumalı OneNote dosyalarını destekliyor mu?**  
-C: Şu anda OneNote dosyaları şifre korumayı desteklemediği için ekstra bir işlem gerekmez.
+### Çıkarılan metni en iyi nasıl saklamalıyım?
+Büyük belgeler için tüm veriyi bellekte tutmak yerine çıktıyı bir dosyaya ya da veritabanına akıtmayı düşünün.
 
-**S: Çıkarılan metni en iyi nasıl saklamalıyım?**  
-C: Büyük belgeler için tüm veriyi bellekte tutmak yerine çıktıyı bir dosyaya ya da veritabanına akıtmayı düşünün.
-
-**S: Bir sayfanın yalnızca belirli bölümlerini çıkarmak mümkün mü?**  
-C: `RichText` düğümlerini `getStyle()` yöntemiyle stil veya hiyerarşi bazında filtreleyebilir, ardından birleştirme öncesi seçebilirsiniz.
+### Bir sayfanın yalnızca belirli bölümlerini çıkarmak mümkün mü?
+`RichText` düğümlerini `getStyle()` yöntemiyle stil veya hiyerarşi bazında filtreleyebilir, ardından birleştirme öncesi seçebilirsiniz.
 
 ## Sonuç
 Bu öğreticiyi izleyerek **OneNote’u metne dönüştürme**, **OneNote belgesini yükleme**, **OneNote sayfalarını alma** ve **zengin metni çıkarma** konularını Aspose.Note for Java ile nasıl yapacağınızı öğrendiniz. Bu kod parçacıklarını kendi projelerinize entegre ederek güçlü not‑işleme yetenekleri, artırılmış aranabilirlik ve içerik taşıma süreçlerini kolaylaştırabilirsiniz.

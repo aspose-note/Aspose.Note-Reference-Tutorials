@@ -109,22 +109,20 @@ Sì, puoi accedere alla versione di prova gratuita [here](https://releases.aspos
 ### Come posso ottenere supporto per Aspose.Note for Java?
 Visita il [Aspose.Note forum](https://forum.aspose.com/c/note/28) per il supporto della community o esplora le opzioni di supporto premium [here](https://purchase.aspose.com/temporary-license/).
 
-## Ulteriori domande frequenti
+### Come influisce il tema scuro sul testo ricercabile nel PDF?
+Il testo rimane ricercabile perché i caratteri sottostanti non sono modificati; solo il colore visivo è cambiato.
 
-**Q: Come influisce il tema scuro sul testo ricercabile nel PDF?**  
-A: Il testo rimane ricercabile perché i caratteri sottostanti non sono modificati; solo il colore visivo è cambiato.
+### Posso automatizzare questa conversione per più file?
+Assolutamente. Avvolgi il codice mostrato in un ciclo che itera su una directory di file `.one` e salva ciascuno come PDF con tema scuro.
 
-**Q: Posso automatizzare questa conversione per più file?**  
-A: Assolutamente. Avvolgi il codice mostrato in un ciclo che itera su una directory di file `.one` e salva ciascuno come PDF con tema scuro.
+### È possibile mantenere alcune sezioni con sfondo chiaro?
+Sì. Aggiungi un controllo condizionale sui titoli di pagina o sezione e salta `setBackgroundColor(Color.BLACK)` per quelle che vuoi mantenere chiare.
 
-**Q: È possibile mantenere alcune sezioni con sfondo chiaro?**  
-A: Sì. Aggiungi un controllo condizionale sui titoli di pagina o sezione e salta `setBackgroundColor(Color.BLACK)` per quelle che vuoi mantenere chiare.
+### Questo approccio funziona su ambienti macOS/Linux?
+L'API Java di Aspose.Note è indipendente dalla piattaforma, quindi lo stesso codice funziona su qualsiasi OS con un JDK compatibile.
 
-**Q: Questo approccio funziona su ambienti macOS/Linux?**  
-A: L'API Java di Aspose.Note è indipendente dalla piattaforma, quindi lo stesso codice funziona su qualsiasi OS con un JDK compatibile.
-
-**Q: Il PDF generato manterrà la gerarchia originale di OneNote (sezioni, pagine)?**  
-A: La conversione preserva l'ordine delle pagine e la formattazione di base, ma funzionalità complesse di OneNote come le annotazioni a inchiostro potrebbero essere appiattite.
+### Il PDF generato manterrà la gerarchia originale di OneNote (sezioni, pagine)?
+La conversione preserva l'ordine delle pagine e la formattazione di base, ma funzionalità complesse di OneNote come le annotazioni a inchiostro potrebbero essere appiattite.
 
 ## Conclusione
 Seguendo questa guida passo‑passo, potrai **convert OneNote to PDF** con un tema scuro professionale, cambiare il colore del testo e controllare lo sfondo della pagina—tutto usando Aspose.Note for Java. Questa tecnica non solo migliora l'aspetto visivo, ma prepara anche le tue note per una distribuzione sicura e condivisibile.

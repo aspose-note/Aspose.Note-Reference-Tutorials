@@ -200,8 +200,6 @@ V: Nem. Az Aspose.Note egy tiszta Java könyvtár, amely bármely, Java‑t tám
 **K: Hol találom az Aspose.Note for Java legújabb verzióját?**  
 V: Látogassa meg a hivatalos Aspose weboldalt vagy a Maven Central Repository‑t a legfrissebb kiadásért.
 
-## GyIK – további gyors kérdések
-
 **K: Hogyan állíthatom be a kép felbontását OneNote oldalak mentésekor?**  
 V: Hívja meg az `ImageSaveOptions.setResolution(int dpi)`‑t a `document.save(...)` előtt. Ez lehetővé teszi a kimeneti DPI szabályozását képformátumok esetén.
 

@@ -103,42 +103,45 @@ Vous avez maintenant appris **how to insert image** dans un document Aspose.Note
 
 ## FAQ
 
-### Q1 : Puis‑je insérer des images de n'importe quel format dans les documents Aspose.Note ?
+### Q1: Puis‑je insérer des images de n'importe quel format dans les documents Aspose.Note ?
 
-A1 : Oui, Aspose.Note prend en charge divers formats d'image, notamment JPG, PNG, BMP, GIF, etc.
+A1: Oui, Aspose.Note prend en charge divers formats d'image, notamment JPG, PNG, BMP, GIF, etc.
 
-### Q2 : Est‑il possible de redimensionner les images insérées par programme ?
+### Q2: Est‑il possible de redimensionner les images insérées par programme ?
 
-A2 : Absolument ! Vous pouvez ajuster la largeur et la hauteur des images selon vos préférences lors de l'insertion.
+A2: Absolument ! Vous pouvez ajuster la largeur et la hauteur des images selon vos préférences lors de l'insertion.
 
-### Q3 : Aspose.Note offre‑t‑il des options pour modifier l'alignement des images ?
+### Q3: Aspose.Note offre‑t‑il des options pour modifier l'alignement des images ?
 
-A3 : Oui, vous pouvez aligner les images à gauche, à droite ou au centre sur les pages de votre document.
+A3: Oui, vous pouvez aligner les images à gauche, à droite ou au centre sur les pages de votre document.
 
-### Q4 : Puis‑je insérer plusieurs images sur une même page de mon document ?
+### Q4: Puis‑je insérer plusieurs images sur une même page de mon document ?
 
-A4 : Bien sûr ! Vous pouvez insérer autant d'images que nécessaire sur une même page en utilisant Aspose.Note.
+A4: Bien sûr ! Vous pouvez insérer autant d'images que nécessaire sur une même page en utilisant Aspose.Note.
 
-### Q5 : Existe‑t‑il une limite de taille de fichier pour les images pouvant être insérées ?
+### Q5: Existe‑t‑il une limite de taille de fichier pour les images pouvant être insérées ?
 
-A5 : Aspose.Note n'impose pas de limites strictes sur la taille des fichiers image, mais il est recommandé d'optimiser les images pour de meilleures performances.
+A5: Aspose.Note n'impose pas de limites strictes sur la taille des fichiers image, mais il est recommandé d'optimiser les images pour de meilleures performances.
 
-## Questions fréquemment posées
+### Q6: Comment charger une image depuis un flux au lieu d'un chemin de fichier ?
 
-**Q : Comment charger une image depuis un flux au lieu d'un chemin de fichier ?**  
-A : Utilisez le constructeur Image(Stream, Document) et passez un MemoryStream contenant les octets de l'image.
+A6: Utilisez le constructeur Image(Stream, Document) et passez un MemoryStream contenant les octets de l'image.
 
-**Q : Puis‑je modifier l'image après qu'elle a été ajoutée à la page ?**  
-A : Oui, vous pouvez modifier les propriétés Width, Height, HorizontalOffset, VerticalOffset et Alignment de l'objet Image existant, puis appeler page.Update().
+### Q7: Puis‑je modifier l'image après qu'elle a été ajoutée à la page ?
 
-**Q : Est‑il possible d'ajouter une légende sous l'image ?**  
-A : Insérez un élément RichText après l'image et définissez son texte comme légende.
+A7: Oui, vous pouvez modifier les propriétés Width, Height, HorizontalOffset, VerticalOffset et Alignment de l'objet Image existant, puis appeler page.Update().
 
-**Q : Aspose.Note prend‑il en charge les GIF animés ?**  
-A : Les GIF animés sont traités comme des images statiques ; seule la première image est affichée.
+### Q8: Est‑il possible d'ajouter une légende sous l'image ?
 
-**Q : Que faire si l'image apparaît floue ?**  
-A : Assurez‑vous que l'image source a une résolution suffisante et évitez de l'agrandir au‑delà de sa taille originale.
+A8: Insérez un élément RichText après l'image et définissez son texte comme légende.
+
+### Q9: Aspose.Note prend‑il en charge les GIF animés ?
+
+A9: Les GIF animés sont traités comme des images statiques ; seule la première image est affichée.
+
+### Q10: Que faire si l'image apparaît floue ?
+
+A10: Assurez‑vous que l'image source a une résolution suffisante et évitez de l'agrandir au‑delà de sa taille originale.
 
 ---
 

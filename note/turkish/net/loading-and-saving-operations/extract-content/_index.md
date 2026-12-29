@@ -220,27 +220,20 @@ C: Evet, `Document` nesnesinden doğrudan PDF, HTML veya görüntü formatların
 **S: Teknik destek mevcut mu?**  
 C: Aspose, lisanslı kullanıcılar için forum desteği ve e‑posta yardımı sunar.
 
-## SSS'ler
+**S: Aspose.Note karmaşık belge yapılarıyla başa çıkabilir mi?**  
+C: Evet, Aspose.Note, karmaşık OneNote belgeleriyle etkili bir şekilde çalışmak için sağlam API'ler sağlar.
 
-### Q1: Aspose.Note karmaşık belge yapılarıyla başa çıkabilir mi?
+**S: Aspose.Note birden fazla belgeyi toplu işleme için uygun mu?**  
+C: Kesinlikle, Aspose.Note toplu işleme desteği sunar ve birden fazla belge üzerinde görevleri otomatikleştirmenize olanak tanır.
 
-A1: Evet, Aspose.Note, karmaşık OneNote belgeleriyle etkili bir şekilde çalışmak için sağlam API'ler sağlar.
+**S: Görseller veya tablolar gibi belirli içerik türlerini çıkarabilir miyim?**  
+C: Evet, gereksinimlerinize göre ziyaret sürecini özelleştirerek belirli içerik türlerini çıkarabilirsiniz.
 
-### Q2: Aspose.Note birden fazla belgeyi toplu işleme için uygun mu?
+**S: Aspose.Note diğer formatlara dönüşümü destekliyor mu?**  
+C: Evet, Aspose.Note PDF, HTML ve görüntüler dahil olmak üzere çeşitli formatlara dönüşümü destekler.
 
-A2: Kesinlikle, Aspose.Note toplu işleme desteği sunar ve birden fazla belge üzerinde görevleri otomatikleştirmenize olanak tanır.
-
-### Q3: Görseller veya tablolar gibi belirli içerik türlerini çıkarabilir miyim?
-
-A3: Evet, gereksinimlerinize göre ziyaret sürecini özelleştirerek belirli içerik türlerini çıkarabilirsiniz.
-
-### Q4: Aspose.Note diğer formatlara dönüşümü destekliyor mu?
-
-A5: Evet, Aspose.Note PDF, HTML ve görüntüler dahil olmak üzere çeşitli formatlara dönüşümü destekler.
-
-### Q5: Aspose.Note kullanıcıları için teknik destek mevcut mu?
-
-A5: Evet, Aspose forumları aracılığıyla kullanıcıların sorunlarını ve sorularını yanıtlayan özel teknik destek sağlar.
+**S: Aspose.Note kullanıcıları için teknik destek mevcut mu?**  
+C: Evet, Aspose forumları aracılığıyla kullanıcıların sorunlarını ve sorularını yanıtlayan özel teknik destek sağlar.
 
 ---
 

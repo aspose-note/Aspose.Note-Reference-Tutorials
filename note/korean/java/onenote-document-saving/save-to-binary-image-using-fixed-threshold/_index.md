@@ -153,21 +153,20 @@ Aspose.Note for Java는 처리 가능한 문서 크기에 제한이 없으며, �
 ### Q5: Aspose.Note for Java에 대한 기술 지원이 제공되나요?
 예, [Aspose.Note 포럼](https://forum.aspose.com/c/note/28)에서 기술 지원을 받을 수 있으며, 여기서 질문을 하고 전문가에게 도움을 받을 수 있습니다.
 
-## 자주 묻는 질문
-**Q: 임계값을 너무 낮게 설정하면 어떻게 되나요?**  
-A: 결과 이미지가 흐릿하게 보이고, 선명한 흑백 대비 대신 많은 회색 톤이 유지될 수 있습니다.
+### Q6: 임계값을 너무 낮게 설정하면 어떻게 되나요?
+결과 이미지가 흐릿하게 보이고, 선명한 흑백 대비 대신 많은 회색 톤이 유지될 수 있습니다.
 
-**Q: 다른 바이너리화 방법을 사용할 수 있나요?**  
-A: 예, Aspose.Note는 적응형 임계값도 지원합니다; `BinarizationMethod.FixedThreshold`를 `BinarizationMethod.Adaptive`로 교체하면 됩니다.
+### Q7: 다른 바이너리화 방법을 사용할 수 있나요?
+예, Aspose.Note는 적응형 임계값도 지원합니다; `BinarizationMethod.FixedThreshold`를 `BinarizationMethod.Adaptive`로 교체하면 됩니다.
 
-**Q: JPEG와 같은 다른 형식으로 직접 내보낼 수 있나요?**  
-A: 물론입니다—`ImageSaveOptions` 생성자에서 `SaveFormat.Png`를 `SaveFormat.Jpeg`로 변경하면 됩니다.
+### Q8: JPEG와 같은 다른 형식으로 직접 내보낼 수 있나요?
+물론입니다—`ImageSaveOptions` 생성자에서 `SaveFormat.Png`를 `SaveFormat.Jpeg`로 변경하면 됩니다.
 
-**Q: 비밀번호로 보호된 OneNote 파일을 어떻게 처리하나요?**  
-A: 바이너리화 단계를 적용하기 전에 비밀번호 문자열을 받는 적절한 오버로드로 문서를 로드하세요.
+### Q9: 비밀번호로 보호된 OneNote 파일을 어떻게 처리하나요?
+바이너리화 단계를 적용하기 전에 비밀번호 문자열을 받는 적절한 오버로드로 문서를 로드하세요.
 
-**Q: 이 방법이 Linux/macOS에서도 작동하나요?**  
-A: Aspose.Note Java 라이브러리는 플랫폼에 독립적이므로 호환 가능한 JDK가 있는 모든 OS에서 동일한 코드를 실행할 수 있습니다.
+### Q10: 이 방법이 Linux/macOS에서도 작동하나요?
+Aspose.Note Java 라이브러리는 플랫폼에 독립적이므로 호환 가능한 JDK가 있는 모든 OS에서 동일한 코드를 실행할 수 있습니다.
 
 ## 결론
 우리는 Aspose.Note for Java를 사용하여 조정 가능한 고정 임계값으로 **OneNote를 PNG로 변환하는 방법**을 보여주었습니다. **이미지 바이너리화 Java** 옵션을 마스터하면 OCR, 인쇄 또는 디지털 보존을 위해 고대비 흑백 PNG를 안정적으로 생성할 수 있으며, 최대 1 GB 문서를 과도한 메모리 사용 없이 처리하는 라이브러리를 활용할 수 있습니다.

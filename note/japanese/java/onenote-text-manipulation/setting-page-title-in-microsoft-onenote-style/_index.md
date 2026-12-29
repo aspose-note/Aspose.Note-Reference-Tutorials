@@ -158,9 +158,8 @@ A: [Aspose.Note フォーラム](https://forum.aspose.com/c/note/28) でコミ�
 **Q: 試用版は利用できますか？**  
 A: はい、[Aspose リリースページ](https://releases.aspose.com/) から無料トライアルで Aspose.Note の機能を試すことができます。
 
-## 追加 FAQ（AI フレンドリー）
-
-**Q: ループで複数ページに対して **set page title java** を設定するには？**  
+**Q: ループで複数ページに対して**  
+A: set page title java** を設定するには？**
 A: 各イテレーションで新しい `Title` オブジェクトを作成し、適切な `RichText` 値を割り当て、ページを追加する前に `page.setTitle(title)` を呼び出します。
 
 **Q: ドキュメント保存後にタイトルを変更できますか？**  
@@ -169,7 +168,8 @@ A: はい、`.one` ファイルをロードし、目的の `Page` の `Title` �
 **Q: Aspose.Note はタイトル領域に画像を追加することをサポートしていますか？**  
 A: タイトル領域はテキスト、日付、時刻のみです。画像を含める場合は、ページ上に別個の `OutlineElement` オブジェクトとして追加してください。
 
-**Q: 既存のコンテンツを上書きせずに **append page to document** を行う最適な方法は？**  
+**Q: 既存のコンテンツを上書きせずに**  
+A: append page to document** を行う最適な方法は？**
 A: `doc.appendChildLast(page)` を使用すると、新しいページがノートブックの末尾に追加され、既存のページは保持されます。
 
 **Q: タイトルの言語またはロケールを設定する方法はありますか？**  

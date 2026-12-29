@@ -118,31 +118,29 @@ Si vous avez besoin du PDF sous forme de tableau d’octets, appelez simplement 
 
 ## FAQ
 
-### Q1 : Puis‑je enregistrer le document OneNote dans des formats autres que PDF ?
-**A1 :** Oui, Aspose.Note prend en charge la sauvegarde des documents dans **30+ formats de sortie** tels que DOCX, HTML, JPEG, PNG, et plus encore.
+### Q1: Puis‑je enregistrer le document OneNote dans des formats autres que PDF ?
+**A1:** Oui, Aspose.Note prend en charge la sauvegarde des documents dans **30+ formats de sortie** tels que DOCX, HTML, JPEG, PNG, et plus encore.
 
-### Q2 : Existe‑t‑il un essai gratuit disponible pour Aspose.Note pour Java ?
-**A2 :** Oui, vous pouvez télécharger un essai gratuit depuis [Aspose releases page](https://releases.aspose.com/).
+### Q2: Existe‑t‑il un essai gratuit disponible pour Aspose.Note pour Java ?
+**A2:** Oui, vous pouvez télécharger un essai gratuit depuis [Aspose releases page](https://releases.aspose.com/).
 
-### Q3 : Où puis‑je trouver plus de support ou poser des questions relatives à Aspose.Note ?
-**A3 :** Vous pouvez visiter le forum Aspose.Note [Aspose.Note forum](https://forum.aspose.com/c/note/28).
+### Q3: Où puis‑je trouver plus de support ou poser des questions relatives à Aspose.Note ?
+**A3:** Vous pouvez visiter le forum Aspose.Note [Aspose.Note forum](https://forum.aspose.com/c/note/28).
 
-### Q4 : Comment puis‑je acheter une licence pour Aspose.Note pour Java ?
-**A4 :** Vous pouvez acheter une licence depuis [Aspose purchase page](https://purchase.aspose.com/buy).
+### Q4: Comment puis‑je acheter une licence pour Aspose.Note pour Java ?
+**A4:** Vous pouvez acheter une licence depuis [Aspose purchase page](https://purchase.aspose.com/buy).
 
-### Q5 : Ai‑je besoin d’une licence temporaire à des fins d’évaluation ?
-**A5 :** Oui, vous pouvez obtenir une licence temporaire depuis [temporary license request page](https://purchase.aspose.com/temporary-license/).
+### Q5: Ai‑je besoin d’une licence temporaire à des fins d’évaluation ?
+**A5:** Oui, vous pouvez obtenir une licence temporaire depuis [temporary license request page](https://purchase.aspose.com/temporary-license/).
 
-## Questions fréquemment posées
+### Q6: Puis‑je diffuser le PDF directement vers une réponse HTTP ?
+**A6:** Oui — récupérez le tableau d’octets avec `dstStream.toByteArray()` et écrivez‑le dans le `OutputStream` du servlet avec l’en‑tête `Content-Type: application/pdf`.
 
-**Q : Puis‑je diffuser le PDF directement vers une réponse HTTP ?**  
-R : Oui — récupérez le tableau d’octets avec `dstStream.toByteArray()` et écrivez‑le dans le `OutputStream` du servlet avec l’en‑tête `Content-Type: application/pdf`.
+### Q7: Est‑il possible de chiffrer le PDF exporté ?
+**A7:** Aspose.Note ne fournit pas de chiffrement intégré, mais vous pouvez post‑traiter le tableau d’octets avec Aspose.PDF ou une autre bibliothèque pour appliquer une protection par mot de passe.
 
-**Q : Est‑il possible de chiffrer le PDF exporté ?**  
-R : Aspose.Note ne fournit pas de chiffrement intégré, mais vous pouvez post‑traiter le tableau d’octets avec Aspose.PDF ou une autre bibliothèque pour appliquer une protection par mot de passe.
-
-**Q : La bibliothèque prend‑elle en charge la conversion de fichiers OneNote protégés par mot de passe ?**  
-R : Oui — utilisez le constructeur `Document` qui accepte un paramètre de mot de passe pour ouvrir les fichiers protégés avant l’exportation.
+### Q8: La bibliothèque prend‑elle en charge la conversion de fichiers OneNote protégés par mot de passe ?
+**A8:** Oui — utilisez le constructeur `Document` qui accepte un paramètre de mot de passe pour ouvrir les fichiers protégés avant l’exportation.
 
 ## Conclusion
 

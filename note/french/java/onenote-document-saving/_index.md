@@ -198,22 +198,20 @@ Si vous devez découper un grand carnet OneNote en morceaux plus petits et plus 
 **Q : Où puis‑je trouver la dernière version d'Aspose.Note pour Java ?**  
 **A :** Consultez le site officiel d'Aspose ou le dépôt Maven Central pour la version la plus récente.
 
-## FAQ – questions rapides supplémentaires
+**Q: Comment puis‑je définir la résolution d'image lors de l'enregistrement des pages OneNote ?**  
+**A:** Utilisez `ImageSaveOptions.setResolution(int dpi)` avant d'appeler `document.save(...)`. Cela vous permet de contrôler le DPI de sortie pour les formats d'image.
 
-**Q : Comment puis‑je définir la résolution d'image lors de l'enregistrement des pages OneNote ?**  
-**A :** Utilisez `ImageSaveOptions.setResolution(int dpi)` avant d'appeler `document.save(...)`. Cela vous permet de contrôler le DPI de sortie pour les formats d'image.
+**Q: Quelle est la meilleure façon d'appliquer un seuil d'image binaire sur une exportation OneNote ?**  
+**A:** Appliquez `BinaryImageSaveOptions.setThresholdMethod(ThresholdMethod.FIXED)` et spécifiez la valeur du seuil pour obtenir une image noir et blanc nette.
 
-**Q : Quelle est la meilleure façon d'appliquer un seuil d'image binaire sur une exportation OneNote ?**  
-**A :** Appliquez `BinaryImageSaveOptions.setThresholdMethod(ThresholdMethod.FIXED)` et spécifiez la valeur du seuil pour obtenir une image noir et blanc nette.
+**Q: Aspose.Note prend‑il en charge la conversion OneNote vers PDF ?**  
+**A:** Oui – il suffit de charger le fichier `.one` et d'appeler `document.save("output.pdf", SaveFormat.PDF)` ; vous pouvez également ajuster les paramètres de conversion avec `PdfSaveOptions`.
 
-**Q : Aspose.Note prend‑il en charge la conversion OneNote vers PDF ?**  
-**A :** Oui – il suffit de charger le fichier `.one` et d'appeler `document.save("output.pdf", SaveFormat.PDF)` ; vous pouvez également ajuster les paramètres de conversion avec `PdfSaveOptions`.
+**Q: Puis‑je enregistrer le contenu OneNote directement dans un flux pour le stockage cloud ?**  
+**A:** Absolument. Utilisez `document.save(outputStream, new OneSaveOptions())` pour écrire les données dans n'importe quel `OutputStream`, tel qu'un `ByteArrayOutputStream` pour les API cloud.
 
-**Q : Puis‑je enregistrer le contenu OneNote directement dans un flux pour le stockage cloud ?**  
-**A :** Absolument. Utilisez `document.save(outputStream, new OneSaveOptions())` pour écrire les données dans n'importe quel `OutputStream`, tel qu'un `ByteArrayOutputStream` pour les API cloud.
-
-**Q : Existe‑t‑il une API dédiée à l'enregistrement de documents OneNote qui gère efficacement les gros carnets ?**  
-**A :** L'API de streaming de la bibliothèque combinée avec `ImageSaveOptions` et le Splitting Algorithm garantit un traitement à faible consommation de mémoire des gros carnets.
+**Q: Existe‑t‑il une API dédiée à l'enregistrement de documents OneNote qui gère efficacement les gros carnets ?**  
+**A:** L'API de streaming de la bibliothèque combinée avec `ImageSaveOptions` et le Splitting Algorithm garantit un traitement à faible consommation de mémoire des gros carnets.
 
 **Dernière mise à jour :** 2026-08-24  
 **Testé avec :** Aspose.Note 26.4 pour Java  

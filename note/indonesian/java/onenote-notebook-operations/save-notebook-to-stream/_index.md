@@ -101,30 +101,28 @@ Stream yang Anda hasilkan dapat langsung dimasukkan ke produk Aspose lainnya (mi
 ## FAQ
 
 ### Q1: Bisakah saya menyimpan beberapa notebook menggunakan metode ini?
-**A:** Ya, Anda dapat menyimpan beberapa notebook dengan mengulang proses untuk setiap notebook.
+**A1:** Ya, Anda dapat menyimpan beberapa notebook dengan mengulang proses untuk setiap notebook.
 
 ### Q2: Apakah Aspose.Note untuk Java kompatibel dengan semua versi OneNote?
-**A:** Aspose.Note untuk Java kompatibel dengan berbagai versi OneNote, memastikan fleksibilitas dalam pengembangan Anda.
+**A2:** Aspose.Note untuk Java kompatibel dengan berbagai versi OneNote, memastikan fleksibilitas dalam pengembangan Anda.
 
 ### Q3: Bisakah saya mengintegrasikan fungsionalitas ini ke dalam aplikasi Java saya yang ada?
-**A:** Tentu! Aspose.Note untuk Java menyediakan kemampuan integrasi yang mulus, memungkinkan Anda meningkatkan aplikasi Java Anda dengan fitur manajemen notebook.
+**A3:** Tentu! Aspose.Note untuk Java menyediakan kemampuan integrasi yang mulus, memungkinkan Anda meningkatkan aplikasi Java Anda dengan fitur manajemen notebook.
 
 ### Q4: Apakah Aspose menyediakan dukungan untuk pemecahan masalah dan bantuan teknis?
-**A:** Ya, Aspose menawarkan dukungan khusus melalui forumnya. Anda dapat menemukan bantuan [di sini](https://forum.aspose.com/c/note/28).
+**A4:** Ya, Aspose menawarkan dukungan khusus melalui forumnya. Anda dapat menemukan bantuan [di sini](https://forum.aspose.com/c/note/28).
 
 ### Q5: Apakah ada versi percobaan yang tersedia untuk Aspose.Note untuk Java?
-**A:** Ya, Anda dapat mengakses versi percobaan [di sini](https://releases.aspose.com/).
+**A5:** Ya, Anda dapat mengakses versi percobaan [di sini](https://releases.aspose.com/).
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Bagaimana cara menangani notebook besar tanpa menghabiskan memori?
+**A6:** Alirkan notebook langsung ke file atau soket jaringan alih-alih memuat seluruh konten ke memori. Metode `save(OutputStream)` menulis secara bertahap.
 
-**Q: Bagaimana cara menangani notebook besar tanpa menghabiskan memori?**  
-A: Alirkan notebook langsung ke file atau soket jaringan alih-alih memuat seluruh konten ke memori. Metode `save(OutputStream)` menulis secara bertahap.
+### Q7: Bisakah saya mengenkripsi stream untuk penyimpanan aman?
+**A7:** Ya. Bungkus `FileOutputStream` dalam `CipherOutputStream` lalu berikan ke `notebook.save()`.
 
-**Q: Bisakah saya mengenkripsi stream untuk penyimpanan aman?**  
-A: Ya. Bungkus `FileOutputStream` dalam `CipherOutputStream` lalu berikan ke `notebook.save()`.
-
-**Q: Apakah memungkinkan mengonversi stream yang disimpan kembali menjadi notebook?**  
-A: Gunakan `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` untuk memuat dari stream yang disimpan.
+### Q8: Apakah memungkinkan mengonversi stream yang disimpan kembali menjadi notebook?
+**A8:** Gunakan `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` untuk memuat dari stream yang disimpan.
 
 ---
 

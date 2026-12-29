@@ -221,21 +221,20 @@ Lihat [dokumentasi Aspose.Note](https://reference.aspose.com/note/java/) untuk d
 ### Apakah ada versi percobaan yang tersedia untuk Aspose.Note?
 Ya, Anda dapat mengakses **halaman unduhan percobaan gratis Aspose.Note**: [Aspose.Note trial download page](https://releases.aspose.com/).
 
-## FAQ
-**Q: Bagaimana cara menambahkan daftar periksa ke OneNote tanpa menggunakan kotak centang?**  
-A: Anda dapat membuat daftar bullet dan menandai item secara manual, tetapi menggunakan `NoteCheckBox` memberikan kotak centang interaktif yang sinkron dengan UI OneNote.
+### Bagaimana cara menambahkan daftar periksa ke OneNote tanpa menggunakan kotak centang?
+Anda dapat membuat daftar bullet dan menandai item secara manual, tetapi menggunakan `NoteCheckBox` memberikan kotak centang interaktif yang sinkron dengan UI OneNote.
 
-**Q: Bisakah saya menggunakan templat ini untuk membuat agenda rapat mingguan yang berulang?**  
-A: Tentu saja. Cukup ubah format tanggal atau berikan string judul khusus untuk menggunakan kembali struktur yang sama setiap minggu.
+### Bisakah saya menggunakan templat ini untuk membuat agenda rapat mingguan yang berulang?
+Tentu saja. Cukup ubah format tanggal atau berikan string judul khusus untuk menggunakan kembali struktur yang sama setiap minggu.
 
-**Q: Apa cara terbaik untuk menyesuaikan gaya font onenote untuk branding?**  
-A: Definisikan objek `ParagraphStyle` dengan nama font perusahaan, ukuran, dan warna, lalu terapkan ke setiap elemen `RichText` seperti yang ditunjukkan pada Langkah 1.
+### Apa cara terbaik untuk menyesuaikan gaya font onenote untuk branding?
+Definisikan objek `ParagraphStyle` dengan nama font perusahaan, ukuran, dan warna, lalu terapkan ke setiap elemen `RichText` seperti yang ditunjukkan pada Langkah 1.
 
-**Q: Apakah Aspose.Note mendukung mengekspor outline ke PDF?**  
-A: Ya. Setelah menyimpan file OneNote, Anda dapat memuatnya dengan Aspose.Note dan mengekspor ke PDF menggunakan `Document.save("output.pdf", SaveFormat.Pdf)`.
+### Apakah Aspose.Note mendukung mengekspor outline ke PDF?
+Ya. Setelah menyimpan file OneNote, Anda dapat memuatnya dengan Aspose.Note dan mengekspor ke PDF menggunakan `Document.save("output.pdf", SaveFormat.Pdf)`.
 
-**Q: Apakah ada cara untuk menandai kotak centang secara programatis sebagai selesai?**  
-A: Anda dapat mengatur status kotak centang dengan menambahkan tag `NoteCheckBox` yang properti `Checked`‑nya diset ke `true`.
+### Apakah ada cara untuk menandai kotak centang secara programatis sebagai selesai?
+Anda dapat mengatur status kotak centang dengan menambahkan tag `NoteCheckBox` yang properti `Checked`‑nya diset ke `true`.
 
 **Terakhir Diperbarui:** 2026-10-26  
 **Diuji dengan:** Aspose.Note untuk Java 24.11 (terbaru pada saat penulisan)  

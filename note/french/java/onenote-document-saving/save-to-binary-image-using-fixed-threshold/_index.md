@@ -153,42 +153,45 @@ Après l'exécution du code, vous trouverez un fichier PNG nommé `SaveToBinaryI
 
 ## FAQ
 
-### Q1 : Puis‑je ajuster la valeur du seuil pour la binarisation ?
+### Q1: Puis‑je ajuster la valeur du seuil pour la binarisation ?
 
 Oui, vous pouvez ajuster la valeur du seuil selon vos besoins en modifiant le paramètre de la méthode `setBinarizationThreshold()`.
 
-### Q2 : Aspose.Note pour Java est‑il compatible avec toutes les versions de Microsoft OneNote ?
+### Q2: Aspose.Note pour Java est‑il compatible avec toutes les versions de Microsoft OneNote ?
 
 Aspose.Note pour Java prend en charge diverses versions de Microsoft OneNote, notamment 2010, 2013 et 2016.
 
-### Q3 : Existe‑t‑il des limitations concernant la taille des documents pouvant être traités ?
+### Q3: Existe‑t‑il des limitations concernant la taille des documents pouvant être traités ?
 
 Aspose.Note pour Java n'impose aucune limitation sur la taille des documents pouvant être traités, vous permettant de gérer efficacement de gros fichiers.
 
-### Q4 : Puis‑je convertir plusieurs documents OneNote simultanément ?
+### Q4: Puis‑je convertir plusieurs documents OneNote simultanément ?
 
 Oui, vous pouvez traiter par lots plusieurs documents OneNote en itérant sur chaque fichier et en appliquant les opérations nécessaires.
 
-### Q5 : Un support technique est‑il disponible pour Aspose.Note pour Java ?
+### Q5: Un support technique est‑il disponible pour Aspose.Note pour Java ?
 
 Oui, le support technique est disponible via le [forum Aspose.Note](https://forum.aspose.com/c/note/28), où vous pouvez poser des questions et obtenir de l'aide d'experts.
 
-## Questions fréquemment posées
+### Q6: Que se passe‑t‑il si je règle le seuil trop bas ?
 
-**Q : Que se passe‑t‑il si je règle le seuil trop bas ?**  
-R : L'image résultante peut sembler délavée, avec de nombreux tons gris conservés au lieu d'un contraste noir‑et‑blanc net.
+L'image résultante peut sembler délavée, avec de nombreux tons gris conservés au lieu d'un contraste noir‑et‑blanc net.
 
-**Q : Puis‑je utiliser une méthode de binarisation différente ?**  
-R : Oui, Aspose.Note prend également en charge le seuillage adaptatif ; il suffit de remplacer `BinarizationMethod.FixedThreshold` par `BinarizationMethod.Adaptive`.
+### Q7: Puis‑je utiliser une méthode de binarisation différente ?
 
-**Q : Est‑il possible d'exporter directement vers d'autres formats comme JPEG ?**  
-R : Absolument — remplacez `SaveFormat.Png` par `SaveFormat.Jpeg` dans le constructeur `ImageSaveOptions`.
+Oui, Aspose.Note prend également en charge le seuillage adaptatif ; il suffit de remplacer `BinarizationMethod.FixedThreshold` par `BinarizationMethod.Adaptive`.
 
-**Q : Comment gérer les fichiers OneNote protégés par mot de passe ?**  
-R : Chargez le document avec la surcharge appropriée qui accepte une chaîne de mot de passe avant d'appliquer les étapes de binarisation.
+### Q8: Est‑il possible d'exporter directement vers d'autres formats comme JPEG ?
 
-**Q : Cette approche fonctionne‑t‑elle sous Linux/macOS ?**  
-R : La bibliothèque Aspose.Note Java est indépendante de la plateforme, ainsi le même code s'exécute sur tout système d'exploitation disposant d'un JDK compatible.
+Absolument — remplacez `SaveFormat.Png` par `SaveFormat.Jpeg` dans le constructeur `ImageSaveOptions`.
+
+### Q9: Comment gérer les fichiers OneNote protégés par mot de passe ?
+
+Chargez le document avec la surcharge appropriée qui accepte une chaîne de mot de passe avant d'appliquer les étapes de binarisation.
+
+### Q10: Cette approche fonctionne‑t‑elle sous Linux/macOS ?
+
+La bibliothèque Aspose.Note Java est indépendante de la plateforme, ainsi le même code s'exécute sur tout système d'exploitation disposant d'un JDK compatible.
 
 ## Conclusion
 

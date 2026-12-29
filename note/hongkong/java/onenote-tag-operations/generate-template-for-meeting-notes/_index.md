@@ -218,21 +218,20 @@ Aspose.Note 可與其他 Aspose 產品（PDF、Cells、Slides）以及標準 Jav
 ### 有提供 Aspose.Note 試用版嗎？
 是的，您可前往 **免費 Aspose.Note 試用下載頁面**： [Aspose.Note trial download page](https://releases.aspose.com/)。
 
-## 常見問答
-**Q: 如何在 OneNote 中不使用勾選框而建立核對清單？**  
-A: 您可以建立項目符號清單並手動標記項目，但使用 `NoteCheckBox` 可提供與 OneNote UI 同步的互動勾選框。
+### 如何在 OneNote 中不使用勾選框而建立核對清單？
+您可以建立項目符號清單並手動標記項目，但使用 `NoteCheckBox` 可提供與 OneNote UI 同步的互動勾選框。
 
-**Q: 我可以使用此範本建立每週重複的會議議程範本嗎？**  
-A: 當然可以。只需變更日期格式或傳入自訂標題字串，即可在每週重複使用相同結構。
+### 我可以使用此範本建立每週重複的會議議程範本嗎？
+當然可以。只需變更日期格式或傳入自訂標題字串，即可在每週重複使用相同結構。
 
-**Q: 如何為品牌客製化 OneNote 的字體樣式？**  
-A: 定義帶有公司字體名稱、大小與顏色的 `ParagraphStyle` 物件，然後如步驟 1 所示套用至每個 `RichText` 元素。
+### 如何為品牌客製化 OneNote 的字體樣式？
+定義帶有公司字體名稱、大小與顏色的 `ParagraphStyle` 物件，然後如步驟 1 所示套用至每個 `RichText` 元素。
 
-**Q: Aspose.Note 是否支援將大綱匯出為 PDF？**  
-A: 支援。儲存 OneNote 檔案後，可使用 Aspose.Note 載入並透過 `Document.save("output.pdf", SaveFormat.Pdf)` 匯出為 PDF。
+### Aspose.Note 是否支援將大綱匯出為 PDF？
+支援。儲存 OneNote 檔案後，可使用 Aspose.Note 載入並透過 `Document.save("output.pdf", SaveFormat.Pdf)` 匯出為 PDF。
 
-**Q: 有沒有辦法以程式方式將勾選框標記為已完成？**  
-A: 您可以在加入 `NoteCheckBox` 標籤時將 `Checked` 屬性設為 `true`，以設定勾選框狀態。
+### 有沒有辦法以程式方式將勾選框標記為已完成？
+您可以在加入 `NoteCheckBox` 標籤時將 `Checked` 屬性設為 `true`，以設定勾選框狀態。
 
 **最後更新：** 2026-10-26  
 **測試環境：** Aspose.Note for Java 24.11（撰寫時的最新版本）  

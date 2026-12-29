@@ -108,22 +108,20 @@ A4: Sì, puoi accedere a una prova gratuita di Aspose.Note per Java da [here](ht
 ### Q5: Dove posso trovare supporto per Aspose.Note per Java?
 A5: Puoi trovare supporto e assistenza per Aspose.Note per Java sul [Aspose.Note forum](https://forum.aspose.com/c/note/28).
 
-## Domande frequenti
+### Q6: Come appiattire un PDF mantenendo la qualità dell'immagine?
+A6: La classe `NotebookPdfSaveOptions` conserva la risoluzione originale dell'immagine; assicurati solo di non ridimensionare le immagini prima del salvataggio.
 
-**Q: Come appiattire un PDF mantenendo la qualità dell'immagine?**  
-**A:** La classe `NotebookPdfSaveOptions` conserva la risoluzione originale dell'immagine; assicurati solo di non ridimensionare le immagini prima del salvataggio.
+### Q7: Posso aggiungere una password al PDF appiattito?
+A7: Sì, imposta la proprietà `setPassword` su `NotebookPdfSaveOptions` prima di chiamare `save`.
 
-**Q: Posso aggiungere una password al PDF appiattito?**  
-**A:** Sì, imposta la proprietà `setPassword` su `NotebookPdfSaveOptions` prima di chiamare `save`.
+### Q8: È possibile incorporare metadati personalizzati nel PDF?
+A8: Usa il metodo `setMetadata` su `NotebookPdfSaveOptions` per aggiungere titolo, autore e altri campi di metadati PDF.
 
-**Q: È possibile incorporare metadati personalizzati nel PDF?**  
-**A:** Usa il metodo `setMetadata` su `NotebookPdfSaveOptions` per aggiungere titolo, autore e altri campi di metadati PDF.
+### Q9: Le annotazioni saranno visibili dopo l'appiattimento?
+A9: Le annotazioni diventano parte della grafica della pagina, quindi rimangono visibili ma non sono più modificabili.
 
-**Q: Le annotazioni saranno visibili dopo l'appiattimento?**  
-**A:** Le annotazioni diventano parte della grafica della pagina, quindi rimangono visibili ma non sono più modificabili.
-
-**Q: L'appiattimento influisce sulla dimensione del file?**  
-**A:** Tipicamente, l'appiattimento riduce la dimensione del file perché gli oggetti interattivi vengono rimossi, ma immagini incorporate di grandi dimensioni possono mantenere alta la dimensione.
+### Q10: L'appiattimento influisce sulla dimensione del file?
+A10: Tipicamente, l'appiattimento riduce la dimensione del file perché gli oggetti interattivi vengono rimossi, ma immagini incorporate di grandi dimensioni possono mantenere alta la dimensione.
 
 ---
 

@@ -217,8 +217,6 @@ A: Tidak. Aspose.Note adalah library Java murni dan berjalan di sistem operasi a
 **Q: Di mana saya dapat menemukan versi terbaru Aspose.Note untuk Java?**  
 A: Kunjungi situs resmi Aspose atau Maven Central Repository untuk rilis terbaru.
 
-## FAQ – pertanyaan cepat tambahan
-
 **Q: Bagaimana cara mengatur resolusi gambar saat menyimpan halaman OneNote?**  
 A: Gunakan `ImageSaveOptions.setResolution(int dpi)` sebelum memanggil `document.save(...)`. Ini memungkinkan Anda mengontrol DPI output untuk format gambar.
 

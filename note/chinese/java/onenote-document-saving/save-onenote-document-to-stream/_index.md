@@ -115,36 +115,37 @@ doc.save(dstStream, SaveFormat.Pdf);
 
 ## 常见问答
 
-### Q1：我可以将 OneNote 文档保存为 PDF 之外的格式吗？
+### Q1: 我可以将 OneNote 文档保存为 PDF 之外的格式吗？
 
-A1：是的，Aspose.Note 支持将文档保存为 **30+ 输出格式**，如 DOCX、HTML、JPEG、PNG 等。
+A1: 是的，Aspose.Note 支持将文档保存为 **30+ 输出格式**，如 DOCX、HTML、JPEG、PNG 等。
 
-### Q2：Aspose.Note for Java 有免费试用吗？
+### Q2: Aspose.Note for Java 有免费试用吗？
 
-A2：是的，您可以从 [Aspose 发布页面](https://releases.aspose.com/) 下载免费试用版。
+A2: 是的，您可以从 [Aspose 发布页面](https://releases.aspose.com/) 下载免费试用版。
 
-### Q3：在哪里可以找到更多支持或提出与 Aspose.Note 相关的问题？
+### Q3: 在哪里可以找到更多支持或提出与 Aspose.Note 相关的问题？
 
-A3：您可以访问 Aspose.Note 论坛 [Aspose.Note 论坛](https://forum.aspose.com/c/note/28)。
+A3: 您可以访问 Aspose.Note 论坛 [Aspose.Note 论坛](https://forum.aspose.com/c/note/28)。
 
-### Q4：如何购买 Aspose.Note for Java 的许可证？
+### Q4: 如何购买 Aspose.Note for Java 的许可证？
 
-A4：您可以从 [Aspose 购买页面](https://purchase.aspose.com/buy) 购买许可证。
+A4: 您可以从 [Aspose 购买页面](https://purchase.aspose.com/buy) 购买许可证。
 
-### Q5：评估时是否需要临时许可证？
+### Q5: 评估时是否需要临时许可证？
 
-A5：是的，您可以从 [临时许可证请求页面](https://purchase.aspose.com/temporary-license/) 获取临时许可证。
+A5: 是的，您可以从 [临时许可证请求页面](https://purchase.aspose.com/temporary-license/) 获取临时许可证。
 
-## 常见问题
+### Q6: 我可以直接将 PDF 流式传输到 HTTP 响应吗？
 
-**Q: 我可以直接将 PDF 流式传输到 HTTP 响应吗？**  
-A: 可以——使用 `dstStream.toByteArray()` 获取字节数组，并将其写入 servlet 的 `OutputStream`，并设置 `Content-Type: application/pdf` 头。
+A6: 可以——使用 `dstStream.toByteArray()` 获取字节数组，并将其写入 servlet 的 `OutputStream`，并设置 `Content-Type: application/pdf` 头。
 
-**Q: 是否可以加密导出的 PDF？**  
-A: Aspose.Note 未提供内置加密，但您可以使用 Aspose.PDF 或其他库对字节数组进行后处理，以实现密码保护。
+### Q7: 是否可以加密导出的 PDF？
 
-**Q: 该库是否支持转换受密码保护的 OneNote 文件？**  
-A: 是的——使用接受密码参数的 `Document` 构造函数在导出前打开受保护的文件。
+A7: Aspose.Note 未提供内置加密，但您可以使用 Aspose.PDF 或其他库对字节数组进行后处理，以实现密码保护。
+
+### Q8: 该库是否支持转换受密码保护的 OneNote 文件？
+
+A8: 是的——使用接受密码参数的 `Document` 构造函数在导出前打开受保护的文件。
 
 ## 结论
 

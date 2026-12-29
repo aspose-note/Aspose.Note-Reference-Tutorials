@@ -123,22 +123,25 @@ A4: Natürlich! Sie können mit Aspose.Note beliebig viele Bilder auf einer einz
 
 A5: Aspose.Note legt keine strengen Beschränkungen für die Dateigröße von Bildern fest, es wird jedoch empfohlen, Bilder zur besseren Leistung zu optimieren.
 
-## Häufig gestellte Fragen
+### Q6: Wie lade ich ein Bild aus einem Stream statt einem Dateipfad?
 
-**Q: Wie lade ich ein Bild aus einem Stream statt einem Dateipfad?**  
-A: Verwenden Sie den Image(Stream, Document)‑Konstruktor und übergeben Sie einen MemoryStream mit den Bildbytes.
+A6: Verwenden Sie den Image(Stream, Document)‑Konstruktor und übergeben Sie einen MemoryStream mit den Bildbytes.
 
-**Q: Kann ich das Bild ändern, nachdem es zur Seite hinzugefügt wurde?**  
-A: Ja, Sie können die Eigenschaften Width, Height, HorizontalOffset, VerticalOffset und Alignment des bestehenden Image‑Objekts ändern und anschließend page.Update() aufrufen.
+### Q7: Kann ich das Bild ändern, nachdem es zur Seite hinzugefügt wurde?
 
-**Q: Ist es möglich, eine Bildunterschrift unter dem Bild hinzuzufügen?**  
-A: Fügen Sie nach dem Bild ein RichText‑Element ein und setzen Sie dessen Text als Bildunterschrift.
+A7: Ja, Sie können die Eigenschaften Width, Height, HorizontalOffset, VerticalOffset und Alignment des bestehenden Image‑Objekts ändern und anschließend page.Update() aufrufen.
 
-**Q: Unterstützt Aspose.Note animierte GIFs?**  
-A: Animierte GIFs werden als statische Bilder behandelt; es wird nur das erste Bild angezeigt.
+### Q8: Ist es möglich, eine Bildunterschrift unter dem Bild hinzuzufügen?
 
-**Q: Was soll ich tun, wenn das Bild unscharf erscheint?**  
-A: Stellen Sie sicher, dass das Ausgangsbild eine ausreichende Auflösung hat und vermeiden Sie eine Vergrößerung über die Originalgröße hinaus.
+A8: Fügen Sie nach dem Bild ein RichText‑Element ein und setzen Sie dessen Text als Bildunterschrift.
+
+### Q9: Unterstützt Aspose.Note animierte GIFs?
+
+A9: Animierte GIFs werden als statische Bilder behandelt; es wird nur das erste Bild angezeigt.
+
+### Q10: Was soll ich tun, wenn das Bild unscharf erscheint?
+
+A10: Stellen Sie sicher, dass das Ausgangsbild eine ausreichende Auflösung hat und vermeiden Sie eine Vergrößerung über die Originalgröße hinaus.
 
 ---
 

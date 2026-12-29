@@ -165,21 +165,20 @@ Esplora la documentazione dettagliata [documentazione API Java di Aspose.Note](h
 ### Come posso ottenere supporto per eventuali problemi o domande?
 Vai al forum di supporto [forum di supporto Aspose.Note](https://forum.aspose.com/c/note/28) per assistenza dalla community di Aspose.
 
-## Domande Frequenti
-**Q:** *Posso estrarre i tag da file OneNote protetti da password?*  
-**A:** Sì, fornisci la password quando costruisci l'oggetto `Document`.
+### *Posso estrarre i tag da file OneNote protetti da password?*
+Sì, fornisci la password quando costruisci l'oggetto `Document`.
 
-**Q:** *Devo chiamare un metodo di salvataggio dopo aver modificato i tag?*  
-**A:** Assolutamente. Usa `doc.save("UpdatedSample.one");` per persistere le modifiche.
+### *Devo chiamare un metodo di salvataggio dopo aver modificato i tag?*
+Assolutamente. Usa `doc.save("UpdatedSample.one");` per persistere le modifiche.
 
-**Q:** *È possibile filtrare i tag per stato?*  
-**A:** Puoi controllare `noteTag.getStatus()` all'interno del ciclo e processare solo gli stati desiderati.
+### *È possibile filtrare i tag per stato?*
+Puoi controllare `noteTag.getStatus()` all'interno del ciclo e processare solo gli stati desiderati.
 
-**Q:** *Cosa succede se un nodo RichText non ha tag?*  
-**A:** `richText.getTags()` restituisce una collezione vuota; il ciclo lo salta semplicemente.
+### *Cosa succede se un nodo RichText non ha tag?*
+`richText.getTags()` restituisce una collezione vuota; il ciclo lo salta semplicemente.
 
-**Q:** *Posso elaborare in batch più file OneNote?*  
-**A:** Avvolgi la logica sopra in una routine di iterazione dei file e gestisci ogni documento in sequenza.
+### *Posso elaborare in batch più file OneNote?*
+Avvolgi la logica sopra in una routine di iterazione dei file e gestisci ogni documento in sequenza.
 
 ---
 

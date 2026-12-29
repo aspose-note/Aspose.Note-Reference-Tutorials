@@ -106,22 +106,20 @@ A4: Ja, Sie können eine kostenlose Testversion von Aspose.Note für Java über 
 ### Q5: Wo finde ich Support für Aspose.Note für Java?
 A5: Sie finden Support und Hilfe für Aspose.Note für Java im [Aspose.Note‑Forum](https://forum.aspose.com/c/note/28).
 
-## Häufig gestellte Fragen
+### Q6: Wie flachlege ich ein PDF, während ich die Bildqualität beibehalte?
+A6: Die `NotebookPdfSaveOptions`‑Klasse behält die ursprüngliche Bildauflösung bei; stellen Sie nur sicher, dass Sie die Bilder vor dem Speichern nicht verkleinern.
 
-**Q: Wie flachlege ich ein PDF, während ich die Bildqualität beibehalte?**  
-A: Die `NotebookPdfSaveOptions`‑Klasse behält die ursprüngliche Bildauflösung bei; stellen Sie nur sicher, dass Sie die Bilder vor dem Speichern nicht verkleinern.
+### Q7: Kann ich dem flachgelegten PDF ein Passwort hinzufügen?
+A7: Ja, setzen Sie die `setPassword`‑Eigenschaft auf `NotebookPdfSaveOptions`, bevor Sie `save` aufrufen.
 
-**Q: Kann ich dem flachgelegten PDF ein Passwort hinzufügen?**  
-A: Ja, setzen Sie die `setPassword`‑Eigenschaft auf `NotebookPdfSaveOptions`, bevor Sie `save` aufrufen.
+### Q8: Ist es möglich, benutzerdefinierte Metadaten in das PDF einzubetten?
+A8: Verwenden Sie die `setMetadata`‑Methode von `NotebookPdfSaveOptions`, um Titel, Autor und andere PDF‑Metadatenfelder hinzuzufügen.
 
-**Q: Ist es möglich, benutzerdefinierte Metadaten in das PDF einzubetten?**  
-A: Verwenden Sie die `setMetadata`‑Methode von `NotebookPdfSaveOptions`, um Titel, Autor und andere PDF‑Metadatenfelder hinzuzufügen.
+### Q9: Werden Anmerkungen nach dem Flachlegen sichtbar sein?
+A9: Anmerkungen werden Teil der Seitengrafik, sie bleiben sichtbar, sind aber nicht mehr editierbar.
 
-**Q: Werden Anmerkungen nach dem Flachlegen sichtbar sein?**  
-A: Anmerkungen werden Teil der Seitengrafik, sie bleiben sichtbar, sind aber nicht mehr editierbar.
-
-**Q: Wirkt sich das Flachlegen auf die Dateigröße aus?**  
-A: In der Regel reduziert das Flachlegen die Dateigröße, da interaktive Objekte entfernt werden, aber große eingebettete Bilder können die Größe hoch halten.
+### Q10: Wirkt sich das Flachlegen auf die Dateigröße aus?
+A10: In der Regel reduziert das Flachlegen die Dateigröße, da interaktive Objekte entfernt werden, aber große eingebettete Bilder können die Größe hoch halten.
 
 ---
 

@@ -123,22 +123,25 @@ A4: Certamente! Puoi inserire quante immagini desideri in una singola pagina usa
 
 A5: Aspose.Note non impone limitazioni rigide alle dimensioni dei file immagine, ma è consigliabile ottimizzare le immagini per migliori prestazioni.
 
-## Domande frequenti
+### Q6: Come carico un'immagine da uno stream invece che da un percorso file?
 
-**Q: Come carico un'immagine da uno stream invece che da un percorso file?**  
-A: Usa il costruttore Image(Stream, Document) e passa un MemoryStream contenente i byte dell'immagine.
+A6: Usa il costruttore Image(Stream, Document) e passa un MemoryStream contenente i byte dell'immagine.
 
-**Q: Posso modificare l'immagine dopo che è stata aggiunta alla pagina?**  
-A: Sì, puoi modificare le proprietà Width, Height, HorizontalOffset, VerticalOffset e Alignment dell'oggetto Image esistente e poi chiamare page.Update().
+### Q7: Posso modificare l'immagine dopo che è stata aggiunta alla pagina?
 
-**Q: È possibile aggiungere una didascalia sotto l'immagine?**  
-A: Inserisci un elemento RichText dopo l'immagine e imposta il suo testo come didascalia.
+A7: Sì, puoi modificare le proprietà Width, Height, HorizontalOffset, VerticalOffset e Alignment dell'oggetto Image esistente e poi chiamare page.Update().
 
-**Q: Aspose.Note supporta GIF animate?**  
-A: Le GIF animate sono trattate come immagini statiche; viene visualizzato solo il primo fotogramma.
+### Q8: È possibile aggiungere una didascalia sotto l'immagine?
 
-**Q: Cosa devo fare se l'immagine appare sfocata?**  
-A: Assicurati che l'immagine di origine abbia una risoluzione sufficiente ed evita di scalarla oltre le sue dimensioni originali.
+A8: Inserisci un elemento RichText dopo l'immagine e imposta il suo testo come didascalia.
+
+### Q9: Aspose.Note supporta GIF animate?
+
+A9: Le GIF animate sono trattate come immagini statiche; viene visualizzato solo il primo fotogramma.
+
+### Q10: Cosa devo fare se l'immagine appare sfocata?
+
+A10: Assicurati che l'immagine di origine abbia una risoluzione sufficiente ed evita di scalarla oltre le sue dimensioni originali.
 
 ---
 

@@ -209,8 +209,6 @@ A: 导出为 PNG 或 TIFF（`SaveFormat.Png` / `SaveFormat.Tiff`），以保留�
 **Q: Aspose.Note 能处理加密的 OneNote 文件吗？**  
 A: 能。使用接受 `PasswordProvider` 的构造函数创建 `Document` 对象时提供密码。
 
-## 其他常见问题
-
 **Q: 我可以使用 Aspose.Note for Java 向 OneNote 文档插入图像吗？**  
 A: 可以。使用 `Image` 类加载图像文件并将其添加到页面的节点集合中。
 

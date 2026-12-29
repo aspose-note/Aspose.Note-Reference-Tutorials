@@ -133,28 +133,6 @@ oneFile.save(dataDir, SaveFormat.Jpeg);
 | **Blank image output** | Document contains only ink objects not supported by default | Use `ImageSaveOptions` and enable `setRenderInk(true)`. |
 | **OutOfMemoryError** on large notebooks | Trying to render a very large page in one go | Process pages individually or increase JVM heap size (`-Xmx2g`). |
 
-## Frequently asked questions (original)
-
-### Q1: Can Aspose.Note handle complex OneNote files?
-
-A1: Yes, Aspose.Note is designed to handle complex OneNote files efficiently, ensuring accurate conversion and manipulation.
-
-### Q2: Is there a trial version available for Aspose.Note for Java?
-
-A2: Yes, you can obtain a free trial version of Aspose.Note for Java from the [Aspose.Note free trial download page](https://releases.aspose.com/).
-
-### Q3: How can I get support for Aspose.Note for Java?
-
-A3: You can get support for Aspose.Note for Java by visiting the [Aspose.Note forum](https://forum.aspose.com/c/note/28).
-
-### Q4: Can I purchase a temporary license for Aspose.Note for Java?
-
-A4: Yes, you can purchase a temporary license from the [Aspose temporary license purchase page](https://purchase.aspose.com/temporary-license/).
-
-### Q5: Where can I find detailed documentation for Aspose.Note for Java?
-
-A5: You can find detailed documentation for Aspose.Note for Java [Aspose.Note Java API reference](https://reference.aspose.com/note/java/).
-
 ## Additional FAQ – how to convert OneNote
 
 **Q: How do I convert OneNote to other image formats (PNG, BMP)?**  
@@ -165,6 +143,21 @@ A: Yes, loop through a directory of `.one` files, load each with `new Document(.
 
 **Q: Is it possible to convert a specific page rather than the whole notebook?**  
 A: Retrieve the desired `Page` object from the `Document` and call `page.save(outputPath, SaveFormat.Jpeg)`.
+
+**Q: Can Aspose.Note handle complex OneNote files?**  
+A: Yes, Aspose.Note is designed to handle complex OneNote files efficiently, ensuring accurate conversion and manipulation.
+
+**Q: Is there a trial version available for Aspose.Note for Java?**  
+A: Yes, you can obtain a free trial version of Aspose.Note for Java from the [Aspose.Note free trial download page](https://releases.aspose.com/).
+
+**Q: How can I get support for Aspose.Note for Java?**  
+A: You can get support for Aspose.Note for Java by visiting the [Aspose.Note forum](https://forum.aspose.com/c/note/28).
+
+**Q: Can I purchase a temporary license for Aspose.Note for Java?**  
+A: Yes, you can purchase a temporary license from the [Aspose temporary license purchase page](https://purchase.aspose.com/temporary-license/).
+
+**Q: Where can I find detailed documentation for Aspose.Note for Java?**  
+A: You can find detailed documentation for Aspose.Note for Java [Aspose.Note Java API reference](https://reference.aspose.com/note/java/).
 
 ## Conclusion
 

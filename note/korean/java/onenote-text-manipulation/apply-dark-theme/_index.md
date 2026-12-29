@@ -108,22 +108,20 @@ doc.save(Paths.get(dataDir, "AsposeDarkTheme.pdf").toString());
 ### Aspose.Note for Java에 대한 지원을 어떻게 받을 수 있나요?
 커뮤니티 지원은 [Aspose.Note forum](https://forum.aspose.com/c/note/28)에서 확인하고, 프리미엄 지원 옵션은 [here](https://purchase.aspose.com/temporary-license/)에서 확인하십시오.
 
-## Additional Frequently Asked Questions
+### 다크 테마가 PDF의 검색 가능한 텍스트에 어떤 영향을 줍니까?
+텍스트는 기본 문자 자체가 변경되지 않아 검색 가능하며, 시각적인 색상만 변경됩니다.
 
-**Q: 다크 테마가 PDF의 검색 가능한 텍스트에 어떤 영향을 줍니까?**  
-A: 텍스트는 기본 문자 자체가 변경되지 않아 검색 가능하며, 시각적인 색상만 변경됩니다.
+### 여러 파일에 대해 이 변환을 자동화할 수 있나요?
+물론입니다. 표시된 코드를 `.one` 파일이 있는 디렉터리를 순회하는 루프로 감싸고 각 파일을 다크 테마 PDF로 저장하면 됩니다.
 
-**Q: 여러 파일에 대해 이 변환을 자동화할 수 있나요?**  
-A: 물론입니다. 표시된 코드를 `.one` 파일이 있는 디렉터리를 순회하는 루프로 감싸고 각 파일을 다크 테마 PDF로 저장하면 됩니다.
+### 일부 섹션을 밝은 배경으로 유지할 수 있나요?
+예. 페이지 또는 섹션 제목에 조건 검사를 추가하고, 밝게 유지하고 싶은 경우 `setBackgroundColor(Color.BLACK)` 호출을 건너뛰면 됩니다.
 
-**Q: 일부 섹션을 밝은 배경으로 유지할 수 있나요?**  
-A: 예. 페이지 또는 섹션 제목에 조건 검사를 추가하고, 밝게 유지하고 싶은 경우 `setBackgroundColor(Color.BLACK)` 호출을 건너뛰면 됩니다.
+### 이 방법이 macOS/Linux 환경에서도 작동하나요?
+Aspose.Note Java API는 플랫폼에 독립적이므로 호환 가능한 JDK가 있는 모든 OS에서 동일하게 실행됩니다.
 
-**Q: 이 방법이 macOS/Linux 환경에서도 작동하나요?**  
-A: Aspose.Note Java API는 플랫폼에 독립적이므로 호환 가능한 JDK가 있는 모든 OS에서 동일하게 실행됩니다.
-
-**Q: 생성된 PDF가 원본 OneNote 계층 구조(섹션, 페이지)를 유지합니까?**  
-A: 변환은 페이지 순서와 기본 포맷을 유지하지만, 잉크 주석과 같은 복잡한 OneNote 기능은 평면화될 수 있습니다.
+### 생성된 PDF가 원본 OneNote 계층 구조(섹션, 페이지)를 유지합니까?
+변환은 페이지 순서와 기본 포맷을 유지하지만, 잉크 주석과 같은 복잡한 OneNote 기능은 평면화될 수 있습니다.
 
 ## Conclusion
 이 단계별 가이드를 따르면 Aspose.Note for Java만을 사용해 전문적인 다크 테마와 텍스트 색상 변경, 페이지 배경 제어를 통해 **OneNote를 PDF로 변환**할 수 있습니다. 이 방법은 시각적 매력을 높일 뿐만 아니라 노트를 안전하고 공유 가능한 형태로 준비합니다.

@@ -198,8 +198,6 @@ A: 必要ありません。Aspose.Note は純粋な Java ライブラリで、Ja
 **Q: Aspose.Note for Java の最新バージョンはどこで入手できますか？**  
 A: 公式 Aspose サイトまたは Maven Central Repository で最新リリースをご確認ください。
 
-## FAQ – 追加のクイッククエリ
-
 **Q: OneNote ページを保存する際に画像解像度を設定する方法は？**  
 A: `document.save(...)` を呼び出す前に `ImageSaveOptions.setResolution(int dpi)` を使用して DPI を指定します。これにより画像形式の出力解像度を制御できます。
 

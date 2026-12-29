@@ -162,21 +162,20 @@ Aspose.Note 支持多种 OneNote 文件格式，确保在不同版本之间的�
 ### 如何获取任何问题或查询的支持？
 前往支持论坛 [Aspose.Note support forum](https://forum.aspose.com/c/note/28) 获取 Aspose 社区的帮助。
 
-## 常见问答
-**Q:** *我可以从受密码保护的 OneNote 文件中提取标签吗？*  
-**A:** 可以，在构造 `Document` 对象时提供密码。
+### *我可以从受密码保护的 OneNote 文件中提取标签吗？*
+可以，在构造 `Document` 对象时提供密码。
 
-**Q:** *修改标签后是否需要调用保存方法？*  
-**A:** 必须。使用 `doc.save("UpdatedSample.one");` 将更改持久化。
+### *修改标签后是否需要调用保存方法？*
+必须。使用 `doc.save("UpdatedSample.one");` 将更改持久化。
 
-**Q:** *是否可以按状态过滤标签？*  
-**A:** 可以在循环中检查 `noteTag.getStatus()`，仅处理所需的状态。
+### *是否可以按状态过滤标签？*
+可以在循环中检查 `noteTag.getStatus()`，仅处理所需的状态。
 
-**Q:** *如果 RichText 节点没有标签会怎样？*  
-**A:** `richText.getTags()` 返回空集合，循环会自动跳过。
+### *如果 RichText 节点没有标签会怎样？*
+`richText.getTags()` 返回空集合，循环会自动跳过。
 
-**Q:** *我能批量处理多个 OneNote 文件吗？*  
-**A:** 将上述逻辑包装在文件遍历例程中，依次处理每个文档即可。
+### *我能批量处理多个 OneNote 文件吗？*
+将上述逻辑包装在文件遍历例程中，依次处理每个文档即可。
 
 ---
 

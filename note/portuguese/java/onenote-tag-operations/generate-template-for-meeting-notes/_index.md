@@ -219,21 +219,20 @@ Consulte a [documentação do Aspose.Note](https://reference.aspose.com/note/jav
 ### Há uma versão de teste disponível para o Aspose.Note?
 Sim, você pode acessar a **página de download da versão de teste gratuita do Aspose.Note**: [Aspose.Note trial download page](https://releases.aspose.com/).
 
-## FAQ
-**Q: Como adiciono uma lista de verificação ao OneNote sem usar caixas de seleção?**  
-A: Você pode criar uma lista com marcadores e marcar os itens manualmente, mas usar `NoteCheckBox` fornece caixas de seleção interativas que sincronizam com a UI do OneNote.
+### Como adiciono uma lista de verificação ao OneNote sem usar caixas de seleção?
+Você pode criar uma lista com marcadores e marcar os itens manualmente, mas usar `NoteCheckBox` fornece caixas de seleção interativas que sincronizam com a UI do OneNote.
 
-**Q: Posso usar este modelo para criar uma agenda de reunião recorrente semanalmente?**  
-A: Absolutamente. Basta alterar a formatação da data ou passar uma string de título personalizada para reutilizar a mesma estrutura a cada semana.
+### Posso usar este modelo para criar uma agenda de reunião recorrente semanalmente?
+Absolutamente. Basta alterar a formatação da data ou passar uma string de título personalizada para reutilizar a mesma estrutura a cada semana.
 
-**Q: Qual a melhor forma de personalizar o estilo de fonte onenote para branding?**  
-A: Defina objetos `ParagraphStyle` com o nome, tamanho e cor da fonte corporativa e aplique‑os a cada elemento `RichText` como mostrado na Etapa 1.
+### Qual a melhor forma de personalizar o estilo de fonte onenote para branding?
+Defina objetos `ParagraphStyle` com o nome, tamanho e cor da fonte corporativa e aplique‑os a cada elemento `RichText` como mostrado na Etapa 1.
 
-**Q: O Aspose.Note suporta exportar o contorno para PDF?**  
-A: Sim. Após salvar o arquivo OneNote, você pode carregá‑lo com Aspose.Note e exportar para PDF usando `Document.save("output.pdf", SaveFormat.Pdf)`.
+### O Aspose.Note suporta exportar o contorno para PDF?
+Sim. Após salvar o arquivo OneNote, você pode carregá‑lo com Aspose.Note e exportar para PDF usando `Document.save("output.pdf", SaveFormat.Pdf)`.
 
-**Q: Existe uma maneira de marcar programaticamente uma caixa de seleção como concluída?**  
-A: Você pode definir o estado da caixa marcando a propriedade `Checked` como `true` ao adicionar a tag `NoteCheckBox`.
+### Existe uma maneira de marcar programaticamente uma caixa de seleção como concluída?
+Você pode definir o estado da caixa marcando a propriedade `Checked` como `true` ao adicionar a tag `NoteCheckBox`.
 
 ---
 

@@ -127,28 +127,6 @@ oneFile.save(dataDir, SaveFormat.Jpeg);
 | **空白图像输出** | 文档仅包含默认不支持的手写对象 | 使用 `ImageSaveOptions` 并启用 `setRenderInk(true)`。 |
 | **大型笔记本导致 OutOfMemoryError** | 尝试一次性渲染非常大的页面 | 逐页处理或增加 JVM 堆大小（`-Xmx2g`）。 |
 
-## 常见问题 (原文)
-
-### Q1：Aspose.Note 能处理复杂的 OneNote 文件吗？
-
-A1：是的，Aspose.Note 旨在高效处理复杂的 OneNote 文件，确保准确的转换和操作。
-
-### Q2：Aspose.Note for Java 是否提供试用版？
-
-A2：是的，您可以从 [Aspose.Note 免费试用下载页面](https://releases.aspose.com/) 获取 Aspose.Note for Java 的免费试用版。
-
-### Q3：如何获取 Aspose.Note for Java 的支持？
-
-A3：您可以通过访问 [Aspose.Note 论坛](https://forum.aspose.com/c/note/28) 获取 Aspose.Note for Java 的支持。
-
-### Q4：我可以购买 Aspose.Note for Java 的临时许可证吗？
-
-A4：是的，您可以从 [Aspose 临时许可证购买页面](https://purchase.aspose.com/temporary-license/) 购买临时许可证。
-
-### Q5：在哪里可以找到 Aspose.Note for Java 的详细文档？
-
-A5：您可以在 [Aspose.Note Java API 参考](https://reference.aspose.com/note/java/) 中找到 Aspose.Note for Java 的详细文档。
-
 ## 附加常见问题 – 如何转换 OneNote
 
 **问：如何将 OneNote 转换为其他图像格式（PNG、BMP）？**  
@@ -159,6 +137,21 @@ A5：您可以在 [Aspose.Note Java API 参考](https://reference.aspose.com/not
 
 **问：是否可以只转换特定页面而不是整个笔记本？**  
 答：从 `Document` 中获取所需的 `Page` 对象，并调用 `page.save(outputPath, SaveFormat.Jpeg)`。
+
+**问: Aspose.Note 能处理复杂的 OneNote 文件吗？**  
+答: 是的，Aspose.Note 旨在高效处理复杂的 OneNote 文件，确保准确的转换和操作。
+
+**问: Aspose.Note for Java 是否提供试用版？**  
+答: 是的，您可以从 [Aspose.Note 免费试用下载页面](https://releases.aspose.com/) 获取 Aspose.Note for Java 的免费试用版。
+
+**问: 如何获取 Aspose.Note for Java 的支持？**  
+答: 您可以通过访问 [Aspose.Note 论坛](https://forum.aspose.com/c/note/28) 获取 Aspose.Note for Java 的支持。
+
+**问: 我可以购买 Aspose.Note for Java 的临时许可证吗？**  
+答: 是的，您可以从 [Aspose 临时许可证购买页面](https://purchase.aspose.com/temporary-license/) 购买临时许可证。
+
+**问: 在哪里可以找到 Aspose.Note for Java 的详细文档？**  
+答: 您可以在 [Aspose.Note Java API 参考](https://reference.aspose.com/note/java/) 中找到 Aspose.Note for Java 的详细文档。
 
 ## 结论
 

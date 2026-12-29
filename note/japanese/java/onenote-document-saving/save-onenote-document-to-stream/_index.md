@@ -139,16 +139,17 @@ A4: [Aspose 購入ページ](https://purchase.aspose.com/buy) からライセン
 
 A5: はい、[一時ライセンス申請ページ](https://purchase.aspose.com/temporary-license/) から取得できます。
 
-## よくある質問
+### Q6: PDF を HTTP 応答に直接ストリーミングできますか？
 
-**Q: PDF を HTTP 応答に直接ストリーミングできますか？**  
-A: はい—`dstStream.toByteArray()` でバイト配列を取得し、`Content-Type: application/pdf` ヘッダーを付けてサーブレットの `OutputStream` に書き込みます。
+A6: はい—`dstStream.toByteArray()` でバイト配列を取得し、`Content-Type: application/pdf` ヘッダーを付けてサーブレットの `OutputStream` に書き込みます。
 
-**Q: エクスポートした PDF を暗号化できますか？**  
-A: Aspose.Note には組み込みの暗号化機能はありませんが、Aspose.PDF や他のライブラリでバイト配列を後処理し、パスワード保護を適用できます。
+### Q7: エクスポートした PDF を暗号化できますか？
 
-**Q: ライブラリはパスワード保護された OneNote ファイルの変換をサポートしていますか？**  
-A: はい—エクスポート前に保護されたファイルを開くために、パスワードパラメータを受け取る `Document` コンストラクタを使用してください。
+A7: Aspose.Note には組み込みの暗号化機能はありませんが、Aspose.PDF や他のライブラリでバイト配列を後処理し、パスワード保護を適用できます。
+
+### Q8: ライブラリはパスワード保護された OneNote ファイルの変換をサポートしていますか？
+
+A8: はい—エクスポート前に保護されたファイルを開くために、パスワードパラメータを受け取る `Document` コンストラクタを使用してください。
 
 ## 結論
 

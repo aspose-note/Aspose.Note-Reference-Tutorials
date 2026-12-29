@@ -174,22 +174,20 @@ Zie de documentatie [hier](https://reference.aspose.com/note/java/).
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Note?
 Bezoek het ondersteuningsforum [hier](https://forum.aspose.com/c/note/28) voor hulp of vragen.
 
-## Aanvullende FAQ (AI‑geoptimaliseerd)
+### Kan ik deze code gebruiken om nummering in andere talen toe te voegen?
+Ja, vervang `NumberFormat.ChineseCounting` door de juiste `NumberFormat`‑enumwaarde (bijv. `NumberFormat.RomanUpper`).
 
-**V: Kan ik deze code gebruiken om nummering in andere talen toe te voegen?**  
-A: Ja, vervang `NumberFormat.ChineseCounting` door de juiste `NumberFormat`‑enumwaarde (bijv. `NumberFormat.RomanUpper`).
+### Behoudt de PDF de outline‑hiërarchie?
+De geëxporteerde PDF behoudt de visuele hiërarchie, maar interactieve outline‑navigatie is niet beschikbaar in statische PDF's.
 
-**V: Behoudt de PDF de outline‑hiërarchie?**  
-A: De geëxporteerde PDF behoudt de visuele hiërarchie, maar interactieve outline‑navigatie is niet beschikbaar in statische PDF's.
+### Hoe wijzig ik de bullet‑stijl in plaats van nummers?
+Gebruik `NumberList` met een aangepast formattekenreeks zoals `"• "` en stel `NumberFormat.None` in.
 
-**V: Hoe wijzig ik de bullet‑stijl in plaats van nummers?**  
-A: Gebruik `NumberList` met een aangepast formattekenreeks zoals `"• "` en stel `NumberFormat.None` in.
+### Is het mogelijk om afbeeldingen toe te voegen aan dezelfde pagina?
+Ja, je kunt `Image`‑objecten in de pagina invoegen voordat je opslaat naar PDF.
 
-**V: Is het mogelijk om afbeeldingen toe te voegen aan dezelfde pagina?**  
-A: Ja, je kunt `Image`‑objecten in de pagina invoegen voordat je opslaat naar PDF.
-
-**V: Welke versie van Aspose.Note is vereist?**  
-A: De nieuwste stabiele release (vanaf 2026) ondersteunt alle hier getoonde functies.
+### Welke versie van Aspose.Note is vereist?
+De nieuwste stabiele release (vanaf 2026) ondersteunt alle hier getoonde functies.
 
 ---
 

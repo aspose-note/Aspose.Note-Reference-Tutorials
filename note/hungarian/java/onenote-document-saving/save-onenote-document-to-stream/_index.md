@@ -133,16 +133,14 @@ Ha PDF‑re bájt‑tömbként van szüksége, egyszerűen hívja meg a `dstStre
 ### Q5: Szükségem van ideiglenes licencre értékelési célokra?
 **A5:** Igen, ideiglenes licencet kérhet a [temporary license request page](https://purchase.aspose.com/temporary-license/) oldalon.
 
-## Gyakran ismételt kérdések
+### Q6: Közvetlenül stream‑elhetem a PDF‑et egy HTTP válaszba?
+**A6:** Igen – a `dstStream.toByteArray()` segítségével szerezze meg a bájt‑tömböt, és írja a servlet `OutputStream`‑jába a `Content-Type: application/pdf` fejléc beállításával.
 
-**Q: Közvetlenül stream‑elhetem a PDF‑et egy HTTP válaszba?**  
-**A:** Igen – a `dstStream.toByteArray()` segítségével szerezze meg a bájt‑tömböt, és írja a servlet `OutputStream`‑jába a `Content-Type: application/pdf` fejléc beállításával.
+### Q7: Lehet-e titkosítani az exportált PDF‑et?
+**A7:** Az Aspose.Note nem biztosít beépített titkosítást, de a bájt‑tömböt utólag feldolgozhatja az Aspose.PDF vagy egy másik könyvtár segítségével jelszóvédelem alkalmazásához.
 
-**Q: Lehet-e titkosítani az exportált PDF‑et?**  
-**A:** Az Aspose.Note nem biztosít beépített titkosítást, de a bájt‑tömböt utólag feldolgozhatja az Aspose.PDF vagy egy másik könyvtár segítségével jelszóvédelem alkalmazásához.
-
-**Q: Támogatja-e a könyvtár a jelszóval védett OneNote fájlok konvertálását?**  
-**A:** Igen – használja a `Document` konstruktorát, amely jelszó paramétert fogad, hogy a védett fájlokat megnyissa a exportálás előtt.
+### Q8: Támogatja-e a könyvtár a jelszóval védett OneNote fájlok konvertálását?
+**A8:** Igen – használja a `Document` konstruktorát, amely jelszó paramétert fogad, hogy a védett fájlokat megnyissa a exportálás előtt.
 
 ## Következtetés
 

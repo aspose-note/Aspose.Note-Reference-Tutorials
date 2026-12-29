@@ -140,8 +140,6 @@ A: No. The trial version produces full‑quality images without watermarks; a li
 **Q: Which image format gives the smallest file size?**  
 A: GIF and JPEG typically produce smaller files than PNG, but choose based on quality needs—PNG is lossless, while JPEG is lossy.
 
-## Additional frequently asked questions
-
 **Q: Can Aspose.Note for Java handle complex OneNote documents?**  
 A: Yes, Aspose.Note for Java can efficiently handle complex OneNote documents, ensuring accurate conversion to various formats.
 

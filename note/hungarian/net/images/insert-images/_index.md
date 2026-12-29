@@ -123,22 +123,25 @@ A4: Természetesen! Az Aspose.Note segítségével tetszőleges számú képet s
 
 A5: Az Aspose.Note nem szab szigorú korlátot a kép fájlméretére, de ajánlott a képeket optimalizálni a jobb teljesítmény érdekében.
 
-## Gyakran Ismételt Kérdések
+### Q6: Hogyan töltsek be egy képet streamből a fájlútvonal helyett?
 
-**K: Hogyan töltsek be egy képet streamből a fájlútvonal helyett?**  
-**V:** Használja az Image(Stream, Document) konstruktort, és adjon át egy MemoryStream‑et, amely a kép bájtjait tartalmazza.
+A6: Használja az Image(Stream, Document) konstruktort, és adjon át egy MemoryStream‑et, amely a kép bájtjait tartalmazza.
 
-**K: Megváltoztathatom a képet, miután hozzá lett adva az oldalhoz?**  
-**V:** Igen, módosíthatja a meglévő Image objektum Width, Height, HorizontalOffset, VerticalOffset és Alignment tulajdonságait, majd meghívhatja a page.Update()‑t.
+### Q7: Megváltoztathatom a képet, miután hozzá lett adva az oldalhoz?
 
-**K: Lehet aláírást hozzáadni a kép alá?**  
-**V:** Helyezzen be egy RichText elemet a kép után, és állítsa be a szövegét, hogy feliratként szolgáljon.
+A7: Igen, módosíthatja a meglévő Image objektum Width, Height, HorizontalOffset, VerticalOffset és Alignment tulajdonságait, majd meghívhatja a page.Update()‑t.
 
-**K: Az Aspose.Note támogatja az animált GIF-eket?**  
-**V:** Az animált GIF-ek statikus képként kezelődnek; csak az első keret jelenik meg.
+### Q8: Lehet aláírást hozzáadni a kép alá?
 
-**K: Mit tegyek, ha a kép elmosódott?**  
-**V:** Győződjön meg róla, hogy a forráskép megfelelő felbontású, és kerülje a nagyítását az eredeti méretnél.
+A8: Helyezzen be egy RichText elemet a kép után, és állítsa be a szövegét, hogy feliratként szolgáljon.
+
+### Q9: Az Aspose.Note támogatja az animált GIF-eket?
+
+A9: Az animált GIF-ek statikus képként kezelődnek; csak az első keret jelenik meg.
+
+### Q10: Mit tegyek, ha a kép elmosódott?
+
+A10: Győződjön meg róla, hogy a forráskép megfelelő felbontású, és kerülje a nagyítását az eredeti méretnél.
 
 ---
 

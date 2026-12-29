@@ -170,22 +170,25 @@ Aspose.Note for Java 对可处理的文档大小没有限制，您可以高效�
 
 是的，可通过 [Aspose.Note forum](https://forum.aspose.com/c/note/28) 获得技术支持，您可以在此提问并向专家寻求帮助。
 
-## 常见问题
+### Q6: 如果阈值设置得太低会怎样？
 
-**Q: 如果阈值设置得太低会怎样？**  
-A: 生成的图像可能显得颜色淡薄，保留许多灰色调，而不是清晰的黑白对比。
+生成的图像可能显得颜色淡薄，保留许多灰色调，而不是清晰的黑白对比。
 
-**Q: 我可以使用其他二值化方法吗？**  
-A: 可以，Aspose.Note 也支持自适应阈值，只需将 `BinarizationMethod.FixedThreshold` 替换为 `BinarizationMethod.Adaptive`。
+### Q7: 我可以使用其他二值化方法吗？
 
-**Q: 能否直接导出为其他格式，如 JPEG？**  
-A: 完全可以——在 `ImageSaveOptions` 构造函数中将 `SaveFormat.Png` 改为 `SaveFormat.Jpeg`。
+可以，Aspose.Note 也支持自适应阈值，只需将 `BinarizationMethod.FixedThreshold` 替换为 `BinarizationMethod.Adaptive`。
 
-**Q: 如何处理受密码保护的 OneNote 文件？**  
-A: 在执行二值化步骤之前，使用接受密码字符串的相应重载方法加载文档。
+### Q8: 能否直接导出为其他格式，如 JPEG？
 
-**Q: 此方法在 Linux/macOS 上可用吗？**  
-A: Aspose.Note Java 库是平台无关的，因此相同代码可在任何配备兼容 JDK 的操作系统上运行。
+完全可以——在 `ImageSaveOptions` 构造函数中将 `SaveFormat.Png` 改为 `SaveFormat.Jpeg`。
+
+### Q9: 如何处理受密码保护的 OneNote 文件？
+
+在执行二值化步骤之前，使用接受密码字符串的相应重载方法加载文档。
+
+### Q10: 此方法在 Linux/macOS 上可用吗？
+
+Aspose.Note Java 库是平台无关的，因此相同代码可在任何配备兼容 JDK 的操作系统上运行。
 
 ## 结论
 

@@ -101,30 +101,28 @@ De stream die je genereert kan direct worden ingevoerd in andere Aspose‑produc
 ## Veelgestelde vragen
 
 ### Q1: Kan ik meerdere notitieboeken opslaan met deze methode?
-**A:** Ja, je kunt meerdere notitieboeken opslaan door het proces voor elk notitieboek te herhalen.
+**A1:** Ja, je kunt meerdere notitieboeken opslaan door het proces voor elk notitieboek te herhalen.
 
 ### Q2: Is Aspose.Note voor Java compatibel met alle versies van OneNote?
-**A:** Aspose.Note voor Java is compatibel met verschillende versies van OneNote, wat flexibiliteit in je ontwikkeling garandeert.
+**A2:** Aspose.Note voor Java is compatibel met verschillende versies van OneNote, wat flexibiliteit in je ontwikkeling garandeert.
 
 ### Q3: Kan ik deze functionaliteit integreren in mijn bestaande Java‑applicatie?
-**A:** Absoluut! Aspose.Note voor Java biedt naadloze integratiemogelijkheden, zodat je je Java‑applicaties kunt uitbreiden met notitieboek‑beheermogelijkheden.
+**A3:** Absoluut! Aspose.Note voor Java biedt naadloze integratiemogelijkheden, zodat je je Java‑applicaties kunt uitbreiden met notitieboek‑beheermogelijkheden.
 
 ### Q4: Biedt Aspose ondersteuning voor probleemoplossing en technische assistentie?
-**A:** Ja, Aspose biedt toegewijde ondersteuning via zijn forum. Je kunt hulp vinden [hier](https://forum.aspose.com/c/note/28).
+**A4:** Ja, Aspose biedt toegewijde ondersteuning via zijn forum. Je kunt hulp vinden [hier](https://forum.aspose.com/c/note/28).
 
 ### Q5: Is er een proefversie beschikbaar voor Aspose.Note voor Java?
-**A:** Ja, je kunt de proefversie benaderen [hier](https://releases.aspose.com/).
+**A5:** Ja, je kunt de proefversie benaderen [hier](https://releases.aspose.com/).
 
-## Veelgestelde vragen
+### Q6: Hoe ga ik om met grote notitieboeken zonder het geheugen uit te putten?
+**A6:** Stream het notitieboek direct naar een bestand of netwerksocket in plaats van de volledige inhoud in het geheugen te laden. De `save(OutputStream)`‑methode schrijft incrementeel.
 
-**Q: Hoe ga ik om met grote notitieboeken zonder het geheugen uit te putten?**  
-A: Stream het notitieboek direct naar een bestand of netwerksocket in plaats van de volledige inhoud in het geheugen te laden. De `save(OutputStream)`‑methode schrijft incrementeel.
+### Q7: Kan ik de stream versleutelen voor veilige opslag?
+**A7:** Ja. Wikkel de `FileOutputStream` in een `CipherOutputStream` en geef deze vervolgens door aan `notebook.save()`.
 
-**Q: Kan ik de stream versleutelen voor veilige opslag?**  
-A: Ja. Wikkel de `FileOutputStream` in een `CipherOutputStream` en geef deze vervolgens door aan `notebook.save()`.
-
-**Q: Is het mogelijk om de opgeslagen stream terug te converteren naar een notitieboek?**  
-A: Gebruik `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` om te laden vanuit de opgeslagen stream.
+### Q8: Is het mogelijk om de opgeslagen stream terug te converteren naar een notitieboek?
+**A8:** Gebruik `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` om te laden vanuit de opgeslagen stream.
 
 ---
 

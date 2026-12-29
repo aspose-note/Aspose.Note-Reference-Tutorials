@@ -132,28 +132,6 @@ oneFile.save(dataDir, SaveFormat.Jpeg);
 | **Blank image output** | Документ содержит только рукописные объекты, которые по умолчанию не поддерживаются | Используйте `ImageSaveOptions` и включите `setRenderInk(true)`. |
 | **OutOfMemoryError** on large notebooks | Попытка отрендерить очень большую страницу за один раз | Обрабатывайте страницы по отдельности или увеличьте размер кучи JVM (`-Xmx2g`). |
 
-## Часто задаваемые вопросы (original)
-
-### Q1: Может ли Aspose.Note обрабатывать сложные файлы OneNote?
-
-A1: Да, Aspose.Note разработан для эффективной работы со сложными файлами OneNote, обеспечивая точную конвертацию и манипуляцию.
-
-### Q2: Есть ли доступна пробная версия Aspose.Note для Java?
-
-A2: Да, вы можете получить бесплатную пробную версию Aspose.Note для Java со страницы [Aspose.Note free trial download page](https://releases.aspose.com/).
-
-### Q3: Как я могу получить поддержку Aspose.Note для Java?
-
-A3: Вы можете получить поддержку Aspose.Note для Java, посетив [Aspose.Note forum](https://forum.aspose.com/c/note/28).
-
-### Q4: Можно ли приобрести временную лицензию для Aspose.Note для Java?
-
-A4: Да, вы можете приобрести временную лицензию на странице [Aspose temporary license purchase page](https://purchase.aspose.com/temporary-license/).
-
-### Q5: Где я могу найти подробную документацию по Aspose.Note для Java?
-
-A5: Подробную документацию по Aspose.Note для Java можно найти в [Aspose.Note Java API reference](https://reference.aspose.com/note/java/).
-
 ## Дополнительные FAQ – как конвертировать OneNote
 
 **Q: Как конвертировать OneNote в другие форматы изображений (PNG, BMP)?**  
@@ -164,6 +142,21 @@ A: Да, пройдитесь по каталогу с файлами `.one`, з
 
 **Q: Возможно ли конвертировать конкретную страницу, а не весь блокнот?**  
 A: Получите нужный объект `Page` из `Document` и вызовите `page.save(outputPath, SaveFormat.Jpeg)`.
+
+**Q: Может ли Aspose.Note обрабатывать сложные файлы OneNote?**  
+A: Да, Aspose.Note разработан для эффективной работы со сложными файлами OneNote, обеспечивая точную конвертацию и манипуляцию.
+
+**Q: Есть ли доступна пробная версия Aspose.Note для Java?**  
+A: Да, вы можете получить бесплатную пробную версию Aspose.Note для Java со страницы [Aspose.Note free trial download page](https://releases.aspose.com/).
+
+**Q: Как я могу получить поддержку Aspose.Note для Java?**  
+A: Вы можете получить поддержку Aspose.Note для Java, посетив [Aspose.Note forum](https://forum.aspose.com/c/note/28).
+
+**Q: Можно ли приобрести временную лицензию для Aspose.Note для Java?**  
+A: Да, вы можете приобрести временную лицензию на странице [Aspose temporary license purchase page](https://purchase.aspose.com/temporary-license/).
+
+**Q: Где я могу найти подробную документацию по Aspose.Note для Java?**  
+A: Подробную документацию по Aspose.Note для Java можно найти в [Aspose.Note Java API reference](https://reference.aspose.com/note/java/).
 
 ## Заключение
 

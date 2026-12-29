@@ -105,22 +105,20 @@ A4: Ya, Anda dapat mengakses percobaan gratis Aspose.Note untuk Java dari [here]
 ### Q5: Di mana saya dapat menemukan dukungan untuk Aspose.Note untuk Java?
 A5: Anda dapat menemukan dukungan dan bantuan untuk Aspose.Note untuk Java di [Aspose.Note forum](https://forum.aspose.com/c/note/28).
 
-## Frequently Asked Questions
+### Q6: Bagaimana cara memipihkan PDF sambil mempertahankan kualitas gambar?
+A6: Kelas `NotebookPdfSaveOptions` mempertahankan resolusi gambar asli; pastikan Anda tidak menurunkan skala gambar sebelum menyimpan.
 
-**Q: Bagaimana cara memipihkan PDF sambil mempertahankan kualitas gambar?**  
-A: Kelas `NotebookPdfSaveOptions` mempertahankan resolusi gambar asli; pastikan Anda tidak menurunkan skala gambar sebelum menyimpan.
+### Q7: Bisakah saya menambahkan kata sandi ke PDF yang dipipihkan?
+A7: Ya, set properti `setPassword` pada `NotebookPdfSaveOptions` sebelum memanggil `save`.
 
-**Q: Bisakah saya menambahkan kata sandi ke PDF yang dipipihkan?**  
-A: Ya, set properti `setPassword` pada `NotebookPdfSaveOptions` sebelum memanggil `save`.
+### Q8: Apakah memungkinkan menyematkan metadata khusus ke dalam PDF?
+A8: Gunakan metode `setMetadata` pada `NotebookPdfSaveOptions` untuk menambahkan judul, penulis, dan bidang metadata PDF lainnya.
 
-**Q: Apakah memungkinkan menyematkan metadata khusus ke dalam PDF?**  
-A: Gunakan metode `setMetadata` pada `NotebookPdfSaveOptions` untuk menambahkan judul, penulis, dan bidang metadata PDF lainnya.
+### Q9: Apakah anotasi akan tetap terlihat setelah dipipihkan?
+A9: Anotasi menjadi bagian dari grafik halaman, sehingga tetap terlihat tetapi tidak dapat diedit lagi.
 
-**Q: Apakah anotasi akan tetap terlihat setelah dipipihkan?**  
-A: Anotasi menjadi bagian dari grafik halaman, sehingga tetap terlihat tetapi tidak dapat diedit lagi.
-
-**Q: Apakah pemipihan memengaruhi ukuran file?**  
-A: Biasanya, pemipihan mengurangi ukuran file karena objek interaktif dihapus, tetapi gambar tersemat yang besar dapat membuat ukuran tetap tinggi.
+### Q10: Apakah pemipihan memengaruhi ukuran file?
+A10: Biasanya, pemipihan mengurangi ukuran file karena objek interaktif dihapus, tetapi gambar tersemat yang besar dapat membuat ukuran tetap tinggi.
 
 ---
 

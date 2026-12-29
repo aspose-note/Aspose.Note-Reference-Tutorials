@@ -164,21 +164,20 @@ Explora la documentación detallada en la [documentación de la API Java de Aspo
 ### ¿Cómo puedo obtener soporte para cualquier problema o consulta?
 Dirígete al foro de soporte [foro de soporte de Aspose.Note](https://forum.aspose.com/c/note/28) para recibir ayuda de la comunidad de Aspose.
 
-## Preguntas frecuentes
-**P:** *¿Puedo extraer etiquetas de archivos OneNote protegidos con contraseña?*  
-**R:** Sí, proporciona la contraseña al crear el objeto `Document`.
+### *¿Puedo extraer etiquetas de archivos OneNote protegidos con contraseña?*
+Sí, proporciona la contraseña al crear el objeto `Document`.
 
-**P:** *¿Necesito llamar a un método save después de modificar etiquetas?*  
-**R:** Absolutamente. Usa `doc.save("UpdatedSample.one");` para persistir los cambios.
+### *¿Necesito llamar a un método save después de modificar etiquetas?*
+Absolutamente. Usa `doc.save("UpdatedSample.one");` para persistir los cambios.
 
-**P:** *¿Es posible filtrar etiquetas por estado?*  
-**R:** Puedes comprobar `noteTag.getStatus()` dentro del bucle y procesar solo los estados deseados.
+### *¿Es posible filtrar etiquetas por estado?*
+Puedes comprobar `noteTag.getStatus()` dentro del bucle y procesar solo los estados deseados.
 
-**P:** *¿Qué ocurre si un nodo RichText no tiene etiquetas?*  
-**R:** `richText.getTags()` devuelve una colección vacía; el bucle simplemente lo omite.
+### *¿Qué ocurre si un nodo RichText no tiene etiquetas?*
+`richText.getTags()` devuelve una colección vacía; el bucle simplemente lo omite.
 
-**P:** *¿Puedo procesar por lotes varios archivos OneNote?*  
-**R:** Envuelve la lógica anterior en una rutina de iteración de archivos y maneja cada documento secuencialmente.
+### *¿Puedo procesar por lotes varios archivos OneNote?*
+Envuelve la lógica anterior en una rutina de iteración de archivos y maneja cada documento secuencialmente.
 
 ---
 

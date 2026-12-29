@@ -169,22 +169,25 @@ Evet, her dosyayı döngüyle işleyerek ve gerekli işlemleri uygulayarak birde
 
 Evet, teknik destek, sorular sorabileceğiniz ve uzmanlardan yardım alabileceğiniz [Aspose.Note forumu](https://forum.aspose.com/c/note/28) üzerinden sağlanmaktadır.
 
-## Sık Sorulan Sorular
+### Q6: Eşiği çok düşük ayarlarsam ne olur?
 
-**S: Eşiği çok düşük ayarlarsam ne olur?**  
-C: Oluşan görüntü soluk görünebilir, keskin siyah‑beyaz kontrast yerine birçok gri ton korunur.
+Oluşan görüntü soluk görünebilir, keskin siyah‑beyaz kontrast yerine birçok gri ton korunur.
 
-**S: Farklı bir ikilik (binarizasyon) yöntemi kullanabilir miyim?**  
-C: Evet, Aspose.Note aynı zamanda uyarlamalı eşikleme destekler; sadece `BinarizationMethod.FixedThreshold` ifadesini `BinarizationMethod.Adaptive` ile değiştirin.
+### Q7: Farklı bir ikilik (binarizasyon) yöntemi kullanabilir miyim?
 
-**S: JPEG gibi diğer formatlara doğrudan dışa aktarmak mümkün mü?**  
-C: Kesinlikle—`ImageSaveOptions` yapıcı içinde `SaveFormat.Png` ifadesini `SaveFormat.Jpeg` ile değiştirin.
+Evet, Aspose.Note aynı zamanda uyarlamalı eşikleme destekler; sadece `BinarizationMethod.FixedThreshold` ifadesini `BinarizationMethod.Adaptive` ile değiştirin.
 
-**S: Şifre korumalı OneNote dosyalarını nasıl ele alırım?**  
-C: İkilik adımlarını uygulamadan önce şifre dizesi kabul eden uygun `Document.load` aşırı yüklemesini kullanarak belgeyi yükleyin.
+### Q8: JPEG gibi diğer formatlara doğrudan dışa aktarmak mümkün mü?
 
-**S: Bu yaklaşım Linux/macOS'ta çalışır mı?**  
-C: Aspose.Note Java kütüphanesi platform bağımsızdır; bu nedenle aynı kod, uyumlu bir JDK'ya sahip herhangi bir işletim sisteminde çalışır.
+Kesinlikle—`ImageSaveOptions` yapıcı içinde `SaveFormat.Png` ifadesini `SaveFormat.Jpeg` ile değiştirin.
+
+### Q9: Şifre korumalı OneNote dosyalarını nasıl ele alırım?
+
+İkilik adımlarını uygulamadan önce şifre dizesi kabul eden uygun `Document.load` aşırı yüklemesini kullanarak belgeyi yükleyin.
+
+### Q10: Bu yaklaşım Linux/macOS'ta çalışır mı?
+
+Aspose.Note Java kütüphanesi platform bağımsızdır; bu nedenle aynı kod, uyumlu bir JDK'ya sahip herhangi bir işletim sisteminde çalışır.
 
 ## Sonuç
 

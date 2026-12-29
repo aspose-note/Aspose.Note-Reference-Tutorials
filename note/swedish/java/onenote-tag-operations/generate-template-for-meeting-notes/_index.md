@@ -220,21 +220,20 @@ Se [Aspose.Note-dokumentationen](https://reference.aspose.com/note/java/) för f
 ### Finns det en provversion av Aspose.Note?
 Ja, du kan komma åt **gratis Aspose.Note provnedladdningssida**: [Aspose.Note trial download page](https://releases.aspose.com/).
 
-## Vanliga frågor
-**Q: Hur lägger jag till en checklista i OneNote utan att använda kryssrutor?**  
-A: Du kan skapa en punktlista och manuellt markera objekt, men att använda `NoteCheckBox` ger interaktiva kryssrutor som synkroniseras med OneNotes gränssnitt.
+### Hur lägger jag till en checklista i OneNote utan att använda kryssrutor?
+Du kan skapa en punktlista och manuellt markera objekt, men att använda `NoteCheckBox` ger interaktiva kryssrutor som synkroniseras med OneNotes gränssnitt.
 
-**Q: Kan jag använda den här mallen för att skapa en mötesagenda för veckovisa upprepningar?**  
-A: Absolut. Ändra bara datumformatet eller skicka en anpassad titelsträng för att återanvända samma struktur varje vecka.
+### Kan jag använda den här mallen för att skapa en mötesagenda för veckovisa upprepningar?
+Absolut. Ändra bara datumformatet eller skicka en anpassad titelsträng för att återanvända samma struktur varje vecka.
 
-**Q: Vad är det bästa sättet att anpassa teckensnittsstil onenote för varumärkesprofilering?**  
-A: Definiera `ParagraphStyle`‑objekt med ditt företags teckensnittsnamn, storlek och färg, och tillämpa dem på varje `RichText`‑element som visas i Steg 1.
+### Vad är det bästa sättet att anpassa teckensnittsstil onenote för varumärkesprofilering?
+Definiera `ParagraphStyle`‑objekt med ditt företags teckensnittsnamn, storlek och färg, och tillämpa dem på varje `RichText`‑element som visas i Steg 1.
 
-**Q: Stöder Aspose.Note export av outline till PDF?**  
-A: Ja. Efter att ha sparat OneNote‑filen kan du ladda den med Aspose.Note och exportera till PDF med `Document.save("output.pdf", SaveFormat.Pdf)`.
+### Stöder Aspose.Note export av outline till PDF?
+Ja. Efter att ha sparat OneNote‑filen kan du ladda den med Aspose.Note och exportera till PDF med `Document.save("output.pdf", SaveFormat.Pdf)`.
 
-**Q: Finns det ett sätt att programatiskt markera en kryssruta som slutförd?**  
-A: Du kan sätta kryssrutans tillstånd genom att lägga till en `NoteCheckBox`‑tagg med egenskapen `Checked` satt till `true`.
+### Finns det ett sätt att programatiskt markera en kryssruta som slutförd?
+Du kan sätta kryssrutans tillstånd genom att lägga till en `NoteCheckBox`‑tagg med egenskapen `Checked` satt till `true`.
 
 ---
 

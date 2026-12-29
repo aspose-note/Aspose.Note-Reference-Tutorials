@@ -107,22 +107,20 @@ A4: Tak, możesz uzyskać dostęp do bezpłatnej wersji próbnej Aspose.Note for
 ### Q5: Gdzie mogę znaleźć wsparcie dla Aspose.Note for Java?
 A5: Wsparcie i pomoc dla Aspose.Note for Java znajdziesz na [forum Aspose.Note](https://forum.aspose.com/c/note/28).
 
-## Najczęściej zadawane pytania
+### Q6: Jak spłaszczyć PDF zachowując jakość obrazu?
+A6: Klasa `NotebookPdfSaveOptions` zachowuje oryginalną rozdzielczość obrazu; wystarczy upewnić się, że nie zmniejszasz rozmiaru obrazów przed zapisem.
 
-**Q: Jak spłaszczyć PDF zachowując jakość obrazu?**  
-A: Klasa `NotebookPdfSaveOptions` zachowuje oryginalną rozdzielczość obrazu; wystarczy upewnić się, że nie zmniejszasz rozmiaru obrazów przed zapisem.
+### Q7: Czy mogę dodać hasło do spłaszczonego PDF?
+A7: Tak, ustaw właściwość `setPassword` w `NotebookPdfSaveOptions` przed wywołaniem `save`.
 
-**Q: Czy mogę dodać hasło do spłaszczonego PDF?**  
-A: Tak, ustaw właściwość `setPassword` w `NotebookPdfSaveOptions` przed wywołaniem `save`.
+### Q8: Czy można osadzić własne metadane w PDF?
+A8: Użyj metody `setMetadata` w `NotebookPdfSaveOptions`, aby dodać tytuł, autora i inne pola metadanych PDF.
 
-**Q: Czy można osadzić własne metadane w PDF?**  
-A: Użyj metody `setMetadata` w `NotebookPdfSaveOptions`, aby dodać tytuł, autora i inne pola metadanych PDF.
+### Q9: Czy adnotacje będą widoczne po spłaszczeniu?
+A9: Adnotacje stają się częścią grafiki strony, więc pozostają widoczne, ale nie są już edytowalne.
 
-**Q: Czy adnotacje będą widoczne po spłaszczeniu?**  
-A: Adnotacje stają się częścią grafiki strony, więc pozostają widoczne, ale nie są już edytowalne.
-
-**Q: Czy spłaszczanie wpływa na rozmiar pliku?**  
-A: Zazwyczaj spłaszczanie zmniejsza rozmiar pliku, ponieważ interaktywne obiekty są usuwane, ale duże osadzone obrazy mogą utrzymywać duży rozmiar.
+### Q10: Czy spłaszczanie wpływa na rozmiar pliku?
+A10: Zazwyczaj spłaszczanie zmniejsza rozmiar pliku, ponieważ interaktywne obiekty są usuwane, ale duże osadzone obrazy mogą utrzymywać duży rozmiar.
 
 ---
 

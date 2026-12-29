@@ -211,8 +211,6 @@ A: Ekspor ke PNG atau TIFF (`SaveFormat.Png` / `SaveFormat.Tiff`) untuk memperta
 **Q: Apakah Aspose.Note menangani file OneNote yang terenkripsi?**  
 A: Ya. Berikan kata sandi saat membangun objek `Document` dengan overload yang menerima `PasswordProvider`.
 
-## FAQ Tambahan
-
 **Q: Bisakah saya menyisipkan gambar ke dalam dokumen OneNote menggunakan Aspose.Note untuk Java?**  
 A: Ya. Gunakan kelas `Image` untuk memuat file gambar dan tambahkan ke koleksi node halaman.
 

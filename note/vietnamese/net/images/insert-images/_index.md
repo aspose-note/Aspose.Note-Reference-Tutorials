@@ -123,22 +123,25 @@ A4: Chắc chắn! Bạn có thể chèn bao nhiêu hình ảnh tùy ý trên m�
 
 A5: Aspose.Note không đặt ra giới hạn nghiêm ngặt về kích thước tệp hình ảnh, nhưng nên tối ưu hóa hình ảnh để hiệu suất tốt hơn.
 
-## Các câu hỏi thường gặp
+### Câu 6: Làm sao để tải hình ảnh từ một luồng thay vì đường dẫn tệp?
 
-**Hỏi: Làm sao để tải hình ảnh từ một luồng thay vì đường dẫn tệp?**  
-A: Sử dụng hàm khởi tạo Image(Stream, Document) và truyền một MemoryStream chứa các byte của hình ảnh.
+A6: Sử dụng hàm khởi tạo Image(Stream, Document) và truyền một MemoryStream chứa các byte của hình ảnh.
 
-**Hỏi: Tôi có thể thay đổi hình ảnh sau khi đã thêm vào trang không?**  
-A: Có, bạn có thể sửa đổi các thuộc tính Width, Height, HorizontalOffset, VerticalOffset, và Alignment của đối tượng Image hiện có và sau đó gọi page.Update().
+### Câu 7: Tôi có thể thay đổi hình ảnh sau khi đã thêm vào trang không?
 
-**Hỏi: Có thể thêm chú thích dưới hình ảnh không?**  
-A: Chèn một phần tử RichText sau hình ảnh và đặt văn bản của nó làm chú thích.
+A7: Có, bạn có thể sửa đổi các thuộc tính Width, Height, HorizontalOffset, VerticalOffset, và Alignment của đối tượng Image hiện có và sau đó gọi page.Update().
 
-**Hỏi: Aspose.Note có hỗ trợ GIF động không?**  
-A: GIF động được xử lý như hình ảnh tĩnh; chỉ khung đầu tiên được hiển thị.
+### Câu 8: Có thể thêm chú thích dưới hình ảnh không?
 
-**Hỏi: Tôi nên làm gì nếu hình ảnh bị mờ?**  
-A: Đảm bảo hình ảnh nguồn có độ phân giải đủ và tránh phóng to vượt quá kích thước gốc.
+A8: Chèn một phần tử RichText sau hình ảnh và đặt văn bản của nó làm chú thích.
+
+### Câu 9: Aspose.Note có hỗ trợ GIF động không?
+
+A9: GIF động được xử lý như hình ảnh tĩnh; chỉ khung đầu tiên được hiển thị.
+
+### Câu 10: Tôi nên làm gì nếu hình ảnh bị mờ?
+
+A10: Đảm bảo hình ảnh nguồn có độ phân giải đủ và tránh phóng to vượt quá kích thước gốc.
 
 ---
 

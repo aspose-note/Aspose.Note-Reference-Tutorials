@@ -172,22 +172,25 @@ Ja, Sie können mehrere OneNote‑Dokumente stapelweise verarbeiten, indem Sie �
 
 Ja, technischer Support ist über das [Aspose.Note‑Forum](https://forum.aspose.com/c/note/28) verfügbar, wo Sie Fragen stellen und Unterstützung von Experten erhalten können.
 
-## Häufig gestellte Fragen
+### Q6: Was passiert, wenn ich den Schwellenwert zu niedrig setze?
 
-**Q: Was passiert, wenn ich den Schwellenwert zu niedrig setze?**  
-A: Das resultierende Bild kann ausgewaschen wirken, mit vielen Grautönen anstelle eines klaren Schwarz‑weiß‑Kontrasts.
+Das resultierende Bild kann ausgewaschen wirken, mit vielen Grautönen anstelle eines klaren Schwarz‑weiß‑Kontrasts.
 
-**Q: Kann ich eine andere Binarisierungsmethode verwenden?**  
-A: Ja, Aspose.Note unterstützt auch adaptives Thresholding; ersetzen Sie einfach `BinarizationMethod.FixedThreshold` durch `BinarizationMethod.Adaptive`.
+### Q7: Kann ich eine andere Binarisierungsmethode verwenden?
 
-**Q: Ist es möglich, direkt in andere Formate wie JPEG zu exportieren?**  
-A: Absolut – ändern Sie `SaveFormat.Png` zu `SaveFormat.Jpeg` im Konstruktor von `ImageSaveOptions`.
+Ja, Aspose.Note unterstützt auch adaptives Thresholding; ersetzen Sie einfach `BinarizationMethod.FixedThreshold` durch `BinarizationMethod.Adaptive`.
 
-**Q: Wie gehe ich mit passwortgeschützten OneNote‑Dateien um?**  
-A: Laden Sie das Dokument mit der entsprechenden Überladung, die einen Passwort‑String akzeptiert, bevor Sie die Binarisierungsschritte anwenden.
+### Q8: Ist es möglich, direkt in andere Formate wie JPEG zu exportieren?
 
-**Q: Funktioniert dieser Ansatz unter Linux/macOS?**  
-A: Die Aspose.Note‑Java‑Bibliothek ist plattformunabhängig, sodass derselbe Code auf jedem Betriebssystem mit einem kompatiblen JDK läuft.
+Absolut – ändern Sie `SaveFormat.Png` zu `SaveFormat.Jpeg` im Konstruktor von `ImageSaveOptions`.
+
+### Q9: Wie gehe ich mit passwortgeschützten OneNote‑Dateien um?
+
+Laden Sie das Dokument mit der entsprechenden Überladung, die einen Passwort‑String akzeptiert, bevor Sie die Binarisierungsschritte anwenden.
+
+### Q10: Funktioniert dieser Ansatz unter Linux/macOS?
+
+Die Aspose.Note‑Java‑Bibliothek ist plattformunabhängig, sodass derselbe Code auf jedem Betriebssystem mit einem kompatiblen JDK läuft.
 
 ## Fazit
 

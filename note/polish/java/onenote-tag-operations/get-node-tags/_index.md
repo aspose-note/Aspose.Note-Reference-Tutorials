@@ -164,21 +164,20 @@ Zapoznaj się ze szczegółową dokumentacją [dokumentacji API Aspose.Note Java
 ### Jak mogę uzyskać wsparcie w przypadku problemów lub pytań?
 Odwiedź forum wsparcia [forum wsparcia Aspose.Note](https://forum.aspose.com/c/note/28), aby uzyskać pomoc od społeczności Aspose.
 
-## Najczęściej Zadawane Pytania
-**P:** *Czy mogę wyodrębnić znaczniki z chronionych hasłem plików OneNote?*  
-**O:** Tak, podaj hasło przy tworzeniu obiektu `Document`.
+### *Czy mogę wyodrębnić znaczniki z chronionych hasłem plików OneNote?*
+Tak, podaj hasło przy tworzeniu obiektu `Document`.
 
-**P:** *Czy muszę wywołać metodę zapisu po modyfikacji znaczników?*  
-**O:** Absolutnie. Użyj `doc.save("UpdatedSample.one");`, aby zachować zmiany.
+### *Czy muszę wywołać metodę zapisu po modyfikacji znaczników?*
+Absolutnie. Użyj `doc.save("UpdatedSample.one");`, aby zachować zmiany.
 
-**P:** *Czy można filtrować znaczniki według statusu?*  
-**O:** Możesz sprawdzić `noteTag.getStatus()` w pętli i przetwarzać tylko pożądane statusy.
+### *Czy można filtrować znaczniki według statusu?*
+Możesz sprawdzić `noteTag.getStatus()` w pętli i przetwarzać tylko pożądane statusy.
 
-**P:** *Co się stanie, jeśli węzeł RichText nie ma znaczników?*  
-**O:** `richText.getTags()` zwraca pustą kolekcję; pętla po prostu go pomija.
+### *Co się stanie, jeśli węzeł RichText nie ma znaczników?*
+`richText.getTags()` zwraca pustą kolekcję; pętla po prostu go pomija.
 
-**P:** *Czy mogę przetwarzać wsadowo wiele plików OneNote?*  
-**O:** Umieść powyższą logikę w procedurze iteracji po plikach i obsługuj każdy dokument kolejno.
+### *Czy mogę przetwarzać wsadowo wiele plików OneNote?*
+Umieść powyższą logikę w procedurze iteracji po plikach i obsługuj każdy dokument kolejno.
 
 ---
 

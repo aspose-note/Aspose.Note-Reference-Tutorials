@@ -121,22 +121,25 @@ A4: 当然可以！使用 Aspose.Note，您可以在单个页面上插入任意�
 
 A5: Aspose.Note 对图像文件大小没有严格限制，但建议对图像进行优化以获得更好的性能。
 
-## Frequently Asked Questions
+### Q6: 如何从流而不是文件路径加载图像？
 
-**Q: 如何从流而不是文件路径加载图像？**  
-A: 使用 Image(Stream, Document) 构造函数，并传入包含图像字节的 MemoryStream。
+A6: 使用 Image(Stream, Document) 构造函数，并传入包含图像字节的 MemoryStream。
 
-**Q: 添加图像后可以修改它吗？**  
-A: 可以，您可以修改已有 Image 对象的 Width、Height、HorizontalOffset、VerticalOffset 和 Alignment 属性，然后调用 page.Update()。
+### Q7: 添加图像后可以修改它吗？
 
-**Q: 能在图像下方添加说明文字吗？**  
-A: 在图像后插入 RichText 元素，并设置其文本即可作为说明文字。
+A7: 可以，您可以修改已有 Image 对象的 Width、Height、HorizontalOffset、VerticalOffset 和 Alignment 属性，然后调用 page.Update()。
 
-**Q: Aspose.Note 支持动画 GIF 吗？**  
-A: 动画 GIF 被视为静态图像，只显示第一帧。
+### Q8: 能在图像下方添加说明文字吗？
 
-**Q: 图像显示模糊该怎么办？**  
-A: 确保源图像分辨率足够，并避免将其放大超过原始尺寸。
+A8: 在图像后插入 RichText 元素，并设置其文本即可作为说明文字。
+
+### Q9: Aspose.Note 支持动画 GIF 吗？
+
+A9: 动画 GIF 被视为静态图像，只显示第一帧。
+
+### Q10: 图像显示模糊该怎么办？
+
+A10: 确保源图像分辨率足够，并避免将其放大超过原始尺寸。
 
 ---
 

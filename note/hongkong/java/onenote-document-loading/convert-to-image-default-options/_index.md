@@ -136,8 +136,6 @@ A: 不會。試用版會產生完整品質的影像且不含浮水印；僅在�
 **Q: 哪種影像格式檔案大小最小？**  
 A: GIF 與 JPEG 通常比 PNG 產生較小的檔案，但需依品質需求選擇——PNG 為無損，JPEG 為有損。
 
-## 其他常見問答
-
 **Q: Aspose.Note for Java 能處理複雜的 OneNote 文件嗎？**  
 A: 可以，Aspose.Note for Java 能有效處理複雜的 OneNote 文件，確保精確轉換為各種格式。
 

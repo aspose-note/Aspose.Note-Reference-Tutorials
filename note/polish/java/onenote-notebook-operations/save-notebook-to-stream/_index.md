@@ -99,30 +99,28 @@ Wygenerowany strumień może być bezpośrednio przekazany do innych produktów 
 ## FAQ
 
 ### P1: Czy mogę zapisać wiele notesów przy użyciu tej metody?
-**O:** Tak, możesz zapisać wiele notesów, powtarzając proces dla każdego z nich.
+**O1:** Tak, możesz zapisać wiele notesów, powtarzając proces dla każdego z nich.
 
 ### P2: Czy Aspose.Note dla Java jest kompatybilny ze wszystkimi wersjami OneNote?
-**O:** Aspose.Note dla Java jest kompatybilny z różnymi wersjami OneNote, zapewniając elastyczność w Twoim rozwoju.
+**O2:** Aspose.Note dla Java jest kompatybilny z różnymi wersjami OneNote, zapewniając elastyczność w Twoim rozwoju.
 
 ### P3: Czy mogę zintegrować tę funkcjonalność z istniejącą aplikacją Java?
-**O:** Oczywiście! Aspose.Note dla Java zapewnia płynną integrację, umożliwiając wzbogacenie aplikacji Java o funkcje zarządzania notesami.
+**O3:** Oczywiście! Aspose.Note dla Java zapewnia płynną integrację, umożliwiając wzbogacenie aplikacji Java o funkcje zarządzania notesami.
 
 ### P4: Czy Aspose zapewnia wsparcie techniczne i pomoc w rozwiązywaniu problemów?
-**O:** Tak, Aspose oferuje dedykowane wsparcie na swoim forum. Pomoc znajdziesz [tutaj](https://forum.aspose.com/c/note/28).
+**O4:** Tak, Aspose oferuje dedykowane wsparcie na swoim forum. Pomoc znajdziesz [tutaj](https://forum.aspose.com/c/note/28).
 
 ### P5: Czy dostępna jest wersja próbna Aspose.Note dla Java?
-**O:** Tak, wersję próbną możesz pobrać [tutaj](https://releases.aspose.com/).
+**O5:** Tak, wersję próbną możesz pobrać [tutaj](https://releases.aspose.com/).
 
-## Najczęściej zadawane pytania
+### P6: Jak obsługiwać duże notesy bez wyczerpywania pamięci?
+**O6:** Strumieniuj notes bezpośrednio do pliku lub gniazda sieciowego zamiast ładować całą zawartość do pamięci. Metoda `save(OutputStream)` zapisuje stopniowo.
 
-**P:** **Jak obsługiwać duże notesy bez wyczerpywania pamięci?**  
-**O:** Strumieniuj notes bezpośrednio do pliku lub gniazda sieciowego zamiast ładować całą zawartość do pamięci. Metoda `save(OutputStream)` zapisuje stopniowo.
+### P7: Czy mogę zaszyfrować strumień dla bezpiecznego przechowywania?
+**O7:** Tak. Owiń `FileOutputStream` w `CipherOutputStream`, a następnie przekaż go do `notebook.save()`.
 
-**P:** **Czy mogę zaszyfrować strumień dla bezpiecznego przechowywania?**  
-**O:** Tak. Owiń `FileOutputStream` w `CipherOutputStream`, a następnie przekaż go do `notebook.save()`.
-
-**P:** **Czy można odwrócić proces i przekształcić zapisany strumień z powrotem w notes?**  
-**O:** Użyj `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));`, aby wczytać z zapisanego strumienia.
+### P8: Czy można odwrócić proces i przekształcić zapisany strumień z powrotem w notes?
+**O8:** Użyj `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));`, aby wczytać z zapisanego strumienia.
 
 ---
 

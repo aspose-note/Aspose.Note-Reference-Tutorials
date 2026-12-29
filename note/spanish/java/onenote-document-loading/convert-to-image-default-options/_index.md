@@ -144,8 +144,6 @@ R: No. La versión de prueba produce imágenes de calidad completa sin marcas de
 **P: ¿Qué formato de imagen produce el archivo de menor tamaño?**  
 R: GIF y JPEG suelen producir archivos más pequeños que PNG, pero elige según las necesidades de calidad—PNG es sin pérdida, mientras que JPEG es con pérdida.
 
-## Preguntas frecuentes adicionales
-
 **P: ¿Puede Aspose.Note para Java manejar documentos OneNote complejos?**  
 R: Sí, Aspose.Note para Java puede manejar eficientemente documentos OneNote complejos, garantizando una conversión precisa a varios formatos.
 

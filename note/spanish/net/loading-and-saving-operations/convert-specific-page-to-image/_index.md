@@ -174,8 +174,6 @@ A: Por supuesto, establezca la propiedad `Quality` en `JpegOptions` dentro de `I
 **Q: ¿Dónde puedo obtener soporte para Aspose.Note para .NET?**  
 A: Puede obtener soporte en la comunidad de Aspose.Note para .NET en el [forum](https://forum.aspose.com/c/note/28).
 
-## Preguntas frecuentes adicionales (extendidas)
-
 **Q: ¿La conversión requiere una versión licenciada de OneNote?**  
 A: No, la API funciona de forma independiente; solo se necesita una licencia de Aspose.Note para uso en producción.
 

@@ -109,22 +109,20 @@ Igen, a ingyenes próba verziót [itt](https://releases.aspose.com/) érheted el
 ### Hogyan kaphatok támogatást az Aspose.Note for Java‑hoz?
 Látogasd meg az [Aspose.Note fórumot](https://forum.aspose.com/c/note/28) a közösségi támogatásért, vagy tekintsd meg a prémium támogatási lehetőségeket [itt](https://purchase.aspose.com/temporary-license/).
 
-## További gyakran ismételt kérdések
+### Hogyan befolyásolja a sötét téma a PDF‑ben kereshető szöveget?
+A szöveg továbbra is kereshető, mivel az alapvető karakterek változatlanok; csak a megjelenített szín módosul.
 
-**K: Hogyan befolyásolja a sötét téma a PDF‑ben kereshető szöveget?**  
-V: A szöveg továbbra is kereshető, mivel az alapvető karakterek változatlanok; csak a megjelenített szín módosul.
+### Automatizálhatom ezt a konvertálást több fájlra?
+Természetesen. A bemutatott kódot egy ciklusba ágyazhatod, amely egy `.one` fájlokból álló könyvtárat iterál és mindegyiket sötét‑témás PDF‑ként menti.
 
-**K: Automatizálhatom ezt a konvertálást több fájlra?**  
-V: Természetesen. A bemutatott kódot egy ciklusba ágyazhatod, amely egy `.one` fájlokból álló könyvtárat iterál és mindegyiket sötét‑témás PDF‑ként menti.
+### Lehetőség van arra, hogy egyes szakaszok világos háttérrel maradjanak?
+Igen. Adj hozzá egy feltételes ellenőrzést a lap vagy szakasz címére, és hagyd ki a `setBackgroundColor(Color.BLACK)` hívást azoknál, amelyeket világosnak szeretnél tartani.
 
-**K: Lehetőség van arra, hogy egyes szakaszok világos háttérrel maradjanak?**  
-V: Igen. Adj hozzá egy feltételes ellenőrzést a lap vagy szakasz címére, és hagyd ki a `setBackgroundColor(Color.BLACK)` hívást azoknál, amelyeket világosnak szeretnél tartani.
+### Működik ez a megoldás macOS/Linux környezetben?
+Az Aspose.Note Java API platform‑független, így ugyanaz a kód bármely, kompatibilis JDK‑val rendelkező operációs rendszeren fut.
 
-**K: Működik ez a megoldás macOS/Linux környezetben?**  
-V: Az Aspose.Note Java API platform‑független, így ugyanaz a kód bármely, kompatibilis JDK‑val rendelkező operációs rendszeren fut.
-
-**K: Megőrzi a generált PDF az eredeti OneNote hierarchiát (szakaszok, lapok)?**  
-V: A konvertálás megőrzi a lapok sorrendjét és az alapvető formázást, de a komplex OneNote funkciók, például a tollal írt jegyzetek, laposított formában jelennek meg.
+### Megőrzi a generált PDF az eredeti OneNote hierarchiát (szakaszok, lapok)?
+A konvertálás megőrzi a lapok sorrendjét és az alapvető formázást, de a komplex OneNote funkciók, például a tollal írt jegyzetek, laposított formában jelennek meg.
 
 ## Összegzés
 Ezzel a lépésről‑lépésre útmutatóval egyszerűen **konvertálhatod a OneNote‑ot PDF‑vé** egy professzionális sötét témával, módosíthatod a szövegszínt, és vezérelheted a lap háttérszínét – mindezt az Aspose.Note for Java segítségével. Ez a technika nemcsak a vizuális megjelenést javítja, hanem a jegyzeteket biztonságos, megosztható formátumba is átalakítja.

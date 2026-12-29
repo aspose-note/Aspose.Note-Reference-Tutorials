@@ -113,22 +113,20 @@ Visit the [Aspose.Note forum](https://forum.aspose.com/c/note/28) for community 
 ### Are temporary licenses available for Aspose.Note for Java?
 Yes, you can obtain temporary licenses for testing purposes [temporary license request page](https://purchase.aspose.com/temporary-license/).
 
-## FAQ
+### How do I convert OneNote to text without losing bullet points?
+Use the `RichText` objects; they retain paragraph and list information, which you can format when building the final string.
 
-**Q: How do I convert OneNote to text without losing bullet points?**  
-A: Use the `RichText` objects; they retain paragraph and list information, which you can format when building the final string.
+### Can I read OneNote pages asynchronously?
+Yes—wrap the extraction loop in a `CompletableFuture` or use a thread pool to process pages in parallel.
 
-**Q: Can I read OneNote pages asynchronously?**  
-A: Yes—wrap the extraction loop in a `CompletableFuture` or use a thread pool to process pages in parallel.
+### Does Aspose.Note handle password‑protected OneNote files?
+Currently, OneNote files do not support password protection, so no extra handling is required.
 
-**Q: Does Aspose.Note handle password‑protected OneNote files?**  
-A: Currently, OneNote files do not support password protection, so no extra handling is required.
+### What is the best way to store the extracted text?
+For large documents, consider streaming the output to a file or a database rather than keeping everything in memory.
 
-**Q: What is the best way to store the extracted text?**  
-A: For large documents, consider streaming the output to a file or a database rather than keeping everything in memory.
-
-**Q: Is there a way to extract only specific sections of a page?**  
-A: You can filter `RichText` nodes by their style or hierarchy using the `getStyle()` method before concatenation.
+### Is there a way to extract only specific sections of a page?
+You can filter `RichText` nodes by their style or hierarchy using the `getStyle()` method before concatenation.
 
 ## Conclusion
 By following this tutorial you now know how to **convert OneNote to text**, **load OneNote document**, **get OneNote pages**, and **extract rich text** using Aspose.Note for Java. Integrate these snippets into your own projects to enable powerful note‑processing capabilities, improve searchability, and streamline content migration.

@@ -109,22 +109,20 @@ Có, bạn có thể truy cập phiên bản dùng thử miễn phí [here](http
 ### How can I get support for Aspose.Note for Java?
 Truy cập [Aspose.Note forum](https://forum.aspose.com/c/note/28) để được cộng đồng hỗ trợ hoặc khám phá các tùy chọn hỗ trợ trả phí [here](https://purchase.aspose.com/temporary-license/).
 
-## Additional Frequently Asked Questions
+### Chủ đề tối ảnh hưởng như thế nào đến khả năng tìm kiếm văn bản trong PDF?
+Văn bản vẫn có thể tìm kiếm được vì các ký tự gốc không thay đổi; chỉ màu hiển thị được thay đổi.
 
-**Q: Chủ đề tối ảnh hưởng như thế nào đến khả năng tìm kiếm văn bản trong PDF?**  
-A: Văn bản vẫn có thể tìm kiếm được vì các ký tự gốc không thay đổi; chỉ màu hiển thị được thay đổi.
+### Tôi có thể tự động hoá quá trình chuyển đổi cho nhiều tệp không?
+Chắc chắn. Đặt đoạn mã đã hiển thị trong một vòng lặp duyệt qua thư mục chứa các tệp `.one` và lưu mỗi tệp dưới dạng PDF có chủ đề tối.
 
-**Q: Tôi có thể tự động hoá quá trình chuyển đổi cho nhiều tệp không?**  
-A: Chắc chắn. Đặt đoạn mã đã hiển thị trong một vòng lặp duyệt qua thư mục chứa các tệp `.one` và lưu mỗi tệp dưới dạng PDF có chủ đề tối.
+### Có thể giữ một số phần với nền sáng không?
+Có. Thêm một kiểm tra điều kiện dựa trên tiêu đề trang hoặc phần và bỏ qua `setBackgroundColor(Color.BLACK)` cho những phần bạn muốn giữ nền sáng.
 
-**Q: Có thể giữ một số phần với nền sáng không?**  
-A: Có. Thêm một kiểm tra điều kiện dựa trên tiêu đề trang hoặc phần và bỏ qua `setBackgroundColor(Color.BLACK)` cho những phần bạn muốn giữ nền sáng.
+### Phương pháp này có hoạt động trên môi trường macOS/Linux không?
+API Java của Aspose.Note không phụ thuộc vào nền tảng, vì vậy cùng một đoạn mã chạy trên bất kỳ hệ điều hành nào có JDK tương thích.
 
-**Q: Phương pháp này có hoạt động trên môi trường macOS/Linux không?**  
-A: API Java của Aspose.Note không phụ thuộc vào nền tảng, vì vậy cùng một đoạn mã chạy trên bất kỳ hệ điều hành nào có JDK tương thích.
-
-**Q: PDF được tạo sẽ giữ nguyên cấu trúc phân cấp OneNote gốc (phần, trang) không?**  
-A: Quá trình chuyển đổi giữ thứ tự trang và định dạng cơ bản, nhưng các tính năng phức tạp của OneNote như chú thích bằng bút có thể bị làm phẳng.
+### PDF được tạo sẽ giữ nguyên cấu trúc phân cấp OneNote gốc (phần, trang) không?
+Quá trình chuyển đổi giữ thứ tự trang và định dạng cơ bản, nhưng các tính năng phức tạp của OneNote như chú thích bằng bút có thể bị làm phẳng.
 
 ## Conclusion
 Thông qua hướng dẫn từng bước này, bạn có thể dễ dàng **chuyển đổi OneNote sang PDF** với một chủ đề tối chuyên nghiệp, thay đổi màu văn bản và kiểm soát nền trang — tất cả đều sử dụng Aspose.Note for Java. Kỹ thuật này không chỉ nâng cao tính thẩm mỹ mà còn chuẩn bị ghi chú của bạn để phân phối an toàn, có thể chia sẻ.

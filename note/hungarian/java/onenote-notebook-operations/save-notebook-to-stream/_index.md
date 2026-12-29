@@ -100,30 +100,28 @@ Az előállított stream közvetlenül betáplálható más Aspose termékekbe (
 ## GyIK
 
 ### Q1: Menthetek több jegyzetfüzetet ezzel a módszerrel?
-**V:** Igen, több jegyzetfüzetet is menthet, ha megismétli a folyamatot minden egyes jegyzetfüzethez.
+**V1:** Igen, több jegyzetfüzetet is menthet, ha megismétli a folyamatot minden egyes jegyzetfüzethez.
 
 ### Q2: Az Aspose.Note for Java kompatibilis minden OneNote verzióval?
-**V:** Az Aspose.Note for Java kompatibilis a OneNote különböző verzióival, biztosítva a fejlesztés rugalmasságát.
+**V2:** Az Aspose.Note for Java kompatibilis a OneNote különböző verzióival, biztosítva a fejlesztés rugalmasságát.
 
 ### Q3: Integrálhatom ezt a funkciót a meglévő Java alkalmazásomba?
-**V:** Természetesen! Az Aspose.Note for Java zökkenőmentes integrációs lehetőségeket biztosít, lehetővé téve, hogy a Java alkalmazásait jegyzetfüzet‑kezelő funkciókkal bővítse.
+**V3:** Természetesen! Az Aspose.Note for Java zökkenőmentes integrációs lehetőségeket biztosít, lehetővé téve, hogy a Java alkalmazásait jegyzetfüzet‑kezelő funkciókkal bővítse.
 
 ### Q4: Az Aspose nyújt támogatást a hibakereséshez és technikai segítségnyújtáshoz?
-**V:** Igen, az Aspose dedikált támogatást nyújt a fórumán. Segítséget [itt](https://forum.aspose.com/c/note/28) talál.
+**V4:** Igen, az Aspose dedikált támogatást nyújt a fórumán. Segítséget [itt](https://forum.aspose.com/c/note/28) talál.
 
 ### Q5: Elérhető próba verzió az Aspose.Note for Java‑hoz?
-**V:** Igen, a próba verziót [itt](https://releases.aspose.com/) érheti el.
+**V5:** Igen, a próba verziót [itt](https://releases.aspose.com/) érheti el.
 
-## Gyakran Ismételt Kérdések
+### Q6: Hogyan kezeljem a nagy jegyzetfüzeteket anélkül, hogy a memória kimerül?
+**V6:** Streamelje a jegyzetfüzetet közvetlenül egy fájlba vagy hálózati socketbe, ahelyett, hogy az egész tartalmat memóriába töltené. A `save(OutputStream)` metódus fokozatosan ír.
 
-**K: Hogyan kezeljem a nagy jegyzetfüzeteket anélkül, hogy a memória kimerül?**  
-**V:** Streamelje a jegyzetfüzetet közvetlenül egy fájlba vagy hálózati socketbe, ahelyett, hogy az egész tartalmat memóriába töltené. A `save(OutputStream)` metódus fokozatosan ír.
+### Q7: Titkosíthatom a streamet biztonságos tároláshoz?
+**V7:** Igen. A `FileOutputStream`‑et csomagolja egy `CipherOutputStream`‑be, majd adja át a `notebook.save()`‑nek.
 
-**K: Titkosíthatom a streamet biztonságos tároláshoz?**  
-**V:** Igen. A `FileOutputStream`‑et csomagolja egy `CipherOutputStream`‑be, majd adja át a `notebook.save()`‑nek.
-
-**K: Lehetséges a mentett streamet visszaalakítani jegyzetfüzetté?**  
-**V:** Használja a `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` kódot a mentett stream betöltéséhez.
+### Q8: Lehetséges a mentett streamet visszaalakítani jegyzetfüzetté?
+**V8:** Használja a `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` kódot a mentett stream betöltéséhez.
 
 **Utolsó frissítés:** 2026-04-24  
 **Tesztelve:** Aspose.Note for Java 24.12  

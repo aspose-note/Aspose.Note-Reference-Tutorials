@@ -218,21 +218,20 @@ Aspose.Note 可与其他 Aspose 产品（PDF、Cells、Slides）以及标准 Jav
 ### 是否提供 Aspose.Note 的试用版？
 是的，您可以访问 **免费 Aspose.Note 试用下载页面**： [Aspose.Note trial download page](https://releases.aspose.com/)。
 
-## 常见问答
-**Q: 如何在不使用复选框的情况下向 OneNote 添加检查清单？**  
-A: 您可以创建项目符号列表并手动标记项目，但使用 `NoteCheckBox` 可提供与 OneNote UI 同步的交互式复选框。
+### 如何在不使用复选框的情况下向 OneNote 添加检查清单？
+您可以创建项目符号列表并手动标记项目，但使用 `NoteCheckBox` 可提供与 OneNote UI 同步的交互式复选框。
 
-**Q: 我可以使用此模板创建每周重复的会议议程模板吗？**  
-A: 当然。只需更改日期格式或传入自定义标题字符串，即可在每周重复使用相同结构。
+### 我可以使用此模板创建每周重复的会议议程模板吗？
+当然。只需更改日期格式或传入自定义标题字符串，即可在每周重复使用相同结构。
 
-**Q: 为品牌定制 onenote 字体样式的最佳方法是什么？**  
-A: 定义带有公司字体名称、大小和颜色的 `ParagraphStyle` 对象，然后如步骤 1 所示将其应用于每个 `RichText` 元素。
+### 为品牌定制 onenote 字体样式的最佳方法是什么？
+定义带有公司字体名称、大小和颜色的 `ParagraphStyle` 对象，然后如步骤 1 所示将其应用于每个 `RichText` 元素。
 
-**Q: Aspose.Note 支持将大纲导出为 PDF 吗？**  
-A: 支持。保存 OneNote 文件后，您可以使用 Aspose.Note 加载它，并通过 `Document.save("output.pdf", SaveFormat.Pdf)` 导出为 PDF。
+### Aspose.Note 支持将大纲导出为 PDF 吗？
+支持。保存 OneNote 文件后，您可以使用 Aspose.Note 加载它，并通过 `Document.save("output.pdf", SaveFormat.Pdf)` 导出为 PDF。
 
-**Q: 是否有办法以编程方式将复选框标记为已完成？**  
-A: 您可以通过添加 `Checked` 属性设为 `true` 的 `NoteCheckBox` 标签来设置复选框状态。
+### 是否有办法以编程方式将复选框标记为已完成？
+您可以通过添加 `Checked` 属性设为 `true` 的 `NoteCheckBox` 标签来设置复选框状态。
 
 ---
 

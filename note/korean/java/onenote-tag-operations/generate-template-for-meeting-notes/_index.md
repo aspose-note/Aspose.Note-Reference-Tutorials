@@ -218,21 +218,20 @@ Aspose.Note는 다른 Aspose 제품(PDF, Cells, Slides) 및 표준 Java 라이�
 ### Aspose.Note에 대한 체험판이 있나요?
 예, **무료 Aspose.Note 체험판 다운로드 페이지**에 접근할 수 있습니다: [Aspose.Note trial download page](https://releases.aspose.com/).
 
-## FAQ
-**Q: 체크박스를 사용하지 않고 OneNote에 체크리스트를 어떻게 추가합니까?**  
-A: 글머리표 리스트를 만들고 수동으로 항목을 표시할 수 있지만, `NoteCheckBox`를 사용하면 OneNote UI와 동기화되는 인터랙티브 체크박스를 제공합니다.
+### 체크박스를 사용하지 않고 OneNote에 체크리스트를 어떻게 추가합니까?
+글머리표 리스트를 만들고 수동으로 항목을 표시할 수 있지만, `NoteCheckBox`를 사용하면 OneNote UI와 동기화되는 인터랙티브 체크박스를 제공합니다.
 
-**Q: 이 템플릿을 사용해 매주 반복되는 회의 안건 템플릿을 만들 수 있나요?**  
-A: 물론입니다. 날짜 형식을 변경하거나 사용자 정의 제목 문자열을 전달하여 매주 동일한 구조를 재사용하면 됩니다.
+### 이 템플릿을 사용해 매주 반복되는 회의 안건 템플릿을 만들 수 있나요?
+물론입니다. 날짜 형식을 변경하거나 사용자 정의 제목 문자열을 전달하여 매주 동일한 구조를 재사용하면 됩니다.
 
-**Q: 브랜드에 맞게 onenote 글꼴 스타일을 맞춤화하는 최선의 방법은 무엇인가요?**  
-A: 기업 글꼴 이름, 크기, 색상으로 `ParagraphStyle` 객체를 정의한 뒤 Step 1에 표시된 대로 각 `RichText` 요소에 적용하십시오.
+### 브랜드에 맞게 onenote 글꼴 스타일을 맞춤화하는 최선의 방법은 무엇인가요?
+기업 글꼴 이름, 크기, 색상으로 `ParagraphStyle` 객체를 정의한 뒤 Step 1에 표시된 대로 각 `RichText` 요소에 적용하십시오.
 
-**Q: Aspose.Note가 개요를 PDF로 내보내는 것을 지원합니까?**  
-A: 예. OneNote 파일을 저장한 후 Aspose.Note로 로드하고 `Document.save("output.pdf", SaveFormat.Pdf)`를 사용해 PDF로 내보낼 수 있습니다.
+### Aspose.Note가 개요를 PDF로 내보내는 것을 지원합니까?
+예. OneNote 파일을 저장한 후 Aspose.Note로 로드하고 `Document.save("output.pdf", SaveFormat.Pdf)`를 사용해 PDF로 내보낼 수 있습니다.
 
-**Q: 프로그래밍 방식으로 체크박스를 완료된 상태로 표시할 방법이 있나요?**  
-A: `Checked` 속성을 `true`로 설정한 `NoteCheckBox` 태그를 추가하여 체크박스 상태를 지정할 수 있습니다.
+### 프로그래밍 방식으로 체크박스를 완료된 상태로 표시할 방법이 있나요?
+`Checked` 속성을 `true`로 설정한 `NoteCheckBox` 태그를 추가하여 체크박스 상태를 지정할 수 있습니다.
 
 ---
 

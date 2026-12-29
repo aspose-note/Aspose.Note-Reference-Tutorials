@@ -170,22 +170,25 @@ Sim, você pode processar em lote vários documentos OneNote iterando sobre cada
 
 Sim, o suporte técnico está disponível através do [fórum Aspose.Note](https://forum.aspose.com/c/note/28), onde você pode fazer perguntas e buscar assistência de especialistas.
 
-## Perguntas frequentes
+### Q6: O que acontece se eu definir o limiar muito baixo?
 
-**Q: O que acontece se eu definir o limiar muito baixo?**  
-A: A imagem resultante pode aparecer desbotada, com muitos tons de cinza retidos em vez de contraste preto‑e‑branco nítido.
+A imagem resultante pode aparecer desbotada, com muitos tons de cinza retidos em vez de contraste preto‑e‑branco nítido.
 
-**Q: Posso usar um método de binarização diferente?**  
-A: Sim, o Aspose.Note também suporta limiar adaptativo; basta substituir `BinarizationMethod.FixedThreshold` por `BinarizationMethod.Adaptive`.
+### Q7: Posso usar um método de binarização diferente?
 
-**Q: É possível exportar diretamente para outros formatos como JPEG?**  
-A: Absolutamente — altere `SaveFormat.Png` para `SaveFormat.Jpeg` no construtor `ImageSaveOptions`.
+Sim, o Aspose.Note também suporta limiar adaptativo; basta substituir `BinarizationMethod.FixedThreshold` por `BinarizationMethod.Adaptive`.
 
-**Q: Como lidar com arquivos OneNote protegidos por senha?**  
-A: Carregue o documento com a sobrecarga apropriada que aceita uma string de senha antes de aplicar as etapas de binarização.
+### Q8: É possível exportar diretamente para outros formatos como JPEG?
 
-**Q: Essa abordagem funciona no Linux/macOS?**  
-A: A biblioteca Aspose.Note Java é independente de plataforma, portanto o mesmo código funciona em qualquer SO com um JDK compatível.
+Absolutamente — altere `SaveFormat.Png` para `SaveFormat.Jpeg` no construtor `ImageSaveOptions`.
+
+### Q9: Como lidar com arquivos OneNote protegidos por senha?
+
+Carregue o documento com a sobrecarga apropriada que aceita uma string de senha antes de aplicar as etapas de binarização.
+
+### Q10: Essa abordagem funciona no Linux/macOS?
+
+A biblioteca Aspose.Note Java é independente de plataforma, portanto o mesmo código funciona em qualquer SO com um JDK compatível.
 
 ## Conclusão
 

@@ -171,22 +171,20 @@ System.out.printf("File saved: %s\n", dataDir + "CreateChineseNumberedList_out.p
 ### Aspose.Note 지원을 어떻게 받을 수 있나요?
 지원 포럼은 [here](https://forum.aspose.com/c/note/28)에서 방문하여 문의하거나 도움을 받을 수 있습니다.
 
-## Additional FAQ (AI 최적화)
+### 이 코드를 사용해 다른 언어의 번호 매기기를 추가할 수 있나요?
+예, `NumberFormat.ChineseCounting`을 해당 언어에 맞는 `NumberFormat` 열거값(예: `NumberFormat.RomanUpper`)으로 교체하면 됩니다.
 
-**Q: 이 코드를 사용해 다른 언어의 번호 매기기를 추가할 수 있나요?**  
-A: 예, `NumberFormat.ChineseCounting`을 해당 언어에 맞는 `NumberFormat` 열거값(예: `NumberFormat.RomanUpper`)으로 교체하면 됩니다.
+### PDF가 개요 계층 구조를 유지하나요?
+내보낸 PDF는 시각적 계층 구조를 유지하지만, 정적 PDF에서는 인터랙티브한 개요 탐색이 제공되지 않습니다.
 
-**Q: PDF가 개요 계층 구조를 유지하나요?**  
-A: 내보낸 PDF는 시각적 계층 구조를 유지하지만, 정적 PDF에서는 인터랙티브한 개요 탐색이 제공되지 않습니다.
+### 번호 대신 불릿 스타일을 변경하려면 어떻게 하나요?
+`"• "`와 같은 사용자 정의 형식 문자열을 사용하고 `NumberFormat.None`을 설정하여 `NumberList`를 사용합니다.
 
-**Q: 번호 대신 불릿 스타일을 변경하려면 어떻게 하나요?**  
-A: `"• "`와 같은 사용자 정의 형식 문자열을 사용하고 `NumberFormat.None`을 설정하여 `NumberList`를 사용합니다.
+### 같은 페이지에 이미지를 추가할 수 있나요?
+예, PDF로 저장하기 전에 페이지에 `Image` 객체를 삽입할 수 있습니다.
 
-**Q: 같은 페이지에 이미지를 추가할 수 있나요?**  
-A: 예, PDF로 저장하기 전에 페이지에 `Image` 객체를 삽입할 수 있습니다.
-
-**Q: 어떤 버전의 Aspose.Note가 필요합니까?**  
-A: 최신 안정 버전(2026년 현재)이 여기서 시연된 모든 기능을 지원합니다.
+### 어떤 버전의 Aspose.Note가 필요합니까?
+최신 안정 버전(2026년 현재)이 여기서 시연된 모든 기능을 지원합니다.
 
 ---
 

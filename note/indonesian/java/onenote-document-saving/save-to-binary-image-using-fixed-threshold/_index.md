@@ -172,22 +172,25 @@ Ya, Anda dapat memproses batch beberapa dokumen OneNote dengan mengiterasi setia
 
 Ya, dukungan teknis tersedia melalui [forum Aspose.Note](https://forum.aspose.com/c/note/28), di mana Anda dapat mengajukan pertanyaan dan meminta bantuan dari para ahli.
 
-## Pertanyaan yang sering diajukan
+### Q6: Apa yang terjadi jika saya menetapkan ambang terlalu rendah?
 
-**Q: Apa yang terjadi jika saya menetapkan ambang terlalu rendah?**  
-A: Gambar yang dihasilkan mungkin tampak pudar, dengan banyak nada abu‑abu yang dipertahankan alih-alih kontras hitam‑putih yang tajam.
+Gambar yang dihasilkan mungkin tampak pudar, dengan banyak nada abu‑abu yang dipertahankan alih-alih kontras hitam‑putih yang tajam.
 
-**Q: Bisakah saya menggunakan metode binarisasi yang berbeda?**  
-A: Ya, Aspose.Note juga mendukung ambang adaptif; cukup ganti `BinarizationMethod.FixedThreshold` dengan `BinarizationMethod.Adaptive`.
+### Q7: Bisakah saya menggunakan metode binarisasi yang berbeda?
 
-**Q: Apakah memungkinkan mengekspor langsung ke format lain seperti JPEG?**  
-A: Tentu—ubah `SaveFormat.Png` menjadi `SaveFormat.Jpeg` dalam konstruktor `ImageSaveOptions`.
+Ya, Aspose.Note juga mendukung ambang adaptif; cukup ganti `BinarizationMethod.FixedThreshold` dengan `BinarizationMethod.Adaptive`.
 
-**Q: Bagaimana cara menangani file OneNote yang dilindungi password?**  
-A: Muat dokumen dengan overload yang sesuai yang menerima string password sebelum menerapkan langkah‑langkah binarisasi.
+### Q8: Apakah memungkinkan mengekspor langsung ke format lain seperti JPEG?
 
-**Q: Apakah pendekatan ini bekerja di Linux/macOS?**  
-A: Perpustakaan Aspose.Note Java bersifat platform‑independen, sehingga kode yang sama dapat dijalankan di sistem operasi apa pun dengan JDK yang kompatibel.
+Tentu—ubah `SaveFormat.Png` menjadi `SaveFormat.Jpeg` dalam konstruktor `ImageSaveOptions`.
+
+### Q9: Bagaimana cara menangani file OneNote yang dilindungi password?
+
+Muat dokumen dengan overload yang sesuai yang menerima string password sebelum menerapkan langkah‑langkah binarisasi.
+
+### Q10: Apakah pendekatan ini bekerja di Linux/macOS?
+
+Perpustakaan Aspose.Note Java bersifat platform‑independen, sehingga kode yang sama dapat dijalankan di sistem operasi apa pun dengan JDK yang kompatibel.
 
 ## Kesimpulan
 

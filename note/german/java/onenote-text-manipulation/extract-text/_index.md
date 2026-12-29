@@ -114,22 +114,20 @@ Besuchen Sie das [Aspose.Note‑Forum](https://forum.aspose.com/c/note/28) für 
 ### Sind temporäre Lizenzen für Aspose.Note für Java verfügbar?
 Ja, Sie können temporäre Lizenzen für Testzwecke [hier](https://purchase.aspose.com/temporary-license/) erhalten.
 
-## FAQ
+### Wie konvertiere ich OneNote in Text, ohne Aufzählungspunkte zu verlieren?
+Verwenden Sie die `RichText`‑Objekte; sie behalten Absatz‑ und Listeninformations bei, die Sie beim Erstellen der endgültigen Zeichenkette formatieren können.
 
-**Q: Wie konvertiere ich OneNote in Text, ohne Aufzählungspunkte zu verlieren?**  
-A: Verwenden Sie die `RichText`‑Objekte; sie behalten Absatz‑ und Listeninformations bei, die Sie beim Erstellen der endgültigen Zeichenkette formatieren können.
+### Kann ich OneNote‑Seiten asynchron lesen?
+Ja – wickeln Sie die Extraktionsschleife in ein `CompletableFuture` ein oder verwenden Sie einen Thread‑Pool, um Seiten parallel zu verarbeiten.
 
-**Q: Kann ich OneNote‑Seiten asynchron lesen?**  
-A: Ja – wickeln Sie die Extraktionsschleife in ein `CompletableFuture` ein oder verwenden Sie einen Thread‑Pool, um Seiten parallel zu verarbeiten.
+### Unterstützt Aspose.Note passwortgeschützte OneNote‑Dateien?
+Derzeit unterstützen OneNote‑Dateien keinen Passwortschutz, sodass keine zusätzliche Behandlung erforderlich ist.
 
-**Q: Unterstützt Aspose.Note passwortgeschützte OneNote‑Dateien?**  
-A: Derzeit unterstützen OneNote‑Dateien keinen Passwortschutz, sodass keine zusätzliche Behandlung erforderlich ist.
+### Was ist die beste Methode, den extrahierten Text zu speichern?
+Bei großen Dokumenten sollten Sie in Erwägung ziehen, die Ausgabe in eine Datei oder Datenbank zu streamen, anstatt alles im Speicher zu behalten.
 
-**Q: Was ist die beste Methode, den extrahierten Text zu speichern?**  
-A: Bei großen Dokumenten sollten Sie in Erwägung ziehen, die Ausgabe in eine Datei oder Datenbank zu streamen, anstatt alles im Speicher zu behalten.
-
-**Q: Gibt es eine Möglichkeit, nur bestimmte Abschnitte einer Seite zu extrahieren?**  
-A: Sie können `RichText`‑Knoten nach ihrem Stil oder ihrer Hierarchie mit der Methode `getStyle()` filtern, bevor Sie sie verketten.
+### Gibt es eine Möglichkeit, nur bestimmte Abschnitte einer Seite zu extrahieren?
+Sie können `RichText`‑Knoten nach ihrem Stil oder ihrer Hierarchie mit der Methode `getStyle()` filtern, bevor Sie sie verketten.
 
 ## Fazit
 Durch das Befolgen dieses Tutorials wissen Sie jetzt, wie Sie **OneNote in Text konvertieren**, **OneNote‑Dokument laden**, **OneNote‑Seiten erhalten** und **Rich‑Text extrahieren** mit Aspose.Note für Java. Integrieren Sie diese Snippets in Ihre eigenen Projekte, um leistungsstarke Notizverarbeitungs‑Funktionen zu ermöglichen, die Durchsuchbarkeit zu verbessern und die Inhaltsmigration zu optimieren.

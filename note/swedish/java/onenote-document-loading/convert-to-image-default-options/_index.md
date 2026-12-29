@@ -139,8 +139,6 @@ A: Nej. Provversionen producerar bilder av full kvalitet utan vattenstämplar; e
 **Q: Vilket bildformat ger den minsta filstorleken?**  
 A: GIF och JPEG ger vanligtvis mindre filer än PNG, men välj baserat på kvalitetsbehov—PNG är förlustfri, medan JPEG är förlustkomprimerad.
 
-## Ytterligare vanliga frågor
-
 **Q: Kan Aspose.Note för Java hantera komplexa OneNote‑dokument?**  
 A: Ja, Aspose.Note för Java kan effektivt hantera komplexa OneNote‑dokument och säkerställa korrekt konvertering till olika format.
 

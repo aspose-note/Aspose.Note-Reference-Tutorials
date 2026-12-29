@@ -140,8 +140,6 @@ A: Nein. Die Testversion erzeugt vollwertige Bilder ohne Wasserzeichen; eine Liz
 **F: Welches Bildformat erzeugt die kleinste Dateigröße?**  
 A: GIF und JPEG erzeugen typischerweise kleinere Dateien als PNG, aber die Wahl hängt von den Qualitätsanforderungen ab – PNG ist verlustfrei, JPEG verlustbehaftet.
 
-## Weitere häufig gestellte Fragen
-
 **F: Kann Aspose.Note für Java komplexe OneNote‑Dokumente verarbeiten?**  
 A: Ja, Aspose.Note für Java kann komplexe OneNote‑Dokumente effizient verarbeiten und sorgt für eine genaue Konvertierung in verschiedene Formate.
 

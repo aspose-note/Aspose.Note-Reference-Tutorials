@@ -140,8 +140,6 @@ A: Nem. A próba verzió teljes minőségű képeket készít vízjel nélkül; 
 **K: Melyik képformátum adja a legkisebb fájlméretet?**  
 A: A GIF és a JPEG általában kisebb fájlokat eredményeznek, mint a PNG, de a választás a minőségi igényektől függ — a PNG veszteségmentes, míg a JPEG veszteséges.
 
-## További gyakran feltett kérdések
-
 **K: Az Aspose.Note for Java képes kezelni összetett OneNote dokumentumokat?**  
 A: Igen, az Aspose.Note for Java hatékonyan képes kezelni összetett OneNote dokumentumokat, biztosítva a pontos konverziót különböző formátumokba.
 

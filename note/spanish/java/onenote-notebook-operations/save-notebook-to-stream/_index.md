@@ -101,30 +101,28 @@ El flujo que genere puede enviarse directamente a otros productos de Aspose (p.�
 ## Preguntas frecuentes
 
 ### P1: ¿Puedo guardar varios cuadernos usando este método?
-**R:** Sí, puede guardar varios cuadernos repitiendo el proceso para cada cuaderno.
+**R1:** Sí, puede guardar varios cuadernos repitiendo el proceso para cada cuaderno.
 
 ### P2: ¿Es Aspose.Note para Java compatible con todas las versiones de OneNote?
-**R:** Aspose.Note para Java es compatible con varias versiones de OneNote, garantizando flexibilidad en su desarrollo.
+**R2:** Aspose.Note para Java es compatible con varias versiones de OneNote, garantizando flexibilidad en su desarrollo.
 
 ### P3: ¿Puedo integrar esta funcionalidad en mi aplicación Java existente?
-**R:** ¡Absolutamente! Aspose.Note para Java ofrece capacidades de integración sin problemas, permitiéndole mejorar sus aplicaciones Java con funciones de gestión de cuadernos.
+**R3:** ¡Absolutamente! Aspose.Note para Java ofrece capacidades de integración sin problemas, permitiéndole mejorar sus aplicaciones Java con funciones de gestión de cuadernos.
 
 ### P4: ¿Aspose ofrece soporte para solución de problemas y asistencia técnica?
-**R:** Sí, Aspose ofrece soporte dedicado a través de su foro. Puede encontrar asistencia [aquí](https://forum.aspose.com/c/note/28).
+**R4:** Sí, Aspose ofrece soporte dedicado a través de su foro. Puede encontrar asistencia [aquí](https://forum.aspose.com/c/note/28).
 
 ### P5: ¿Hay una versión de prueba disponible para Aspose.Note para Java?
-**R:** Sí, puede acceder a la versión de prueba [aquí](https://releases.aspose.com/).
+**R5:** Sí, puede acceder a la versión de prueba [aquí](https://releases.aspose.com/).
 
-## Preguntas frecuentes
+### P6: ¿Cómo manejo cuadernos grandes sin agotar la memoria?
+**R6:** Transfiera el cuaderno directamente a un archivo o socket de red en lugar de cargar todo el contenido en memoria. El método `save(OutputStream)` escribe de forma incremental.
 
-**P:** ¿Cómo manejo cuadernos grandes sin agotar la memoria?  
-**R:** Transfiera el cuaderno directamente a un archivo o socket de red en lugar de cargar todo el contenido en memoria. El método `save(OutputStream)` escribe de forma incremental.
+### P7: ¿Puedo cifrar el flujo para almacenamiento seguro?
+**R7:** Sí. Envuelva el `FileOutputStream` en un `CipherOutputStream` y luego páselo a `notebook.save()`.
 
-**P:** ¿Puedo cifrar el flujo para almacenamiento seguro?  
-**R:** Sí. Envuelva el `FileOutputStream` en un `CipherOutputStream` y luego páselo a `notebook.save()`.
-
-**P:** ¿Es posible convertir el flujo guardado de nuevo a un cuaderno?  
-**R:** Use `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` para cargar desde el flujo guardado.
+### P8: ¿Es posible convertir el flujo guardado de nuevo a un cuaderno?
+**R8:** Use `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` para cargar desde el flujo guardado.
 
 ---
 

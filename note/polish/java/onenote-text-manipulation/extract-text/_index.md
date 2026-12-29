@@ -114,22 +114,20 @@ Odwiedź [forum Aspose.Note](https://forum.aspose.com/c/note/28) w celu uzyskani
 ### Czy dostępne są tymczasowe licencje dla Aspose.Note for Java?
 Tak, możesz uzyskać tymczasowe licencje do celów testowych [tutaj](https://purchase.aspose.com/temporary-license/).
 
-## FAQ
+### Jak konwertować OneNote na tekst bez utraty punktów listy?
+Użyj obiektów `RichText`; zachowują one informacje o akapitach i listach, które możesz sformatować przy budowie ostatecznego ciągu.
 
-**P: Jak konwertować OneNote na tekst bez utraty punktów listy?**  
-O: Użyj obiektów `RichText`; zachowują one informacje o akapitach i listach, które możesz sformatować przy budowie ostatecznego ciągu.
+### Czy mogę odczytywać strony OneNote asynchronicznie?
+Tak — otocz pętlę wyodrębniania w `CompletableFuture` lub użyj puli wątków, aby przetwarzać strony równolegle.
 
-**P: Czy mogę odczytywać strony OneNote asynchronicznie?**  
-O: Tak — otocz pętlę wyodrębniania w `CompletableFuture` lub użyj puli wątków, aby przetwarzać strony równolegle.
+### Czy Aspose.Note obsługuje pliki OneNote chronione hasłem?
+Obecnie pliki OneNote nie obsługują ochrony hasłem, więc nie jest wymagana dodatkowa obsługa.
 
-**P: Czy Aspose.Note obsługuje pliki OneNote chronione hasłem?**  
-O: Obecnie pliki OneNote nie obsługują ochrony hasłem, więc nie jest wymagana dodatkowa obsługa.
+### Jaki jest najlepszy sposób przechowywania wyodrębnionego tekstu?
+Dla dużych dokumentów rozważ strumieniowanie wyniku do pliku lub bazy danych zamiast trzymania wszystkiego w pamięci.
 
-**P: Jaki jest najlepszy sposób przechowywania wyodrębnionego tekstu?**  
-O: Dla dużych dokumentów rozważ strumieniowanie wyniku do pliku lub bazy danych zamiast trzymania wszystkiego w pamięci.
-
-**P: Czy istnieje sposób na wyodrębnienie tylko określonych sekcji strony?**  
-O: Możesz filtrować węzły `RichText` według ich stylu lub hierarchii, używając metody `getStyle()` przed konkatenacją.
+### Czy istnieje sposób na wyodrębnienie tylko określonych sekcji strony?
+Możesz filtrować węzły `RichText` według ich stylu lub hierarchii, używając metody `getStyle()` przed konkatenacją.
 
 ## Zakończenie
 Postępując zgodnie z tym samouczkiem, teraz wiesz, jak **konwertować OneNote na tekst**, **ładować dokument OneNote**, **pobierać strony OneNote** i **wyodrębniać bogaty tekst** przy użyciu Aspose.Note for Java. Zintegruj te fragmenty kodu w swoich projektach, aby uzyskać potężne możliwości przetwarzania notatek, poprawić wyszukiwalność i usprawnić migrację treści.

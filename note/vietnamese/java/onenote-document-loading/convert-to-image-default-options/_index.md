@@ -140,8 +140,6 @@ Aspose.Note render mỗi trang thành bitmap, sau đó mã hoá nó bằng codec
 **H: Định dạng ảnh nào cho kích thước tệp nhỏ nhất?**  
 Đ: GIF và JPEG thường tạo tệp nhỏ hơn PNG, nhưng lựa chọn phụ thuộc vào nhu cầu chất lượng—PNG là lossless, trong khi JPEG là lossy.
 
-## Các câu hỏi thường gặp bổ sung
-
 **H: Aspose.Note cho Java có thể xử lý tài liệu OneNote phức tạp không?**  
 Đ: Có, Aspose.Note cho Java có thể xử lý hiệu quả các tài liệu OneNote phức tạp, đảm bảo chuyển đổi chính xác sang nhiều định dạng.
 

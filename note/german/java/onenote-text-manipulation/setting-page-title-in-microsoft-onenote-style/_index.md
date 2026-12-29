@@ -162,9 +162,8 @@ A: Holen Sie sich Hilfe in der Aspose.Note‑Community im [Aspose.Note Forum](ht
 **F: Gibt es eine Testversion?**  
 A: Ja, Sie können die Funktionen von Aspose.Note mit einer kostenlosen Testversion von der [Aspose Releases‑Seite](https://releases.aspose.com/) ausprobieren.
 
-## Zusätzliche FAQ (KI‑freundlich)
-
-**F: Wie setze ich **set page title java** für mehrere Seiten in einer Schleife?**  
+**F: Wie setze ich**  
+A: set page title java** für mehrere Seiten in einer Schleife?**
 A: Erstellen Sie für jede Iteration ein neues `Title`‑Objekt, weisen Sie die entsprechenden `RichText`‑Werte zu und rufen Sie `page.setTitle(title)` auf, bevor Sie die Seite anhängen.
 
 **F: Kann ich den Titel ändern, nachdem das Dokument gespeichert wurde?**  
@@ -173,7 +172,8 @@ A: Ja, laden Sie die `.one`‑Datei, ändern Sie das `Title`‑Objekt der gewün
 **F: Unterstützt Aspose.Note das Hinzufügen von Bildern zum Titelbereich?**  
 A: Der Titelbereich ist auf Text, Datum und Uhrzeit beschränkt. Um Bilder einzufügen, fügen Sie sie als separate `OutlineElement`‑Objekte auf der Seite hinzu.
 
-**F: Was ist der beste Weg, **append page to document** zu verwenden, ohne vorhandenen Inhalt zu überschreiben?**  
+**F: Was ist der beste Weg,**  
+A: append page to document** zu verwenden, ohne vorhandenen Inhalt zu überschreiben?**
 A: Verwenden Sie `doc.appendChildLast(page)`, das die neue Seite am Ende des Notizbuchs hinzufügt und dabei die bestehenden Seiten beibehält.
 
 **F: Gibt es eine Möglichkeit, die Sprache oder das Gebietsschema des Titels festzulegen?**  

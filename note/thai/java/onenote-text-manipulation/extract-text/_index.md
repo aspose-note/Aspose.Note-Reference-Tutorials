@@ -113,22 +113,20 @@ for (Page p : pages) {
 ### มีไลเซนส์ชั่วคราวสำหรับ Aspose.Note for Java หรือไม่?
 ใช่, คุณสามารถรับไลเซนส์ชั่วคราวสำหรับการทดสอบได้ที่ [here](https://purchase.aspose.com/temporary-license/).
 
-## คำถามที่พบบ่อย
+### ฉันจะแปลง OneNote เป็นข้อความโดยไม่สูญเสียจุดรายการได้อย่างไร?
+ใช้วัตถุ `RichText`; พวกมันเก็บข้อมูลย่อหน้าและรายการไว้, ซึ่งคุณสามารถจัดรูปแบบเมื่อสร้างสตริงสุดท้าย.
 
-**Q: ฉันจะแปลง OneNote เป็นข้อความโดยไม่สูญเสียจุดรายการได้อย่างไร?**  
-**A:** ใช้วัตถุ `RichText`; พวกมันเก็บข้อมูลย่อหน้าและรายการไว้, ซึ่งคุณสามารถจัดรูปแบบเมื่อสร้างสตริงสุดท้าย.
+### ฉันสามารถอ่านหน้า OneNote อย่างอะซิงโครนัสได้หรือไม่?
+Yes—wrap the extraction loop in a `CompletableFuture` or use a thread pool to process pages in parallel.
 
-**Q: ฉันสามารถอ่านหน้า OneNote อย่างอะซิงโครนัสได้หรือไม่?**  
-**A:** Yes—wrap the extraction loop in a `CompletableFuture` or use a thread pool to process pages in parallel.
+### Aspose.Note รองรับไฟล์ OneNote ที่มีการป้องกันด้วยรหัสผ่านหรือไม่?
+Currently, OneNote files do not support password protection, so no extra handling is required.
 
-**Q: Aspose.Note รองรับไฟล์ OneNote ที่มีการป้องกันด้วยรหัสผ่านหรือไม่?**  
-**A:** Currently, OneNote files do not support password protection, so no extra handling is required.
+### วิธีที่ดีที่สุดในการเก็บข้อความที่สกัดคืออะไร?
+For large documents, consider streaming the output to a file or a database rather than keeping everything in memory.
 
-**Q: วิธีที่ดีที่สุดในการเก็บข้อความที่สกัดคืออะไร?**  
-**A:** For large documents, consider streaming the output to a file or a database rather than keeping everything in memory.
-
-**Q: มีวิธีสกัดเฉพาะส่วนของหน้าบางส่วนหรือไม่?**  
-**A:** You can filter `RichText` nodes by their style or hierarchy using the `getStyle()` method before concatenation.
+### มีวิธีสกัดเฉพาะส่วนของหน้าบางส่วนหรือไม่?
+You can filter `RichText` nodes by their style or hierarchy using the `getStyle()` method before concatenation.
 
 ## สรุป
 โดยทำตามบทแนะนำนี้ คุณจะรู้วิธี **convert OneNote to text**, **load OneNote document**, **get OneNote pages**, และ **extract rich text** ด้วย Aspose.Note for Java. นำส่วนโค้ดเหล่านี้ไปผสานในโครงการของคุณเพื่อเปิดใช้งานความสามารถในการประมวลผลโน้ตที่ทรงพลัง, ปรับปรุงการค้นหา, และทำให้การย้ายเนื้อหาราบรื่นขึ้น.

@@ -114,22 +114,20 @@ Besök [Aspose.Note forum](https://forum.aspose.com/c/note/28) för community‑
 ### Finns tillfälliga licenser för Aspose.Note för Java?
 Ja, du kan skaffa tillfälliga licenser för teständamål [här](https://purchase.aspose.com/temporary-license/).
 
-## FAQ
+### Hur konverterar jag OneNote till text utan att förlora punktlistor?
+Använd `RichText`‑objekten; de behåller paragraf‑ och listinformation, som du kan formatera när du bygger den slutgiltiga strängen.
 
-**Q: Hur konverterar jag OneNote till text utan att förlora punktlistor?**  
-A: Använd `RichText`‑objekten; de behåller paragraf‑ och listinformation, som du kan formatera när du bygger den slutgiltiga strängen.
+### Kan jag läsa OneNote‑sidor asynkront?
+Ja — omslut extraktionsloopen i en `CompletableFuture` eller använd en trådpool för att bearbeta sidor parallellt.
 
-**Q: Kan jag läsa OneNote‑sidor asynkront?**  
-A: Ja — omslut extraktionsloopen i en `CompletableFuture` eller använd en trådpool för att bearbeta sidor parallellt.
+### Hanterar Aspose.Note lösenordsskyddade OneNote‑filer?
+För närvarande stöder inte OneNote‑filer lösenordsskydd, så ingen extra hantering krävs.
 
-**Q: Hanterar Aspose.Note lösenordsskyddade OneNote‑filer?**  
-A: För närvarande stöder inte OneNote‑filer lösenordsskydd, så ingen extra hantering krävs.
+### Vad är det bästa sättet att lagra den extraherade texten?
+För stora dokument, överväg att strömma utdata till en fil eller en databas istället för att hålla allt i minnet.
 
-**Q: Vad är det bästa sättet att lagra den extraherade texten?**  
-A: För stora dokument, överväg att strömma utdata till en fil eller en databas istället för att hålla allt i minnet.
-
-**Q: Finns det ett sätt att extrahera endast specifika sektioner av en sida?**  
-A: Du kan filtrera `RichText`‑noder efter deras stil eller hierarki med hjälp av `getStyle()`‑metoden innan sammanslagning.
+### Finns det ett sätt att extrahera endast specifika sektioner av en sida?
+Du kan filtrera `RichText`‑noder efter deras stil eller hierarki med hjälp av `getStyle()`‑metoden innan sammanslagning.
 
 ## Slutsats
 Genom att följa den här handledningen vet du nu hur du **konverterar OneNote till text**, **laddar OneNote‑dokument**, **hämtar OneNote‑sidor** och **extraherar rich text** med Aspose.Note för Java. Integrera dessa kodsnuttar i dina egna projekt för att möjliggöra kraftfulla antecknings‑bearbetningsfunktioner, förbättra sökbarhet och förenkla innehållsmigrering.

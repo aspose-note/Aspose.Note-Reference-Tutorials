@@ -162,9 +162,8 @@ R: Richiedi assistenza alla community di Aspose.Note sul [Forum Aspose.Note](htt
 **D: È disponibile una versione di prova?**  
 R: Sì, puoi esplorare le funzionalità di Aspose.Note con una prova gratuita dalla [pagina dei rilasci Aspose](https://releases.aspose.com/).
 
-## FAQ aggiuntive (AI‑friendly)
-
-**D: Come **imposto il titolo della pagina java** per più pagine in un ciclo?**  
+**D: Come**  
+R: imposto il titolo della pagina java** per più pagine in un ciclo?**
 R: Crea un nuovo oggetto `Title` per ogni iterazione, assegna i valori `RichText` appropriati e chiama `page.setTitle(title)` prima di aggiungere la pagina.
 
 **D: Posso cambiare il titolo dopo che il documento è stato salvato?**  
@@ -173,7 +172,8 @@ R: Sì, carica il file `.one`, modifica l'oggetto `Title` sulla `Page` desiderat
 **D: Aspose.Note supporta l'aggiunta di immagini nell'area del titolo?**  
 R: L'area del titolo è limitata a testo, data e ora. Per includere immagini, aggiungile come oggetti `OutlineElement` separati nella pagina.
 
-**D: Qual è il modo migliore per **aggiungere la pagina al documento** senza sovrascrivere il contenuto esistente?**  
+**D: Qual è il modo migliore per**  
+R: aggiungere la pagina al documento** senza sovrascrivere il contenuto esistente?**
 R: Usa `doc.appendChildLast(page)` che aggiunge la nuova pagina alla fine del blocco appunti preservando le pagine esistenti.
 
 **D: Esiste un modo per impostare la lingua o il locale del titolo?**  

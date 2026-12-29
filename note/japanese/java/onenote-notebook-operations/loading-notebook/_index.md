@@ -150,28 +150,6 @@ for (INotebookChildNode notebookChildNode : notebook) {
 - **Performance:** 500 ページを超えるノートブックの場合、子ノードをバックグラウンドスレッドで処理するか、ページングを使用して UI の応答性を保ちます。  
 - **Memory Footprint:** Aspose.Note はデータをストリーミングし、ファイル全体をメモリに読み込まないため、**2 GB** までのノートブックを OutOfMemory エラーなしで扱えます。
 
-## よくある質問（既存）
-
-### Q1: Aspose.Note for Java はすべてのバージョンの OneNote と互換性がありますか？
-
-A1: Aspose.Note for Java は OneNote 2010、2013、2016、2019 をサポートしており、世界中の稼働中インストールの **95 %** 以上をカバーしています。
-
-### Q2: Aspose.Note for Java を使用して OneNote ドキュメントのコンテンツを操作できますか？
-
-A2: はい、Aspose.Note for Java を使用して OneNote ドキュメントの作成、変更、コンテンツの抽出が可能です。
-
-### Q3: 商用利用には Aspose.Note for Java のライセンスが必要ですか？
-
-A3: はい、製品版の使用には商用ライセンスが必要です。評価用に無料トライアルが利用可能です。
-
-### Q4: Aspose.Note for Java の技術サポートは利用できますか？
-
-A4: はい、Aspose.Note フォーラム **[こちら](https://forum.aspose.com/c/note/28)** から技術支援を受けられます。
-
-### Q5: テスト目的の一時ライセンスを取得できますか？
-
-A5: はい、**[こちら](https://purchase.aspose.com/temporary-license/)** から一時ライセンスをリクエストできます。
-
 ## 追加 FAQ
 
 **Q: 新しい OneNote ドキュメントをゼロから作成するにはどうすればよいですか？**  
@@ -182,6 +160,21 @@ A: はい、Aspose.Note は `document.save("output.pdf")` と `document.save("ou
 
 **Q: OneNote ページから埋め込み画像を読み取ることは可能ですか？**  
 A: もちろん可能です。`Document` をロードした後、その `Page` オブジェクトを反復し、`getImages()` メソッドで `Image` リソースを抽出します。
+
+**Q: Aspose.Note for Java はすべてのバージョンの OneNote と互換性がありますか？**  
+A: Aspose.Note for Java は OneNote 2010、2013、2016、2019 をサポートしており、世界中の稼働中インストールの **95 %** 以上をカバーしています。
+
+**Q: Aspose.Note for Java を使用して OneNote ドキュメントのコンテンツを操作できますか？**  
+A: はい、Aspose.Note for Java を使用して OneNote ドキュメントの作成、変更、コンテンツの抽出が可能です。
+
+**Q: 商用利用には Aspose.Note for Java のライセンスが必要ですか？**  
+A: はい、製品版の使用には商用ライセンスが必要です。評価用に無料トライアルが利用可能です。
+
+**Q: Aspose.Note for Java の技術サポートは利用できますか？**  
+A: はい、Aspose.Note フォーラム **[こちら](https://forum.aspose.com/c/note/28)** から技術支援を受けられます。
+
+**Q: テスト目的の一時ライセンスを取得できますか？**  
+A: はい、**[こちら](https://purchase.aspose.com/temporary-license/)** から一時ライセンスをリクエストできます。
 
 ## 結論
 

@@ -221,21 +221,20 @@ A teljes licencelési részletekért tekintse meg az [Aspose.Note dokumentáció
 ### Elérhető próba verzió az Aspose.Note-hoz?
 Igen, elérheti a **ingyenes Aspose.Note próba letöltési oldalt**: [Aspose.Note próba letöltési oldal](https://releases.aspose.com/).
 
-## GYIK
-**Q: Hogyan adhatok hozzá ellenőrzőlistát OneNote-hoz anélkül, hogy jelölőnégyzeteket használnék?**  
-A: Létrehozhat egy felsorolást és manuálisan jelölheti meg az elemeket, de a `NoteCheckBox` használata interaktív jelölőnégyzeteket biztosít, amelyek szinkronizálódnak a OneNote felhasználói felületével.
+### Hogyan adhatok hozzá ellenőrzőlistát OneNote-hoz anélkül, hogy jelölőnégyzeteket használnék?
+Létrehozhat egy felsorolást és manuálisan jelölheti meg az elemeket, de a `NoteCheckBox` használata interaktív jelölőnégyzeteket biztosít, amelyek szinkronizálódnak a OneNote felhasználói felületével.
 
-**Q: Használhatom ezt a sablont heti ismétlődő megbeszélés napirend sablon létrehozásához?**  
-A: Természetesen. Csak módosítsa a dátumformátumot vagy adjon át egy egyedi címkarakterláncot, hogy ugyanazt a struktúrát minden héten újra felhasználja.
+### Használhatom ezt a sablont heti ismétlődő megbeszélés napirend sablon létrehozásához?
+Természetesen. Csak módosítsa a dátumformátumot vagy adjon át egy egyedi címkarakterláncot, hogy ugyanazt a struktúrát minden héten újra felhasználja.
 
-**Q: Mi a legjobb módja a betűstílus testreszabásának OneNote-ban a márkázáshoz?**  
-A: Definiáljon `ParagraphStyle` objektumokat a vállalati betűtípus nevével, méretével és színével, majd alkalmazza őket minden `RichText` elemre, ahogyan az az 1. lépésben látható.
+### Mi a legjobb módja a betűstílus testreszabásának OneNote-ban a márkázáshoz?
+Definiáljon `ParagraphStyle` objektumokat a vállalati betűtípus nevével, méretével és színével, majd alkalmazza őket minden `RichText` elemre, ahogyan az az 1. lépésben látható.
 
-**Q: Támogatja az Aspose.Note a vázlat PDF‑be exportálását?**  
-A: Igen. A OneNote fájl mentése után betöltheti az Aspose.Note segítségével, és PDF‑be exportálhatja a `Document.save("output.pdf", SaveFormat.Pdf)` metódussal.
+### Támogatja az Aspose.Note a vázlat PDF‑be exportálását?
+Igen. A OneNote fájl mentése után betöltheti az Aspose.Note segítségével, és PDF‑be exportálhatja a `Document.save("output.pdf", SaveFormat.Pdf)` metódussal.
 
-**Q: Van mód programozottan bejelölni egy jelölőnégyzetet befejezettként?**  
-A: Beállíthatja a jelölőnégyzet állapotát egy `NoteCheckBox` címke hozzáadásával, ahol a `Checked` tulajdonság `true`‑ra van állítva.
+### Van mód programozottan bejelölni egy jelölőnégyzetet befejezettként?
+Beállíthatja a jelölőnégyzet állapotát egy `NoteCheckBox` címke hozzáadásával, ahol a `Checked` tulajdonság `true`‑ra van állítva.
 
 ---
 

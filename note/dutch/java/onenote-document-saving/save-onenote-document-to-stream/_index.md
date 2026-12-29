@@ -125,15 +125,14 @@ A4: Je kunt een licentie kopen via [Aspose purchase page](https://purchase.aspos
 ### Q5: Heb ik een tijdelijke licentie nodig voor evaluatiedoeleinden?
 A5: Ja, je kunt een tijdelijke licentie verkrijgen via [temporary license request page](https://purchase.aspose.com/temporary-license/).
 
-## Veelgestelde vragen
-**Q: Kan ik de PDF direct streamen naar een HTTP‑response?**  
-A: Ja—haal de byte‑array op met `dstStream.toByteArray()` en schrijf deze naar de `OutputStream` van de servlet met de header `Content-Type: application/pdf`.
+### Q6: Kan ik de PDF direct streamen naar een HTTP‑response?
+A6: Ja—haal de byte‑array op met `dstStream.toByteArray()` en schrijf deze naar de `OutputStream` van de servlet met de header `Content-Type: application/pdf`.
 
-**Q: Is het mogelijk om de geëxporteerde PDF te versleutelen?**  
-A: Aspose.Note biedt geen ingebouwde encryptie, maar je kunt de byte‑array nabewerken met Aspose.PDF of een andere bibliotheek om wachtwoordbeveiliging toe te passen.
+### Q7: Is het mogelijk om de geëxporteerde PDF te versleutelen?
+A7: Aspose.Note biedt geen ingebouwde encryptie, maar je kunt de byte‑array nabewerken met Aspose.PDF of een andere bibliotheek om wachtwoordbeveiliging toe te passen.
 
-**Q: Ondersteunt de bibliotheek het converteren van met wachtwoord beveiligde OneNote‑bestanden?**  
-A: Ja—gebruik de `Document`‑constructor die een wachtwoordparameter accepteert om beveiligde bestanden te openen voordat je exporteert.
+### Q8: Ondersteunt de bibliotheek het converteren van met wachtwoord beveiligde OneNote‑bestanden?
+A8: Ja—gebruik de `Document`‑constructor die een wachtwoordparameter accepteert om beveiligde bestanden te openen voordat je exporteert.
 
 ## Conclusie
 Je hebt nu een volledige, productie‑klare methode om **convert .one file to pdf** uit te voeren en de PDF op te slaan in een stream met Aspose.Note voor Java. Door deze stappen te volgen kun je OneNote‑naar‑PDF conversie naadloos integreren in webservices, micro‑services, of elke Java‑backend die on‑the‑fly documentgeneratie vereist zonder tussenliggende bestanden.

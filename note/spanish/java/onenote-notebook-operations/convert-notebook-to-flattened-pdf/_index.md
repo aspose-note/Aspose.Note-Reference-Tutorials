@@ -105,22 +105,20 @@ A4: Sí, puede acceder a una prueba gratuita de Aspose.Note para Java desde [her
 ### Q5: ¿Dónde puedo encontrar soporte para Aspose.Note para Java?
 A5: Puede encontrar soporte y asistencia para Aspose.Note para Java en el [Aspose.Note forum](https://forum.aspose.com/c/note/28).
 
-## Preguntas frecuentes
+### Q6: ¿Cómo aplanar un PDF manteniendo la calidad de imagen?
+A6: La clase `NotebookPdfSaveOptions` conserva la resolución original de la imagen; solo asegúrese de no reducir las imágenes antes de guardar.
 
-**P: ¿Cómo aplanar un PDF manteniendo la calidad de imagen?**  
-R: La clase `NotebookPdfSaveOptions` conserva la resolución original de la imagen; solo asegúrese de no reducir las imágenes antes de guardar.
+### Q7: ¿Puedo añadir una contraseña al PDF aplanado?
+A7: Sí, establezca la propiedad `setPassword` en `NotebookPdfSaveOptions` antes de llamar a `save`.
 
-**P: ¿Puedo añadir una contraseña al PDF aplanado?**  
-R: Sí, establezca la propiedad `setPassword` en `NotebookPdfSaveOptions` antes de llamar a `save`.
+### Q8: ¿Es posible incrustar metadatos personalizados en el PDF?
+A8: Use el método `setMetadata` en `NotebookPdfSaveOptions` para añadir título, autor y otros campos de metadatos PDF.
 
-**P: ¿Es posible incrustar metadatos personalizados en el PDF?**  
-R: Use el método `setMetadata` en `NotebookPdfSaveOptions` para añadir título, autor y otros campos de metadatos PDF.
+### Q9: ¿Las anotaciones serán visibles después de aplanar?
+A9: Las anotaciones se convierten en parte de los gráficos de la página, por lo que siguen visibles pero ya no son editables.
 
-**P: ¿Las anotaciones serán visibles después de aplanar?**  
-R: Las anotaciones se convierten en parte de los gráficos de la página, por lo que siguen visibles pero ya no son editables.
-
-**P: ¿El aplanado afecta el tamaño del archivo?**  
-R: Normalmente, aplanar reduce el tamaño del archivo porque se eliminan los objetos interactivos, pero imágenes incrustadas grandes pueden mantener el tamaño alto.
+### Q10: ¿El aplanado afecta el tamaño del archivo?
+A10: Normalmente, aplanar reduce el tamaño del archivo porque se eliminan los objetos interactivos, pero imágenes incrustadas grandes pueden mantener el tamaño alto.
 
 ---
 

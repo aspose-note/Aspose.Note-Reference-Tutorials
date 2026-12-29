@@ -174,8 +174,6 @@ A: Absoluut – stel de `Quality`‑eigenschap in op `JpegOptions` binnen `Image
 **Q: Waar kan ik ondersteuning krijgen voor Aspose.Note voor .NET?**  
 A: Je kunt ondersteuning krijgen via de Aspose.Note voor .NET community [forum](https://forum.aspose.com/c/note/28).
 
-## Aanvullende FAQ (Uitgebreid)
-
 **Q: Vereist de conversie een gelicentieerde versie van OneNote?**  
 A: Nee, de API werkt onafhankelijk; een licentie voor Aspose.Note is alleen nodig voor productiegebruik.
 

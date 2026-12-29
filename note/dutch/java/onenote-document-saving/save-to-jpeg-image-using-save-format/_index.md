@@ -132,28 +132,6 @@ oneFile.save(dataDir, SaveFormat.Jpeg);
 | **Lege afbeelding** | Document bevat alleen inktobjecten die standaard niet worden ondersteund | Gebruik `ImageSaveOptions` en schakel `setRenderInk(true)` in. |
 | **OutOfMemoryError** bij grote notitieboeken | Proberen een zeer grote pagina in één keer te renderen | Verwerk pagina's afzonderlijk of vergroot de JVM‑heap‑grootte (`-Xmx2g`). |
 
-## Veelgestelde vragen (origineel)
-
-### V1: Kan Aspose.Note complexe OneNote‑bestanden aan?
-
-A1: Ja, Aspose.Note is ontworpen om complexe OneNote‑bestanden efficiënt te verwerken, waardoor nauwkeurige conversie en manipulatie worden gegarandeerd.
-
-### V2: Is er een proefversie beschikbaar voor Aspose.Note voor Java?
-
-A2: Ja, je kunt een gratis proefversie van Aspose.Note voor Java verkrijgen via de [Aspose.Note gratis proefdownloadpagina](https://releases.aspose.com/).
-
-### V3: Hoe kan ik ondersteuning krijgen voor Aspose.Note voor Java?
-
-A3: Je kunt ondersteuning voor Aspose.Note voor Java krijgen door het [Aspose.Note forum](https://forum.aspose.com/c/note/28) te bezoeken.
-
-### V4: Kan ik een tijdelijke licentie kopen voor Aspose.Note voor Java?
-
-A4: Ja, je kunt een tijdelijke licentie aanschaffen via de [Aspose tijdelijke licentie aankooppagina](https://purchase.aspose.com/temporary-license/).
-
-### V5: Waar kan ik gedetailleerde documentatie vinden voor Aspose.Note voor Java?
-
-A5: Je kunt gedetailleerde documentatie voor Aspose.Note voor Java vinden op de [Aspose.Note Java API‑referentie](https://reference.aspose.com/note/java/).
-
 ## Aanvullende FAQ – hoe OneNote te converteren
 
 **V: Hoe converteer ik OneNote naar andere afbeeldingsformaten (PNG, BMP)?**  
@@ -164,6 +142,21 @@ A: Ja, loop door een map met `.one`‑bestanden, laad elk met `new Document(...)
 
 **V: Is het mogelijk om een specifieke pagina te converteren in plaats van het hele notitieboek?**  
 A: Haal het gewenste `Page`‑object op uit het `Document` en roep `page.save(outputPath, SaveFormat.Jpeg)` aan.
+
+**V: Kan Aspose.Note complexe OneNote‑bestanden aan?**  
+A: Ja, Aspose.Note is ontworpen om complexe OneNote‑bestanden efficiënt te verwerken, waardoor nauwkeurige conversie en manipulatie worden gegarandeerd.
+
+**V: Is er een proefversie beschikbaar voor Aspose.Note voor Java?**  
+A: Ja, je kunt een gratis proefversie van Aspose.Note voor Java verkrijgen via de [Aspose.Note gratis proefdownloadpagina](https://releases.aspose.com/).
+
+**V: Hoe kan ik ondersteuning krijgen voor Aspose.Note voor Java?**  
+A: Je kunt ondersteuning voor Aspose.Note voor Java krijgen door het [Aspose.Note forum](https://forum.aspose.com/c/note/28) te bezoeken.
+
+**V: Kan ik een tijdelijke licentie kopen voor Aspose.Note voor Java?**  
+A: Ja, je kunt een tijdelijke licentie aanschaffen via de [Aspose tijdelijke licentie aankooppagina](https://purchase.aspose.com/temporary-license/).
+
+**V: Waar kan ik gedetailleerde documentatie vinden voor Aspose.Note voor Java?**  
+A: Je kunt gedetailleerde documentatie voor Aspose.Note voor Java vinden op de [Aspose.Note Java API‑referentie](https://reference.aspose.com/note/java/).
 
 ## Conclusie
 

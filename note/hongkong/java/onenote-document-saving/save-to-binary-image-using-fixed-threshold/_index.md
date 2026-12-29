@@ -148,42 +148,45 @@ oneFile.save(dataDir, options);
 
 ## 常見問答
 
-### Q1：我可以調整二值化的閾值嗎？
+### Q1: 我可以調整二值化的閾值嗎？
 
 是的，您可以透過修改 `setBinarizationThreshold()` 方法參數，依需求調整閾值。
 
-### Q2：Aspose.Note for Java 是否相容於所有 Microsoft OneNote 版本？
+### Q2: Aspose.Note for Java 是否相容於所有 Microsoft OneNote 版本？
 
 Aspose.Note for Java 支援多個 Microsoft OneNote 版本，包括 2010、2013 與 2016。
 
-### Q3：可處理的文件大小是否有限制？
+### Q3: 可處理的文件大小是否有限制？
 
 Aspose.Note for Java 對可處理的文件大小沒有限制，讓您能有效處理大型檔案。
 
-### Q4：我可以同時轉換多個 OneNote 文件嗎？
+### Q4: 我可以同時轉換多個 OneNote 文件嗎？
 
 可以，您可透過迭代每個檔案並套用必要操作，批次處理多個 OneNote 文件。
 
-### Q5：Aspose.Note for Java 是否提供技術支援？
+### Q5: Aspose.Note for Java 是否提供技術支援？
 
 是的，可透過 [Aspose.Note forum](https://forum.aspose.com/c/note/28) 獲得技術支援，您可在此提出問題並向專家尋求協助。
 
-## 常見問題
+### Q6: 如果我將閾值設定過低會怎樣？
 
-**Q：如果我將閾值設定過低會怎樣？**  
-A：產生的影像可能顯得過於淡化，保留許多灰階，而非清晰的黑白對比。
+產生的影像可能顯得過於淡化，保留許多灰階，而非清晰的黑白對比。
 
-**Q：我可以使用其他二值化方法嗎？**  
-A：可以，Aspose.Note 亦支援自適應閾值；只需將 `BinarizationMethod.FixedThreshold` 替換為 `BinarizationMethod.Adaptive`。
+### Q7: 我可以使用其他二值化方法嗎？
 
-**Q：能直接匯出為其他格式如 JPEG 嗎？**  
-A：當然可以——在 `ImageSaveOptions` 建構子中將 `SaveFormat.Png` 改為 `SaveFormat.Jpeg`。
+可以，Aspose.Note 亦支援自適應閾值；只需將 `BinarizationMethod.FixedThreshold` 替換為 `BinarizationMethod.Adaptive`。
 
-**Q：如何處理受密碼保護的 OneNote 檔案？**  
-A：在套用二值化步驟前，使用接受密碼字串的相應載入重載方法載入文件。
+### Q8: 能直接匯出為其他格式如 JPEG 嗎？
 
-**Q：此方法在 Linux/macOS 上可行嗎？**  
-A：Aspose.Note Java 函式庫與平台無關，於任何具相容 JDK 的作業系統皆可執行相同程式碼。
+當然可以——在 `ImageSaveOptions` 建構子中將 `SaveFormat.Png` 改為 `SaveFormat.Jpeg`。
+
+### Q9: 如何處理受密碼保護的 OneNote 檔案？
+
+在套用二值化步驟前，使用接受密碼字串的相應載入重載方法載入文件。
+
+### Q10: 此方法在 Linux/macOS 上可行嗎？
+
+Aspose.Note Java 函式庫與平台無關，於任何具相容 JDK 的作業系統皆可執行相同程式碼。
 
 ## 結論
 

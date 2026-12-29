@@ -211,8 +211,6 @@ A: Xuất ra PNG hoặc TIFF (`SaveFormat.Png` / `SaveFormat.Tiff`) để giữ 
 **Q: Aspose.Note có xử lý các tệp OneNote được mã hóa không?**  
 A: Có. Cung cấp mật khẩu khi khởi tạo đối tượng `Document` bằng overload chấp nhận `PasswordProvider`.
 
-## Câu hỏi thường gặp bổ sung
-
 **Q: Tôi có thể chèn hình ảnh vào tài liệu OneNote bằng Aspose.Note cho Java không?**  
 A: Có. Sử dụng lớp `Image` để tải tệp ảnh và thêm nó vào bộ sưu tập nút của trang.
 

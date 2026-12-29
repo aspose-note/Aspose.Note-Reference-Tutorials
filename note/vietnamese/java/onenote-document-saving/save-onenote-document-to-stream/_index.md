@@ -126,15 +126,14 @@ A4: Bạn có thể mua giấy phép từ [Aspose purchase page](https://purchas
 ### Q5: Tôi có cần giấy phép tạm thời cho mục đích đánh giá không?
 A5: Có, bạn có thể lấy giấy phép tạm thời từ [temporary license request page](https://purchase.aspose.com/temporary-license/).
 
-## Các câu hỏi thường gặp
-**Q: Tôi có thể stream PDF trực tiếp tới phản hồi HTTP không?**  
-A: Có — lấy mảng byte bằng `dstStream.toByteArray()` và ghi nó vào `OutputStream` của servlet với header `Content-Type: application/pdf`.
+### Q6: Tôi có thể stream PDF trực tiếp tới phản hồi HTTP không?
+A6: Có — lấy mảng byte bằng `dstStream.toByteArray()` và ghi nó vào `OutputStream` của servlet với header `Content-Type: application/pdf`.
 
-**Q: Có thể mã hoá PDF đã xuất không?**  
-A: Aspose.Note không cung cấp tính năng mã hoá tích hợp, nhưng bạn có thể xử lý sau mảng byte bằng Aspose.PDF hoặc thư viện khác để áp dụng bảo vệ bằng mật khẩu.
+### Q7: Có thể mã hoá PDF đã xuất không?
+A7: Aspose.Note không cung cấp tính năng mã hoá tích hợp, nhưng bạn có thể xử lý sau mảng byte bằng Aspose.PDF hoặc thư viện khác để áp dụng bảo vệ bằng mật khẩu.
 
-**Q: Thư viện có hỗ trợ chuyển đổi các tệp OneNote được bảo vệ bằng mật khẩu không?**  
-A: Có — sử dụng constructor `Document` nhận tham số mật khẩu để mở các tệp được bảo vệ trước khi xuất.
+### Q8: Thư viện có hỗ trợ chuyển đổi các tệp OneNote được bảo vệ bằng mật khẩu không?
+A8: Có — sử dụng constructor `Document` nhận tham số mật khẩu để mở các tệp được bảo vệ trước khi xuất.
 
 ## Kết luận
 Bây giờ bạn đã có một phương pháp hoàn chỉnh, sẵn sàng cho môi trường sản xuất để **convert .one file to pdf** và lưu PDF vào stream bằng Aspose.Note cho Java. Bằng cách làm theo các bước này, bạn có thể tích hợp liền mạch việc chuyển đổi OneNote sang PDF vào các dịch vụ web, micro‑service, hoặc bất kỳ backend Java nào cần tạo tài liệu ngay lập tức mà không cần tệp trung gian.

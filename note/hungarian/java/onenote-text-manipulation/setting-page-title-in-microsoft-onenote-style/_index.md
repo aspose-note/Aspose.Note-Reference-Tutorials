@@ -161,9 +161,8 @@ V: Kérjen segítséget az Aspose.Note közösségtől a [Aspose.Note Fórumon](
 **K: Elérhető próba verzió?**  
 V: Igen, az Aspose.Note képességeit egy ingyenes próba verzióval is kipróbálhatja a [Aspose kiadások oldaláról](https://releases.aspose.com/).
 
-## További GYIK (AI‑barát)
-
-**K: Hogyan **set page title java**-t használok több oldalra egy ciklusban?**  
+**K: Hogyan**  
+V: set page title java**-t használok több oldalra egy ciklusban?**
 V: Hozzon létre egy új `Title` objektumot minden iterációhoz, rendelje hozzá a megfelelő `RichText` értékeket, és hívja meg a `page.setTitle(title)` metódust az oldal hozzáadása előtt.
 
 **K: Megváltoztathatom a címet a dokumentum mentése után?**  
@@ -172,7 +171,8 @@ V: Igen, töltse be a `.one` fájlt, módosítsa a kívánt `Page`‑en a `Title
 **K: Az Aspose.Note támogatja képek hozzáadását a cím területéhez?**  
 V: A cím terület maga csak szöveget, dátumot és időt tartalmazhat. Képek hozzáadásához helyezze őket külön `OutlineElement` objektumokként az oldalra.
 
-**K: Mi a legjobb módja a **append page to document** műveletnek a meglévő tartalom felülírása nélkül?**  
+**K: Mi a legjobb módja a**  
+V: append page to document** műveletnek a meglévő tartalom felülírása nélkül?**
 V: Használja a `doc.appendChildLast(page)` metódust, amely az új oldalt a jegyzetfüzet végére adja hozzá, miközben megőrzi a meglévő oldalakat.
 
 **K: Van mód a cím nyelvének vagy területi beállításának megadására?**  

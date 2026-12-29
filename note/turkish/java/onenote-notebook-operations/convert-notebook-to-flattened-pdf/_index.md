@@ -107,22 +107,20 @@ A4: Evet, Aspose.Note for Java'ın ücretsiz deneme sürümüne [buradan](https:
 ### Q5: Aspose.Note for Java için desteği nereden bulabilirim?
 A5: Aspose.Note for Java için destek ve yardımı [Aspose.Note forumunda](https://forum.aspose.com/c/note/28) bulabilirsiniz.
 
-## Sıkça Sorulan Sorular
+### Q6: PDF'yi görüntü kalitesini koruyarak nasıl düzleştiririm?
+A6: `NotebookPdfSaveOptions` sınıfı orijinal görüntü çözünürlüğünü korur; sadece kaydetmeden önce görüntüleri küçültmediğinizden emin olun.
 
-**S: PDF'yi görüntü kalitesini koruyarak nasıl düzleştiririm?**  
-C: `NotebookPdfSaveOptions` sınıfı orijinal görüntü çözünürlüğünü korur; sadece kaydetmeden önce görüntüleri küçültmediğinizden emin olun.
+### Q7: Düzleştirilmiş PDF'ye bir şifre ekleyebilir miyim?
+A7: Evet, `save` metodunu çağırmadan önce `NotebookPdfSaveOptions` üzerinde `setPassword` özelliğini ayarlayın.
 
-**S: Düzleştirilmiş PDF'ye bir şifre ekleyebilir miyim?**  
-C: Evet, `save` metodunu çağırmadan önce `NotebookPdfSaveOptions` üzerinde `setPassword` özelliğini ayarlayın.
+### Q8: PDF'ye özel meta verileri gömmek mümkün mü?
+A8: Başlık, yazar ve diğer PDF meta veri alanlarını eklemek için `NotebookPdfSaveOptions` üzerindeki `setMetadata` metodunu kullanın.
 
-**S: PDF'ye özel meta verileri gömmek mümkün mü?**  
-C: Başlık, yazar ve diğer PDF meta veri alanlarını eklemek için `NotebookPdfSaveOptions` üzerindeki `setMetadata` metodunu kullanın.
+### Q9: Düzleştirmeden sonra açıklamalar görünür mü?
+A9: Açıklamalar sayfa grafiklerinin bir parçası haline gelir, bu yüzden görünür kalır ancak artık düzenlenemez.
 
-**S: Düzleştirmeden sonra açıklamalar görünür mü?**  
-C: Açıklamalar sayfa grafiklerinin bir parçası haline gelir, bu yüzden görünür kalır ancak artık düzenlenemez.
-
-**S: Düzleştirme dosya boyutunu etkiler mi?**  
-C: Genellikle, düzleştirme etkileşimli nesneler kaldırıldığı için dosya boyutunu azaltır, ancak büyük gömülü görüntüler boyutu yüksek tutabilir.
+### Q10: Düzleştirme dosya boyutunu etkiler mi?
+A10: Genellikle, düzleştirme etkileşimli nesneler kaldırıldığı için dosya boyutunu azaltır, ancak büyük gömülü görüntüler boyutu yüksek tutabilir.
 
 ---
 

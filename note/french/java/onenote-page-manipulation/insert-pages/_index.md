@@ -211,22 +211,20 @@ A : Exportez en PNG ou TIFF (`SaveFormat.Png` / `SaveFormat.Tiff`) pour conser
 **Q : Aspose.Note gère‑t‑il les fichiers OneNote chiffrés ?**  
 A : Oui. Fournissez le mot de passe lors de la construction de l’objet `Document` avec la surcharge qui accepte un `PasswordProvider`.
 
-## FAQ supplémentaires
+**Q: Puis‑je insérer des images dans le document OneNote en utilisant Aspose.Note pour Java ?**  
+A: Oui. Utilisez la classe `Image` pour charger un fichier image et l’ajouter à la collection de nœuds d’une page.
 
-**Q : Puis‑je insérer des images dans le document OneNote en utilisant Aspose.Note pour Java ?**  
-A : Oui. Utilisez la classe `Image` pour charger un fichier image et l’ajouter à la collection de nœuds d’une page.
+**Q: Aspose.Note est‑il compatible avec différentes versions de OneNote ?**  
+A: Aspose.Note fonctionne avec OneNote 2016, OneNote pour Windows 10 et le format web de OneNote, assurant une intégration fluide entre les versions.
 
-**Q : Aspose.Note est‑il compatible avec différentes versions de OneNote ?**  
-A : Aspose.Note fonctionne avec OneNote 2016, OneNote pour Windows 10 et le format web de OneNote, assurant une intégration fluide entre les versions.
+**Q: Comment gérer les erreurs ou les exceptions lors de l’utilisation d’Aspose.Note ?**  
+A: Encapsulez votre code dans des blocs try‑catch et attrapez `Exception` ou le plus spécifique `AsposeNoteException` pour gérer gracieusement les problèmes tels que les erreurs d’accès aux fichiers ou le contenu non pris en charge.
 
-**Q : Comment gérer les erreurs ou les exceptions lors de l’utilisation d’Aspose.Note ?**  
-A : Encapsulez votre code dans des blocs try‑catch et attrapez `Exception` ou le plus spécifique `AsposeNoteException` pour gérer gracieusement les problèmes tels que les erreurs d’accès aux fichiers ou le contenu non pris en charge.
+**Q: Aspose.Note prend‑il en charge le développement multiplateforme ?**  
+A: Absolument. La bibliothèque fonctionne sous Windows, Linux et macOS tant qu’un JDK compatible est présent.
 
-**Q : Aspose.Note prend‑il en charge le développement multiplateforme ?**  
-A : Absolument. La bibliothèque fonctionne sous Windows, Linux et macOS tant qu’un JDK compatible est présent.
-
-**Q : Puis‑je personnaliser l’apparence des pages insérées dans OneNote ?**  
-A : Oui. Vous pouvez définir les marges de page, les couleurs d’arrière‑plan, les polices par défaut, et même appliquer un style similaire à du CSS via l’API.
+**Q: Puis‑je personnaliser l’apparence des pages insérées dans OneNote ?**  
+A: Oui. Vous pouvez définir les marges de page, les couleurs d’arrière‑plan, les polices par défaut, et même appliquer un style similaire à du CSS via l’API.
 
 ---
 

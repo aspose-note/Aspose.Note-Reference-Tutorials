@@ -174,16 +174,14 @@ A : Absolument – définissez la propriété `Quality` sur `JpegOptions` dans `
 **Q : Où puis‑je obtenir du support pour Aspose.Note pour .NET ?**  
 A : Vous pouvez obtenir du support via le [forum](https://forum.aspose.com/c/note/28) de la communauté Aspose.Note pour .NET.
 
-## FAQ supplémentaires (Étendue)
+**Q: La conversion nécessite‑t‑elle une version sous licence de OneNote ?**  
+A: Non, l'API fonctionne de manière indépendante ; une licence pour Aspose.Note n'est requise que pour une utilisation en production.
 
-**Q : La conversion nécessite‑t‑elle une version sous licence de OneNote ?**  
-A : Non, l'API fonctionne de manière indépendante ; une licence pour Aspose.Note n'est requise que pour une utilisation en production.
+**Q: Quelle taille de carnet peut‑elle être traitée ?**  
+A: Aspose.Note gère efficacement les carnets jusqu'à **500 pages** (≈200 Mo) sans charger le fichier complet en mémoire.
 
-**Q : Quelle taille de carnet peut‑elle être traitée ?**  
-A : Aspose.Note gère efficacement les carnets jusqu'à **500 pages** (≈200 Mo) sans charger le fichier complet en mémoire.
-
-**Q : Puis‑je convertir une page OneNote directement en PNG sans formats intermédiaires ?**  
-A : Oui – spécifiez `SaveFormat.Png` dans `ImageSaveOptions` et appelez `Save` ; la conversion est effectuée en une seule étape.
+**Q: Puis‑je convertir une page OneNote directement en PNG sans formats intermédiaires ?**  
+A: Oui – spécifiez `SaveFormat.Png` dans `ImageSaveOptions` et appelez `Save` ; la conversion est effectuée en une seule étape.
 
 ## Conclusion
 

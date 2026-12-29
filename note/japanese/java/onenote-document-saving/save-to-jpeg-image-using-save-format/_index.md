@@ -131,28 +131,6 @@ oneFile.save(dataDir, SaveFormat.Jpeg);
 | **画像が空白になる** | ドキュメントにデフォルトでサポートされていないインクオブジェクトだけが含まれている | `ImageSaveOptions` を使用し、`setRenderInk(true)` を有効にしてください。 |
 | **大きなノートブックで OutOfMemoryError** | 非常に大きなページを一度にレンダリングしようとしている | ページを個別に処理するか、JVM ヒープサイズを増やします（例: `-Xmx2g`）。 |
 
-## よくある質問（原文）
-
-### Q1: Aspose.Note は複雑な OneNote ファイルを処理できますか？
-
-A1: はい、Aspose.Note は複雑な OneNote ファイルを効率的に処理できるよう設計されており、正確な変換と操作を保証します。
-
-### Q2: Aspose.Note for Java のトライアル版は利用可能ですか？
-
-A2: はい、[Aspose.Note 無料トライアル ダウンロードページ](https://releases.aspose.com/) から Aspose.Note for Java の無料トライアル版を入手できます。
-
-### Q3: Aspose.Note for Java のサポートはどこで受けられますか？
-
-A3: [Aspose.Note フォーラム](https://forum.aspose.com/c/note/28) でサポートを受けることができます。
-
-### Q4: Aspose.Note for Java の一時ライセンスを購入できますか？
-
-A4: はい、[Aspose 一時ライセンス購入ページ](https://purchase.aspose.com/temporary-license/) から一時ライセンスを購入できます。
-
-### Q5: Aspose.Note for Java の詳細なドキュメントはどこにありますか？
-
-A5: 詳細なドキュメントは [Aspose.Note Java API リファレンス](https://reference.aspose.com/note/java/) で確認できます。
-
 ## 追加 FAQ – OneNote の変換方法
 
 **Q: OneNote を他の画像形式（PNG、BMP）に変換するには？**  
@@ -163,6 +141,21 @@ A: はい、`.one` ファイルが格納されたディレクトリをループ�
 
 **Q: ノートブック全体ではなく特定のページだけを変換することは可能ですか？**  
 A: `Document` から目的の `Page` オブジェクトを取得し、`page.save(outputPath, SaveFormat.Jpeg)` を呼び出してください。
+
+**Q: Aspose.Note は複雑な OneNote ファイルを処理できますか？**  
+A: はい、Aspose.Note は複雑な OneNote ファイルを効率的に処理できるよう設計されており、正確な変換と操作を保証します。
+
+**Q: Aspose.Note for Java のトライアル版は利用可能ですか？**  
+A: はい、[Aspose.Note 無料トライアル ダウンロードページ](https://releases.aspose.com/) から Aspose.Note for Java の無料トライアル版を入手できます。
+
+**Q: Aspose.Note for Java のサポートはどこで受けられますか？**  
+A: [Aspose.Note フォーラム](https://forum.aspose.com/c/note/28) でサポートを受けることができます。
+
+**Q: Aspose.Note for Java の一時ライセンスを購入できますか？**  
+A: はい、[Aspose 一時ライセンス購入ページ](https://purchase.aspose.com/temporary-license/) から一時ライセンスを購入できます。
+
+**Q: Aspose.Note for Java の詳細なドキュメントはどこにありますか？**  
+A: 詳細なドキュメントは [Aspose.Note Java API リファレンス](https://reference.aspose.com/note/java/) で確認できます。
 
 ## 結論
 

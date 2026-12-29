@@ -100,30 +100,28 @@ if (notebook.getCount() > 0) {
 ## FAQ
 
 ### Q1: この方法で複数のノートブックを保存できますか？
-**A:** はい、各ノートブックについて手順を繰り返すことで複数のノートブックを保存できます。
+**A1:** はい、各ノートブックについて手順を繰り返すことで複数のノートブックを保存できます。
 
 ### Q2: Aspose.Note for Java はすべてのバージョンの OneNote と互換性がありますか？
-**A:** Aspose.Note for Java はさまざまなバージョンの OneNote と互換性があり、開発の柔軟性を確保します。
+**A2:** Aspose.Note for Java はさまざまなバージョンの OneNote と互換性があり、開発の柔軟性を確保します。
 
 ### Q3: この機能を既存の Java アプリケーションに統合できますか？
-**A:** もちろんです！Aspose.Note for Java はシームレスな統合機能を提供し、ノートブック管理機能で Java アプリケーションを強化できます。
+**A3:** もちろんです！Aspose.Note for Java はシームレスな統合機能を提供し、ノートブック管理機能で Java アプリケーションを強化できます。
 
 ### Q4: Aspose はトラブルシューティングや技術サポートを提供していますか？
-**A:** はい、Aspose はフォーラムを通じて専用サポートを提供しています。サポートは [here](https://forum.aspose.com/c/note/28) で確認できます。
+**A4:** はい、Aspose はフォーラムを通じて専用サポートを提供しています。サポートは [here](https://forum.aspose.com/c/note/28) で確認できます。
 
 ### Q5: Aspose.Note for Java のトライアル版は利用可能ですか？
-**A:** はい、トライアル版は [here](https://releases.aspose.com/) から入手できます。
+**A5:** はい、トライアル版は [here](https://releases.aspose.com/) から入手できます。
 
-## よくある質問
+### Q6: 大きなノートブックをメモリ不足にならずに処理するには？
+**A6:** ノートブック全体をメモリにロードせず、直接ファイルやネットワークソケットにストリームしてください。`save(OutputStream)` メソッドはインクリメンタルに書き込みます。
 
-**Q:** 大きなノートブックをメモリ不足にならずに処理するには？  
-**A:** ノートブック全体をメモリにロードせず、直接ファイルやネットワークソケットにストリームしてください。`save(OutputStream)` メソッドはインクリメンタルに書き込みます。
+### Q7: ストリームを暗号化して安全に保存できますか？
+**A7:** はい。`FileOutputStream` を `CipherOutputStream` でラップし、`notebook.save()` に渡します。
 
-**Q:** ストリームを暗号化して安全に保存できますか？  
-**A:** はい。`FileOutputStream` を `CipherOutputStream` でラップし、`notebook.save()` に渡します。
-
-**Q:** 保存したストリームをノートブックに戻すことは可能ですか？  
-**A:** `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` のように、保存したストリームからロードします。
+### Q8: 保存したストリームをノートブックに戻すことは可能ですか？
+**A8:** `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` のように、保存したストリームからロードします。
 
 ---
 

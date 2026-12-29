@@ -132,28 +132,6 @@ oneFile.save(dataDir, SaveFormat.Jpeg);
 | **Salida de imagen en blanco** | El documento contiene solo objetos de tinta no soportados por defecto | Usa `ImageSaveOptions` y habilita `setRenderInk(true)`. |
 | **OutOfMemoryError** en cuadernos grandes | Intentar renderizar una página muy grande de una sola vez | Procesa las páginas individualmente o aumenta el tamaño del heap de JVM (`-Xmx2g`). |
 
-## Preguntas frecuentes (original)
-
-### Q1: ¿Puede Aspose.Note manejar archivos OneNote complejos?
-
-A1: Sí, Aspose.Note está diseñado para manejar archivos OneNote complejos de manera eficiente, garantizando una conversión y manipulación precisas.
-
-### Q2: ¿Hay una versión de prueba disponible para Aspose.Note para Java?
-
-A2: Sí, puedes obtener una versión de prueba gratuita de Aspose.Note para Java desde la [página de descarga de prueba gratuita de Aspose.Note](https://releases.aspose.com/).
-
-### Q3: ¿Cómo puedo obtener soporte para Aspose.Note para Java?
-
-A3: Puedes obtener soporte para Aspose.Note para Java visitando el [foro de Aspose.Note](https://forum.aspose.com/c/note/28).
-
-### Q4: ¿Puedo comprar una licencia temporal para Aspose.Note para Java?
-
-A4: Sí, puedes comprar una licencia temporal en la [página de compra de licencias temporales de Aspose](https://purchase.aspose.com/temporary-license/).
-
-### Q5: ¿Dónde puedo encontrar documentación detallada para Aspose.Note para Java?
-
-A5: Puedes encontrar documentación detallada para Aspose.Note para Java en la [referencia API de Aspose.Note Java](https://reference.aspose.com/note/java/).
-
 ## FAQ adicional – cómo convertir OneNote
 
 **P: ¿Cómo convierto OneNote a otros formatos de imagen (PNG, BMP)?**  
@@ -164,6 +142,21 @@ R: Sí, recorre un directorio de archivos `.one`, carga cada uno con `new Docume
 
 **P: ¿Es posible convertir una página específica en lugar de todo el cuaderno?**  
 R: Obtén el objeto `Page` deseado del `Document` y llama a `page.save(outputPath, SaveFormat.Jpeg)`.
+
+**P: ¿Puede Aspose.Note manejar archivos OneNote complejos?**  
+R: Sí, Aspose.Note está diseñado para manejar archivos OneNote complejos de manera eficiente, garantizando una conversión y manipulación precisas.
+
+**P: ¿Hay una versión de prueba disponible para Aspose.Note para Java?**  
+R: Sí, puedes obtener una versión de prueba gratuita de Aspose.Note para Java desde la [página de descarga de prueba gratuita de Aspose.Note](https://releases.aspose.com/).
+
+**P: ¿Cómo puedo obtener soporte para Aspose.Note para Java?**  
+R: Puedes obtener soporte para Aspose.Note para Java visitando el [foro de Aspose.Note](https://forum.aspose.com/c/note/28).
+
+**P: ¿Puedo comprar una licencia temporal para Aspose.Note para Java?**  
+R: Sí, puedes comprar una licencia temporal en la [página de compra de licencias temporales de Aspose](https://purchase.aspose.com/temporary-license/).
+
+**P: ¿Dónde puedo encontrar documentación detallada para Aspose.Note para Java?**  
+R: Puedes encontrar documentación detallada para Aspose.Note para Java en la [referencia API de Aspose.Note Java](https://reference.aspose.com/note/java/).
 
 ## Conclusión
 

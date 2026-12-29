@@ -100,30 +100,28 @@ if (notebook.getCount() > 0) {
 ## FAQ's
 
 ### Q1: 可以使用此方法儲存多個筆記本嗎？
-**A:** 可以，您只需對每個筆記本重複相同的流程即可。
+**A1:** 可以，您只需對每個筆記本重複相同的流程即可。
 
 ### Q2: Aspose.Note for Java 是否相容所有版本的 OneNote？
-**A:** Aspose.Note for Java 相容多種 OneNote 版本，確保在開發時具備彈性。
+**A2:** Aspose.Note for Java 相容多種 OneNote 版本，確保在開發時具備彈性。
 
 ### Q3: 我可以將此功能整合到現有的 Java 應用程式中嗎？
-**A:** 當然可以！Aspose.Note for Java 提供無縫整合能力，讓您輕鬆為 Java 應用程式加入筆記本管理功能。
+**A3:** 當然可以！Aspose.Note for Java 提供無縫整合能力，讓您輕鬆為 Java 應用程式加入筆記本管理功能。
 
 ### Q4: Aspose 是否提供故障排除與技術支援？
-**A:** 有，Aspose 透過其論壇提供專屬支援。您可在[此處](https://forum.aspose.com/c/note/28)取得協助。
+**A4:** 有，Aspose 透過其論壇提供專屬支援。您可在[此處](https://forum.aspose.com/c/note/28)取得協助。
 
 ### Q5: 是否有 Aspose.Note for Java 的試用版可供下載？
-**A:** 有，您可在[此處](https://releases.aspose.com/)取得試用版。
+**A5:** 有，您可在[此處](https://releases.aspose.com/)取得試用版。
 
-## Frequently Asked Questions
+### Q6: 如何在不耗盡記憶體的情況下處理大型筆記本？
+**A6:** 直接將筆記本串流至檔案或網路 socket，而非一次載入全部內容。`save(OutputStream)` 方法會逐步寫入。
 
-**Q: 如何在不耗盡記憶體的情況下處理大型筆記本？**  
-A: 直接將筆記本串流至檔案或網路 socket，而非一次載入全部內容。`save(OutputStream)` 方法會逐步寫入。
+### Q7: 我可以加密串流以確保儲存安全嗎？
+**A7:** 可以。將 `FileOutputStream` 包裝在 `CipherOutputStream` 中，再傳給 `notebook.save()`。
 
-**Q: 我可以加密串流以確保儲存安全嗎？**  
-A: 可以。將 `FileOutputStream` 包裝在 `CipherOutputStream` 中，再傳給 `notebook.save()`。
-
-**Q: 是否能將已儲存的串流再轉回筆記本？**  
-A: 可以使用 `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` 從已儲存的串流載入。
+### Q8: 是否能將已儲存的串流再轉回筆記本？
+**A8:** 可以使用 `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` 從已儲存的串流載入。
 
 ---
 

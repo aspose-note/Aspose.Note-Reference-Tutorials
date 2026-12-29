@@ -125,15 +125,14 @@ A4: Puoi acquistare una licenza dalla [Aspose purchase page](https://purchase.as
 ### Q5: Ho bisogno di una licenza temporanea per scopi di valutazione?
 A5: Sì, puoi ottenere una licenza temporanea dalla [temporary license request page](https://purchase.aspose.com/temporary-license/).
 
-## Domande frequenti
-**Q: Posso trasmettere il PDF direttamente a una risposta HTTP?**  
-A: Sì—recupera l'array di byte con `dstStream.toByteArray()` e scrivilo nello `OutputStream` del servlet con l'intestazione `Content-Type: application/pdf`.
+### Q6: Posso trasmettere il PDF direttamente a una risposta HTTP?
+A6: Sì—recupera l'array di byte con `dstStream.toByteArray()` e scrivilo nello `OutputStream` del servlet con l'intestazione `Content-Type: application/pdf`.
 
-**Q: È possibile criptare il PDF esportato?**  
-A: Aspose.Note non fornisce la crittografia integrata, ma puoi post‑processare l'array di byte con Aspose.PDF o un'altra libreria per applicare la protezione con password.
+### Q7: È possibile criptare il PDF esportato?
+A7: Aspose.Note non fornisce la crittografia integrata, ma puoi post‑processare l'array di byte con Aspose.PDF o un'altra libreria per applicare la protezione con password.
 
-**Q: La libreria supporta la conversione di file OneNote protetti da password?**  
-A: Sì—usa il costruttore `Document` che accetta un parametro password per aprire i file protetti prima dell'esportazione.
+### Q8: La libreria supporta la conversione di file OneNote protetti da password?
+A8: Sì—usa il costruttore `Document` che accetta un parametro password per aprire i file protetti prima dell'esportazione.
 
 ## Conclusione
 Ora disponi di un metodo completo e pronto per la produzione per **convertire file .one in pdf** e salvare il PDF su uno stream usando Aspose.Note per Java. Seguendo questi passaggi puoi integrare senza problemi la conversione da OneNote a PDF nei servizi web, micro‑servizi, o qualsiasi backend Java che richieda la generazione di documenti al volo senza file intermedi.

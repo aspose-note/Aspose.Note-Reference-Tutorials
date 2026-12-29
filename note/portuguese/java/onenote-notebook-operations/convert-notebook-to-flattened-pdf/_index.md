@@ -105,22 +105,20 @@ A4: Sim, você pode acessar uma avaliação gratuita do Aspose.Note for Java em 
 ### Q5: Onde posso encontrar suporte para Aspose.Note for Java?
 A5: Você pode encontrar suporte e assistência para Aspose.Note for Java no [Aspose.Note forum](https://forum.aspose.com/c/note/28).
 
-## Perguntas Frequentes
+### Q6: Como achatar um PDF mantendo a qualidade da imagem?
+A6: A classe `NotebookPdfSaveOptions` mantém a resolução original da imagem; basta garantir que você não reduza a escala das imagens antes de salvar.
 
-**Q: Como achatar um PDF mantendo a qualidade da imagem?**  
-A: A classe `NotebookPdfSaveOptions` mantém a resolução original da imagem; basta garantir que você não reduza a escala das imagens antes de salvar.
+### Q7: Posso adicionar uma senha ao PDF achado?
+A7: Sim, defina a propriedade `setPassword` em `NotebookPdfSaveOptions` antes de chamar `save`.
 
-**Q: Posso adicionar uma senha ao PDF achado?**  
-A: Sim, defina a propriedade `setPassword` em `NotebookPdfSaveOptions` antes de chamar `save`.
+### Q8: É possível incorporar metadados personalizados no PDF?
+A8: Use o método `setMetadata` em `NotebookPdfSaveOptions` para adicionar título, autor e outros campos de metadados do PDF.
 
-**Q: É possível incorporar metadados personalizados no PDF?**  
-A: Use o método `setMetadata` em `NotebookPdfSaveOptions` para adicionar título, autor e outros campos de metadados do PDF.
+### Q9: As anotações permanecerão visíveis após o achamento?
+A9: As anotações se tornam parte dos gráficos da página, permanecendo visíveis, mas não mais editáveis.
 
-**Q: As anotações permanecerão visíveis após o achamento?**  
-A: As anotações se tornam parte dos gráficos da página, permanecendo visíveis, mas não mais editáveis.
-
-**Q: O achamento afeta o tamanho do arquivo?**  
-A: Normalmente, achatar reduz o tamanho do arquivo porque objetos interativos são removidos, embora imagens grandes incorporadas possam manter o tamanho elevado.
+### Q10: O achamento afeta o tamanho do arquivo?
+A10: Normalmente, achatar reduz o tamanho do arquivo porque objetos interativos são removidos, embora imagens grandes incorporadas possam manter o tamanho elevado.
 
 ---
 

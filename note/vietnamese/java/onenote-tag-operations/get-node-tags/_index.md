@@ -164,21 +164,20 @@ Khám phá tài liệu chi tiết tại [tài liệu API Aspose.Note Java](https
 ### Làm sao tôi có thể nhận hỗ trợ cho bất kỳ vấn đề hoặc câu hỏi nào?
 Truy cập diễn đàn hỗ trợ [diễn đàn hỗ trợ Aspose.Note](https://forum.aspose.com/c/note/28) để nhận trợ giúp từ cộng đồng Aspose.
 
-## Các câu hỏi thường gặp
-**Q:** *Tôi có thể trích xuất thẻ từ các tệp OneNote được bảo mật bằng mật khẩu không?*  
-**A:** Có, cung cấp mật khẩu khi khởi tạo đối tượng `Document`.
+### *Tôi có thể trích xuất thẻ từ các tệp OneNote được bảo mật bằng mật khẩu không?*
+Có, cung cấp mật khẩu khi khởi tạo đối tượng `Document`.
 
-**Q:** *Tôi có cần gọi phương thức lưu sau khi chỉnh sửa thẻ không?*  
-**A:** Chắc chắn. Sử dụng `doc.save("UpdatedSample.one");` để lưu các thay đổi.
+### *Tôi có cần gọi phương thức lưu sau khi chỉnh sửa thẻ không?*
+Chắc chắn. Sử dụng `doc.save("UpdatedSample.one");` để lưu các thay đổi.
 
-**Q:** *Có thể lọc thẻ theo trạng thái không?*  
-**A:** Bạn có thể kiểm tra `noteTag.getStatus()` trong vòng lặp và chỉ xử lý các trạng thái mong muốn.
+### *Có thể lọc thẻ theo trạng thái không?*
+Bạn có thể kiểm tra `noteTag.getStatus()` trong vòng lặp và chỉ xử lý các trạng thái mong muốn.
 
-**Q:** *Điều gì xảy ra nếu một nút RichText không có thẻ?*  
-**A:** `richText.getTags()` trả về một tập hợp rỗng; vòng lặp sẽ bỏ qua nó.
+### *Điều gì xảy ra nếu một nút RichText không có thẻ?*
+`richText.getTags()` trả về một tập hợp rỗng; vòng lặp sẽ bỏ qua nó.
 
-**Q:** *Tôi có thể xử lý hàng loạt nhiều tệp OneNote không?*  
-**A:** Đặt logic trên trong một quy trình lặp qua các tệp và xử lý từng tài liệu một cách tuần tự.
+### *Tôi có thể xử lý hàng loạt nhiều tệp OneNote không?*
+Đặt logic trên trong một quy trình lặp qua các tệp và xử lý từng tài liệu một cách tuần tự.
 
 ---
 

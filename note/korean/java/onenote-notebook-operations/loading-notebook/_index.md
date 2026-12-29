@@ -150,28 +150,6 @@ for (INotebookChildNode notebookChildNode : notebook) {
 - **성능:** 500 페이지 이상 노트북의 경우, 백그라운드 스레드에서 자식 노드를 처리하거나 페이지네이션을 사용해 UI가 응답하도록 유지하십시오.  
 - **메모리 사용량:** Aspose.Note는 데이터를 스트리밍하고 전체 파일을 메모리에 로드하지 않으므로 **2 GB**까지의 노트북을 OutOfMemory 오류 없이 작업할 수 있습니다.
 
-## 자주 묻는 질문 (기존)
-
-### Q1: Aspose.Note for Java가 모든 버전의 OneNote와 호환됩니까?
-
-A1: Aspose.Note for Java는 OneNote 2010, 2013, 2016 및 2019를 지원하며, 전 세계 활성 설치의 **95 %** 이상을 커버합니다.
-
-### Q2: Aspose.Note for Java를 사용해 OneNote 문서의 내용을 조작할 수 있나요?
-
-A2: 예, Aspose.Note for Java를 사용해 OneNote 문서를 생성, 수정 및 내용을 추출할 수 있습니다.
-
-### Q3: Aspose.Note for Java는 상업적 사용에 라이선스가 필요합니까?
-
-A3: 예, 프로덕션에서는 상업용 라이선스가 필요합니다. 평가용 무료 체험판을 사용할 수 있습니다.
-
-### Q4: Aspose.Note for Java에 대한 기술 지원이 제공됩니까?
-
-A4: 예, Aspose.Note 포럼 **[here](https://forum.aspose.com/c/note/28)**에서 기술 지원을 받을 수 있습니다.
-
-### Q5: 테스트 용도로 임시 라이선스를 받을 수 있나요?
-
-A5: 예, 임시 라이선스를 **[here](https://purchase.aspose.com/temporary-license/)**에서 요청할 수 있습니다.
-
 ## 추가 FAQ
 
 **Q: 새 OneNote 문서를 처음부터 어떻게 만들나요?**  
@@ -182,6 +160,21 @@ A: 예—Aspose.Note는 원활한 변환을 위해 `document.save("output.pdf")`
 
 **Q: OneNote 페이지에서 임베디드 이미지를 읽을 수 있나요?**  
 A: 물론입니다. `Document`를 로드한 후, 그 `Page` 객체들을 반복하면서 `getImages()` 메서드를 통해 `Image` 리소스를 추출합니다.
+
+**Q: Aspose.Note for Java가 모든 버전의 OneNote와 호환됩니까?**  
+A: Aspose.Note for Java는 OneNote 2010, 2013, 2016 및 2019를 지원하며, 전 세계 활성 설치의 **95 %** 이상을 커버합니다.
+
+**Q: Aspose.Note for Java를 사용해 OneNote 문서의 내용을 조작할 수 있나요?**  
+A: 예, Aspose.Note for Java를 사용해 OneNote 문서를 생성, 수정 및 내용을 추출할 수 있습니다.
+
+**Q: Aspose.Note for Java는 상업적 사용에 라이선스가 필요합니까?**  
+A: 예, 프로덕션에서는 상업용 라이선스가 필요합니다. 평가용 무료 체험판을 사용할 수 있습니다.
+
+**Q: Aspose.Note for Java에 대한 기술 지원이 제공됩니까?**  
+A: 예, Aspose.Note 포럼 **[here](https://forum.aspose.com/c/note/28)**에서 기술 지원을 받을 수 있습니다.
+
+**Q: 테스트 용도로 임시 라이선스를 받을 수 있나요?**  
+A: 예, 임시 라이선스를 **[here](https://purchase.aspose.com/temporary-license/)**에서 요청할 수 있습니다.
 
 ## 결론
 

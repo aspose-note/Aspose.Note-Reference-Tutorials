@@ -114,22 +114,20 @@ Truy cập [Aspose.Note forum](https://forum.aspose.com/c/note/28) để nhận 
 ### Có giấy phép tạm thời cho Aspose.Note cho Java không?
 Có, bạn có thể nhận giấy phép tạm thời cho mục đích thử nghiệm [here](https://purchase.aspose.com/temporary-license/).
 
-## FAQ
+### Làm sao để tôi chuyển đổi OneNote sang văn bản mà không mất các dấu bullet?
+Sử dụng các đối tượng `RichText`; chúng giữ lại thông tin đoạn văn và danh sách, bạn có thể định dạng khi xây dựng chuỗi cuối cùng.
 
-**Q: Làm sao để tôi chuyển đổi OneNote sang văn bản mà không mất các dấu bullet?**  
-A: Sử dụng các đối tượng `RichText`; chúng giữ lại thông tin đoạn văn và danh sách, bạn có thể định dạng khi xây dựng chuỗi cuối cùng.
+### Bạn có thể đọc các trang OneNote một cách bất đồng bộ không?
+Có—đặt vòng lặp trích xuất trong một `CompletableFuture` hoặc sử dụng thread pool để xử lý các trang song song.
 
-**Q: Bạn có thể đọc các trang OneNote một cách bất đồng bộ không?**  
-A: Có—đặt vòng lặp trích xuất trong một `CompletableFuture` hoặc sử dụng thread pool để xử lý các trang song song.
+### Aspose.Note có xử lý các tệp OneNote được bảo vệ bằng mật khẩu không?
+Hiện tại, các tệp OneNote không hỗ trợ bảo vệ bằng mật khẩu, vì vậy không cần xử lý thêm.
 
-**Q: Aspose.Note có xử lý các tệp OneNote được bảo vệ bằng mật khẩu không?**  
-A: Hiện tại, các tệp OneNote không hỗ trợ bảo vệ bằng mật khẩu, vì vậy không cần xử lý thêm.
+### Cách tốt nhất để lưu trữ văn bản đã trích xuất là gì?
+Đối với tài liệu lớn, hãy cân nhắc stream đầu ra ra tệp hoặc cơ sở dữ liệu thay vì giữ mọi thứ trong bộ nhớ.
 
-**Q: Cách tốt nhất để lưu trữ văn bản đã trích xuất là gì?**  
-A: Đối với tài liệu lớn, hãy cân nhắc stream đầu ra ra tệp hoặc cơ sở dữ liệu thay vì giữ mọi thứ trong bộ nhớ.
-
-**Q: Có cách nào để chỉ trích xuất các phần cụ thể của một trang không?**  
-A: Bạn có thể lọc các node `RichText` theo kiểu hoặc cấu trúc bằng phương thức `getStyle()` trước khi nối.
+### Có cách nào để chỉ trích xuất các phần cụ thể của một trang không?
+Bạn có thể lọc các node `RichText` theo kiểu hoặc cấu trúc bằng phương thức `getStyle()` trước khi nối.
 
 ## Kết luận
 Bằng cách làm theo hướng dẫn này, bạn hiện đã biết cách **convert OneNote to text**, **load OneNote document**, **get OneNote pages**, và **extract rich text** bằng Aspose.Note cho Java. Tích hợp các đoạn mã này vào dự án của bạn để kích hoạt khả năng xử lý ghi chú mạnh mẽ, cải thiện khả năng tìm kiếm, và đơn giản hoá việc di chuyển nội dung.

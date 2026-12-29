@@ -174,8 +174,6 @@ A: Absolutely – set the `Quality` property on `JpegOptions` within `ImageSaveO
 **Q: Hol kaphatok támogatást az Aspose.Note for .NET-hez?**  
 A: You can get support from the Aspose.Note for .NET community [fórum](https://forum.aspose.com/c/note/28).
 
-## Kiegészítő GYIK (Bővített)
-
 **Q: A konvertáláshoz licencelt OneNote verzió szükséges?**  
 A: No, the API works independently; a license for Aspose.Note is only needed for production use.
 

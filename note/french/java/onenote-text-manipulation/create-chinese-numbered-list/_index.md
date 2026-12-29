@@ -174,22 +174,20 @@ Référez‑vous à la documentation [here](https://reference.aspose.com/note/ja
 ### How can I get support for Aspose.Note?
 Visitez le forum d’assistance [here](https://forum.aspose.com/c/note/28) pour toute aide ou question.
 
-## Additional FAQ (AI‑Optimized)
+### Puis‑je utiliser ce code pour ajouter la numérotation d’autres langues ?
+Oui, remplacez `NumberFormat.ChineseCounting` par la valeur d’énumération `NumberFormat` appropriée (par ex., `NumberFormat.RomanUpper`).
 
-**Q : Puis‑je utiliser ce code pour ajouter la numérotation d’autres langues ?**  
-**R :** Oui, remplacez `NumberFormat.ChineseCounting` par la valeur d’énumération `NumberFormat` appropriée (par ex., `NumberFormat.RomanUpper`).
+### Le PDF conserve‑t‑il la hiérarchie de la structure ?
+Le PDF exporté préserve la hiérarchie visuelle, mais la navigation interactive de la structure n’est pas disponible dans les PDF statiques.
 
-**Q : Le PDF conserve‑t‑il la hiérarchie de la structure ?**  
-**R :** Le PDF exporté préserve la hiérarchie visuelle, mais la navigation interactive de la structure n’est pas disponible dans les PDF statiques.
+### Comment changer le style de puce au lieu des nombres ?
+Utilisez `NumberList` avec une chaîne de format personnalisée comme `"• "` et définissez `NumberFormat.None`.
 
-**Q : Comment changer le style de puce au lieu des nombres ?**  
-**R :** Utilisez `NumberList` avec une chaîne de format personnalisée comme `"• "` et définissez `NumberFormat.None`.
+### Est‑il possible d’ajouter des images sur la même page ?
+Oui, vous pouvez insérer des objets `Image` dans la page avant de l’enregistrer en PDF.
 
-**Q : Est‑il possible d’ajouter des images sur la même page ?**  
-**R :** Oui, vous pouvez insérer des objets `Image` dans la page avant de l’enregistrer en PDF.
-
-**Q : Quelle version d’Aspose.Note est requise ?**  
-**R :** La dernière version stable (en 2026) prend en charge toutes les fonctionnalités démontrées ici.
+### Quelle version d’Aspose.Note est requise ?
+La dernière version stable (en 2026) prend en charge toutes les fonctionnalités démontrées ici.
 
 ---
 

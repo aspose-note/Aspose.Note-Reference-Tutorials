@@ -101,30 +101,28 @@ O stream que você gera pode ser alimentado diretamente em outros produtos Aspos
 ## Perguntas Frequentes
 
 ### Q1: Posso salvar vários cadernos usando este método?
-**A:** Sim, você pode salvar vários cadernos repetindo o processo para cada um deles.
+**A1:** Sim, você pode salvar vários cadernos repetindo o processo para cada um deles.
 
 ### Q2: O Aspose.Note para Java é compatível com todas as versões do OneNote?
-**A:** O Aspose.Note para Java é compatível com várias versões do OneNote, garantindo flexibilidade no seu desenvolvimento.
+**A2:** O Aspose.Note para Java é compatível com várias versões do OneNote, garantindo flexibilidade no seu desenvolvimento.
 
 ### Q3: Posso integrar esta funcionalidade ao meu aplicativo Java existente?
-**A:** Absolutamente! O Aspose.Note para Java oferece integração perfeita, permitindo que você enriqueça suas aplicações Java com recursos de gerenciamento de cadernos.
+**A3:** Absolutamente! O Aspose.Note para Java oferece integração perfeita, permitindo que você enriqueça suas aplicações Java com recursos de gerenciamento de cadernos.
 
 ### Q4: A Aspose oferece suporte para solução de problemas e assistência técnica?
-**A:** Sim, a Aspose disponibiliza suporte dedicado através do seu fórum. Você pode encontrar ajuda [aqui](https://forum.aspose.com/c/note/28).
+**A4:** Sim, a Aspose disponibiliza suporte dedicado através do seu fórum. Você pode encontrar ajuda [aqui](https://forum.aspose.com/c/note/28).
 
 ### Q5: Existe uma versão de avaliação disponível para o Aspose.Note para Java?
-**A:** Sim, você pode acessar a versão de avaliação [aqui](https://releases.aspose.com/).
+**A5:** Sim, você pode acessar a versão de avaliação [aqui](https://releases.aspose.com/).
 
-## Perguntas Frequentes
+### Q6: Como lidar com cadernos grandes sem esgotar a memória?
+**A6:** Transmita o caderno diretamente para um arquivo ou socket de rede em vez de carregar todo o conteúdo na memória. O método `save(OutputStream)` grava de forma incremental.
 
-**Q: Como lidar com cadernos grandes sem esgotar a memória?**  
-A: Transmita o caderno diretamente para um arquivo ou socket de rede em vez de carregar todo o conteúdo na memória. O método `save(OutputStream)` grava de forma incremental.
+### Q7: Posso criptografar o stream para armazenamento seguro?
+**A7:** Sim. Envolva o `FileOutputStream` em um `CipherOutputStream` e então passe-o para `notebook.save()`.
 
-**Q: Posso criptografar o stream para armazenamento seguro?**  
-A: Sim. Envolva o `FileOutputStream` em um `CipherOutputStream` e então passe-o para `notebook.save()`.
-
-**Q: É possível converter o stream salvo de volta em um caderno?**  
-A: Use `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` para carregar a partir do stream salvo.
+### Q8: É possível converter o stream salvo de volta em um caderno?
+**A8:** Use `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` para carregar a partir do stream salvo.
 
 ---
 

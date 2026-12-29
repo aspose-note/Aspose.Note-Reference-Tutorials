@@ -109,22 +109,20 @@ Evet, ücretsiz deneme sürümüne [buradan](https://releases.aspose.com/) ulaş
 ### Aspose.Note for Java için destek nasıl alınır?
 Topluluk desteği için [Aspose.Note forumunu](https://forum.aspose.com/c/note/28) ziyaret edin veya premium destek seçeneklerini [buradan](https://purchase.aspose.com/temporary-license/) inceleyin.
 
-## Ek Sık Sorulan Sorular
+### Karanlık tema PDF’de aranabilir metni nasıl etkiler?
+Metin, karakterler değişmediği için aranabilir kalır; yalnızca görsel renk değiştirilir.
 
-**S: Karanlık tema PDF’de aranabilir metni nasıl etkiler?**  
-C: Metin, karakterler değişmediği için aranabilir kalır; yalnızca görsel renk değiştirilir.
+### Bu dönüşümü birden fazla dosya için otomatikleştirebilir miyim?
+Kesinlikle. Gösterilen kodu bir döngü içinde `.one` dosyalarının bulunduğu dizini gezerek her birini karanlık temalı PDF olarak kaydedebilirsiniz.
 
-**S: Bu dönüşümü birden fazla dosya için otomatikleştirebilir miyim?**  
-C: Kesinlikle. Gösterilen kodu bir döngü içinde `.one` dosyalarının bulunduğu dizini gezerek her birini karanlık temalı PDF olarak kaydedebilirsiniz.
+### Bazı bölümler ışık arka planlı kalabilir mi?
+Evet. Sayfa veya bölüm başlıklarını kontrol eden bir koşul ekleyerek `setBackgroundColor(Color.BLACK)` çağrısını ışık arka planı istediğiniz bölümler için atlayabilirsiniz.
 
-**S: Bazı bölümler ışık arka planlı kalabilir mi?**  
-C: Evet. Sayfa veya bölüm başlıklarını kontrol eden bir koşul ekleyerek `setBackgroundColor(Color.BLACK)` çağrısını ışık arka planı istediğiniz bölümler için atlayabilirsiniz.
+### Bu yaklaşım macOS/Linux ortamlarında çalışır mı?
+Aspose.Note Java API platform bağımsızdır; uyumlu bir JDK yüklü olduğu sürece aynı kod herhangi bir işletim sisteminde çalışır.
 
-**S: Bu yaklaşım macOS/Linux ortamlarında çalışır mı?**  
-C: Aspose.Note Java API platform bağımsızdır; uyumlu bir JDK yüklü olduğu sürece aynı kod herhangi bir işletim sisteminde çalışır.
-
-**S: Oluşturulan PDF orijinal OneNote hiyerarşisini (bölümler, sayfalar) korur mu?**  
-C: Dönüşüm sayfa sırasını ve temel biçimlendirmeyi korur, ancak mürekkep notları gibi karmaşık OneNote özellikleri düzleştirilebilir.
+### Oluşturulan PDF orijinal OneNote hiyerarşisini (bölümler, sayfalar) korur mu?
+Dönüşüm sayfa sırasını ve temel biçimlendirmeyi korur, ancak mürekkep notları gibi karmaşık OneNote özellikleri düzleştirilebilir.
 
 ## Sonuç
 Bu adım‑adım kılavuzu izleyerek **OneNote’u PDF’ye** profesyonel bir karanlık temayla dönüştürebilir, metin rengini değiştirebilir ve sayfa arka planını kontrol edebilirsiniz – hepsi Aspose.Note for Java ile. Bu teknik, görsel çekiciliği artırmakla kalmaz, aynı zamanda notlarınızı güvenli ve paylaşılabilir bir biçimde dağıtmak için hazırlar.

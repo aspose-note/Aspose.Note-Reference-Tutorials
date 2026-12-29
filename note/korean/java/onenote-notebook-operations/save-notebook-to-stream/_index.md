@@ -100,30 +100,28 @@ if (notebook.getCount() > 0) {
 ## FAQ
 
 ### Q1: 이 방법으로 여러 노트북을 저장할 수 있나요?
-**A:** 예, 각 노트북에 대해 프로세스를 반복하면 여러 노트북을 저장할 수 있습니다.
+**A1:** 예, 각 노트북에 대해 프로세스를 반복하면 여러 노트북을 저장할 수 있습니다.
 
 ### Q2: Aspose.Note for Java가 모든 버전의 OneNote와 호환되나요?
-**A:** Aspose.Note for Java는 다양한 OneNote 버전과 호환되어 개발에 유연성을 제공합니다.
+**A2:** Aspose.Note for Java는 다양한 OneNote 버전과 호환되어 개발에 유연성을 제공합니다.
 
 ### Q3: 이 기능을 기존 Java 애플리케이션에 통합할 수 있나요?
-**A:** 물론입니다! Aspose.Note for Java는 원활한 통합 기능을 제공하여 노트북 관리 기능을 Java 애플리케이션에 추가할 수 있습니다.
+**A3:** 물론입니다! Aspose.Note for Java는 원활한 통합 기능을 제공하여 노트북 관리 기능을 Java 애플리케이션에 추가할 수 있습니다.
 
 ### Q4: Aspose에서 문제 해결 및 기술 지원을 제공하나요?
-**A:** 예, Aspose는 포럼을 통해 전용 지원을 제공합니다. 지원은 [here](https://forum.aspose.com/c/note/28)에서 확인할 수 있습니다.
+**A4:** 예, Aspose는 포럼을 통해 전용 지원을 제공합니다. 지원은 [here](https://forum.aspose.com/c/note/28)에서 확인할 수 있습니다.
 
 ### Q5: Aspose.Note for Java의 체험판이 있나요?
-**A:** 예, 체험판은 [here](https://releases.aspose.com/)에서 이용할 수 있습니다.
+**A5:** 예, 체험판은 [here](https://releases.aspose.com/)에서 이용할 수 있습니다.
 
-## 자주 묻는 질문
+### Q6: 메모리를 소모하지 않고 큰 노트북을 처리하려면 어떻게 해야 하나요?
+**A6:** 전체 내용을 메모리에 로드하지 말고 노트북을 파일이나 네트워크 소켓으로 직접 스트리밍하십시오. `save(OutputStream)` 메서드는 점진적으로 기록합니다.
 
-**Q:** 메모리를 소모하지 않고 큰 노트북을 처리하려면 어떻게 해야 하나요?  
-**A:** 전체 내용을 메모리에 로드하지 말고 노트북을 파일이나 네트워크 소켓으로 직접 스트리밍하십시오. `save(OutputStream)` 메서드는 점진적으로 기록합니다.
+### Q7: 안전한 저장을 위해 스트림을 암호화할 수 있나요?
+**A7:** 예. `FileOutputStream`을 `CipherOutputStream`으로 감싸고 이를 `notebook.save()`에 전달하면 됩니다.
 
-**Q:** 안전한 저장을 위해 스트림을 암호화할 수 있나요?  
-**A:** 예. `FileOutputStream`을 `CipherOutputStream`으로 감싸고 이를 `notebook.save()`에 전달하면 됩니다.
-
-**Q:** 저장된 스트림을 다시 노트북으로 변환할 수 있나요?  
-**A:** `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));`와 같이 저장된 스트림에서 로드하십시오.
+### Q8: 저장된 스트림을 다시 노트북으로 변환할 수 있나요?
+**A8:** `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));`와 같이 저장된 스트림에서 로드하십시오.
 
 ---
 

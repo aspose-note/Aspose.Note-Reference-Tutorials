@@ -102,30 +102,28 @@ The stream you generate can be fed directly into other Aspose products (e.g., As
 ## FAQ
 
 ### Q1: Kann ich mehrere Notizbücher mit dieser Methode speichern?
-**A:** Ja, Sie können mehrere Notizbücher speichern, indem Sie den Vorgang für jedes Notizbuch wiederholen.
+**A1:** Ja, Sie können mehrere Notizbücher speichern, indem Sie den Vorgang für jedes Notizbuch wiederholen.
 
 ### Q2: Ist Aspose.Note für Java mit allen Versionen von OneNote kompatibel?
-**A:** Aspose.Note für Java ist mit verschiedenen OneNote-Versionen kompatibel und bietet somit Flexibilität in Ihrer Entwicklung.
+**A2:** Aspose.Note für Java ist mit verschiedenen OneNote-Versionen kompatibel und bietet somit Flexibilität in Ihrer Entwicklung.
 
 ### Q3: Kann ich diese Funktionalität in meine bestehende Java-Anwendung integrieren?
-**A:** Absolut! Aspose.Note für Java bietet nahtlose Integrationsmöglichkeiten, sodass Sie Ihre Java-Anwendungen mit Notizbuchverwaltungsfunktionen erweitern können.
+**A3:** Absolut! Aspose.Note für Java bietet nahtlose Integrationsmöglichkeiten, sodass Sie Ihre Java-Anwendungen mit Notizbuchverwaltungsfunktionen erweitern können.
 
 ### Q4: Bietet Aspose Unterstützung bei Fehlersuche und technischer Hilfe?
-**A:** Ja, Aspose bietet über sein Forum dedizierten Support an. Sie finden Hilfe [hier](https://forum.aspose.com/c/note/28).
+**A4:** Ja, Aspose bietet über sein Forum dedizierten Support an. Sie finden Hilfe [hier](https://forum.aspose.com/c/note/28).
 
 ### Q5: Gibt es eine Testversion von Aspose.Note für Java?
-**A:** Ja, Sie können die Testversion [hier](https://releases.aspose.com/) abrufen.
+**A5:** Ja, Sie können die Testversion [hier](https://releases.aspose.com/) abrufen.
 
-## Häufig gestellte Fragen
+### Q6: Wie gehe ich mit großen Notizbüchern um, ohne den Speicher zu erschöpfen?
+**A6:** Streamen Sie das Notizbuch direkt in eine Datei oder einen Netzwerksocket, anstatt den gesamten Inhalt in den Speicher zu laden. Die Methode `save(OutputStream)` schreibt inkrementell.
 
-**Q:** Wie gehe ich mit großen Notizbüchern um, ohne den Speicher zu erschöpfen?  
-**A:** Streamen Sie das Notizbuch direkt in eine Datei oder einen Netzwerksocket, anstatt den gesamten Inhalt in den Speicher zu laden. Die Methode `save(OutputStream)` schreibt inkrementell.
+### Q7: Kann ich den Stream für sichere Speicherung verschlüsseln?
+**A7:** Ja. Wickeln Sie den `FileOutputStream` in einen `CipherOutputStream` und übergeben ihn anschließend an `notebook.save()`.
 
-**Q:** Kann ich den Stream für sichere Speicherung verschlüsseln?  
-**A:** Ja. Wickeln Sie den `FileOutputStream` in einen `CipherOutputStream` und übergeben ihn anschließend an `notebook.save()`.
-
-**Q:** Ist es möglich, den gespeicherten Stream zurück in ein Notizbuch zu konvertieren?  
-**A:** Verwenden Sie `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));`, um aus dem gespeicherten Stream zu laden.
+### Q8: Ist es möglich, den gespeicherten Stream zurück in ein Notizbuch zu konvertieren?
+**A8:** Verwenden Sie `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));`, um aus dem gespeicherten Stream zu laden.
 
 ---
 

@@ -200,8 +200,6 @@ A: Não. Aspose.Note é uma biblioteca Java pura e funciona em qualquer SO que s
 **Q: Onde posso encontrar a versão mais recente do Aspose.Note para Java?**  
 A: Visite o site oficial da Aspose ou o Maven Central Repository para a versão mais recente.
 
-## FAQ – consultas rápidas adicionais
-
 **Q: Como posso definir a resolução de imagem ao salvar páginas OneNote?**  
 A: Use `ImageSaveOptions.setResolution(int dpi)` antes de chamar `document.save(...)`. Isso permite controlar o DPI de saída para formatos de imagem.
 

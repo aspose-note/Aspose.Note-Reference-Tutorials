@@ -106,22 +106,20 @@ A4: Có, bạn có thể truy cập bản dùng thử miễn phí của Aspose.N
 ### Q5: Tôi có thể tìm hỗ trợ cho Aspose.Note cho Java ở đâu?
 A5: Bạn có thể tìm hỗ trợ và trợ giúp cho Aspose.Note cho Java trên [Aspose.Note forum](https://forum.aspose.com/c/note/28).
 
-## Frequently Asked Questions
+### Q6: Làm thế nào để làm phẳng PDF trong khi giữ nguyên chất lượng hình ảnh?
+A6: Lớp `NotebookPdfSaveOptions` giữ nguyên độ phân giải hình ảnh gốc; chỉ cần đảm bảo bạn không giảm kích thước hình ảnh trước khi lưu.
 
-**Q: Làm thế nào để làm phẳng PDF trong khi giữ nguyên chất lượng hình ảnh?**  
-A: Lớp `NotebookPdfSaveOptions` giữ nguyên độ phân giải hình ảnh gốc; chỉ cần đảm bảo bạn không giảm kích thước hình ảnh trước khi lưu.
+### Q7: Tôi có thể thêm mật khẩu cho PDF đã làm phẳng không?
+A7: Có, đặt thuộc tính `setPassword` trên `NotebookPdfSaveOptions` trước khi gọi `save`.
 
-**Q: Tôi có thể thêm mật khẩu cho PDF đã làm phẳng không?**  
-A: Có, đặt thuộc tính `setPassword` trên `NotebookPdfSaveOptions` trước khi gọi `save`.
+### Q8: Có thể nhúng siêu dữ liệu tùy chỉnh vào PDF không?
+A8: Sử dụng phương thức `setMetadata` trên `NotebookPdfSaveOptions` để thêm tiêu đề, tác giả và các trường siêu dữ liệu PDF khác.
 
-**Q: Có thể nhúng siêu dữ liệu tùy chỉnh vào PDF không?**  
-A: Sử dụng phương thức `setMetadata` trên `NotebookPdfSaveOptions` để thêm tiêu đề, tác giả và các trường siêu dữ liệu PDF khác.
+### Q9: Các chú thích sẽ vẫn hiển thị sau khi làm phẳng không?
+A9: Các chú thích trở thành một phần của đồ họa trang, vì vậy chúng vẫn hiển thị nhưng không còn có thể chỉnh sửa được.
 
-**Q: Các chú thích sẽ vẫn hiển thị sau khi làm phẳng không?**  
-A: Các chú thích trở thành một phần của đồ họa trang, vì vậy chúng vẫn hiển thị nhưng không còn có thể chỉnh sửa được.
-
-**Q: Làm phẳng có ảnh hưởng đến kích thước tệp không?**  
-A: Thông thường, làm phẳng giảm kích thước tệp vì các đối tượng tương tác bị loại bỏ, nhưng các hình ảnh nhúng lớn có thể giữ kích thước cao.
+### Q10: Làm phẳng có ảnh hưởng đến kích thước tệp không?
+A10: Thông thường, làm phẳng giảm kích thước tệp vì các đối tượng tương tác bị loại bỏ, nhưng các hình ảnh nhúng lớn có thể giữ kích thước cao.
 
 ---
 

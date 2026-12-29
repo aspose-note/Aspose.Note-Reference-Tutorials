@@ -209,8 +209,6 @@ A: PNG または TIFF (`SaveFormat.Png` / `SaveFormat.Tiff`) にエクスポー�
 **Q: Aspose.Note は暗号化された OneNote ファイルを処理できますか？**  
 A: はい。`PasswordProvider` を受け取るオーバーロードで `Document` オブジェクトを作成する際にパスワードを提供します。
 
-## 追加の FAQ
-
 **Q: Aspose.Note for Java を使用して OneNote ドキュメントに画像を挿入できますか？**  
 A: はい。`Image` クラスを使用して画像ファイルをロードし、ページのノードコレクションに追加します。
 

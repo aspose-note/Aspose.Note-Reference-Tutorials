@@ -172,8 +172,6 @@ A: Absolutely – set the `Quality` property on `JpegOptions` within `ImageSaveO
 **Q: Where can I get support for Aspose.Note for .NET?**  
 A: You can get support from the Aspose.Note for .NET community [forum](https://forum.aspose.com/c/note/28).
 
-## Additional FAQ (Extended)
-
 **Q: Does the conversion require a licensed version of OneNote?**  
 A: No, the API works independently; a license for Aspose.Note is only needed for production use.
 

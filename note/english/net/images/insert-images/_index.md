@@ -121,22 +121,25 @@ A4: Certainly! You can insert as many images as you need on a single page using 
 
 A5: Aspose.Note does not impose strict limitations on image file sizes, but it's recommended to optimize images for better performance.
 
-## Frequently Asked Questions
+### Q6: How do I load an image from a stream instead of a file path?
 
-**Q: How do I load an image from a stream instead of a file path?**  
-A: Use the Image(Stream, Document) constructor and pass a MemoryStream containing the image bytes.
+A6: Use the Image(Stream, Document) constructor and pass a MemoryStream containing the image bytes.
 
-**Q: Can I change the image after it has been added to the page?**  
-A: Yes, you can modify the Width, Height, HorizontalOffset, VerticalOffset, and Alignment properties of the existing Image object and then call page.Update().
+### Q7: Can I change the image after it has been added to the page?
 
-**Q: Is it possible to add a caption below the image?**  
-A: Insert a RichText element after the image and set its text to serve as a caption.
+A7: Yes, you can modify the Width, Height, HorizontalOffset, VerticalOffset, and Alignment properties of the existing Image object and then call page.Update().
 
-**Q: Does Aspose.Note support animated GIFs?**  
-A: Animated GIFs are treated as static images; only the first frame is displayed.
+### Q8: Is it possible to add a caption below the image?
 
-**Q: What should I do if the image appears blurry?**  
-A: Ensure the source image has sufficient resolution and avoid scaling it up beyond its original size.
+A8: Insert a RichText element after the image and set its text to serve as a caption.
+
+### Q9: Does Aspose.Note support animated GIFs?
+
+A9: Animated GIFs are treated as static images; only the first frame is displayed.
+
+### Q10: What should I do if the image appears blurry?
+
+A10: Ensure the source image has sufficient resolution and avoid scaling it up beyond its original size.
 
 ---
 

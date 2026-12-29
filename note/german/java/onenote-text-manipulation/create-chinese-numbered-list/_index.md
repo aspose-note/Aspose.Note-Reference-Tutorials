@@ -174,22 +174,20 @@ Sie finden die Dokumentation [here](https://reference.aspose.com/note/java/).
 ### Wie kann ich Support für Aspose.Note erhalten?
 Besuchen Sie das Support‑Forum [here](https://forum.aspose.com/c/note/28) für Hilfe oder Anfragen.
 
-## Additional FAQ (AI‑Optimized)
+### Kann ich diesen Code verwenden, um die Nummerierung anderer Sprachen hinzuzufügen?
+Ja, ersetzen Sie `NumberFormat.ChineseCounting` durch den entsprechenden `NumberFormat`‑Enum‑Wert (z. B. `NumberFormat.RomanUpper`).
 
-**Q: Kann ich diesen Code verwenden, um die Nummerierung anderer Sprachen hinzuzufügen?**  
-A: Ja, ersetzen Sie `NumberFormat.ChineseCounting` durch den entsprechenden `NumberFormat`‑Enum‑Wert (z. B. `NumberFormat.RomanUpper`).
+### Behält das PDF die Gliederungshierarchie bei?
+Das exportierte PDF bewahrt die visuelle Hierarchie, aber die interaktive Gliederungsnavigation ist in statischen PDFs nicht verfügbar.
 
-**Q: Behält das PDF die Gliederungshierarchie bei?**  
-A: Das exportierte PDF bewahrt die visuelle Hierarchie, aber die interaktive Gliederungsnavigation ist in statischen PDFs nicht verfügbar.
+### Wie ändere ich den Aufzählungsstil anstelle von Zahlen?
+Verwenden Sie `NumberList` mit einer benutzerdefinierten Formatzeichenkette wie `"• "` und setzen Sie `NumberFormat.None`.
 
-**Q: Wie ändere ich den Aufzählungsstil anstelle von Zahlen?**  
-A: Verwenden Sie `NumberList` mit einer benutzerdefinierten Formatzeichenkette wie `"• "` und setzen Sie `NumberFormat.None`.
+### Ist es möglich, Bilder auf derselben Seite hinzuzufügen?
+Ja, Sie können `Image`‑Objekte in die Seite einfügen, bevor Sie sie als PDF speichern.
 
-**Q: Ist es möglich, Bilder auf derselben Seite hinzuzufügen?**  
-A: Ja, Sie können `Image`‑Objekte in die Seite einfügen, bevor Sie sie als PDF speichern.
-
-**Q: Welche Version von Aspose.Note wird benötigt?**  
-A: Die neueste stabile Version (Stand 2026) unterstützt alle hier gezeigten Funktionen.
+### Welche Version von Aspose.Note wird benötigt?
+Die neueste stabile Version (Stand 2026) unterstützt alle hier gezeigten Funktionen.
 
 ---
 

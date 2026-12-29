@@ -106,22 +106,20 @@ A4: 有，您可從 [here](https://releases.aspose.com/) 取得免費試用版�
 ### Q5: 我可以在哪裡取得 Aspose.Note for Java 的支援？
 A5: 您可於 [Aspose.Note forum](https://forum.aspose.com/c/note/28) 獲得相關支援與協助。
 
-## 常見問題
+### Q6: 如何在平面化 PDF 時保持影像品質？
+A6: `NotebookPdfSaveOptions` 會保留原始影像解析度，只要在儲存前不要自行縮小影像即可。
 
-**Q: 如何在平面化 PDF 時保持影像品質？**  
-A: `NotebookPdfSaveOptions` 會保留原始影像解析度，只要在儲存前不要自行縮小影像即可。
+### Q7: 我可以為平面化的 PDF 加密嗎？
+A7: 可以，在呼叫 `save` 前於 `NotebookPdfSaveOptions` 設定 `setPassword` 屬性。
 
-**Q: 我可以為平面化的 PDF 加密嗎？**  
-A: 可以，在呼叫 `save` 前於 `NotebookPdfSaveOptions` 設定 `setPassword` 屬性。
+### Q8: 能否在 PDF 中嵌入自訂的中繼資料？
+A8: 使用 `NotebookPdfSaveOptions` 的 `setMetadata` 方法即可加入標題、作者等 PDF 中繼資料欄位。
 
-**Q: 能否在 PDF 中嵌入自訂的中繼資料？**  
-A: 使用 `NotebookPdfSaveOptions` 的 `setMetadata` 方法即可加入標題、作者等 PDF 中繼資料欄位。
+### Q9: 平面化後註解會消失嗎？
+A9: 註解會成為頁面圖形的一部份，仍可見但不再可編輯。
 
-**Q: 平面化後註解會消失嗎？**  
-A: 註解會成為頁面圖形的一部份，仍可見但不再可編輯。
-
-**Q: 平面化會影響檔案大小嗎？**  
-A: 通常會減少檔案大小，因為互動物件被移除；但若內嵌大量高解析度影像，檔案大小仍可能偏大。
+### Q10: 平面化會影響檔案大小嗎？
+A10: 通常會減少檔案大小，因為互動物件被移除；但若內嵌大量高解析度影像，檔案大小仍可能偏大。
 
 ---
 

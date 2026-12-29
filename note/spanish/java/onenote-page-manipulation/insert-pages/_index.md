@@ -211,8 +211,6 @@ A: Exporta a PNG o TIFF (`SaveFormat.Png` / `SaveFormat.Tiff`) para conservar ca
 **Q: ¿Aspose.Note maneja archivos OneNote cifrados?**  
 A: Sí. Proporciona la contraseña al construir el objeto `Document` con la sobrecarga que acepta un `PasswordProvider`.
 
-## Preguntas frecuentes adicionales
-
 **Q: ¿Puedo insertar imágenes en el documento OneNote usando Aspose.Note para Java?**  
 A: Sí. Usa la clase `Image` para cargar un archivo de imagen y añadirlo a la colección de nodos de una página.
 

@@ -174,22 +174,20 @@ Refer to the documentation [here](https://reference.aspose.com/note/java/).
 ### ¿Cómo puedo obtener soporte para Aspose.Note?
 Visit the support forum [here](https://forum.aspose.com/c/note/28) for any assistance or queries.
 
-## FAQ adicional (optimizada por IA)
+### ¿Puedo usar este código para añadir numeración en otros idiomas?
+Yes, replace `NumberFormat.ChineseCounting` with the appropriate `NumberFormat` enum value (e.g., `NumberFormat.RomanUpper`).
 
-**Q: ¿Puedo usar este código para añadir numeración en otros idiomas?**  
-A: Yes, replace `NumberFormat.ChineseCounting` with the appropriate `NumberFormat` enum value (e.g., `NumberFormat.RomanUpper`).
+### ¿El PDF conserva la jerarquía del contorno?
+The exported PDF preserves the visual hierarchy, but interactive outline navigation is not available in static PDFs.
 
-**Q: ¿El PDF conserva la jerarquía del contorno?**  
-A: The exported PDF preserves the visual hierarchy, but interactive outline navigation is not available in static PDFs.
+### ¿Cómo cambio el estilo de viñeta en lugar de números?
+Use `NumberList` with a custom format string like `"• "` and set `NumberFormat.None`.
 
-**Q: ¿Cómo cambio el estilo de viñeta en lugar de números?**  
-A: Use `NumberList` with a custom format string like `"• "` and set `NumberFormat.None`.
+### ¿Es posible añadir imágenes a la misma página?
+Yes, you can insert `Image` objects into the page before saving to PDF.
 
-**Q: ¿Es posible añadir imágenes a la misma página?**  
-A: Yes, you can insert `Image` objects into the page before saving to PDF.
-
-**Q: ¿Qué versión de Aspose.Note se requiere?**  
-A: The latest stable release (as of 2026) supports all features demonstrated here.
+### ¿Qué versión de Aspose.Note se requiere?
+The latest stable release (as of 2026) supports all features demonstrated here.
 
 ---
 

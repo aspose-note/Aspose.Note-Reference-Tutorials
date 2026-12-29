@@ -221,21 +221,20 @@ Raadpleeg de [Aspose.Note‑documentatie](https://reference.aspose.com/note/java
 ### Is er een proefversie beschikbaar voor Aspose.Note?
 Ja, je kunt de **gratis Aspose.Note‑proefdownloadpagina** bezoeken: [Aspose.Note trial download page](https://releases.aspose.com/).
 
-## FAQ
-**Q: Hoe voeg ik een checklist toe aan OneNote zonder vinkvakjes?**  
-A: Je kunt een opsomming maken en items handmatig markeren, maar met `NoteCheckBox` krijg je interactieve vinkvakjes die synchroniseren met de OneNote‑UI.
+### Hoe voeg ik een checklist toe aan OneNote zonder vinkvakjes?
+Je kunt een opsomming maken en items handmatig markeren, maar met `NoteCheckBox` krijg je interactieve vinkvakjes die synchroniseren met de OneNote‑UI.
 
-**Q: Kan ik deze sjabloon gebruiken om wekelijks een vergaderagenda te maken?**  
-A: Absoluut. Pas gewoon de datumopmaak aan of geef een aangepaste titel‑string door om dezelfde structuur elke week opnieuw te gebruiken.
+### Kan ik deze sjabloon gebruiken om wekelijks een vergaderagenda te maken?
+Absoluut. Pas gewoon de datumopmaak aan of geef een aangepaste titel‑string door om dezelfde structuur elke week opnieuw te gebruiken.
 
-**Q: Wat is de beste manier om lettertype‑stijl onenote aan te passen voor branding?**  
-A: Definieer `ParagraphStyle`‑objecten met je bedrijfslettertype, -grootte en -kleur, en pas ze toe op elk `RichText`‑element zoals getoond in Stap 1.
+### Wat is de beste manier om lettertype‑stijl onenote aan te passen voor branding?
+Definieer `ParagraphStyle`‑objecten met je bedrijfslettertype, -grootte en -kleur, en pas ze toe op elk `RichText`‑element zoals getoond in Stap 1.
 
-**Q: Ondersteunt Aspose.Note het exporteren van de outline naar PDF?**  
-A: Ja. Na het opslaan van het OneNote‑bestand kun je het laden met Aspose.Note en exporteren naar PDF via `Document.save("output.pdf", SaveFormat.Pdf)`.
+### Ondersteunt Aspose.Note het exporteren van de outline naar PDF?
+Ja. Na het opslaan van het OneNote‑bestand kun je het laden met Aspose.Note en exporteren naar PDF via `Document.save("output.pdf", SaveFormat.Pdf)`.
 
-**Q: Is er een manier om programmatically een checkbox als voltooid te markeren?**  
-A: Je kunt de checkbox‑status instellen door een `NoteCheckBox`‑tag toe te voegen met de eigenschap `Checked` ingesteld op `true`.
+### Is er een manier om programmatically een checkbox als voltooid te markeren?
+Je kunt de checkbox‑status instellen door een `NoteCheckBox`‑tag toe te voegen met de eigenschap `Checked` ingesteld op `true`.
 
 ---
 

@@ -221,21 +221,20 @@ Consultez la [documentation Aspose.Note](https://reference.aspose.com/note/java/
 ### Une version d’essai d’Aspose.Note est‑elle disponible ?
 Oui, vous pouvez accéder à la **page de téléchargement d’essai gratuit d’Aspose.Note** : [Aspose.Note trial download page](https://releases.aspose.com/).
 
-## FAQ
-**Q : Comment ajouter une checklist à OneNote sans utiliser de cases à cocher ?**  
-R : Vous pouvez créer une liste à puces et marquer manuellement les éléments, mais `NoteCheckBox` fournit des cases interactives qui se synchronisent avec l’interface de OneNote.
+### Comment ajouter une checklist à OneNote sans utiliser de cases à cocher ?
+Vous pouvez créer une liste à puces et marquer manuellement les éléments, mais `NoteCheckBox` fournit des cases interactives qui se synchronisent avec l’interface de OneNote.
 
-**Q : Puis‑je utiliser ce modèle pour créer un agenda de réunion récurrent chaque semaine ?**  
-R : Absolument. Il suffit de modifier le format de date ou de passer une chaîne de titre personnalisée pour réutiliser la même structure chaque semaine.
+### Puis‑je utiliser ce modèle pour créer un agenda de réunion récurrent chaque semaine ?
+Absolument. Il suffit de modifier le format de date ou de passer une chaîne de titre personnalisée pour réutiliser la même structure chaque semaine.
 
-**Q : Quelle est la meilleure façon de personnaliser le style de police onenote pour le branding ?**  
-R : Définissez des objets `ParagraphStyle` avec le nom, la taille et la couleur de police de votre entreprise, puis appliquez‑les à chaque élément `RichText` comme montré à l’Étape 1.
+### Quelle est la meilleure façon de personnaliser le style de police onenote pour le branding ?
+Définissez des objets `ParagraphStyle` avec le nom, la taille et la couleur de police de votre entreprise, puis appliquez‑les à chaque élément `RichText` comme montré à l’Étape 1.
 
-**Q : Aspose.Note prend‑il en charge l’exportation de l’outline vers PDF ?**  
-R : Oui. Après avoir enregistré le fichier OneNote, vous pouvez le charger avec Aspose.Note et l’exporter en PDF via `Document.save("output.pdf", SaveFormat.Pdf)`.
+### Aspose.Note prend‑il en charge l’exportation de l’outline vers PDF ?
+Oui. Après avoir enregistré le fichier OneNote, vous pouvez le charger avec Aspose.Note et l’exporter en PDF via `Document.save("output.pdf", SaveFormat.Pdf)`.
 
-**Q : Existe‑t‑il un moyen de marquer programmétiquement une case à cocher comme terminée ?**  
-R : Vous pouvez définir l’état de la case en ajoutant une balise `NoteCheckBox` avec la propriété `Checked` définie sur `true`.
+### Existe‑t‑il un moyen de marquer programmétiquement une case à cocher comme terminée ?
+Vous pouvez définir l’état de la case en ajoutant une balise `NoteCheckBox` avec la propriété `Checked` définie sur `true`.
 
 ---
 

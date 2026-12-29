@@ -170,22 +170,25 @@ Có, bạn có thể xử lý hàng loạt nhiều tài liệu OneNote bằng c�
 
 Có, hỗ trợ kỹ thuật có sẵn qua [diễn đàn Aspose.Note](https://forum.aspose.com/c/note/28), nơi bạn có thể đặt câu hỏi và nhận trợ giúp từ các chuyên gia.
 
-## Câu hỏi thường gặp
+### Q6: Điều gì sẽ xảy ra nếu tôi đặt ngưỡng quá thấp?
 
-**Q: Điều gì sẽ xảy ra nếu tôi đặt ngưỡng quá thấp?**  
-A: Hình ảnh kết quả có thể trông nhạt màu, với nhiều tông xám được giữ lại thay vì độ tương phản đen‑trắng sắc nét.
+Hình ảnh kết quả có thể trông nhạt màu, với nhiều tông xám được giữ lại thay vì độ tương phản đen‑trắng sắc nét.
 
-**Q: Tôi có thể sử dụng phương pháp binarization khác không?**  
-A: Có, Aspose.Note cũng hỗ trợ ngưỡng thích nghi; chỉ cần thay thế `BinarizationMethod.FixedThreshold` bằng `BinarizationMethod.Adaptive`.
+### Q7: Tôi có thể sử dụng phương pháp binarization khác không?
 
-**Q: Có thể xuất trực tiếp sang các định dạng khác như JPEG không?**  
-A: Hoàn toàn có thể—thay đổi `SaveFormat.Png` thành `SaveFormat.Jpeg` trong hàm khởi tạo `ImageSaveOptions`.
+Có, Aspose.Note cũng hỗ trợ ngưỡng thích nghi; chỉ cần thay thế `BinarizationMethod.FixedThreshold` bằng `BinarizationMethod.Adaptive`.
 
-**Q: Làm thế nào để xử lý các tệp OneNote được bảo vệ bằng mật khẩu?**  
-A: Tải tài liệu bằng phiên bản overload chấp nhận một chuỗi mật khẩu trước khi thực hiện các bước binarization.
+### Q8: Có thể xuất trực tiếp sang các định dạng khác như JPEG không?
 
-**Q: Phương pháp này có hoạt động trên Linux/macOS không?**  
-A: Thư viện Aspose.Note Java không phụ thuộc vào nền tảng, vì vậy cùng một đoạn mã chạy trên bất kỳ hệ điều hành nào có JDK tương thích.
+Hoàn toàn có thể—thay đổi `SaveFormat.Png` thành `SaveFormat.Jpeg` trong hàm khởi tạo `ImageSaveOptions`.
+
+### Q9: Làm thế nào để xử lý các tệp OneNote được bảo vệ bằng mật khẩu?
+
+Tải tài liệu bằng phiên bản overload chấp nhận một chuỗi mật khẩu trước khi thực hiện các bước binarization.
+
+### Q10: Phương pháp này có hoạt động trên Linux/macOS không?
+
+Thư viện Aspose.Note Java không phụ thuộc vào nền tảng, vì vậy cùng một đoạn mã chạy trên bất kỳ hệ điều hành nào có JDK tương thích.
 
 ## Kết luận
 

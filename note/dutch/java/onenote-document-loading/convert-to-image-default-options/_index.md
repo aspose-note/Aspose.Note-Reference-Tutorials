@@ -139,8 +139,6 @@ A: Nee. De proefversie levert afbeeldingen van volledige kwaliteit zonder waterm
 **V: Welk afbeeldingsformaat levert de kleinste bestandsgrootte op?**  
 A: GIF en JPEG produceren doorgaans kleinere bestanden dan PNG, maar kies op basis van kwaliteitsbehoeften—PNG is verliesvrij, terwijl JPEG verliesgevend is.
 
-## Aanvullende veelgestelde vragen
-
 **V: Kan Aspose.Note for Java complexe OneNote‑documenten aan?**  
 A: Ja, Aspose.Note for Java kan efficiënt complexe OneNote‑documenten verwerken en zorgt voor nauwkeurige conversie naar diverse formaten.
 

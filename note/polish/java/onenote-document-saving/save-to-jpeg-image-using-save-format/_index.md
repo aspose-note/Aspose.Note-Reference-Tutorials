@@ -132,23 +132,6 @@ oneFile.save(dataDir, SaveFormat.Jpeg);
 | **Pusty obraz wyjściowy** | Dokument zawiera tylko obiekty atramentu, które nie są domyślnie obsługiwane | Użyj `ImageSaveOptions` i włącz `setRenderInk(true)`. |
 | **OutOfMemoryError** przy dużych notatnikach | Próba renderowania bardzo dużej strony jednorazowo | Przetwarzaj strony indywidualnie lub zwiększ rozmiar sterty JVM (`-Xmx2g`). |
 
-## Najczęściej zadawane pytania (oryginalne)
-
-### P1: Czy Aspose.Note obsługuje złożone pliki OneNote?
-A1: Tak, Aspose.Note jest zaprojektowany tak, aby efektywnie obsługiwać złożone pliki OneNote, zapewniając dokładną konwersję i manipulację.
-
-### P2: Czy dostępna jest wersja próbna Aspose.Note dla Javy?
-A2: Tak, możesz uzyskać darmową wersję próbną Aspose.Note dla Javy ze [strony pobierania darmowej wersji próbnej Aspose.Note](https://releases.aspose.com/).
-
-### P3: Jak mogę uzyskać wsparcie dla Aspose.Note dla Javy?
-A3: Możesz uzyskać wsparcie dla Aspose.Note dla Javy, odwiedzając [forum Aspose.Note](https://forum.aspose.com/c/note/28).
-
-### P4: Czy mogę kupić tymczasową licencję na Aspose.Note dla Javy?
-A4: Tak, możesz zakupić tymczasową licencję na stronie [zakupu tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/).
-
-### P5: Gdzie mogę znaleźć szczegółową dokumentację Aspose.Note dla Javy?
-A5: Szczegółową dokumentację Aspose.Note dla Javy znajdziesz w [referencji API Aspose.Note Java](https://reference.aspose.com/note/java/).
-
 ## Dodatkowe FAQ – jak konwertować OneNote
 
 **P: Jak przekonwertować OneNote na inne formaty obrazu (PNG, BMP)?**  
@@ -159,6 +142,21 @@ O: Tak, przeiteruj katalog z plikami `.one`, załaduj każdy za pomocą `new Doc
 
 **P: Czy można przekonwertować konkretną stronę zamiast całego notatnika?**  
 O: Pobierz żądany obiekt `Page` z `Document` i wywołaj `page.save(outputPath, SaveFormat.Jpeg)`.
+
+**P: Czy Aspose.Note obsługuje złożone pliki OneNote?**  
+O: Tak, Aspose.Note jest zaprojektowany tak, aby efektywnie obsługiwać złożone pliki OneNote, zapewniając dokładną konwersję i manipulację.
+
+**P: Czy dostępna jest wersja próbna Aspose.Note dla Javy?**  
+O: Tak, możesz uzyskać darmową wersję próbną Aspose.Note dla Javy ze [strony pobierania darmowej wersji próbnej Aspose.Note](https://releases.aspose.com/).
+
+**P: Jak mogę uzyskać wsparcie dla Aspose.Note dla Javy?**  
+O: Możesz uzyskać wsparcie dla Aspose.Note dla Javy, odwiedzając [forum Aspose.Note](https://forum.aspose.com/c/note/28).
+
+**P: Czy mogę kupić tymczasową licencję na Aspose.Note dla Javy?**  
+O: Tak, możesz zakupić tymczasową licencję na stronie [zakupu tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/).
+
+**P: Gdzie mogę znaleźć szczegółową dokumentację Aspose.Note dla Javy?**  
+O: Szczegółową dokumentację Aspose.Note dla Javy znajdziesz w [referencji API Aspose.Note Java](https://reference.aspose.com/note/java/).
 
 ## Zakończenie
 

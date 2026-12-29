@@ -106,22 +106,20 @@ A4: Ja, je kunt een gratis proefversie van Aspose.Note voor Java verkrijgen via 
 ### Q5: Waar vind ik ondersteuning voor Aspose.Note voor Java?
 A5: Je kunt ondersteuning en hulp vinden voor Aspose.Note voor Java op het [Aspose.Note‑forum](https://forum.aspose.com/c/note/28).
 
-## Veelgestelde vragen
+### Q6: Hoe flatten ik een PDF terwijl ik de beeldkwaliteit behoud?
+A6: De `NotebookPdfSaveOptions`‑klasse behoudt de oorspronkelijke beeldresolutie; zorg er alleen voor dat je afbeeldingen niet verkleint vóór het opslaan.
 
-**V: Hoe flatten ik een PDF terwijl ik de beeldkwaliteit behoud?**  
-A: De `NotebookPdfSaveOptions`‑klasse behoudt de oorspronkelijke beeldresolutie; zorg er alleen voor dat je afbeeldingen niet verkleint vóór het opslaan.
+### Q7: Kan ik een wachtwoord toevoegen aan de geflatte PDF?
+A7: Ja, stel de `setPassword`‑eigenschap in op `NotebookPdfSaveOptions` voordat je `save` aanroept.
 
-**V: Kan ik een wachtwoord toevoegen aan de geflatte PDF?**  
-A: Ja, stel de `setPassword`‑eigenschap in op `NotebookPdfSaveOptions` voordat je `save` aanroept.
+### Q8: Is het mogelijk om aangepaste metadata in de PDF te embedden?
+A8: Gebruik de `setMetadata`‑methode op `NotebookPdfSaveOptions` om titel, auteur en andere PDF‑metadatavelden toe te voegen.
 
-**V: Is het mogelijk om aangepaste metadata in de PDF te embedden?**  
-A: Gebruik de `setMetadata`‑methode op `NotebookPdfSaveOptions` om titel, auteur en andere PDF‑metadatavelden toe te voegen.
+### Q9: Zullen annotaties zichtbaar blijven na het flattenen?
+A9: Annotaties worden onderdeel van de paginagrafieken, dus ze blijven zichtbaar maar zijn niet meer bewerkbaar.
 
-**V: Zullen annotaties zichtbaar blijven na het flattenen?**  
-A: Annotaties worden onderdeel van de paginagrafieken, dus ze blijven zichtbaar maar zijn niet meer bewerkbaar.
-
-**V: Heeft flattenen invloed op de bestandsgrootte?**  
-A: Meestal verkleint flattenen de bestandsgrootte omdat interactieve objecten worden verwijderd, maar grote ingesloten afbeeldingen kunnen de grootte hoog houden.
+### Q10: Heeft flattenen invloed op de bestandsgrootte?
+A10: Meestal verkleint flattenen de bestandsgrootte omdat interactieve objecten worden verwijderd, maar grote ingesloten afbeeldingen kunnen de grootte hoog houden.
 
 ---
 

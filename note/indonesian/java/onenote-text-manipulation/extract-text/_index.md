@@ -114,22 +114,20 @@ Kunjungi [forum Aspose.Note](https://forum.aspose.com/c/note/28) untuk dukungan 
 ### Apakah lisensi sementara tersedia untuk Aspose.Note untuk Java?
 Ya, Anda dapat memperoleh lisensi sementara untuk tujuan pengujian [di sini](https://purchase.aspose.com/temporary-license/).
 
-## FAQ
+### Bagaimana cara mengonversi OneNote ke teks tanpa kehilangan poin bullet?
+Gunakan objek `RichText`; mereka mempertahankan informasi paragraf dan daftar, yang dapat Anda format saat membangun string akhir.
 
-**Q: Bagaimana cara mengonversi OneNote ke teks tanpa kehilangan poin bullet?**  
-A: Gunakan objek `RichText`; mereka mempertahankan informasi paragraf dan daftar, yang dapat Anda format saat membangun string akhir.
+### Bisakah saya membaca halaman OneNote secara asynchronous?
+Ya—bungkus loop ekstraksi dalam `CompletableFuture` atau gunakan thread pool untuk memproses halaman secara paralel.
 
-**Q: Bisakah saya membaca halaman OneNote secara asynchronous?**  
-A: Ya—bungkus loop ekstraksi dalam `CompletableFuture` atau gunakan thread pool untuk memproses halaman secara paralel.
+### Apakah Aspose.Note menangani file OneNote yang dilindungi kata sandi?
+Saat ini, file OneNote tidak mendukung perlindungan kata sandi, sehingga tidak diperlukan penanganan tambahan.
 
-**Q: Apakah Aspose.Note menangani file OneNote yang dilindungi kata sandi?**  
-A: Saat ini, file OneNote tidak mendukung perlindungan kata sandi, sehingga tidak diperlukan penanganan tambahan.
+### Apa cara terbaik menyimpan teks yang diekstrak?
+Untuk dokumen besar, pertimbangkan streaming output ke file atau basis data daripada menyimpan semuanya di memori.
 
-**Q: Apa cara terbaik menyimpan teks yang diekstrak?**  
-A: Untuk dokumen besar, pertimbangkan streaming output ke file atau basis data daripada menyimpan semuanya di memori.
-
-**Q: Apakah ada cara mengekstrak hanya bagian tertentu dari sebuah halaman?**  
-A: Anda dapat memfilter node `RichText` berdasarkan gaya atau hierarki menggunakan metode `getStyle()` sebelum penggabungan.
+### Apakah ada cara mengekstrak hanya bagian tertentu dari sebuah halaman?
+Anda dapat memfilter node `RichText` berdasarkan gaya atau hierarki menggunakan metode `getStyle()` sebelum penggabungan.
 
 ## Kesimpulan
 Dengan mengikuti tutorial ini Anda kini tahu cara **mengonversi OneNote ke teks**, **memuat dokumen OneNote**, **mendapatkan halaman OneNote**, dan **mengekstrak teks kaya** menggunakan Aspose.Note untuk Java. Integrasikan potongan kode ini ke dalam proyek Anda untuk mengaktifkan kemampuan pemrosesan catatan yang kuat, meningkatkan kemampuan pencarian, dan mempermudah migrasi konten.

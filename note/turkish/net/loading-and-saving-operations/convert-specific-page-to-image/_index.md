@@ -164,8 +164,6 @@ C: Kesinlikle – `ImageSaveOptions` içinde `JpegOptions` üzerindeki `Quality`
 **S: Aspose.Note for .NET için destek nereden alınabilir?**  
 C: Aspose.Note for .NET topluluğu [forumundan](https://forum.aspose.com/c/note/28) destek alabilirsiniz.
 
-## Ek SSS (Genişletilmiş)
-
 **S: Dönüşüm için lisanslı bir OneNote sürümü gerekli mi?**  
 C: Hayır, API bağımsız çalışır; Aspose.Note lisansı yalnızca üretim kullanımında gereklidir.
 

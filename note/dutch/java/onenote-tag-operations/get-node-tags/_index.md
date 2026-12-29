@@ -163,21 +163,20 @@ Bekijk de gedetailleerde documentatie [Aspose.Note Java API documentatie](https:
 ### Hoe kan ik ondersteuning krijgen voor eventuele problemen of vragen?
 Ga naar het ondersteuningsforum [Aspose.Note ondersteuningsforum](https://forum.aspose.com/c/note/28) voor hulp van de Aspose‑gemeenschap.
 
-## Veelgestelde vragen
-**Q:** *Kan ik tags extraheren uit met een wachtwoord beveiligde OneNote‑bestanden?*  
-**A:** Ja, geef het wachtwoord op bij het construeren van het `Document`‑object.
+### *Kan ik tags extraheren uit met een wachtwoord beveiligde OneNote‑bestanden?*
+Ja, geef het wachtwoord op bij het construeren van het `Document`‑object.
 
-**Q:** *Moet ik een save‑methode aanroepen na het wijzigen van tags?*  
-**A:** Absoluut. Gebruik `doc.save("UpdatedSample.one");` om de wijzigingen op te slaan.
+### *Moet ik een save‑methode aanroepen na het wijzigen van tags?*
+Absoluut. Gebruik `doc.save("UpdatedSample.one");` om de wijzigingen op te slaan.
 
-**Q:** *Is het mogelijk om tags te filteren op status?*  
-**A:** Je kunt `noteTag.getStatus()` binnen de lus controleren en alleen de gewenste statussen verwerken.
+### *Is het mogelijk om tags te filteren op status?*
+Je kunt `noteTag.getStatus()` binnen de lus controleren en alleen de gewenste statussen verwerken.
 
-**Q:** *Wat gebeurt er als een RichText‑knooppunt geen tags heeft?*  
-**A:** `richText.getTags()` retourneert een lege collectie; de lus slaat het simpelweg over.
+### *Wat gebeurt er als een RichText‑knooppunt geen tags heeft?*
+`richText.getTags()` retourneert een lege collectie; de lus slaat het simpelweg over.
 
-**Q:** *Kan ik meerdere OneNote‑bestanden in batch verwerken?*  
-**A:** Verpak de bovenstaande logica in een bestands‑iteratieroutine en verwerk elk document opeenvolgend.
+### *Kan ik meerdere OneNote‑bestanden in batch verwerken?*
+Verpak de bovenstaande logica in een bestands‑iteratieroutine en verwerk elk document opeenvolgend.
 
 ---
 

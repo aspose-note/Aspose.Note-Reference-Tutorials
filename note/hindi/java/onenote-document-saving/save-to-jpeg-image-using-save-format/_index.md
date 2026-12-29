@@ -130,23 +130,6 @@ oneFile.save(dataDir, SaveFormat.Jpeg);
 | **खाली इमेज आउटपुट** | दस्तावेज़ में केवल इंक ऑब्जेक्ट्स हैं जो डिफ़ॉल्ट रूप से समर्थित नहीं हैं | `ImageSaveOptions` का उपयोग करें और `setRenderInk(true)` सक्षम करें। |
 | **OutOfMemoryError** बड़े नोटबुक्स पर | एक ही बार में बहुत बड़े पेज को रेंडर करने की कोशिश | पेजों को व्यक्तिगत रूप से प्रोसेस करें या JVM हीप साइज बढ़ाएँ (`-Xmx2g`). |
 
-## अक्सर पूछे जाने वाले प्रश्न (मूल)
-
-### Q1: क्या Aspose.Note जटिल OneNote फ़ाइलों को संभाल सकता है?
-A1: हाँ, Aspose.Note को जटिल OneNote फ़ाइलों को कुशलतापूर्वक संभालने के लिए डिज़ाइन किया गया है, जिससे सटीक रूपांतरण और हेरफेर सुनिश्चित होती है।
-
-### Q2: क्या Aspose.Note for Java के लिए ट्रायल संस्करण उपलब्ध है?
-A2: हाँ, आप [Aspose.Note free trial download page](https://releases.aspose.com/) से Aspose.Note for Java का मुफ्त ट्रायल संस्करण प्राप्त कर सकते हैं।
-
-### Q3: मैं Aspose.Note for Java के लिए समर्थन कैसे प्राप्त कर सकता हूँ?
-A3: आप [Aspose.Note forum](https://forum.aspose.com/c/note/28) पर जाकर Aspose.Note for Java के लिए समर्थन प्राप्त कर सकते हैं।
-
-### Q4: क्या मैं Aspose.Note for Java के लिए अस्थायी लाइसेंस खरीद सकता हूँ?
-A4: हाँ, आप [Aspose temporary license purchase page](https://purchase.aspose.com/temporary-license/) से अस्थायी लाइसेंस खरीद सकते हैं।
-
-### Q5: मैं Aspose.Note for Java के विस्तृत दस्तावेज़ कहाँ पा सकता हूँ?
-A5: आप Aspose.Note for Java के विस्तृत दस्तावेज़ [Aspose.Note Java API reference](https://reference.aspose.com/note/java/) पर पा सकते हैं।
-
 ## अतिरिक्त FAQ – OneNote को कैसे बदलें
 
 **Q: मैं OneNote को अन्य इमेज फ़ॉर्मेट (PNG, BMP) में कैसे बदलूँ?**  
@@ -157,6 +140,21 @@ A: हाँ, `.one` फ़ाइलों की डायरेक्टरी
 
 **Q: क्या पूरे नोटबुक के बजाय एक विशिष्ट पेज को बदलना संभव है?**  
 A: `Document` से इच्छित `Page` ऑब्जेक्ट प्राप्त करें और `page.save(outputPath, SaveFormat.Jpeg)` कॉल करें।
+
+**Q: क्या Aspose.Note जटिल OneNote फ़ाइलों को संभाल सकता है?**  
+A: हाँ, Aspose.Note को जटिल OneNote फ़ाइलों को कुशलतापूर्वक संभालने के लिए डिज़ाइन किया गया है, जिससे सटीक रूपांतरण और हेरफेर सुनिश्चित होती है।
+
+**Q: क्या Aspose.Note for Java के लिए ट्रायल संस्करण उपलब्ध है?**  
+A: हाँ, आप [Aspose.Note free trial download page](https://releases.aspose.com/) से Aspose.Note for Java का मुफ्त ट्रायल संस्करण प्राप्त कर सकते हैं।
+
+**Q: मैं Aspose.Note for Java के लिए समर्थन कैसे प्राप्त कर सकता हूँ?**  
+A: आप [Aspose.Note forum](https://forum.aspose.com/c/note/28) पर जाकर Aspose.Note for Java के लिए समर्थन प्राप्त कर सकते हैं।
+
+**Q: क्या मैं Aspose.Note for Java के लिए अस्थायी लाइसेंस खरीद सकता हूँ?**  
+A: हाँ, आप [Aspose temporary license purchase page](https://purchase.aspose.com/temporary-license/) से अस्थायी लाइसेंस खरीद सकते हैं।
+
+**Q: मैं Aspose.Note for Java के विस्तृत दस्तावेज़ कहाँ पा सकता हूँ?**  
+A: आप Aspose.Note for Java के विस्तृत दस्तावेज़ [Aspose.Note Java API reference](https://reference.aspose.com/note/java/) पर पा सकते हैं।
 
 ## निष्कर्ष
 

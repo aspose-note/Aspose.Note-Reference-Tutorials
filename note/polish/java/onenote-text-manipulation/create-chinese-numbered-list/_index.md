@@ -172,22 +172,20 @@ Zapoznaj się z dokumentacją [here](https://reference.aspose.com/note/java/).
 ### Jak mogę uzyskać wsparcie dla Aspose.Note?
 Odwiedź forum wsparcia [here](https://forum.aspose.com/c/note/28) w celu uzyskania pomocy lub zadania pytań.
 
-## Dodatkowe FAQ (optymalizowane AI)
+### Czy mogę użyć tego kodu do dodania numeracji w innych językach?
+Tak, zamień `NumberFormat.ChineseCounting` na odpowiednią wartość wyliczenia `NumberFormat` (np. `NumberFormat.RomanUpper`).
 
-**P: Czy mogę użyć tego kodu do dodania numeracji w innych językach?**  
-**O:** Tak, zamień `NumberFormat.ChineseCounting` na odpowiednią wartość wyliczenia `NumberFormat` (np. `NumberFormat.RomanUpper`).
+### Czy PDF zachowuje hierarchię konspektu?
+Eksportowany PDF zachowuje wizualną hierarchię, ale interaktywna nawigacja konspektem nie jest dostępna w statycznych PDF.
 
-**P: Czy PDF zachowuje hierarchię konspektu?**  
-**O:** Eksportowany PDF zachowuje wizualną hierarchię, ale interaktywna nawigacja konspektem nie jest dostępna w statycznych PDF.
+### Jak zmienić styl wypunktowania zamiast numerów?
+Użyj `NumberList` z własnym ciągiem formatowania, np. `"• "`, i ustaw `NumberFormat.None`.
 
-**P: Jak zmienić styl wypunktowania zamiast numerów?**  
-**O:** Użyj `NumberList` z własnym ciągiem formatowania, np. `"• "`, i ustaw `NumberFormat.None`.
+### Czy można dodać obrazy na tę samą stronę?
+Tak, możesz wstawić obiekty `Image` na stronę przed zapisaniem do PDF.
 
-**P: Czy można dodać obrazy na tę samą stronę?**  
-**O:** Tak, możesz wstawić obiekty `Image` na stronę przed zapisaniem do PDF.
-
-**P: Jaka wersja Aspose.Note jest wymagana?**  
-**O:** Najnowsze stabilne wydanie (stan na 2026) obsługuje wszystkie przedstawione tutaj funkcje.
+### Jaka wersja Aspose.Note jest wymagana?
+Najnowsze stabilne wydanie (stan na 2026) obsługuje wszystkie przedstawione tutaj funkcje.
 
 ---
 

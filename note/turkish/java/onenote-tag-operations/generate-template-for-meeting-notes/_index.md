@@ -219,21 +219,20 @@ Tam lisans detayları için [Aspose.Note dokümantasyonuna](https://reference.as
 ### Aspose.Note için deneme sürümü mevcut mu?
 Evet, **ücretsiz Aspose.Note deneme indirme sayfasına** erişebilirsiniz: [Aspose.Note deneme indirme sayfası](https://releases.aspose.com/).
 
-## SSS
-**S: OneNote'a onay kutuları kullanmadan nasıl bir kontrol listesi ekleyebilirim?**  
-C: Madde işaretli bir liste oluşturup öğeleri manuel olarak işaretleyebilirsiniz, ancak `NoteCheckBox` kullanmak, OneNote UI ile senkronize çalışan etkileşimli onay kutuları sağlar.
+### OneNote'a onay kutuları kullanmadan nasıl bir kontrol listesi ekleyebilirim?
+Madde işaretli bir liste oluşturup öğeleri manuel olarak işaretleyebilirsiniz, ancak `NoteCheckBox` kullanmak, OneNote UI ile senkronize çalışan etkileşimli onay kutuları sağlar.
 
-**S: Bu şablonu haftalık tekrarlar için bir toplantı gündemi şablonu olarak kullanabilir miyim?**  
-C: Kesinlikle. Tarih formatını değiştirerek veya özel bir başlık dizesi geçirerek aynı yapıyı her hafta yeniden kullanabilirsiniz.
+### Bu şablonu haftalık tekrarlar için bir toplantı gündemi şablonu olarak kullanabilir miyim?
+Kesinlikle. Tarih formatını değiştirerek veya özel bir başlık dizesi geçirerek aynı yapıyı her hafta yeniden kullanabilirsiniz.
 
-**S: Marka uyumu için OneNote'ta yazı tipi stilini nasıl özelleştiririm?**  
-C: Kurumsal yazı tipi adınızı, boyutunuzu ve renginizi içeren `ParagraphStyle` nesneleri tanımlayın, ardından bunları Step 1'de gösterildiği gibi her `RichText` öğesine uygulayın.
+### Marka uyumu için OneNote'ta yazı tipi stilini nasıl özelleştiririm?
+Kurumsal yazı tipi adınızı, boyutunuzu ve renginizi içeren `ParagraphStyle` nesneleri tanımlayın, ardından bunları Step 1'de gösterildiği gibi her `RichText` öğesine uygulayın.
 
-**S: Aspose.Note ana hatları PDF'ye dışa aktarabilir mi?**  
-C: Evet. OneNote dosyasını kaydettikten sonra Aspose.Note ile yükleyip `Document.save("output.pdf", SaveFormat.Pdf)` kullanarak PDF'ye dönüştürebilirsiniz.
+### Aspose.Note ana hatları PDF'ye dışa aktarabilir mi?
+Evet. OneNote dosyasını kaydettikten sonra Aspose.Note ile yükleyip `Document.save("output.pdf", SaveFormat.Pdf)` kullanarak PDF'ye dönüştürebilirsiniz.
 
-**S: Programatik olarak bir onay kutusunu tamamlanmış olarak işaretleyebilir miyim?**  
-C: `NoteCheckBox` etiketine `Checked` özelliğini `true` olarak ayarlayarak kutunun işaretli olmasını sağlayabilirsiniz.
+### Programatik olarak bir onay kutusunu tamamlanmış olarak işaretleyebilir miyim?
+`NoteCheckBox` etiketine `Checked` özelliğini `true` olarak ayarlayarak kutunun işaretli olmasını sağlayabilirsiniz.
 
 **Son Güncelleme:** 2026-10-26  
 **Test Edilen Versiyon:** Aspose.Note for Java 24.11 (yazım zamanındaki en son sürüm)  

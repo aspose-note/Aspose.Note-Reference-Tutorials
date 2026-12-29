@@ -114,22 +114,20 @@ Bezoek het [Aspose.Note‑forum](https://forum.aspose.com/c/note/28) voor commun
 ### Zijn tijdelijke licenties beschikbaar voor Aspose.Note for Java?
 Ja, je kunt tijdelijke licenties voor testdoeleinden verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
 
-## FAQ
+### Hoe converteer ik OneNote naar tekst zonder opsommingstekens te verliezen?
+Gebruik de `RichText`‑objecten; ze behouden alinea‑ en lijstinformatie, die je kunt formatteren bij het samenstellen van de uiteindelijke string.
 
-**Q: Hoe converteer ik OneNote naar tekst zonder opsommingstekens te verliezen?**  
-A: Gebruik de `RichText`‑objecten; ze behouden alinea‑ en lijstinformatie, die je kunt formatteren bij het samenstellen van de uiteindelijke string.
+### Kan ik OneNote‑pagina's asynchroon lezen?
+Ja — wikkel de extractielus in een `CompletableFuture` of gebruik een thread‑pool om pagina's parallel te verwerken.
 
-**Q: Kan ik OneNote‑pagina's asynchroon lezen?**  
-A: Ja — wikkel de extractielus in een `CompletableFuture` of gebruik een thread‑pool om pagina's parallel te verwerken.
+### Ondersteunt Aspose.Note wachtwoord‑beveiligde OneNote‑bestanden?
+Momenteel ondersteunen OneNote‑bestanden geen wachtwoordbeveiliging, dus extra afhandeling is niet nodig.
 
-**Q: Ondersteunt Aspose.Note wachtwoord‑beveiligde OneNote‑bestanden?**  
-A: Momenteel ondersteunen OneNote‑bestanden geen wachtwoordbeveiliging, dus extra afhandeling is niet nodig.
+### Wat is de beste manier om de geëxtraheerde tekst op te slaan?
+Voor grote documenten kun je overwegen de output te streamen naar een bestand of een database in plaats van alles in het geheugen te houden.
 
-**Q: Wat is de beste manier om de geëxtraheerde tekst op te slaan?**  
-A: Voor grote documenten kun je overwegen de output te streamen naar een bestand of een database in plaats van alles in het geheugen te houden.
-
-**Q: Is er een manier om alleen specifieke secties van een pagina te extraheren?**  
-A: Je kunt `RichText`‑knopen filteren op hun stijl of hiërarchie met de `getStyle()`‑methode vóór concatenatie.
+### Is er een manier om alleen specifieke secties van een pagina te extraheren?
+Je kunt `RichText`‑knopen filteren op hun stijl of hiërarchie met de `getStyle()`‑methode vóór concatenatie.
 
 ## Conclusie
 Door deze tutorial te volgen weet je nu hoe je **OneNote naar tekst kunt converteren**, **OneNote‑document laadt**, **OneNote‑pagina's ophaalt**, en **rich text extraheert** met Aspose.Note for Java. Integreer deze fragmenten in je eigen projecten om krachtige notitie‑verwerkingsmogelijkheden mogelijk te maken, de zoekbaarheid te verbeteren en content‑migratie te stroomlijnen.

@@ -136,16 +136,17 @@ A4: [Aspose 구매 페이지](https://purchase.aspose.com/buy)에서 라이선�
 
 A5: 예, [임시 라이선스 요청 페이지](https://purchase.aspose.com/temporary-license/)에서 임시 라이선스를 얻을 수 있습니다.
 
-## 자주 묻는 질문
+### Q6: PDF를 HTTP 응답으로 직접 스트리밍할 수 있나요?
 
-**Q: PDF를 HTTP 응답으로 직접 스트리밍할 수 있나요?**  
-A: 예—`dstStream.toByteArray()`로 바이트 배열을 얻은 뒤 서블릿의 `OutputStream`에 `Content-Type: application/pdf` 헤더와 함께 씁니다.
+A6: 예—`dstStream.toByteArray()`로 바이트 배열을 얻은 뒤 서블릿의 `OutputStream`에 `Content-Type: application/pdf` 헤더와 함께 씁니다.
 
-**Q: 내보낸 PDF를 암호화할 수 있나요?**  
-A: Aspose.Note 자체에는 암호화 기능이 없지만, Aspose.PDF 또는 다른 라이브러리를 사용해 바이트 배열을 후처리하여 비밀번호 보호를 적용할 수 있습니다.
+### Q7: 내보낸 PDF를 암호화할 수 있나요?
 
-**Q: 암호로 보호된 OneNote 파일을 변환할 수 있나요?**  
-A: 예—비밀번호 매개변수를 받는 `Document` 생성자를 사용해 보호된 파일을 열고 내보낼 수 있습니다.
+A7: Aspose.Note 자체에는 암호화 기능이 없지만, Aspose.PDF 또는 다른 라이브러리를 사용해 바이트 배열을 후처리하여 비밀번호 보호를 적용할 수 있습니다.
+
+### Q8: 암호로 보호된 OneNote 파일을 변환할 수 있나요?
+
+A8: 예—비밀번호 매개변수를 받는 `Document` 생성자를 사용해 보호된 파일을 열고 내보낼 수 있습니다.
 
 ## 결론
 

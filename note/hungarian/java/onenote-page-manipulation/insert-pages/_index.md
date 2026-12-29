@@ -212,8 +212,6 @@ A: Exportáljon PNG vagy TIFF formátumba (`SaveFormat.Png` / `SaveFormat.Tiff`)
 **Q: Kezeli az Aspose.Note a titkosított OneNote fájlokat?**  
 A: Igen. Adja meg a jelszót a `Document` objektum létrehozásakor azon túlterheléssel, amely `PasswordProvider`‑t fogad.
 
-## További GYIK
-
 **Q: Beszúrhatok képeket a OneNote dokumentumba az Aspose.Note for Java használatával?**  
 A: Igen. Használja az `Image` osztályt egy kép fájl betöltéséhez, és adja hozzá egy oldal csomópontgyűjteményéhez.
 

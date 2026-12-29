@@ -123,22 +123,25 @@ R4: ¡Claro! Puedes insertar tantas imágenes como necesites en una sola página
 
 R5: Aspose.Note no impone limitaciones estrictas al tamaño de los archivos de imagen, pero se recomienda optimizar las imágenes para un mejor rendimiento.
 
-## Preguntas frecuentes
+### P6: ¿Cómo cargo una imagen desde un flujo en lugar de una ruta de archivo?
 
-**P:** ¿Cómo cargo una imagen desde un flujo en lugar de una ruta de archivo?  
-R: Use el constructor Image(Stream, Document) y pase un MemoryStream que contenga los bytes de la imagen.
+R6: Use el constructor Image(Stream, Document) y pase un MemoryStream que contenga los bytes de la imagen.
 
-**P:** ¿Puedo cambiar la imagen después de haberla añadido a la página?  
-R: Sí, puedes modificar las propiedades Width, Height, HorizontalOffset, VerticalOffset y Alignment del objeto Image existente y luego llamar a page.Update().
+### P7: ¿Puedo cambiar la imagen después de haberla añadido a la página?
 
-**P:** ¿Es posible añadir un subtítulo debajo de la imagen?  
-R: Inserta un elemento RichText después de la imagen y establece su texto para que sirva como subtítulo.
+R7: Sí, puedes modificar las propiedades Width, Height, HorizontalOffset, VerticalOffset y Alignment del objeto Image existente y luego llamar a page.Update().
 
-**P:** ¿Aspose.Note admite GIFs animados?  
-R: Los GIFs animados se tratan como imágenes estáticas; solo se muestra el primer fotograma.
+### P8: ¿Es posible añadir un subtítulo debajo de la imagen?
 
-**P:** ¿Qué debo hacer si la imagen aparece borrosa?  
-R: Asegúrate de que la imagen original tenga suficiente resolución y evita escalarla más allá de su tamaño original.
+R8: Inserta un elemento RichText después de la imagen y establece su texto para que sirva como subtítulo.
+
+### P9: ¿Aspose.Note admite GIFs animados?
+
+R9: Los GIFs animados se tratan como imágenes estáticas; solo se muestra el primer fotograma.
+
+### P10: ¿Qué debo hacer si la imagen aparece borrosa?
+
+R10: Asegúrate de que la imagen original tenga suficiente resolución y evita escalarla más allá de su tamaño original.
 
 ---
 

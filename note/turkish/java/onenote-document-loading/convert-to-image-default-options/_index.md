@@ -139,8 +139,6 @@ Aspose.Note her sayfayı bir bitmap'e işler, ardından seçilen görüntü code
 **S: Hangi görüntü formatı en küçük dosya boyutunu verir?**  
 **C:** GIF ve JPEG genellikle PNG'den daha küçük dosyalar üretir, ancak kalite ihtiyacına göre seçin—PNG kayıpsız, JPEG ise kayıplı bir formattır.
 
-## Ek Sıkça Sorulan Sorular
-
 **S: Aspose.Note for Java karmaşık OneNote belgelerini işleyebilir mi?**  
 **C:** Evet, Aspose.Note for Java karmaşık OneNote belgelerini verimli bir şekilde işleyebilir ve çeşitli formatlara doğru dönüşüm sağlar.
 

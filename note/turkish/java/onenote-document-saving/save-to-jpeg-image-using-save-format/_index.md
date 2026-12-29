@@ -132,23 +132,6 @@ oneFile.save(dataDir, SaveFormat.Jpeg);
 | **Boş görüntü çıktısı** | Belge yalnızca varsayılan olarak desteklenmeyen mürekkep nesneleri içeriyor | `ImageSaveOptions` kullanın ve `setRenderInk(true)` etkinleştirin. |
 | **OutOfMemoryError** büyük defterlerde | Tek seferde çok büyük bir sayfayı oluşturmaya çalışmak | Sayfaları tek tek işleyin veya JVM yığın boyutunu artırın (`-Xmx2g`). |
 
-## Sıkça Sorulan Sorular (orijinal)
-
-### Q1: Aspose.Note karmaşık OneNote dosyalarını işleyebilir mi?
-A1: Evet, Aspose.Note karmaşık OneNote dosyalarını verimli bir şekilde işlemek üzere tasarlanmıştır ve doğru dönüşüm ve manipülasyon sağlar.
-
-### Q2: Aspose.Note for Java için bir deneme sürümü mevcut mu?
-A2: Evet, Aspose.Note for Java ücretsiz deneme sürümünü [Aspose.Note ücretsiz deneme indirme sayfasından](https://releases.aspose.com/) edinebilirsiniz.
-
-### Q3: Aspose.Note for Java için destek nasıl alınır?
-A3: Aspose.Note forumunu ziyaret ederek [Aspose.Note forumu](https://forum.aspose.com/c/note/28) üzerinden destek alabilirsiniz.
-
-### Q4: Aspose.Note for Java için geçici bir lisans satın alabilir miyim?
-A4: Evet, [Aspose geçici lisans satın alma sayfasından](https://purchase.aspose.com/temporary-license/) geçici bir lisans satın alabilirsiniz.
-
-### Q5: Aspose.Note for Java için ayrıntılı belgeleri nerede bulabilirim?
-A5: Ayrıntılı belgeleri [Aspose.Note Java API referansı](https://reference.aspose.com/note/java/) adresinde bulabilirsiniz.
-
 ## Ek SSS – OneNote nasıl dönüştürülür
 
 **S: OneNote'u diğer görüntü formatlarına (PNG, BMP) nasıl dönüştürürüm?**  
@@ -159,6 +142,21 @@ C: Evet, bir klasördeki `.one` dosyalarını döngüyle işleyin, her birini `n
 
 **S: Tüm defter yerine belirli bir sayfayı dönüştürmek mümkün mü?**  
 C: `Document` içinden istenen `Page` nesnesini alın ve `page.save(outputPath, SaveFormat.Jpeg)` metodunu kullanın.
+
+**S: Aspose.Note karmaşık OneNote dosyalarını işleyebilir mi?**  
+C: Evet, Aspose.Note karmaşık OneNote dosyalarını verimli bir şekilde işlemek üzere tasarlanmıştır ve doğru dönüşüm ve manipülasyon sağlar.
+
+**S: Aspose.Note for Java için bir deneme sürümü mevcut mu?**  
+C: Evet, Aspose.Note for Java ücretsiz deneme sürümünü [Aspose.Note ücretsiz deneme indirme sayfasından](https://releases.aspose.com/) edinebilirsiniz.
+
+**S: Aspose.Note for Java için destek nasıl alınır?**  
+C: Aspose.Note forumunu ziyaret ederek [Aspose.Note forumu](https://forum.aspose.com/c/note/28) üzerinden destek alabilirsiniz.
+
+**S: Aspose.Note for Java için geçici bir lisans satın alabilir miyim?**  
+C: Evet, [Aspose geçici lisans satın alma sayfasından](https://purchase.aspose.com/temporary-license/) geçici bir lisans satın alabilirsiniz.
+
+**S: Aspose.Note for Java için ayrıntılı belgeleri nerede bulabilirim?**  
+C: Ayrıntılı belgeleri [Aspose.Note Java API referansı](https://reference.aspose.com/note/java/) adresinde bulabilirsiniz.
 
 ## Sonuç
 

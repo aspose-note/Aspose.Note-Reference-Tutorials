@@ -141,16 +141,17 @@ A4: Você pode comprar uma licença na [Aspose purchase page](https://purchase.a
 
 A5: Sim, você pode obter uma licença temporária na [temporary license request page](https://purchase.aspose.com/temporary-license/).
 
-## Perguntas frequentes
+### Q6: Posso transmitir o PDF diretamente para uma resposta HTTP?
 
-**Q: Posso transmitir o PDF diretamente para uma resposta HTTP?**  
-A: Sim—recupere o array de bytes com `dstStream.toByteArray()` e escreva‑o no `OutputStream` do servlet com o cabeçalho `Content-Type: application/pdf`.
+A6: Sim—recupere o array de bytes com `dstStream.toByteArray()` e escreva‑o no `OutputStream` do servlet com o cabeçalho `Content-Type: application/pdf`.
 
-**Q: É possível criptografar o PDF exportado?**  
-A: Aspose.Note não fornece criptografia embutida, mas você pode pós‑processar o array de bytes com Aspose.PDF ou outra biblioteca para aplicar proteção por senha.
+### Q7: É possível criptografar o PDF exportado?
 
-**Q: A biblioteca suporta a conversão de arquivos OneNote protegidos por senha?**  
-A: Sim—use o construtor `Document` que aceita um parâmetro de senha para abrir arquivos protegidos antes da exportação.
+A7: Aspose.Note não fornece criptografia embutida, mas você pode pós‑processar o array de bytes com Aspose.PDF ou outra biblioteca para aplicar proteção por senha.
+
+### Q8: A biblioteca suporta a conversão de arquivos OneNote protegidos por senha?
+
+A8: Sim—use o construtor `Document` que aceita um parâmetro de senha para abrir arquivos protegidos antes da exportação.
 
 ## Conclusão
 

@@ -102,22 +102,20 @@ A4: Igen, egy ingyenes próba verziót érhet el az Aspose.Note for Java-hoz inn
 ### Q5: Hol találok támogatást az Aspose.Note for Java-hoz?
 A5: Támogatást és segítséget az Aspose.Note for Java-hoz a [Aspose.Note fórumon](https://forum.aspose.com/c/note/28) talál.
 
-## Gyakran Ismételt Kérdések
+### Q6: Hogyan laposítsam a PDF-et a képminőség megőrzése mellett?
+A6: A `NotebookPdfSaveOptions` osztály megőrzi az eredeti kép felbontását; csak ügyeljen arra, hogy a mentés előtt ne méretezze le a képeket.
 
-**Q: Hogyan laposítsam a PDF-et a képminőség megőrzése mellett?**  
-A: A `NotebookPdfSaveOptions` osztály megőrzi az eredeti kép felbontását; csak ügyeljen arra, hogy a mentés előtt ne méretezze le a képeket.
+### Q7: Hozzáadhatok jelszót a laposított PDF-hez?
+A7: Igen, állítsa be a `setPassword` tulajdonságot a `NotebookPdfSaveOptions`-on a `save` hívása előtt.
 
-**Q: Hozzáadhatok jelszót a laposított PDF-hez?**  
-A: Igen, állítsa be a `setPassword` tulajdonságot a `NotebookPdfSaveOptions`-on a `save` hívása előtt.
+### Q8: Lehet egyedi metaadatokat beágyazni a PDF-be?
+A8: Használja a `setMetadata` metódust a `NotebookPdfSaveOptions`-on, hogy cím, szerző és egyéb PDF metaadat mezőket adjon hozzá.
 
-**Q: Lehet egyedi metaadatokat beágyazni a PDF-be?**  
-A: Használja a `setMetadata` metódust a `NotebookPdfSaveOptions`-on, hogy cím, szerző és egyéb PDF metaadat mezőket adjon hozzá.
+### Q9: Láthatóak lesznek az annotációk a laposítás után?
+A9: Az annotációk az oldal grafikájának részévé válnak, így láthatóak maradnak, de már nem szerkeszthetők.
 
-**Q: Láthatóak lesznek az annotációk a laposítás után?**  
-A: Az annotációk az oldal grafikájának részévé válnak, így láthatóak maradnak, de már nem szerkeszthetők.
-
-**Q: Befolyásolja a laposítás a fájlméretet?**  
-A: Általában a laposítás csökkenti a fájlméretet, mivel az interaktív objektumok eltávolításra kerülnek, de a nagy beágyazott képek a méretet magas szinten tarthatják.
+### Q10: Befolyásolja a laposítás a fájlméretet?
+A10: Általában a laposítás csökkenti a fájlméretet, mivel az interaktív objektumok eltávolításra kerülnek, de a nagy beágyazott képek a méretet magas szinten tarthatják.
 
 ---
 

@@ -173,22 +173,20 @@ System.out.printf("File saved: %s\n", dataDir + "CreateChineseNumberedList_out.p
 ### 如何取得 Aspose.Note 的技術支援？
 請前往支援論壇[此處](https://forum.aspose.com/c/note/28)尋求協助或提出問題。
 
-## 其他 FAQ（AI 優化）
+### 我可以使用此程式碼加入其他語言的編號嗎？
+可以，將 `NumberFormat.ChineseCounting` 替換為相應的 `NumberFormat` 列舉值（例如 `NumberFormat.RomanUpper`）。
 
-**Q: 我可以使用此程式碼加入其他語言的編號嗎？**  
-A: 可以，將 `NumberFormat.ChineseCounting` 替換為相應的 `NumberFormat` 列舉值（例如 `NumberFormat.RomanUpper`）。
+### PDF 會保留大綱層級嗎？
+匯出的 PDF 會保留視覺層級，但靜態 PDF 不支援互動式大綱導覽。
 
-**Q: PDF 會保留大綱層級嗎？**  
-A: 匯出的 PDF 會保留視覺層級，但靜態 PDF 不支援互動式大綱導覽。
+### 如何改用項目符號而非編號？
+使用 `NumberList` 搭配自訂格式字串，例如 `"• "`，並將 `NumberFormat` 設為 `NumberFormat.None`。
 
-**Q: 如何改用項目符號而非編號？**  
-A: 使用 `NumberList` 搭配自訂格式字串，例如 `"• "`，並將 `NumberFormat` 設為 `NumberFormat.None`。
+### 可以在同一頁面加入圖片嗎？
+可以，在儲存為 PDF 前，先將 `Image` 物件插入頁面即可。
 
-**Q: 可以在同一頁面加入圖片嗎？**  
-A: 可以，在儲存為 PDF 前，先將 `Image` 物件插入頁面即可。
-
-**Q: 需要哪個版本的 Aspose.Note？**  
-A: 目前（2026 年）最新的穩定版已支援本教學中示範的所有功能。
+### 需要哪個版本的 Aspose.Note？
+目前（2026 年）最新的穩定版已支援本教學中示範的所有功能。
 
 ---
 

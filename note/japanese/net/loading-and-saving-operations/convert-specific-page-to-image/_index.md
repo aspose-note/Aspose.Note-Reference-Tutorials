@@ -172,8 +172,6 @@ A: もちろんです。`ImageSaveOptions` 内の `JpegOptions` の `Quality` �
 **Q: Aspose.Note for .NET のサポートはどこで受けられますか？**  
 A: Aspose.Note for .NET コミュニティの [forum](https://forum.aspose.com/c/note/28) でサポートを受けられます。
 
-## 追加 FAQ（拡張）
-
 **Q: 変換には OneNote のライセンス版が必要ですか？**  
 A: いいえ、API は単独で動作します。Aspose.Note のライセンスは本番使用時のみ必要です。
 

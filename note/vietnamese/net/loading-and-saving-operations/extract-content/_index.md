@@ -220,22 +220,20 @@ A: Có, bạn có thể xuất ra PDF, HTML hoặc các định dạng hình ả
 **Q: Có hỗ trợ kỹ thuật không?**  
 A: Aspose cung cấp hỗ trợ qua diễn đàn chuyên dụng và hỗ trợ email cho người dùng có giấy phép.
 
-## Câu hỏi thường gặp
+**Q: Aspose.Note có thể xử lý cấu trúc tài liệu phức tạp không?**  
+A: Có, Aspose.Note cung cấp các API mạnh mẽ để làm việc với các tài liệu OneNote phức tạp một cách hiệu quả.
 
-### Q1: Aspose.Note có thể xử lý cấu trúc tài liệu phức tạp không?
-A1: Có, Aspose.Note cung cấp các API mạnh mẽ để làm việc với các tài liệu OneNote phức tạp một cách hiệu quả.
+**Q: Aspose.Note có phù hợp cho xử lý hàng loạt nhiều tài liệu không?**  
+A: Chắc chắn, Aspose.Note hỗ trợ xử lý hàng loạt, cho phép bạn tự động hoá các tác vụ trên nhiều tài liệu.
 
-### Q2: Aspose.Note có phù hợp cho xử lý hàng loạt nhiều tài liệu không?
-A2: Chắc chắn, Aspose.Note hỗ trợ xử lý hàng loạt, cho phép bạn tự động hoá các tác vụ trên nhiều tài liệu.
+**Q: Tôi có thể trích xuất các loại nội dung cụ thể, chẳng hạn như hình ảnh hoặc bảng không?**  
+A: Có, bạn có thể tùy chỉnh quá trình duyệt để trích xuất các loại nội dung cụ thể dựa trên yêu cầu của mình.
 
-### Q3: Tôi có thể trích xuất các loại nội dung cụ thể, chẳng hạn như hình ảnh hoặc bảng không?
-A3: Có, bạn có thể tùy chỉnh quá trình duyệt để trích xuất các loại nội dung cụ thể dựa trên yêu cầu của mình.
+**Q: Aspose.Note có hỗ trợ chuyển đổi sang các định dạng khác không?**  
+A: Có, Aspose.Note hỗ trợ chuyển đổi sang nhiều định dạng khác nhau bao gồm PDF, HTML và hình ảnh.
 
-### Q4: Aspose.Note có hỗ trợ chuyển đổi sang các định dạng khác không?
-A5: Có, Aspose.Note hỗ trợ chuyển đổi sang nhiều định dạng khác nhau bao gồm PDF, HTML và hình ảnh.
-
-### Q5: Có hỗ trợ kỹ thuật cho người dùng Aspose.Note không?
-A5: Có, Aspose cung cấp hỗ trợ kỹ thuật chuyên dụng qua diễn đàn của họ để hỗ trợ người dùng với bất kỳ vấn đề hoặc câu hỏi nào.
+**Q: Có hỗ trợ kỹ thuật cho người dùng Aspose.Note không?**  
+A: Có, Aspose cung cấp hỗ trợ kỹ thuật chuyên dụng qua diễn đàn của họ để hỗ trợ người dùng với bất kỳ vấn đề hoặc câu hỏi nào.
 
 ---
 

@@ -104,36 +104,34 @@ Anda kini telah mempelajari **cara menyisipkan gambar** ke dalam dokumen Aspose.
 ## FAQ
 
 ### Q1: Bisakah saya menyisipkan gambar dalam format apa pun ke dokumen Aspose.Note?
-**A:** Ya, Aspose.Note mendukung berbagai format gambar termasuk JPG, PNG, BMP, GIF, dll.
+**A1:** Ya, Aspose.Note mendukung berbagai format gambar termasuk JPG, PNG, BMP, GIF, dll.
 
 ### Q2: Apakah memungkinkan untuk mengubah ukuran gambar yang disisipkan secara programatis?
-**A:** Tentu saja! Anda dapat menyesuaikan lebar dan tinggi gambar sesuai keinginan Anda saat penyisipan.
+**A2:** Tentu saja! Anda dapat menyesuaikan lebar dan tinggi gambar sesuai keinginan Anda saat penyisipan.
 
 ### Q3: Apakah Aspose.Note menyediakan opsi untuk mengubah penyelarasan gambar?
-**A:** Ya, Anda dapat menyelaraskan gambar ke kiri, kanan, atau tengah dalam halaman dokumen Anda.
+**A3:** Ya, Anda dapat menyelaraskan gambar ke kiri, kanan, atau tengah dalam halaman dokumen Anda.
 
 ### Q4: Bisakah saya menyisipkan beberapa gambar ke satu halaman dokumen saya?
-**A:** Tentu! Anda dapat menyisipkan sebanyak mungkin gambar yang Anda perlukan pada satu halaman menggunakan Aspose.Note.
+**A4:** Tentu! Anda dapat menyisipkan sebanyak mungkin gambar yang Anda perlukan pada satu halaman menggunakan Aspose.Note.
 
 ### Q5: Apakah ada batas ukuran file gambar yang dapat disisipkan?
-**A:** Aspose.Note tidak memberlakukan batasan ketat pada ukuran file gambar, tetapi disarankan untuk mengoptimalkan gambar demi kinerja yang lebih baik.
+**A5:** Aspose.Note tidak memberlakukan batasan ketat pada ukuran file gambar, tetapi disarankan untuk mengoptimalkan gambar demi kinerja yang lebih baik.
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Bagaimana cara memuat gambar dari stream alih-alih jalur file?
+**A6:** Gunakan konstruktor Image(Stream, Document) dan berikan MemoryStream yang berisi byte gambar.
 
-**Q: Bagaimana cara memuat gambar dari stream alih-alih jalur file?**  
-A: Gunakan konstruktor Image(Stream, Document) dan berikan MemoryStream yang berisi byte gambar.
+### Q7: Bisakah saya mengubah gambar setelah ditambahkan ke halaman?
+**A7:** Ya, Anda dapat memodifikasi properti Width, Height, HorizontalOffset, VerticalOffset, dan Alignment dari objek Image yang ada, lalu panggil page.Update().
 
-**Q: Bisakah saya mengubah gambar setelah ditambahkan ke halaman?**  
-A: Ya, Anda dapat memodifikasi properti Width, Height, HorizontalOffset, VerticalOffset, dan Alignment dari objek Image yang ada, lalu panggil page.Update().
+### Q8: Apakah memungkinkan menambahkan keterangan di bawah gambar?
+**A8:** Sisipkan elemen RichText setelah gambar dan atur teksnya sebagai keterangan.
 
-**Q: Apakah memungkinkan menambahkan keterangan di bawah gambar?**  
-A: Sisipkan elemen RichText setelah gambar dan atur teksnya sebagai keterangan.
+### Q9: Apakah Aspose.Note mendukung GIF animasi?
+**A9:** GIF animasi diperlakukan sebagai gambar statis; hanya frame pertama yang ditampilkan.
 
-**Q: Apakah Aspose.Note mendukung GIF animasi?**  
-A: GIF animasi diperlakukan sebagai gambar statis; hanya frame pertama yang ditampilkan.
-
-**Q: Apa yang harus saya lakukan jika gambar terlihat buram?**  
-A: Pastikan gambar sumber memiliki resolusi yang cukup dan hindari memperbesarnya melebihi ukuran aslinya.
+### Q10: Apa yang harus saya lakukan jika gambar terlihat buram?
+**A10:** Pastikan gambar sumber memiliki resolusi yang cukup dan hindari memperbesarnya melebihi ukuran aslinya.
 
 ---
 

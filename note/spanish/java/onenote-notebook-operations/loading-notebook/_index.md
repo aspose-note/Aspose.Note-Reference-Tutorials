@@ -153,28 +153,6 @@ El bucle imprime el nombre visible de cada elemento, brindándole una visión r�
 - **Rendimiento:** Para cuadernos de más de 500 páginas, procese los nodos hijos en un hilo en segundo plano o use paginación para mantener la UI receptiva.  
 - **Huella de memoria:** Aspose.Note transmite datos y nunca carga todo el archivo en memoria, lo que le permite trabajar con cuadernos de hasta **2 GB** sin errores de OutOfMemory.
 
-## Preguntas frecuentes (existentes)
-
-### Q1: ¿Aspose.Note para Java es compatible con todas las versiones de OneNote?
-
-A1: Aspose.Note para Java soporta OneNote 2010, 2013, 2016 y 2019, cubriendo más del **95 %** de las instalaciones activas a nivel mundial.
-
-### Q2: ¿Puedo manipular el contenido de un documento OneNote usando Aspose.Note para Java?
-
-A2: Sí, puede crear, modificar y extraer contenido de documentos OneNote usando Aspose.Note para Java.
-
-### Q3: ¿Aspose.Note para Java requiere una licencia para uso comercial?
-
-A3: Sí, necesita una licencia comercial para producción. Hay una prueba gratuita disponible para evaluación.
-
-### Q4: ¿Hay soporte técnico disponible para Aspose.Note para Java?
-
-A4: Sí, puede solicitar asistencia técnica en los foros de Aspose.Note **[here](https://forum.aspose.com/c/note/28)**.
-
-### Q5: ¿Puedo obtener una licencia temporal para propósitos de prueba?
-
-A5: Sí, puede solicitar una licencia temporal **[here](https://purchase.aspose.com/temporary-license/)**.
-
 ## Preguntas frecuentes adicionales
 
 **Q:** ¿Cómo crear un nuevo documento OneNote desde cero?  
@@ -185,6 +163,21 @@ A5: Sí, puede solicitar una licencia temporal **[here](https://purchase.aspose.
 
 **Q:** ¿Es posible leer imágenes incrustadas de una página OneNote?  
 **A:** Absolutamente. Después de cargar un `Document`, recorra sus objetos `Page` y extraiga recursos `Image` mediante el método `getImages()`.
+
+**Q: ¿Aspose.Note para Java es compatible con todas las versiones de OneNote?**  
+**A:** Aspose.Note para Java soporta OneNote 2010, 2013, 2016 y 2019, cubriendo más del **95 %** de las instalaciones activas a nivel mundial.
+
+**Q: ¿Puedo manipular el contenido de un documento OneNote usando Aspose.Note para Java?**  
+**A:** Sí, puede crear, modificar y extraer contenido de documentos OneNote usando Aspose.Note para Java.
+
+**Q: ¿Aspose.Note para Java requiere una licencia para uso comercial?**  
+**A:** Sí, necesita una licencia comercial para producción. Hay una prueba gratuita disponible para evaluación.
+
+**Q: ¿Hay soporte técnico disponible para Aspose.Note para Java?**  
+**A:** Sí, puede solicitar asistencia técnica en los foros de Aspose.Note **[here](https://forum.aspose.com/c/note/28)**.
+
+**Q: ¿Puedo obtener una licencia temporal para propósitos de prueba?**  
+**A:** Sí, puede solicitar una licencia temporal **[here](https://purchase.aspose.com/temporary-license/)**.
 
 ## Conclusión
 

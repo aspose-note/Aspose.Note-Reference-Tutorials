@@ -163,21 +163,20 @@ Explore a documentação detalhada [Aspose.Note Java API documentation](https://
 ### Como posso obter suporte para quaisquer problemas ou dúvidas?
 Visite o fórum de suporte [Aspose.Note support forum](https://forum.aspose.com/c/note/28) para assistência da comunidade Aspose.
 
-## Perguntas Frequentes
-**Q:** *Posso extrair tags de arquivos OneNote protegidos por senha?*  
-**A:** Sim, forneça a senha ao construir o objeto `Document`.
+### *Posso extrair tags de arquivos OneNote protegidos por senha?*
+Sim, forneça a senha ao construir o objeto `Document`.
 
-**Q:** *Preciso chamar um método de salvamento após modificar tags?*  
-**A:** Absolutamente. Use `doc.save("UpdatedSample.one");` para persistir as alterações.
+### *Preciso chamar um método de salvamento após modificar tags?*
+Absolutamente. Use `doc.save("UpdatedSample.one");` para persistir as alterações.
 
-**Q:** *É possível filtrar tags por status?*  
-**A:** Você pode verificar `noteTag.getStatus()` dentro do loop e processar apenas os status desejados.
+### *É possível filtrar tags por status?*
+Você pode verificar `noteTag.getStatus()` dentro do loop e processar apenas os status desejados.
 
-**Q:** *O que acontece se um nó RichText não tiver tags?*  
-**A:** `richText.getTags()` retorna uma coleção vazia; o loop simplesmente a ignora.
+### *O que acontece se um nó RichText não tiver tags?*
+`richText.getTags()` retorna uma coleção vazia; o loop simplesmente a ignora.
 
-**Q:** *Posso processar em lote vários arquivos OneNote?*  
-**A:** Envolva a lógica acima em uma rotina de iteração de arquivos e trate cada documento sequencialmente.
+### *Posso processar em lote vários arquivos OneNote?*
+Envolva a lógica acima em uma rotina de iteração de arquivos e trate cada documento sequencialmente.
 
 ---
 

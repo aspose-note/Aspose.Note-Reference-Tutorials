@@ -123,22 +123,25 @@ A4: Certamente! Você pode inserir quantas imagens precisar em uma única págin
 
 A5: O Aspose.Note não impõe limitações rígidas ao tamanho dos arquivos de imagem, mas recomenda‑se otimizar as imagens para melhor desempenho.
 
-## Perguntas Frequentes
+### Q6: Como carregar uma imagem a partir de um stream em vez de um caminho de arquivo?
 
-**Q: Como carregar uma imagem a partir de um stream em vez de um caminho de arquivo?**  
-A: Use o construtor Image(Stream, Document) e passe um MemoryStream contendo os bytes da imagem.
+A6: Use o construtor Image(Stream, Document) e passe um MemoryStream contendo os bytes da imagem.
 
-**Q: Posso alterar a imagem depois que ela foi adicionada à página?**  
-A: Sim, você pode modificar as propriedades Width, Height, HorizontalOffset, VerticalOffset e Alignment do objeto Image existente e então chamar page.Update().
+### Q7: Posso alterar a imagem depois que ela foi adicionada à página?
 
-**Q: É possível adicionar uma legenda abaixo da imagem?**  
-A: Insira um elemento RichText após a imagem e defina seu texto para servir como legenda.
+A7: Sim, você pode modificar as propriedades Width, Height, HorizontalOffset, VerticalOffset e Alignment do objeto Image existente e então chamar page.Update().
 
-**Q: O Aspose.Note suporta GIFs animados?**  
-A: GIFs animados são tratados como imagens estáticas; apenas o primeiro quadro é exibido.
+### Q8: É possível adicionar uma legenda abaixo da imagem?
 
-**Q: O que devo fazer se a imagem aparecer borrada?**  
-A: Certifique‑se de que a imagem original tem resolução suficiente e evite ampliá‑la além do tamanho original.
+A8: Insira um elemento RichText após a imagem e defina seu texto para servir como legenda.
+
+### Q9: O Aspose.Note suporta GIFs animados?
+
+A9: GIFs animados são tratados como imagens estáticas; apenas o primeiro quadro é exibido.
+
+### Q10: O que devo fazer se a imagem aparecer borrada?
+
+A10: Certifique‑se de que a imagem original tem resolução suficiente e evite ampliá‑la além do tamanho original.
 
 ---
 

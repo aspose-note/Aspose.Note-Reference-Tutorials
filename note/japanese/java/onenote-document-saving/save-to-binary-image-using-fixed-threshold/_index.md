@@ -170,22 +170,25 @@ Aspose.Note for Java には処理できるドキュメントサイズの制限�
 
 はい、[Aspose.Note フォーラム](https://forum.aspose.com/c/note/28) で質問や専門家からの支援を受けることができます。
 
-## よくある質問
+### Q6: しきい値を低く設定するとどうなりますか？
 
-**Q: しきい値を低く設定するとどうなりますか？**  
-A: 結果の画像が薄く見え、鮮明な白黒コントラストの代わりに多くのグレートーンが残ります。
+結果の画像が薄く見え、鮮明な白黒コントラストの代わりに多くのグレートーンが残ります。
 
-**Q: 別の二値化手法を使用できますか？**  
-A: はい、Aspose.Note は適応的しきい値処理もサポートしています。`BinarizationMethod.FixedThreshold` を `BinarizationMethod.Adaptive` に置き換えるだけです。
+### Q7: 別の二値化手法を使用できますか？
 
-**Q: JPEG など他のフォーマットに直接エクスポートできますか？**  
-A: もちろんです。`ImageSaveOptions` コンストラクタで `SaveFormat.Png` を `SaveFormat.Jpeg` に変更してください。
+はい、Aspose.Note は適応的しきい値処理もサポートしています。`BinarizationMethod.FixedThreshold` を `BinarizationMethod.Adaptive` に置き換えるだけです。
 
-**Q: パスワード保護された OneNote ファイルはどう扱いますか？**  
-A: 二値化手順を適用する前に、パスワード文字列を受け取る適切なオーバーロードでドキュメントをロードしてください。
+### Q8: JPEG など他のフォーマットに直接エクスポートできますか？
 
-**Q: このアプローチは Linux/macOS でも動作しますか？**  
-A: Aspose.Note Java ライブラリはプラットフォームに依存しないため、互換性のある JDK があればどの OS でも同じコードが実行できます。
+もちろんです。`ImageSaveOptions` コンストラクタで `SaveFormat.Png` を `SaveFormat.Jpeg` に変更してください。
+
+### Q9: パスワード保護された OneNote ファイルはどう扱いますか？
+
+二値化手順を適用する前に、パスワード文字列を受け取る適切なオーバーロードでドキュメントをロードしてください。
+
+### Q10: このアプローチは Linux/macOS でも動作しますか？
+
+Aspose.Note Java ライブラリはプラットフォームに依存しないため、互換性のある JDK があればどの OS でも同じコードが実行できます。
 
 ## 結論
 

@@ -219,21 +219,20 @@ Tham khảo [Aspose.Note documentation](https://reference.aspose.com/note/java/)
 ### Có phiên bản dùng thử cho Aspose.Note không?
 Có, bạn có thể truy cập **trang tải bản dùng thử miễn phí của Aspose.Note**: [Aspose.Note trial download page](https://releases.aspose.com/).
 
-## FAQ
-**Q: Làm thế nào để thêm danh sách kiểm tra vào OneNote mà không sử dụng hộp kiểm?**  
-A: Bạn có thể tạo một danh sách có dấu đầu dòng và đánh dấu thủ công các mục, nhưng sử dụng `NoteCheckBox` cung cấp các hộp kiểm tương tác đồng bộ với giao diện UI của OneNote.
+### Làm thế nào để thêm danh sách kiểm tra vào OneNote mà không sử dụng hộp kiểm?
+Bạn có thể tạo một danh sách có dấu đầu dòng và đánh dấu thủ công các mục, nhưng sử dụng `NoteCheckBox` cung cấp các hộp kiểm tương tác đồng bộ với giao diện UI của OneNote.
 
-**Q: Tôi có thể sử dụng mẫu này để tạo agenda họp hàng tuần không?**  
-A: Chắc chắn. Chỉ cần thay đổi định dạng ngày hoặc truyền một chuỗi tiêu đề tùy chỉnh để tái sử dụng cùng cấu trúc cho mỗi tuần.
+### Tôi có thể sử dụng mẫu này để tạo agenda họp hàng tuần không?
+Chắc chắn. Chỉ cần thay đổi định dạng ngày hoặc truyền một chuỗi tiêu đề tùy chỉnh để tái sử dụng cùng cấu trúc cho mỗi tuần.
 
-**Q: Cách tốt nhất để tùy chỉnh kiểu phông chữ onenote cho thương hiệu là gì?**  
-A: Định nghĩa các đối tượng `ParagraphStyle` với tên phông, kích thước và màu sắc của công ty, sau đó áp dụng chúng cho mỗi phần tử `RichText` như đã trình bày ở Bước 1.
+### Cách tốt nhất để tùy chỉnh kiểu phông chữ onenote cho thương hiệu là gì?
+Định nghĩa các đối tượng `ParagraphStyle` với tên phông, kích thước và màu sắc của công ty, sau đó áp dụng chúng cho mỗi phần tử `RichText` như đã trình bày ở Bước 1.
 
-**Q: Aspose.Note có hỗ trợ xuất đề mục ra PDF không?**  
-A: Có. Sau khi lưu tệp OneNote, bạn có thể tải nó bằng Aspose.Note và xuất ra PDF bằng `Document.save("output.pdf", SaveFormat.Pdf)`.
+### Aspose.Note có hỗ trợ xuất đề mục ra PDF không?
+Có. Sau khi lưu tệp OneNote, bạn có thể tải nó bằng Aspose.Note và xuất ra PDF bằng `Document.save("output.pdf", SaveFormat.Pdf)`.
 
-**Q: Có cách nào để lập trình đánh dấu một hộp kiểm là đã hoàn thành không?**  
-A: Bạn có thể đặt trạng thái hộp kiểm bằng cách thêm thẻ `NoteCheckBox` với thuộc tính `Checked` được đặt thành `true`.
+### Có cách nào để lập trình đánh dấu một hộp kiểm là đã hoàn thành không?
+Bạn có thể đặt trạng thái hộp kiểm bằng cách thêm thẻ `NoteCheckBox` với thuộc tính `Checked` được đặt thành `true`.
 
 ---
 

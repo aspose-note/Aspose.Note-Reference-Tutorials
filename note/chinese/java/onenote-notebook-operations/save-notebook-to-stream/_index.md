@@ -100,30 +100,28 @@ if (notebook.getCount() > 0) {
 ## 常见问题
 
 ### Q1: 我可以使用此方法保存多个笔记本吗？
-**A:** 可以，通过对每个笔记本重复该过程即可保存多个笔记本。
+**A1:** 可以，通过对每个笔记本重复该过程即可保存多个笔记本。
 
 ### Q2: Aspose.Note for Java 与所有版本的 OneNote 兼容吗？
-**A:** Aspose.Note for Java 与多种 OneNote 版本兼容，确保在您的开发中具有灵活性。
+**A2:** Aspose.Note for Java 与多种 OneNote 版本兼容，确保在您的开发中具有灵活性。
 
 ### Q3: 我可以将此功能集成到现有的 Java 应用程序中吗？
-**A:** 当然！Aspose.Note for Java 提供无缝的集成能力，帮助您在 Java 应用中增强笔记本管理功能。
+**A3:** 当然！Aspose.Note for Java 提供无缝的集成能力，帮助您在 Java 应用中增强笔记本管理功能。
 
 ### Q4: Aspose 是否提供故障排除和技术支持？
-**A:** 是的，Aspose 通过其论坛提供专门支持。您可以在[此处](https://forum.aspose.com/c/note/28)获取帮助。
+**A4:** 是的，Aspose 通过其论坛提供专门支持。您可以在[此处](https://forum.aspose.com/c/note/28)获取帮助。
 
 ### Q5: 是否有 Aspose.Note for Java 的试用版可供下载？
-**A:** 有，您可以在[此处](https://releases.aspose.com/)获取试用版本。
+**A5:** 有，您可以在[此处](https://releases.aspose.com/)获取试用版本。
 
-## 常见问答
+### Q6: 如何在不耗尽内存的情况下处理大型笔记本？
+**A6:** 将笔记本直接流式写入文件或网络套接字，而不是一次性加载全部内容。`save(OutputStream)` 方法会增量写入。
 
-**问：如何在不耗尽内存的情况下处理大型笔记本？**  
-答：将笔记本直接流式写入文件或网络套接字，而不是一次性加载全部内容。`save(OutputStream)` 方法会增量写入。
+### Q7: 我可以对流进行加密以实现安全存储吗？
+**A7:** 可以。将 `FileOutputStream` 包装在 `CipherOutputStream` 中，然后传递给 `notebook.save()`。
 
-**问：我可以对流进行加密以实现安全存储吗？**  
-答：可以。将 `FileOutputStream` 包装在 `CipherOutputStream` 中，然后传递给 `notebook.save()`。
-
-**问：是否可以将已保存的流重新转换回笔记本？**  
-答：可以使用 `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` 从已保存的流加载。
+### Q8: 是否可以将已保存的流重新转换回笔记本？
+**A8:** 可以使用 `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` 从已保存的流加载。
 
 ---
 

@@ -109,22 +109,20 @@ Oui, vous pouvez accéder à la version d’essai gratuite [ici](https://release
 ### How can I get support for Aspose.Note for Java?
 Visitez le [forum Aspose.Note](https://forum.aspose.com/c/note/28) pour le support communautaire ou explorez les options de support premium [ici](https://purchase.aspose.com/temporary-license/).
 
-## Additional Frequently Asked Questions
+### Comment le thème sombre affecte-t-il le texte recherchable dans le PDF ?
+Le texte reste recherchable car les caractères sous‑jacents ne sont pas modifiés ; seule la couleur visuelle est changée.
 
-**Q: Comment le thème sombre affecte-t-il le texte recherchable dans le PDF ?**  
-R: Le texte reste recherchable car les caractères sous‑jacents ne sont pas modifiés ; seule la couleur visuelle est changée.
+### Puis‑je automatiser cette conversion pour plusieurs fichiers ?
+Absolument. Enveloppez le code présenté dans une boucle qui parcourt un répertoire de fichiers `.one` et enregistre chacun en PDF à thème sombre.
 
-**Q: Puis‑je automatiser cette conversion pour plusieurs fichiers ?**  
-R: Absolument. Enveloppez le code présenté dans une boucle qui parcourt un répertoire de fichiers `.one` et enregistre chacun en PDF à thème sombre.
+### Est‑il possible de conserver certaines sections avec un fond clair ?
+Oui. Ajoutez une vérification conditionnelle sur les titres de pages ou de sections et ignorez `setBackgroundColor(Color.BLACK)` pour celles que vous souhaitez garder claires.
 
-**Q: Est‑il possible de conserver certaines sections avec un fond clair ?**  
-R: Oui. Ajoutez une vérification conditionnelle sur les titres de pages ou de sections et ignorez `setBackgroundColor(Color.BLACK)` pour celles que vous souhaitez garder claires.
+### Cette approche fonctionne‑t‑elle sur les environnements macOS/Linux ?
+L’API Java d’Aspose.Note est indépendante de la plateforme, donc le même code s’exécute sur tout OS avec un JDK compatible.
 
-**Q: Cette approche fonctionne‑t‑elle sur les environnements macOS/Linux ?**  
-R: L’API Java d’Aspose.Note est indépendante de la plateforme, donc le même code s’exécute sur tout OS avec un JDK compatible.
-
-**Q: Le PDF généré conservera‑t‑il la hiérarchie originale de OneNote (sections, pages) ?**  
-R: La conversion préserve l’ordre des pages et le formatage de base, mais les fonctionnalités complexes de OneNote comme les annotations d’encre peuvent être aplaties.
+### Le PDF généré conservera‑t‑il la hiérarchie originale de OneNote (sections, pages) ?
+La conversion préserve l’ordre des pages et le formatage de base, mais les fonctionnalités complexes de OneNote comme les annotations d’encre peuvent être aplaties.
 
 ## Conclusion
 En suivant ce guide étape par étape, vous pouvez facilement **convertir OneNote en PDF** avec un thème sombre professionnel, changer la couleur du texte et contrôler le fond de page — le tout en utilisant Aspose.Note for Java. Cette technique améliore non seulement l’esthétique visuelle, mais prépare également vos notes à une distribution sécurisée et partageable.

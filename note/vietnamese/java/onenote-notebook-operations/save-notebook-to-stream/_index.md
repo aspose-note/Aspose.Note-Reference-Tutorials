@@ -114,15 +114,14 @@ Stream bạn tạo ra có thể được đưa trực tiếp vào các sản ph�
 ### Câu hỏi 5: Có phiên bản dùng thử cho Aspose.Note cho Java không?
 **A:** Có, bạn có thể truy cập phiên bản dùng thử [tại đây](https://releases.aspose.com/).
 
-## Các câu hỏi thường gặp
-**Q: Làm thế nào để xử lý các sổ lớn mà không tiêu tốn bộ nhớ?**  
-A: Stream sổ trực tiếp tới tệp hoặc socket mạng thay vì tải toàn bộ nội dung vào bộ nhớ. Phương thức `save(OutputStream)` ghi từng phần.
+### Làm thế nào để xử lý các sổ lớn mà không tiêu tốn bộ nhớ?
+**A:** Stream sổ trực tiếp tới tệp hoặc socket mạng thay vì tải toàn bộ nội dung vào bộ nhớ. Phương thức `save(OutputStream)` ghi từng phần.
 
-**Q: Tôi có thể mã hóa stream để lưu trữ an toàn không?**  
-A: Có. Bao bọc `FileOutputStream` trong một `CipherOutputStream` rồi truyền nó cho `notebook.save()`.
+### Tôi có thể mã hóa stream để lưu trữ an toàn không?
+**A:** Có. Bao bọc `FileOutputStream` trong một `CipherOutputStream` rồi truyền nó cho `notebook.save()`.
 
-**Q: Có thể chuyển đổi stream đã lưu lại thành sổ không?**  
-A: Sử dụng `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` để tải từ stream đã lưu.
+### Có thể chuyển đổi stream đã lưu lại thành sổ không?
+**A:** Sử dụng `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` để tải từ stream đã lưu.
 
 ---
 

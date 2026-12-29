@@ -115,22 +115,20 @@ Látogasd meg az [Aspose.Note fórumot](https://forum.aspose.com/c/note/28) a k�
 ### Are temporary licenses available for Aspose.Note for Java?
 Igen, ideiglenes licenceket tesztelési célra [itt](https://purchase.aspose.com/temporary-license/) szerezhetsz.
 
-## FAQ
+### How do I convert OneNote to text without losing bullet points?
+Használd a `RichText` objektumokat; megőrzik a bekezdés- és listainformációkat, amelyeket a végső karakterlánc összeállításakor formázhatsz.
 
-**Q: How do I convert OneNote to text without losing bullet points?**  
-A: Használd a `RichText` objektumokat; megőrzik a bekezdés- és listainformációkat, amelyeket a végső karakterlánc összeállításakor formázhatsz.
+### Can I read OneNote pages asynchronously?
+Igen – csomagold be a kinyerési ciklust egy `CompletableFuture`‑be, vagy használj szálkészletet az oldalak párhuzamos feldolgozásához.
 
-**Q: Can I read OneNote pages asynchronously?**  
-A: Igen – csomagold be a kinyerési ciklust egy `CompletableFuture`‑be, vagy használj szálkészletet az oldalak párhuzamos feldolgozásához.
+### Does Aspose.Note handle password‑protected OneNote files?
+Jelenleg a OneNote fájlok nem támogatják a jelszóvédelmet, így nincs szükség extra kezelésre.
 
-**Q: Does Aspose.Note handle password‑protected OneNote files?**  
-A: Jelenleg a OneNote fájlok nem támogatják a jelszóvédelmet, így nincs szükség extra kezelésre.
+### What is the best way to store the extracted text?
+Nagy dokumentumok esetén fontold meg a kimenet streamelését fájlba vagy adatbázisba, ahelyett, hogy mindent a memóriában tartanál.
 
-**Q: What is the best way to store the extracted text?**  
-A: Nagy dokumentumok esetén fontold meg a kimenet streamelését fájlba vagy adatbázisba, ahelyett, hogy mindent a memóriában tartanál.
-
-**Q: Is there a way to extract only specific sections of a page?**  
-A: Szűrheted a `RichText` csomópontokat a stílusuk vagy hierarchiájuk alapján a `getStyle()` metódus használatával a összefűzés előtt.
+### Is there a way to extract only specific sections of a page?
+Szűrheted a `RichText` csomópontokat a stílusuk vagy hierarchiájuk alapján a `getStyle()` metódus használatával a összefűzés előtt.
 
 ## Conclusion
 Az útmutató követésével most már tudod, hogyan **konvertálj OneNote-ot szöveggé**, **tölts be OneNote dokumentumot**, **szerezz OneNote oldalakat**, és **nyerj ki gazdag szöveget** az Aspose.Note for Java segítségével. Integráld ezeket a kódrészleteket saját projektjeidbe, hogy erőteljes jegyzetfeldolgozó képességeket biztosíts, javítsd a kereshetőséget, és egyszerűsítsd a tartalom migrációt.

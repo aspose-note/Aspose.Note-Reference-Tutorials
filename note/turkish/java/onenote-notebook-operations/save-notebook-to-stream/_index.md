@@ -101,30 +101,28 @@ Oluşturduğunuz akış, doğrudan diğer Aspose ürünlerine (ör. Aspose.Words
 ## SSS'ler
 
 ### Q1: Bu yöntemle birden fazla defteri kaydedebilir miyim?
-**A:** Evet, her defter için işlemi tekrarlayarak birden fazla defteri kaydedebilirsiniz.
+**A1:** Evet, her defter için işlemi tekrarlayarak birden fazla defteri kaydedebilirsiniz.
 
 ### Q2: Aspose.Note for Java tüm OneNote sürümleriyle uyumlu mu?
-**A:** Aspose.Note for Java, çeşitli OneNote sürümleriyle uyumludur ve geliştirme sürecinizde esneklik sağlar.
+**A2:** Aspose.Note for Java, çeşitli OneNote sürümleriyle uyumludur ve geliştirme sürecinizde esneklik sağlar.
 
 ### Q3: Bu işlevi mevcut Java uygulamama entegre edebilir miyim?
-**A:** Kesinlikle! Aspose.Note for Java, sorunsuz entegrasyon yetenekleri sunar ve Java uygulamalarınızı defter yönetimi özellikleriyle geliştirmenizi sağlar.
+**A3:** Kesinlikle! Aspose.Note for Java, sorunsuz entegrasyon yetenekleri sunar ve Java uygulamalarınızı defter yönetimi özellikleriyle geliştirmenizi sağlar.
 
 ### Q4: Aspose sorun giderme ve teknik destek sağlıyor mu?
-**A:** Evet, Aspose forumu aracılığıyla özel destek sunar. Yardımı [burada](https://forum.aspose.com/c/note/28) bulabilirsiniz.
+**A4:** Evet, Aspose forumu aracılığıyla özel destek sunar. Yardımı [burada](https://forum.aspose.com/c/note/28) bulabilirsiniz.
 
 ### Q5: Aspose.Note for Java için deneme sürümü mevcut mu?
-**A:** Evet, deneme sürümüne [buradan](https://releases.aspose.com/) erişebilirsiniz.
+**A5:** Evet, deneme sürümüne [buradan](https://releases.aspose.com/) erişebilirsiniz.
 
-## Sık Sorulan Sorular
+### Q6: Belleği tüketmeden büyük defterleri nasıl yönetebilirim?
+**A6:** Defteri tüm içeriği belleğe yüklemek yerine doğrudan bir dosya ya da ağ soketine akıtın. `save(OutputStream)` yöntemi artımlı yazar.
 
-**Q:** Belleği tüketmeden büyük defterleri nasıl yönetebilirim?  
-**A:** Defteri tüm içeriği belleğe yüklemek yerine doğrudan bir dosya ya da ağ soketine akıtın. `save(OutputStream)` yöntemi artımlı yazar.
+### Q7: Akışı güvenli depolama için şifreleyebilir miyim?
+**A7:** Evet. `FileOutputStream`'i bir `CipherOutputStream` içinde sarın ve ardından `notebook.save()`'a geçirin.
 
-**Q:** Akışı güvenli depolama için şifreleyebilir miyim?  
-**A:** Evet. `FileOutputStream`'i bir `CipherOutputStream` içinde sarın ve ardından `notebook.save()`'a geçirin.
-
-**Q:** Kaydedilen akışı tekrar bir deftere dönüştürmek mümkün mü?  
-**A:** Kaydedilen akıştan yüklemek için `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` kodunu kullanın.
+### Q8: Kaydedilen akışı tekrar bir deftere dönüştürmek mümkün mü?
+**A8:** Kaydedilen akıştan yüklemek için `Notebook notebook = new Notebook(new FileInputStream("output.onetoc2"));` kodunu kullanın.
 
 ---
 

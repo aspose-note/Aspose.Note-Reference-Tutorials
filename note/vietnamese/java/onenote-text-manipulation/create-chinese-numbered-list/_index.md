@@ -171,22 +171,20 @@ Tham khảo tài liệu [here](https://reference.aspose.com/note/java/).
 ### Làm sao tôi có thể nhận hỗ trợ cho Aspose.Note?
 Truy cập diễn đàn hỗ trợ [here](https://forum.aspose.com/c/note/28) để được trợ giúp hoặc đặt câu hỏi.
 
-## FAQ bổ sung (tối ưu AI)
+### Tôi có thể dùng đoạn mã này để thêm đánh số cho các ngôn ngữ khác không?
+Có, thay `NumberFormat.ChineseCounting` bằng giá trị enum `NumberFormat` phù hợp (ví dụ, `NumberFormat.RomanUpper`).
 
-**Hỏi: Tôi có thể dùng đoạn mã này để thêm đánh số cho các ngôn ngữ khác không?**  
-**Đáp:** Có, thay `NumberFormat.ChineseCounting` bằng giá trị enum `NumberFormat` phù hợp (ví dụ, `NumberFormat.RomanUpper`).
+### PDF có giữ lại cấu trúc dàn bài không?
+PDF xuất ra giữ lại cấu trúc hình ảnh, nhưng không có khả năng điều hướng dàn bài tương tác trong PDF tĩnh.
 
-**Hỏi: PDF có giữ lại cấu trúc dàn bài không?**  
-**Đáp:** PDF xuất ra giữ lại cấu trúc hình ảnh, nhưng không có khả năng điều hướng dàn bài tương tác trong PDF tĩnh.
+### Làm sao thay đổi kiểu dấu đầu mục thay vì số?
+Sử dụng `NumberList` với chuỗi định dạng tùy chỉnh như "• " và đặt `NumberFormat.None`.
 
-**Hỏi: Làm sao thay đổi kiểu dấu đầu mục thay vì số?**  
-**Đáp:** Sử dụng `NumberList` với chuỗi định dạng tùy chỉnh như "• " và đặt `NumberFormat.None`.
+### Có thể thêm hình ảnh vào cùng một trang không?
+Có, bạn có thể chèn các đối tượng `Image` vào trang trước khi lưu thành PDF.
 
-**Hỏi: Có thể thêm hình ảnh vào cùng một trang không?**  
-**Đáp:** Có, bạn có thể chèn các đối tượng `Image` vào trang trước khi lưu thành PDF.
-
-**Hỏi: Yêu cầu phiên bản Aspose.Note nào?**  
-**Đáp:** Phiên bản ổn định mới nhất (tính đến năm 2026) hỗ trợ tất cả các tính năng được trình bày ở đây.
+### Yêu cầu phiên bản Aspose.Note nào?
+Phiên bản ổn định mới nhất (tính đến năm 2026) hỗ trợ tất cả các tính năng được trình bày ở đây.
 
 ---
 

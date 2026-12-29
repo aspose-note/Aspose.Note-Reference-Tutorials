@@ -221,21 +221,20 @@ Siehe die [Aspose.Note Dokumentation](https://reference.aspose.com/note/java/) f
 ### Gibt es eine Testversion von Aspose.Note?
 Ja, Sie können die **kostenlose Aspose.Note Test‑Download‑Seite** aufrufen: [Aspose.Note trial download page](https://releases.aspose.com/).
 
-## FAQ
-**Q: Wie füge ich eine Checkliste zu OneNote hinzu, ohne Checkboxen zu verwenden?**  
-A: Sie können eine Aufzählungsliste erstellen und Elemente manuell markieren, aber die Verwendung von `NoteCheckBox` liefert interaktive Checkboxen, die mit der OneNote‑Benutzeroberfläche synchronisiert werden.
+### Wie füge ich eine Checkliste zu OneNote hinzu, ohne Checkboxen zu verwenden?
+Sie können eine Aufzählungsliste erstellen und Elemente manuell markieren, aber die Verwendung von `NoteCheckBox` liefert interaktive Checkboxen, die mit der OneNote‑Benutzeroberfläche synchronisiert werden.
 
-**Q: Kann ich diese Vorlage verwenden, um eine wöchentliche Besprechungsagenda-Vorlage zu erstellen?**  
-A: Absolut. Ändern Sie einfach das Datumsformat oder übergeben Sie einen benutzerdefinierten Titelstring, um dieselbe Struktur jede Woche wiederzuverwenden.
+### Kann ich diese Vorlage verwenden, um eine wöchentliche Besprechungsagenda-Vorlage zu erstellen?
+Absolut. Ändern Sie einfach das Datumsformat oder übergeben Sie einen benutzerdefinierten Titelstring, um dieselbe Struktur jede Woche wiederzuverwenden.
 
-**Q: Was ist der beste Weg, den Schriftstil in OneNote für das Branding anzupassen?**  
-A: Definieren Sie `ParagraphStyle`‑Objekte mit Ihrem Unternehmensschriftartnamen, Größe und Farbe und wenden Sie sie auf jedes `RichText`‑Element an, wie in Schritt 1 gezeigt.
+### Was ist der beste Weg, den Schriftstil in OneNote für das Branding anzupassen?
+Definieren Sie `ParagraphStyle`‑Objekte mit Ihrem Unternehmensschriftartnamen, Größe und Farbe und wenden Sie sie auf jedes `RichText`‑Element an, wie in Schritt 1 gezeigt.
 
-**Q: Unterstützt Aspose.Note das Exportieren der Gliederung nach PDF?**  
-A: Ja. Nach dem Speichern der OneNote‑Datei können Sie sie mit Aspose.Note laden und mit `Document.save("output.pdf", SaveFormat.Pdf)` nach PDF exportieren.
+### Unterstützt Aspose.Note das Exportieren der Gliederung nach PDF?
+Ja. Nach dem Speichern der OneNote‑Datei können Sie sie mit Aspose.Note laden und mit `Document.save("output.pdf", SaveFormat.Pdf)` nach PDF exportieren.
 
-**Q: Gibt es eine Möglichkeit, ein Checkbox‑Feld programmgesteuert als erledigt zu markieren?**  
-A: Sie können den Checkbox‑Zustand setzen, indem Sie ein `NoteCheckBox`‑Tag mit der Eigenschaft `Checked` auf `true` setzen.
+### Gibt es eine Möglichkeit, ein Checkbox‑Feld programmgesteuert als erledigt zu markieren?
+Sie können den Checkbox‑Zustand setzen, indem Sie ein `NoteCheckBox`‑Tag mit der Eigenschaft `Checked` auf `true` setzen.
 
 ---
 

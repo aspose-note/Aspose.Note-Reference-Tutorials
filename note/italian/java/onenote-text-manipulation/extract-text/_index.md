@@ -114,22 +114,20 @@ Visita il [forum Aspose.Note](https://forum.aspose.com/c/note/28) per il support
 ### Sono disponibili licenze temporanee per Aspose.Note per Java?
 Sì, puoi ottenere licenze temporanee per scopi di test [qui](https://purchase.aspose.com/temporary-license/).
 
-## FAQ
+### Come converto OneNote in testo senza perdere i punti elenco?
+Usa gli oggetti `RichText`; mantengono le informazioni di paragrafo e di elenco, che puoi formattare quando costruisci la stringa finale.
 
-**Q: Come converto OneNote in testo senza perdere i punti elenco?**  
-A: Usa gli oggetti `RichText`; mantengono le informazioni di paragrafo e di elenco, che puoi formattare quando costruisci la stringa finale.
+### Posso leggere le pagine OneNote in modo asincrono?
+Sì—avvolgi il ciclo di estrazione in un `CompletableFuture` o utilizza un pool di thread per elaborare le pagine in parallelo.
 
-**Q: Posso leggere le pagine OneNote in modo asincrono?**  
-A: Sì—avvolgi il ciclo di estrazione in un `CompletableFuture` o utilizza un pool di thread per elaborare le pagine in parallelo.
+### Aspose.Note gestisce file OneNote protetti da password?
+Attualmente i file OneNote non supportano la protezione con password, quindi non è necessario alcun trattamento aggiuntivo.
 
-**Q: Aspose.Note gestisce file OneNote protetti da password?**  
-A: Attualmente i file OneNote non supportano la protezione con password, quindi non è necessario alcun trattamento aggiuntivo.
+### Qual è il modo migliore per memorizzare il testo estratto?
+Per documenti di grandi dimensioni, considera lo streaming dell'output verso un file o un database anziché tenere tutto in memoria.
 
-**Q: Qual è il modo migliore per memorizzare il testo estratto?**  
-A: Per documenti di grandi dimensioni, considera lo streaming dell'output verso un file o un database anziché tenere tutto in memoria.
-
-**Q: Esiste un modo per estrarre solo sezioni specifiche di una pagina?**  
-A: Puoi filtrare i nodi `RichText` per stile o gerarchia usando il metodo `getStyle()` prima della concatenazione.
+### Esiste un modo per estrarre solo sezioni specifiche di una pagina?
+Puoi filtrare i nodi `RichText` per stile o gerarchia usando il metodo `getStyle()` prima della concatenazione.
 
 ## Conclusione
 Seguendo questo tutorial ora sai come **convert OneNote to text**, **load OneNote document**, **get OneNote pages** e **extract rich text** usando Aspose.Note per Java. Integra questi snippet nei tuoi progetti per abilitare potenti capacità di elaborazione delle note, migliorare la ricercabilità e semplificare la migrazione dei contenuti.

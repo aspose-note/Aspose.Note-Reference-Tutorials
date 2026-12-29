@@ -162,9 +162,8 @@ C: [Aspose.Note Forumunda](https://forum.aspose.com/c/note/28) topluluktan yard�
 **S: Deneme sürümü mevcut mu?**  
 C: Evet, [Aspose sürüm sayfasından](https://releases.aspose.com/) ücretsiz deneme ile Aspose.Note'un yeteneklerini keşfedebilirsiniz.
 
-## Ek SSS (AI‑dostu)
-
-**S: Döngü içinde birden fazla sayfa için **set page title java** nasıl yapılır?**  
+**S: Döngü içinde birden fazla sayfa için**  
+C: set page title java** nasıl yapılır?**
 C: Her yineleme için yeni bir `Title` nesnesi oluşturun, uygun `RichText` değerlerini atayın ve sayfayı eklemeden önce `page.setTitle(title)` çağırın.
 
 **S: Belge kaydedildikten sonra başlığı değiştirebilir miyim?**  
@@ -173,7 +172,8 @@ C: Evet, `.one` dosyasını yükleyin, istediğiniz `Page` üzerindeki `Title` n
 **S: Aspose.Note başlık alanına resim eklemeyi destekliyor mu?**  
 C: Başlık alanı yalnızca metin, tarih ve zamanla sınırlıdır. Resim eklemek için sayfada ayrı `OutlineElement` nesneleri olarak ekleyin.
 
-**S: Mevcut içeriği üzerine yazmadan **append page to document** en iyi yol nedir?**  
+**S: Mevcut içeriği üzerine yazmadan**  
+C: append page to document** en iyi yol nedir?**
 C: `doc.appendChildLast(page)` kullanın; bu, yeni sayfayı defterin sonuna ekler ve mevcut sayfaları korur.
 
 **S: Başlık dili veya yerel ayarı belirlemenin bir yolu var mı?**  

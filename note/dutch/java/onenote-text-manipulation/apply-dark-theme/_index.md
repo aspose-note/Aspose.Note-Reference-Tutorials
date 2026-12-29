@@ -109,22 +109,20 @@ Ja, je kunt de gratis proefversie benaderen [hier](https://releases.aspose.com/)
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Note for Java?
 Bezoek het [Aspose.Note forum](https://forum.aspose.com/c/note/28) voor community‑ondersteuning of bekijk premium‑ondersteuningsopties [hier](https://purchase.aspose.com/temporary-license/).
 
-## Aanvullende Veelgestelde Vragen
+### Hoe beïnvloedt het donkere thema doorzoekbare tekst in de PDF?
+De tekst blijft doorzoekbaar omdat de onderliggende tekens ongewijzigd blijven; alleen de visuele kleur wordt aangepast.
 
-**Q: Hoe beïnvloedt het donkere thema doorzoekbare tekst in de PDF?**  
-A: De tekst blijft doorzoekbaar omdat de onderliggende tekens ongewijzigd blijven; alleen de visuele kleur wordt aangepast.
+### Kan ik deze conversie automatiseren voor meerdere bestanden?
+Absoluut. Plaats de getoonde code in een lus die over een map met `.one`‑bestanden itereren en elk opslaat als een donker‑thema PDF.
 
-**Q: Kan ik deze conversie automatiseren voor meerdere bestanden?**  
-A: Absoluut. Plaats de getoonde code in een lus die over een map met `.one`‑bestanden itereren en elk opslaat als een donker‑thema PDF.
+### Is het mogelijk om sommige secties met een lichte achtergrond te behouden?
+Ja. Voeg een voorwaardelijke controle toe op pagina‑ of sectietitels en sla `setBackgroundColor(Color.BLACK)` over voor diegenen die licht moeten blijven.
 
-**Q: Is het mogelijk om sommige secties met een lichte achtergrond te behouden?**  
-A: Ja. Voeg een voorwaardelijke controle toe op pagina‑ of sectietitels en sla `setBackgroundColor(Color.BLACK)` over voor diegenen die licht moeten blijven.
+### Werkt deze aanpak op macOS/Linux omgevingen?
+De Aspose.Note Java API is platform‑onafhankelijk, dus dezelfde code draait op elk OS met een compatibele JDK.
 
-**Q: Werkt deze aanpak op macOS/Linux omgevingen?**  
-A: De Aspose.Note Java API is platform‑onafhankelijk, dus dezelfde code draait op elk OS met een compatibele JDK.
-
-**Q: Zal de gegenereerde PDF de oorspronkelijke OneNote‑hiërarchie (secties, pagina’s) behouden?**  
-A: De conversie behoudt de paginavolgorde en basisopmaak, maar complexe OneNote‑functies zoals inkt‑annotaties kunnen worden afgevlakt.
+### Zal de gegenereerde PDF de oorspronkelijke OneNote‑hiërarchie (secties, pagina’s) behouden?
+De conversie behoudt de paginavolgorde en basisopmaak, maar complexe OneNote‑functies zoals inkt‑annotaties kunnen worden afgevlakt.
 
 ## Conclusie
 Door deze stap‑voor‑stap gids te volgen, kun je moeiteloos **convert OneNote to PDF** uitvoeren met een professioneel donker thema, de tekstkleur wijzigen en de paginavoorgrond beheren — allemaal met Aspose.Note for Java. Deze techniek verbetert niet alleen de visuele aantrekkingskracht, maar bereidt je notities ook voor op veilige, deelbare distributie.

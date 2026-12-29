@@ -113,22 +113,20 @@ for (Page p : pages) {
 ### Aspose.Note for Java 是否提供临时许可证？
 是的，您可以在此获取用于测试的临时许可证 [here](https://purchase.aspose.com/temporary-license/)。  
 
-## FAQ
+### 如何在转换 OneNote 为文本时保留项目符号？
+使用 `RichText` 对象；它们保留段落和列表信息，您可以在构建最终字符串时自行格式化。
 
-**Q: 如何在转换 OneNote 为文本时保留项目符号？**  
-A: 使用 `RichText` 对象；它们保留段落和列表信息，您可以在构建最终字符串时自行格式化。
+### 我可以异步读取 OneNote 页面吗？
+可以——将提取循环包装在 `CompletableFuture` 中，或使用线程池并行处理页面。
 
-**Q: 我可以异步读取 OneNote 页面吗？**  
-A: 可以——将提取循环包装在 `CompletableFuture` 中，或使用线程池并行处理页面。
+### Aspose.Note 能处理受密码保护的 OneNote 文件吗？
+目前 OneNote 文件不支持密码保护，因此无需额外处理。
 
-**Q: Aspose.Note 能处理受密码保护的 OneNote 文件吗？**  
-A: 目前 OneNote 文件不支持密码保护，因此无需额外处理。
+### 存储提取的文本的最佳方式是什么？
+对于大型文档，建议将输出流式写入文件或数据库，而不是一次性全部加载到内存。
 
-**Q: 存储提取的文本的最佳方式是什么？**  
-A: 对于大型文档，建议将输出流式写入文件或数据库，而不是一次性全部加载到内存。
-
-**Q: 是否可以仅提取页面的特定部分？**  
-A: 您可以在拼接前使用 `getStyle()` 方法按样式或层级过滤 `RichText` 节点。
+### 是否可以仅提取页面的特定部分？
+您可以在拼接前使用 `getStyle()` 方法按样式或层级过滤 `RichText` 节点。
 
 ## 结论
 通过本教程，您已经掌握了如何 **convert OneNote to text**、**load OneNote document**、**get OneNote pages**，以及使用 Aspose.Note for Java **extract rich text**。将这些代码片段集成到您的项目中，即可实现强大的笔记处理功能，提高可搜索性，并简化内容迁移。

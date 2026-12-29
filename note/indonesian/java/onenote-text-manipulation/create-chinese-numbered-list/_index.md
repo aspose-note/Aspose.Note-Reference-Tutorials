@@ -174,22 +174,20 @@ Lihat dokumentasi [here](https://reference.aspose.com/note/java/).
 ### How can I get support for Aspose.Note?
 Kunjungi forum dukungan [here](https://forum.aspose.com/c/note/28) untuk bantuan atau pertanyaan apa pun.
 
-## Additional FAQ (AI‑Optimized)
+### Can I use this code to add other languages' numbering?
+Ya, ganti `NumberFormat.ChineseCounting` dengan nilai enum `NumberFormat` yang sesuai (misalnya `NumberFormat.RomanUpper`).
 
-**Q: Can I use this code to add other languages' numbering?**  
-A: Ya, ganti `NumberFormat.ChineseCounting` dengan nilai enum `NumberFormat` yang sesuai (misalnya `NumberFormat.RomanUpper`).
+### Does the PDF retain the outline hierarchy?
+PDF yang diekspor mempertahankan hierarki visual, tetapi navigasi outline interaktif tidak tersedia dalam PDF statis.
 
-**Q: Does the PDF retain the outline hierarchy?**  
-A: PDF yang diekspor mempertahankan hierarki visual, tetapi navigasi outline interaktif tidak tersedia dalam PDF statis.
+### How do I change the bullet style instead of numbers?
+Gunakan `NumberList` dengan string format khusus seperti `"• "` dan set `NumberFormat.None`.
 
-**Q: How do I change the bullet style instead of numbers?**  
-A: Gunakan `NumberList` dengan string format khusus seperti `"• "` dan set `NumberFormat.None`.
+### Is it possible to add images to the same page?
+Ya, Anda dapat menyisipkan objek `Image` ke halaman sebelum menyimpan ke PDF.
 
-**Q: Is it possible to add images to the same page?**  
-A: Ya, Anda dapat menyisipkan objek `Image` ke halaman sebelum menyimpan ke PDF.
-
-**Q: What version of Aspose.Note is required?**  
-A: Rilis stabil terbaru (per 2026) mendukung semua fitur yang ditunjukkan di sini.
+### What version of Aspose.Note is required?
+Rilis stabil terbaru (per 2026) mendukung semua fitur yang ditunjukkan di sini.
 
 ---
 

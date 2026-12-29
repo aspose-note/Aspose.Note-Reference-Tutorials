@@ -114,19 +114,21 @@ A4: You can find comprehensive documentation for Aspose.Note [here](https://refe
 
 A5: For any technical assistance or queries, you can visit the Aspose.Note support forum [here](https://forum.aspose.com/c/note/28).
 
-## Additional Frequently Asked Questions
+### Q6: How do I add a custom PDF header or footer?
 
-**Q: How do I add a custom PDF header or footer?**  
-A: Create a `PdfHeaderFooterOptions` object, configure the text or images, and assign it to `documentSaveOptions.setHeaderFooterOptions()` before calling `save`.
+A6: Create a `PdfHeaderFooterOptions` object, configure the text or images, and assign it to `documentSaveOptions.setHeaderFooterOptions()` before calling `save`.
 
-**Q: Can I export only selected sections of a notebook?**  
-A: Yes – load the notebook, retrieve the desired `Section` objects, and call `section.save()` with the same PDF options.
+### Q7: Can I export only selected sections of a notebook?
 
-**Q: Is it possible to encrypt the generated PDF?**  
-A: Absolutely. Use `documentSaveOptions.setEncryptionPassword("yourPassword")` to protect the PDF.
+A7: Yes – load the notebook, retrieve the desired `Section` objects, and call `section.save()` with the same PDF options.
 
-**Q: What performance considerations should I keep in mind?**  
-A: For very large notebooks, consider streaming the output to a `FileOutputStream` and increasing the JVM heap size if you encounter `OutOfMemoryError`.
+### Q8: Is it possible to encrypt the generated PDF?
+
+A8: Absolutely. Use `documentSaveOptions.setEncryptionPassword("yourPassword")` to protect the PDF.
+
+### Q9: What performance considerations should I keep in mind?
+
+A9: For very large notebooks, consider streaming the output to a `FileOutputStream` and increasing the JVM heap size if you encounter `OutOfMemoryError`.
 
 ---
 

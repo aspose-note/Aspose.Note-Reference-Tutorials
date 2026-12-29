@@ -211,8 +211,6 @@ A: Exporteer naar PNG of TIFF (`SaveFormat.Png` / `SaveFormat.Tiff`) om verliesl
 **Q: Ondersteunt Aspose.Note versleutelde OneNote-bestanden?**  
 A: Ja. Geef het wachtwoord op bij het construeren van het `Document`-object met de overload die een `PasswordProvider` accepteert.
 
-## Aanvullende Veelgestelde Vragen
-
 **Q: Kan ik afbeeldingen invoegen in het OneNote-document met Aspose.Note voor Java?**  
 A: Ja. Gebruik de `Image`-klasse om een afbeeldingsbestand te laden en toe te voegen aan de knooppuntenverzameling van een pagina.
 

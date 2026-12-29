@@ -174,22 +174,20 @@ Consulta la documentazione [qui](https://reference.aspose.com/note/java/).
 ### Come posso ottenere supporto per Aspose.Note?
 Visita il forum di supporto [qui](https://forum.aspose.com/c/note/28) per qualsiasi assistenza o domanda.
 
-## FAQ aggiuntive (ottimizzate AI)
+### Posso usare questo codice per aggiungere la numerazione di altre lingue?
+Sì, sostituisci `NumberFormat.ChineseCounting` con il valore enum `NumberFormat` appropriato (ad esempio `NumberFormat.RomanUpper`).
 
-**D: Posso usare questo codice per aggiungere la numerazione di altre lingue?**  
-R: Sì, sostituisci `NumberFormat.ChineseCounting` con il valore enum `NumberFormat` appropriato (ad esempio `NumberFormat.RomanUpper`).
+### Il PDF mantiene la gerarchia dell'outline?
+Il PDF esportato conserva la gerarchia visiva, ma la navigazione interattiva dell'outline non è disponibile nei PDF statici.
 
-**D: Il PDF mantiene la gerarchia dell'outline?**  
-R: Il PDF esportato conserva la gerarchia visiva, ma la navigazione interattiva dell'outline non è disponibile nei PDF statici.
+### Come cambio lo stile del pallino invece dei numeri?
+Usa `NumberList` con una stringa di formato personalizzata come `"• "` e imposta `NumberFormat.None`.
 
-**D: Come cambio lo stile del pallino invece dei numeri?**  
-R: Usa `NumberList` con una stringa di formato personalizzata come `"• "` e imposta `NumberFormat.None`.
+### È possibile aggiungere immagini alla stessa pagina?
+Sì, puoi inserire oggetti `Image` nella pagina prima di salvare in PDF.
 
-**D: È possibile aggiungere immagini alla stessa pagina?**  
-R: Sì, puoi inserire oggetti `Image` nella pagina prima di salvare in PDF.
-
-**D: Quale versione di Aspose.Note è necessaria?**  
-R: L'ultima release stabile (al 2026) supporta tutte le funzionalità dimostrate qui.
+### Quale versione di Aspose.Note è necessaria?
+L'ultima release stabile (al 2026) supporta tutte le funzionalità dimostrate qui.
 
 ---
 

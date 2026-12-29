@@ -112,22 +112,20 @@ doc.save(Paths.get(dataDir, "AsposeDarkTheme.pdf").toString());
 ### 如何取得 Aspose.Note for Java 的支援？
 前往 [Aspose.Note forum](https://forum.aspose.com/c/note/28) 取得社群支援，或在 [here](https://purchase.aspose.com/temporary-license/) 探索付費支援方案。
 
-## Additional Frequently Asked Questions
+### 深色主題會如何影響 PDF 中可搜尋的文字？
+文字仍可搜尋，因為底層字元未變更，僅改變了視覺顏色。
 
-**Q: 深色主題會如何影響 PDF 中可搜尋的文字？**  
-A: 文字仍可搜尋，因為底層字元未變更，僅改變了視覺顏色。
+### 我可以自動化批次轉換多個檔案嗎？
+當然可以。將示範程式碼包在迴圈中，遍歷 `.one` 檔案目錄，並將每個檔案儲存為深色主題的 PDF。
 
-**Q: 我可以自動化批次轉換多個檔案嗎？**  
-A: 當然可以。將示範程式碼包在迴圈中，遍歷 `.one` 檔案目錄，並將每個檔案儲存為深色主題的 PDF。
+### 是否可以保留某些區段使用淺色背景？
+可以。對頁面或區段標題加入條件判斷，對想保留淺色的部分跳過 `setBackgroundColor(Color.BLACK)`。
 
-**Q: 是否可以保留某些區段使用淺色背景？**  
-A: 可以。對頁面或區段標題加入條件判斷，對想保留淺色的部分跳過 `setBackgroundColor(Color.BLACK)`。
+### 此方法在 macOS/Linux 環境下可行嗎？
+Aspose.Note Java API 為跨平台，任何具相容 JDK 的作業系統皆可執行相同程式碼。
 
-**Q: 此方法在 macOS/Linux 環境下可行嗎？**  
-A: Aspose.Note Java API 為跨平台，任何具相容 JDK 的作業系統皆可執行相同程式碼。
-
-**Q: 產生的 PDF 會保留原始 OneNote 的層級結構（區段、頁面）嗎？**  
-A: 轉換會保留頁面順序與基本格式，但諸如手寫註記等複雜功能可能會被平面化。
+### 產生的 PDF 會保留原始 OneNote 的層級結構（區段、頁面）嗎？
+轉換會保留頁面順序與基本格式，但諸如手寫註記等複雜功能可能會被平面化。
 
 ## Conclusion
 結論

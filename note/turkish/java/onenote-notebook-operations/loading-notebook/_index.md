@@ -152,23 +152,6 @@ Döngü, her öğenin görüntülenen adını yazdırır ve size defter yapısı
 - **Performans:** 500 sayfadan büyük defterler için, alt düğümleri arka plan iş parçacığında işleyin veya UI'nın yanıt vermesini sağlamak için sayfalama kullanın.  
 - **Bellek Kullanımı:** Aspose.Note verileri akış olarak işler ve tüm dosyayı belleğe yüklemez; bu sayede **2 GB**'a kadar defterlerle OutOfMemory hatası almadan çalışabilirsiniz.
 
-## Sıkça Sorulan Sorular (Mevcut)
-
-### S1: Aspose.Note for Java tüm OneNote sürümleriyle uyumlu mu?
-A1: Aspose.Note for Java, OneNote 2010, 2013, 2016 ve 2019'u destekler ve dünya çapında aktif kurulumların **%95**'inden fazlasını kapsar.
-
-### S2: Aspose.Note for Java kullanarak bir OneNote belgesinin içeriğini manipüle edebilir miyim?
-A2: Evet, Aspose.Note for Java kullanarak OneNote belgelerinin içeriğini oluşturabilir, değiştirebilir ve çıkarabilirsiniz.
-
-### S3: Aspose.Note for Java ticari kullanım için lisans gerektiriyor mu?
-A3: Evet, üretim için bir ticari lisansa ihtiyacınız var. Değerlendirme için ücretsiz bir deneme sürümü mevcuttur.
-
-### S4: Aspose.Note for Java için teknik destek mevcut mu?
-A4: Evet, Aspose.Note forumlarından **[burada](https://forum.aspose.com/c/note/28)** teknik yardım alabilirsiniz.
-
-### S5: Test amaçlı geçici bir lisans alabilir miyim?
-A5: Evet, geçici bir lisans **[burada](https://purchase.aspose.com/temporary-license/)** talep edebilirsiniz.
-
 ## Ek SSS
 
 **S: Sıfırdan yeni bir OneNote belgesi nasıl oluştururum?**  
@@ -179,6 +162,21 @@ Cevap: Evet—Aspose.Note, sorunsuz dönüşüm için `document.save("output.pdf
 
 **S: OneNote sayfasından gömülü görüntüleri okumak mümkün mü?**  
 Cevap: Kesinlikle. Bir `Document` yüklendikten sonra, `Page` nesneleri üzerinde döngü kurarak `getImages()` yöntemiyle `Image` kaynaklarını çıkarabilirsiniz.
+
+**S: Aspose.Note for Java tüm OneNote sürümleriyle uyumlu mu?**  
+Cevap: Aspose.Note for Java, OneNote 2010, 2013, 2016 ve 2019'u destekler ve dünya çapında aktif kurulumların **%95**'inden fazlasını kapsar.
+
+**S: Aspose.Note for Java kullanarak bir OneNote belgesinin içeriğini manipüle edebilir miyim?**  
+Cevap: Evet, Aspose.Note for Java kullanarak OneNote belgelerinin içeriğini oluşturabilir, değiştirebilir ve çıkarabilirsiniz.
+
+**S: Aspose.Note for Java ticari kullanım için lisans gerektiriyor mu?**  
+Cevap: Evet, üretim için bir ticari lisansa ihtiyacınız var. Değerlendirme için ücretsiz bir deneme sürümü mevcuttur.
+
+**S: Aspose.Note for Java için teknik destek mevcut mu?**  
+Cevap: Evet, Aspose.Note forumlarından **[burada](https://forum.aspose.com/c/note/28)** teknik yardım alabilirsiniz.
+
+**S: Test amaçlı geçici bir lisans alabilir miyim?**  
+Cevap: Evet, geçici bir lisans **[burada](https://purchase.aspose.com/temporary-license/)** talep edebilirsiniz.
 
 ## Sonuç
 

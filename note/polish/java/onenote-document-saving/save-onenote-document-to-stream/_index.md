@@ -138,16 +138,17 @@ A4: Możesz kupić licencję na [strona zakupu Aspose](https://purchase.aspose.c
 
 A5: Tak, możesz uzyskać tymczasową licencję na [strona żądania tymczasowej licencji](https://purchase.aspose.com/temporary-license/).
 
-## Najczęściej zadawane pytania
+### Q6: Czy mogę strumieniować PDF bezpośrednio w odpowiedzi HTTP?
 
-**Q: Czy mogę strumieniować PDF bezpośrednio w odpowiedzi HTTP?**  
-A: Tak — pobierz tablicę bajtów przy pomocy `dstStream.toByteArray()` i zapisz ją do `OutputStream` servletu z nagłówkiem `Content-Type: application/pdf`.
+A6: Tak — pobierz tablicę bajtów przy pomocy `dstStream.toByteArray()` i zapisz ją do `OutputStream` servletu z nagłówkiem `Content-Type: application/pdf`.
 
-**Q: Czy możliwe jest zaszyfrowanie wyeksportowanego PDF?**  
-A: Aspose.Note nie oferuje wbudowanego szyfrowania, ale możesz po przetworzeniu tablicy bajtów użyć Aspose.PDF lub innej biblioteki, aby dodać ochronę hasłem.
+### Q7: Czy możliwe jest zaszyfrowanie wyeksportowanego PDF?
 
-**Q: Czy biblioteka obsługuje konwersję plików OneNote chronionych hasłem?**  
-A: Tak — użyj konstruktora `Document`, który przyjmuje parametr hasła, aby otworzyć chronione pliki przed eksportem.
+A7: Aspose.Note nie oferuje wbudowanego szyfrowania, ale możesz po przetworzeniu tablicy bajtów użyć Aspose.PDF lub innej biblioteki, aby dodać ochronę hasłem.
+
+### Q8: Czy biblioteka obsługuje konwersję plików OneNote chronionych hasłem?
+
+A8: Tak — użyj konstruktora `Document`, który przyjmuje parametr hasła, aby otworzyć chronione pliki przed eksportem.
 
 ## Zakończenie
 

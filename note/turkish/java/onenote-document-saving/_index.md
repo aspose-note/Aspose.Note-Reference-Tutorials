@@ -201,8 +201,6 @@ C: Hayır. Aspose.Note saf bir Java kütüphanesidir ve Java'yı destekleyen her
 **S: Aspose.Note for Java'nın en son sürümünü nereden bulabilirim?**  
 C: En son sürüm için resmi Aspose web sitesini veya Maven Central Repository'yi ziyaret edin.
 
-## SSS – ek hızlı sorular
-
 **S: OneNote sayfalarını kaydederken görüntü çözünürlüğünü nasıl ayarlarım?**  
 C: `ImageSaveOptions.setResolution(int dpi)` metodunu `document.save(...)` çağrısından önce kullanın. Bu, görüntü formatları için çıkış DPI'sını kontrol etmenizi sağlar.
 

@@ -201,8 +201,6 @@ A: Nie. Aspose.Note jest czystą biblioteką Java i działa na każdym systemie 
 **Q: Gdzie mogę znaleźć najnowszą wersję Aspose.Note for Java?**  
 A: Odwiedź oficjalną stronę Aspose lub Maven Central Repository, aby pobrać najnowsze wydanie.
 
-## FAQ – dodatkowe szybkie pytania
-
 **Q: Jak mogę ustawić rozdzielczość obrazu przy zapisywaniu stron OneNote?**  
 A: Użyj `ImageSaveOptions.setResolution(int dpi)` przed wywołaniem `document.save(...)`. Dzięki temu możesz kontrolować DPI wyjściowego obrazu.
 

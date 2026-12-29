@@ -161,9 +161,8 @@ A: Zoek hulp bij de Aspose.Note‑community op het [Aspose.Note Forum](https://f
 **Q: Is er een proefversie beschikbaar?**  
 A: Ja, je kunt de mogelijkheden van Aspose.Note verkennen met een gratis proefversie van de [Aspose releases-pagina](https://releases.aspose.com/).
 
-## Aanvullende FAQ (AI‑vriendelijk)
-
-**Q: Hoe stel ik **set page title java** in voor meerdere pagina's in een lus?**  
+**Q: Hoe stel ik**  
+A: set page title java** in voor meerdere pagina's in een lus?**
 A: Maak voor elke iteratie een nieuw `Title`‑object, wijs de juiste `RichText`‑waarden toe, en roep `page.setTitle(title)` aan voordat je de pagina toevoegt.
 
 **Q: Kan ik de titel wijzigen nadat het document is opgeslagen?**  
@@ -172,7 +171,8 @@ A: Ja, laad het `.one`‑bestand, wijzig het `Title`‑object op de gewenste `Pa
 **Q: Ondersteunt Aspose.Note het toevoegen van afbeeldingen aan het titelgebied?**  
 A: Het titelgebied zelf is beperkt tot tekst, datum en tijd. Om afbeeldingen toe te voegen, plaats je ze als afzonderlijke `OutlineElement`‑objecten op de pagina.
 
-**Q: Wat is de beste manier om **append page to document** uit te voeren zonder bestaande inhoud te overschrijven?**  
+**Q: Wat is de beste manier om**  
+A: append page to document** uit te voeren zonder bestaande inhoud te overschrijven?**
 A: Gebruik `doc.appendChildLast(page)`, waarmee de nieuwe pagina aan het einde van het notitieboek wordt toegevoegd terwijl bestaande pagina's behouden blijven.
 
 **Q: Is er een manier om de titeltaal of -locale in te stellen?**  

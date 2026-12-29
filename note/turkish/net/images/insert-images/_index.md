@@ -123,22 +123,25 @@ A4: Elbette! Aspose.Note kullanarak tek bir sayfaya ihtiyacınız kadar görünt
 
 A5: Aspose.Note görüntü dosya boyutları üzerinde katı bir sınırlama getirmez, ancak daha iyi performans için görüntüleri optimize etmeniz önerilir.
 
-## Frequently Asked Questions
+### Q6: Bir dosya yolu yerine bir akıştan görüntüyü nasıl yüklerim?
 
-**S: Bir dosya yolu yerine bir akıştan görüntüyü nasıl yüklerim?**  
-C: Image(Stream, Document) yapıcısını kullanın ve görüntü baytlarını içeren bir MemoryStream geçirin.
+A6: Image(Stream, Document) yapıcısını kullanın ve görüntü baytlarını içeren bir MemoryStream geçirin.
 
-**S: Görüntü sayfaya eklendikten sonra değiştirilebilir mi?**  
-C: Evet, mevcut Image nesnesinin Width, Height, HorizontalOffset, VerticalOffset ve Alignment özelliklerini değiştirebilir ve ardından page.Update() çağırabilirsiniz.
+### Q7: Görüntü sayfaya eklendikten sonra değiştirilebilir mi?
 
-**S: Görselin altına bir başlık eklemek mümkün mü?**  
-C: RichText öğesini görüntünün ardından ekleyin ve metnini başlık olarak ayarlayın.
+A7: Evet, mevcut Image nesnesinin Width, Height, HorizontalOffset, VerticalOffset ve Alignment özelliklerini değiştirebilir ve ardından page.Update() çağırabilirsiniz.
 
-**S: Aspose.Note animasyonlu GIF'leri destekliyor mu?**  
-C: Animasyonlu GIF'ler statik görüntü olarak işlenir; yalnızca ilk çerçeve gösterilir.
+### Q8: Görselin altına bir başlık eklemek mümkün mü?
 
-**S: Görsel bulanık görünüyorsa ne yapmalıyım?**  
-C: Kaynak görüntünün yeterli çözünürlüğe sahip olduğundan emin olun ve orijinal boyutunun üzerine ölçeklendirmekten kaçının.
+A8: RichText öğesini görüntünün ardından ekleyin ve metnini başlık olarak ayarlayın.
+
+### Q9: Aspose.Note animasyonlu GIF'leri destekliyor mu?
+
+A9: Animasyonlu GIF'ler statik görüntü olarak işlenir; yalnızca ilk çerçeve gösterilir.
+
+### Q10: Görsel bulanık görünüyorsa ne yapmalıyım?
+
+A10: Kaynak görüntünün yeterli çözünürlüğe sahip olduğundan emin olun ve orijinal boyutunun üzerine ölçeklendirmekten kaçının.
 
 ---
 

@@ -158,8 +158,8 @@ A: [Aspose.Note 포럼](https://forum.aspose.com/c/note/28)에서 커뮤니티 �
 **Q: 체험 버전을 사용할 수 있나요?**  
 A: 예, [Aspose 릴리스 페이지](https://releases.aspose.com/)에서 무료 체험판으로 Aspose.Note의 기능을 살펴볼 수 있습니다.
 
-## 추가 FAQ (AI 친화적)
-**Q: 루프에서 여러 페이지에 대해 **set page title java**를 어떻게 수행하나요?**  
+**Q: 루프에서 여러 페이지에 대해**  
+A: set page title java**를 어떻게 수행하나요?**
 A: 각 반복마다 새 `Title` 객체를 생성하고 적절한 `RichText` 값을 할당한 뒤, 페이지를 추가하기 전에 `page.setTitle(title)`을 호출합니다.
 
 **Q: 문서를 저장한 후에 제목을 변경할 수 있나요?**  
@@ -168,7 +168,8 @@ A: 예, `.one` 파일을 로드하고 원하는 `Page`의 `Title` 객체를 수�
 **Q: Aspose.Note가 제목 영역에 이미지를 추가하는 것을 지원하나요?**  
 A: 제목 영역은 텍스트, 날짜, 시간만 허용합니다. 이미지를 포함하려면 페이지에 별도의 `OutlineElement` 객체로 추가하십시오.
 
-**Q: 기존 내용을 덮어쓰지 않고 **append page to document**를 수행하는 가장 좋은 방법은 무엇인가요?**  
+**Q: 기존 내용을 덮어쓰지 않고**  
+A: append page to document**를 수행하는 가장 좋은 방법은 무엇인가요?**
 A: `doc.appendChildLast(page)`를 사용하면 새 페이지가 노트북 끝에 추가되어 기존 페이지를 보존합니다.
 
 **Q: 제목의 언어 또는 로케일을 설정하는 방법이 있나요?**  

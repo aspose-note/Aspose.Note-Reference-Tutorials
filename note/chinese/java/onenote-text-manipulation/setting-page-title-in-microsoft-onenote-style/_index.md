@@ -158,9 +158,8 @@ A: 可在 [Aspose.Note 论坛](https://forum.aspose.com/c/note/28) 寻求社区�
 **Q: 是否提供试用版？**  
 A: 是的，您可以从 [Aspose 发布页面](https://releases.aspose.com/) 获取免费试用，探索 Aspose.Note 的功能。
 
-## 附加 FAQ（AI 友好）
-
-**Q: 如何在循环中为多个页面**set page title java**？**  
+**Q: 如何在循环中为多个页面**  
+A: set page title java**？**
 A: 为每次迭代创建一个新的 `Title` 对象，分配相应的 `RichText` 值，然后在追加页面之前调用 `page.setTitle(title)`。
 
 **Q: 我可以在文档保存后更改标题吗？**  
@@ -169,7 +168,8 @@ A: 可以，加载 `.one` 文件，修改所需 `Page` 上的 `Title` 对象，�
 **Q: Aspose.Note 支持在标题区域添加图片吗？**  
 A: 标题区域仅限于文本、日期和时间。若要包含图片，请将其作为页面上的独立 `OutlineElement` 对象添加。
 
-**Q: 在不覆盖现有内容的情况下，**append page to document** 的最佳方法是什么？**  
+**Q: 在不覆盖现有内容的情况下，**  
+A: append page to document** 的最佳方法是什么？**
 A: 使用 `doc.appendChildLast(page)`，它将在保留现有页面的同时将新页面添加到笔记本的末尾。
 
 **Q: 有办法设置标题的语言或地区吗？**  

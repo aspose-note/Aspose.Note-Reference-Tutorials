@@ -165,21 +165,20 @@ Explorez la documentation détaillée [documentation de l’API Java d’Aspose.
 ### Comment obtenir du support pour tout problème ou question ?
 Rendez‑vous sur le forum de support [forum de support Aspose.Note](https://forum.aspose.com/c/note/28) pour obtenir de l’aide de la communauté Aspose.
 
-## Questions fréquemment posées
-**Q:** *Puis‑je extraire des balises de fichiers OneNote protégés par mot de passe ?*  
-**A:** Oui, fournissez le mot de passe lors de la construction de l’objet `Document`.
+### *Puis‑je extraire des balises de fichiers OneNote protégés par mot de passe ?*
+Oui, fournissez le mot de passe lors de la construction de l’objet `Document`.
 
-**Q:** *Dois‑je appeler une méthode de sauvegarde après avoir modifié les balises ?*  
-**A:** Absolument. Utilisez `doc.save("UpdatedSample.one");` pour persister les modifications.
+### *Dois‑je appeler une méthode de sauvegarde après avoir modifié les balises ?*
+Absolument. Utilisez `doc.save("UpdatedSample.one");` pour persister les modifications.
 
-**Q:** *Est‑il possible de filtrer les balises par statut ?*  
-**A:** Vous pouvez vérifier `noteTag.getStatus()` dans la boucle et ne traiter que les statuts souhaités.
+### *Est‑il possible de filtrer les balises par statut ?*
+Vous pouvez vérifier `noteTag.getStatus()` dans la boucle et ne traiter que les statuts souhaités.
 
-**Q:** *Que se passe‑t‑il si un nœud RichText n’a aucune balise ?*  
-**A:** `richText.getTags()` renvoie une collection vide ; la boucle la saute simplement.
+### *Que se passe‑t‑il si un nœud RichText n’a aucune balise ?*
+`richText.getTags()` renvoie une collection vide ; la boucle la saute simplement.
 
-**Q:** *Puis‑je traiter en lot plusieurs fichiers OneNote ?*  
-**A:** Enveloppez la logique ci‑dessus dans une routine d’itération de fichiers et traitez chaque document séquentiellement.
+### *Puis‑je traiter en lot plusieurs fichiers OneNote ?*
+Enveloppez la logique ci‑dessus dans une routine d’itération de fichiers et traitez chaque document séquentiellement.
 
 ---
 
