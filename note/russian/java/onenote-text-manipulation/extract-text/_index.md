@@ -9,10 +9,6 @@ url: /ru/java/onenote-text-manipulation/extract-text/
 weight: 17
 ---
 
- keep code block placeholders unchanged.
-
-Let's write.
-
 # Преобразование OneNote в текст с помощью Aspose.Note
 
 ## Введение
