@@ -93,7 +93,6 @@ Aspose.Note pour Java prend en charge **plus de 30 formats de sortie** — y
 Chargez votre fichier OneNote, configurez l’imprimante et invoquez l’opération d’impression — le tout en quelques lignes de code concises. Le processus consiste à installer la dépendance Maven, créer une instance `Notebook`, configurer `PrintOptions` avec l’imprimante et les préférences souhaitées, puis appeler la méthode `print`. Cette approche diffuse chaque page vers l’imprimante, maintenant une faible utilisation de la mémoire même pour les gros carnets, et fonctionne de manière cohérente sur toutes les versions Java prises en charge et sur tous les systèmes d’exploitation.
 
 ### Étape 1 : Installer la dépendance Maven Aspose.Note
-``` 
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -101,36 +100,29 @@ Chargez votre fichier OneNote, configurez l’imprimante et invoquez l’opérat
     <version>24.10</version>
 </dependency>
 ```
-```
 
 ### Étape 2 : Initialiser l’objet Notebook
 `Notebook` représente un carnet OneNote chargé depuis un fichier `.one`.
 
-``` 
 ```java
 Notebook notebook = new Notebook("C:/Docs/MeetingNotes.one");
-```
 ```
 
 ### Étape 3 : Choisir une imprimante et définir les options
 `PrintOptions` configure les paramètres d’imprimante tels que le nom, l’orientation et le DPI.
 
-``` 
 ```java
 PrintOptions options = new PrintOptions();
 options.setPrinterName("Microsoft Print to PDF");
 options.setOrientation(PrintOrientation.PORTRAIT);
 options.setDpi(300);
 ```
-```
 
 ### Étape 4 : Exécuter la commande d’impression
 `notebook.print(options)` envoie les pages du carnet à l’imprimante sélectionnée en utilisant les options spécifiées.
 
-``` 
 ```java
 notebook.print(options);
-```
 ```
 
 **Réponse directe :** Pour imprimer un carnet OneNote, créez une instance `Notebook` avec le chemin du fichier, configurez un objet `PrintOptions` (nom de l’imprimante, orientation, DPI) et appelez `notebook.print(options)`. Ce schéma en trois étapes gère efficacement tout carnet, quelle que soit sa taille, et fonctionne sur toutes les plateformes Java prises en charge.

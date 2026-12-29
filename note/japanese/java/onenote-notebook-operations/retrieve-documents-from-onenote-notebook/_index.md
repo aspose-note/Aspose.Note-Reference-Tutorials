@@ -84,14 +84,11 @@ weight: 25
 `Notebook` クラスは Aspose.Note が OneNote ノートブックを開くためのエントリーポイントです。API を使用し始める前に必要な名前空間をインポートしてください。
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 import java.io.IOException;
 import java.util.List;
 
 import com.aspose.note.Document;
 import com.aspose.note.Notebook;
-```
 ```
 
 ## ステップ 1: ドキュメント ディレクトリの指定
@@ -99,10 +96,7 @@ import com.aspose.note.Notebook;
 `String notebookPath` 変数は、ディスク上のノートブック フォルダーの場所を Aspose.Note に指示します。
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 String dataDir = "Your Document Directory";
-```
 ```
 
 ## ステップ 2: ノートブックのロード
@@ -110,10 +104,7 @@ String dataDir = "Your Document Directory";
 `Notebook.load(notebookPath)` は、メモリ内にノートブック全体を表す `Notebook` インスタンスを作成し、各セクションとページの子ノードを公開します。
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
-```
 ```
 
 ## ステップ 3: すべてのドキュメントを取得
@@ -121,10 +112,7 @@ Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
 `notebook.getChildNodes()` を呼び出すと、ノートブック内のすべての `Document` オブジェクト（ページ）のコレクションが返されます。このメソッドは Aspose.Note の遅延ロード アーキテクチャにより、**最大 10,000 ページ** のノートブックでも効率的に動作します。
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
-```
 ```
 
 ## ステップ 4: ドキュメント名の表示
@@ -132,12 +120,9 @@ List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
 `Document` コレクションを反復し、各ページのタイトルを出力します。`Document.getDisplayName()` は OneNote に表示されるページ タイトルを返し、UI やログでの表示に適しています。`Document.getName()` メソッドは OneNote に表示される正確な名前を提供します。
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 for (Document document : allDocuments) {
     System.out.println(document.getDisplayName());
 }
-```
 ```
 
 ## Aspose.Note の定量的なメリット

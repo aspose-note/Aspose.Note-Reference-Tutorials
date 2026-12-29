@@ -84,14 +84,11 @@ OneNote 페이지를 프로그래밍 방식으로 추출하면 보고 파이프�
 `Notebook` 클래스는 OneNote 노트북을 여는 Aspose.Note의 진입점입니다. API를 사용하기 전에 필요한 네임스페이스를 가져옵니다.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 import java.io.IOException;
 import java.util.List;
 
 import com.aspose.note.Document;
 import com.aspose.note.Notebook;
-```
 ```
 
 ## 단계 1: 문서 디렉터리 지정
@@ -99,10 +96,7 @@ import com.aspose.note.Notebook;
 `String notebookPath` 변수는 Aspose.Note에게 노트북 폴더가 디스크 어디에 있는지 알려줍니다.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 String dataDir = "Your Document Directory";
-```
 ```
 
 ## 단계 2: 노트북 로드
@@ -110,10 +104,7 @@ String dataDir = "Your Document Directory";
 `Notebook.load(notebookPath)`는 메모리 내에 전체 노트북을 나타내는 `Notebook` 인스턴스를 생성하고, 각 섹션 및 페이지에 대한 자식 노드를 노출합니다.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
-```
 ```
 
 ## 단계 3: 모든 문서 가져오기
@@ -121,10 +112,7 @@ Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
 `notebook.getChildNodes()`를 호출하면 노트북 내부의 모든 `Document` 객체(페이지) 컬렉션을 반환합니다. 이 메서드는 **최대 10,000 페이지**까지도 효율적으로 동작하며, Aspose.Note의 지연 로딩 아키텍처 덕분에 메모리 사용량을 최소화합니다.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
-```
 ```
 
 ## 단계 4: 문서 이름 표시
@@ -132,12 +120,9 @@ List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
 `Document` 컬렉션을 순회하면서 각 페이지의 제목을 출력합니다. `Document.getDisplayName()`은 OneNote에 표시되는 페이지 제목을 반환하며 UI나 로그에 표시하기 적합합니다. `Document.getName()` 메서드는 OneNote에 표시되는 정확한 파일명을 제공합니다.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 for (Document document : allDocuments) {
     System.out.println(document.getDisplayName());
 }
-```
 ```
 
 ## Aspose.Note의 정량적 이점

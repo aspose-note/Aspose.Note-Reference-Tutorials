@@ -85,14 +85,11 @@ OneNote पृष्ठों को प्रोग्रामेटिकल�
 `Notebook` क्लास Aspose.Note का एंट्री पॉइंट है जो OneNote नोटबुक को खोलता है। API के साथ काम शुरू करने से पहले आवश्यक नेमस्पेस आयात करें।
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 import java.io.IOException;
 import java.util.List;
 
 import com.aspose.note.Document;
 import com.aspose.note.Notebook;
-```
 ```
 
 ## चरण 1: दस्तावेज़ निर्देशिका निर्दिष्ट करें
@@ -100,10 +97,7 @@ import com.aspose.note.Notebook;
 `String notebookPath` वेरिएबल Aspose.Note को बताता है कि डिस्क पर नोटबुक फ़ोल्डर कहाँ स्थित है।
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 String dataDir = "Your Document Directory";
-```
 ```
 
 ## चरण 2: नोटबुक लोड करें
@@ -111,10 +105,7 @@ String dataDir = "Your Document Directory";
 `Notebook.load(notebookPath)` एक `Notebook` इंस्टेंस बनाता है जो पूरी नोटबुक को मेमोरी में प्रतिनिधित्व करता है, प्रत्येक सेक्शन और पृष्ठ के चाइल्ड नोड्स को उजागर करता है।
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
-```
 ```
 
 ## चरण 3: सभी दस्तावेज़ प्राप्त करें
@@ -122,10 +113,7 @@ Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
 `notebook.getChildNodes()` को कॉल करने से नोटबुक के भीतर सभी `Document` ऑब्जेक्ट्स (पृष्ठ) का संग्रह मिलता है। यह मेथड **10,000 पृष्ठों तक** की नोटबुक्स के लिए भी कुशलता से काम करता है, Aspose.Note की लेज़ी‑लोडिंग आर्किटेक्चर के कारण।
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
-```
 ```
 
 ## चरण 4: दस्तावेज़ नाम प्रदर्शित करें
@@ -133,12 +121,9 @@ List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
 `Document` संग्रह पर इटररेट करें और प्रत्येक पृष्ठ का शीर्षक प्रिंट करें। `Document.getDisplayName()` OneNote में जैसा दिखता है वैसा पृष्ठ शीर्षक लौटाता है, जो UI या लॉग में प्रदर्शित करने के लिए उपयुक्त है। `Document.getName()` मेथड OneNote में दिखाए गए सटीक नाम को प्रदान करता है।
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 for (Document document : allDocuments) {
     System.out.println(document.getDisplayName());
 }
-```
 ```
 
 ## Aspose.Note के मात्रात्मक लाभ

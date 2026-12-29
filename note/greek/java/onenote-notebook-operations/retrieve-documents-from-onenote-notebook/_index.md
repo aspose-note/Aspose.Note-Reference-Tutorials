@@ -85,14 +85,11 @@ weight: 25
 Η κλάση `Notebook` είναι το σημείο εισόδου του Aspose.Note για το άνοιγμα ενός σημειωματάριου OneNote. Εισάγετε τα απαιτούμενα namespaces πριν αρχίσετε να εργάζεστε με το API.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 import java.io.IOException;
 import java.util.List;
 
 import com.aspose.note.Document;
 import com.aspose.note.Notebook;
-```
 ```
 
 ## Βήμα 1: Καθορισμός Καταλόγου Εγγράφων
@@ -100,10 +97,7 @@ import com.aspose.note.Notebook;
 Η μεταβλητή `String notebookPath` λέει στο Aspose.Note πού βρίσκεται ο φάκελος του σημειωματάριου στον δίσκο.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 String dataDir = "Your Document Directory";
-```
 ```
 
 ## Βήμα 2: Φόρτωση του Σημειωματάριου
@@ -111,10 +105,7 @@ String dataDir = "Your Document Directory";
 `Notebook.load(notebookPath)` δημιουργεί ένα αντικείμενο `Notebook` που αντιπροσωπεύει ολόκληρο το σημειωματάριο στη μνήμη, εκθέτοντας τα παιδικά κόμβους για κάθε ενότητα και σελίδα.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
-```
 ```
 
 ## Βήμα 3: Λήψη Όλων των Εγγράφων
@@ -122,10 +113,7 @@ Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
 Καλώντας `notebook.getChildNodes()` επιστρέφει μια συλλογή όλων των αντικειμένων `Document` (σελίδες) μέσα στο σημειωματάριο. Αυτή η μέθοδος λειτουργεί αποδοτικά ακόμη και για σημειωματάρια με **μέχρι 10.000 σελίδες**, χάρη στην αρχιτεκτονική lazy‑loading του Aspose.Note.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
-```
 ```
 
 ## Βήμα 4: Εμφάνιση Ονομάτων Εγγράφων
@@ -133,12 +121,9 @@ List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
 Επαναλάβετε τη συλλογή `Document` και εκτυπώστε τον τίτλο κάθε σελίδας. Η μέθοδος `Document.getDisplayName()` επιστρέφει τον τίτλο όπως εμφανίζεται στο OneNote, κατάλληλο για εμφάνιση σε UI ή logs. Η μέθοδος `Document.getName()` παρέχει το ακριβές όνομα όπως φαίνεται στο OneNote.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 for (Document document : allDocuments) {
     System.out.println(document.getDisplayName());
 }
-```
 ```
 
 ## Ποσοτικοποιημένα Οφέλη του Aspose.Note

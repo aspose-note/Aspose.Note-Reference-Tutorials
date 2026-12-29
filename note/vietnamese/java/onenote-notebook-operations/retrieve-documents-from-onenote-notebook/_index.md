@@ -85,14 +85,11 @@ Truy xuất các trang OneNote một cách lập trình có nghĩa là sử dụ
 Lớp `Notebook` là điểm vào của Aspose.Note để mở một notebook OneNote. Nhập các namespace cần thiết trước khi bắt đầu làm việc với API.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 import java.io.IOException;
 import java.util.List;
 
 import com.aspose.note.Document;
 import com.aspose.note.Notebook;
-```
 ```
 
 ## Bước 1: Xác định Thư mục Tài liệu
@@ -100,10 +97,7 @@ import com.aspose.note.Notebook;
 Biến `String notebookPath` cho Aspose.Note biết thư mục notebook nằm ở đâu trên đĩa.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 String dataDir = "Your Document Directory";
-```
 ```
 
 ## Bước 2: Tải Notebook
@@ -111,10 +105,7 @@ String dataDir = "Your Document Directory";
 `Notebook.load(notebookPath)` tạo một thể hiện `Notebook` đại diện cho toàn bộ notebook trong bộ nhớ, cung cấp các nút con cho mỗi phần và trang.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
-```
 ```
 
 ## Bước 3: Lấy Tất cả Tài liệu
@@ -122,10 +113,7 @@ Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
 Gọi `notebook.getChildNodes()` trả về một bộ sưu tập các đối tượng `Document` (trang) bên trong notebook. Phương thức này hoạt động hiệu quả ngay cả với các notebook có **up to 10,000 pages**, nhờ kiến trúc tải lười (lazy‑loading) của Aspose.Note.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
-```
 ```
 
 ## Bước 4: Hiển thị Tên Tài liệu
@@ -133,12 +121,9 @@ List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
 Lặp qua bộ sưu tập `Document` và in tiêu đề của mỗi trang. `Document.getDisplayName()` trả về tiêu đề trang như nó xuất hiện trong OneNote, phù hợp để hiển thị trong UI hoặc log. Phương thức `Document.getName()` cung cấp tên chính xác như trong OneNote.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 for (Document document : allDocuments) {
     System.out.println(document.getDisplayName());
 }
-```
 ```
 
 ## Lợi ích Định lượng của Aspose.Note

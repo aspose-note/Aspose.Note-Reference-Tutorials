@@ -83,14 +83,11 @@ weight: 25
 `Notebook` 类是 Aspose.Note 打开 OneNote 笔记本的入口。在使用 API 之前，请先导入所需的命名空间。
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 import java.io.IOException;
 import java.util.List;
 
 import com.aspose.note.Document;
 import com.aspose.note.Notebook;
-```
 ```
 
 ## 步骤 1：指定文档目录
@@ -98,10 +95,7 @@ import com.aspose.note.Notebook;
 `String notebookPath` 变量告诉 Aspose.Note 笔记本文件夹在磁盘上的位置。
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 String dataDir = "Your Document Directory";
-```
 ```
 
 ## 步骤 2：加载笔记本
@@ -109,10 +103,7 @@ String dataDir = "Your Document Directory";
 `Notebook.load(notebookPath)` 创建一个 `Notebook` 实例，代表内存中的整个笔记本，并公开每个章节和页面的子节点。
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
-```
 ```
 
 ## 步骤 3：获取所有文档
@@ -120,10 +111,7 @@ Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
 调用 `notebook.getChildNodes()` 返回笔记本内所有 `Document` 对象（页面）的集合。即使是 **多达 10,000 页** 的笔记本，该方法也能高效工作，这归功于 Aspose.Note 的惰性加载架构。
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
-```
 ```
 
 ## 步骤 4：显示文档名称
@@ -131,12 +119,9 @@ List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
 遍历 `Document` 集合并打印每页的标题。`Document.getDisplayName()` 返回 OneNote 中显示的页面标题，适用于 UI 或日志展示。`Document.getName()` 方法提供 OneNote 中显示的精确名称。
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 for (Document document : allDocuments) {
     System.out.println(document.getDisplayName());
 }
-```
 ```
 
 ## Aspose.Note 的量化优势

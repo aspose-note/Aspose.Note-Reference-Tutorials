@@ -85,14 +85,11 @@ weight: 25
 Класс `Notebook` — точка входа Aspose.Note для открытия блокнота OneNote. Импортируйте необходимые пространства имён перед началом работы с API.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 import java.io.IOException;
 import java.util.List;
 
 import com.aspose.note.Document;
 import com.aspose.note.Notebook;
-```
 ```
 
 ## Шаг 1: Указать каталог документов
@@ -100,10 +97,7 @@ import com.aspose.note.Notebook;
 Переменная `String notebookPath` указывает Aspose.Note, где находится папка блокнота на диске.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 String dataDir = "Your Document Directory";
-```
 ```
 
 ## Шаг 2: Загрузить блокнот
@@ -111,10 +105,7 @@ String dataDir = "Your Document Directory";
 `Notebook.load(notebookPath)` создает экземпляр `Notebook`, представляющий весь блокнот в памяти, раскрывая дочерние узлы для каждого раздела и страницы.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
-```
 ```
 
 ## Шаг 3: Получить все документы
@@ -122,10 +113,7 @@ Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
 Вызов `notebook.getChildNodes()` возвращает коллекцию всех объектов `Document` (страниц) внутри блокнота. Этот метод эффективно работает даже с блокнотами, содержащими **до 10 000 страниц**, благодаря архитектуре отложенной загрузки Aspose.Note.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
-```
 ```
 
 ## Шаг 4: Отобразить имена документов
@@ -133,12 +121,9 @@ List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
 Итерируйте коллекцию `Document` и выводите заголовок каждой страницы. `Document.getDisplayName()` возвращает заголовок страницы так, как он отображается в OneNote, что удобно для UI или логов. Метод `Document.getName()` предоставляет точное имя, как показано в OneNote.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 for (Document document : allDocuments) {
     System.out.println(document.getDisplayName());
 }
-```
 ```
 
 ## Количественные преимущества Aspose.Note

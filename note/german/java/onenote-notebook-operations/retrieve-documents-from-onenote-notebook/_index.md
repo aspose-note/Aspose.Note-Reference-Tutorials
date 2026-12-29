@@ -86,14 +86,11 @@ OneNote‑Seiten programmgesteuert abzurufen bedeutet, Code – hier Java und As
 Die Klasse `Notebook` ist der Einstiegspunkt von Aspose.Note zum Öffnen eines OneNote‑Notizbuchs. Importieren Sie die erforderlichen Namespaces, bevor Sie mit der API arbeiten.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 import java.io.IOException;
 import java.util.List;
 
 import com.aspose.note.Document;
 import com.aspose.note.Notebook;
-```
 ```
 
 ## Schritt 1: Dokumentverzeichnis angeben
@@ -101,10 +98,7 @@ import com.aspose.note.Notebook;
 Die Variable `String notebookPath` teilt Aspose.Note mit, wo sich der Notizbuch‑Ordner auf dem Datenträger befindet.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 String dataDir = "Your Document Directory";
-```
 ```
 
 ## Schritt 2: Notebook laden
@@ -112,10 +106,7 @@ String dataDir = "Your Document Directory";
 `Notebook.load(notebookPath)` erzeugt eine `Notebook`‑Instanz, die das gesamte Notizbuch im Speicher repräsentiert und Kind‑Nodes für jeden Abschnitt und jede Seite bereitstellt.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
-```
 ```
 
 ## Schritt 3: Alle Dokumente abrufen
@@ -123,10 +114,7 @@ Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
 Der Aufruf `notebook.getChildNodes()` liefert eine Sammlung aller `Document`‑Objekte (Seiten) im Notizbuch. Diese Methode arbeitet effizient, selbst bei Notizbüchern mit **bis zu 10.000 Seiten**, dank der Lazy‑Loading‑Architektur von Aspose.Note.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
-```
 ```
 
 ## Schritt 4: Dokumentnamen anzeigen
@@ -134,12 +122,9 @@ List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
 Iterieren Sie über die `Document`‑Sammlung und geben Sie den Titel jeder Seite aus. `Document.getDisplayName()` liefert den Seitentitel, wie er in OneNote angezeigt wird, geeignet für UI‑Anzeige oder Logs. Die Methode `Document.getName()` gibt den exakten Namen zurück, wie er in OneNote erscheint.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 for (Document document : allDocuments) {
     System.out.println(document.getDisplayName());
 }
-```
 ```
 
 ## Quantifizierte Vorteile von Aspose.Note

@@ -85,14 +85,11 @@ weight: 25
 คลาส `Notebook` เป็นจุดเริ่มต้นของ Aspose.Note สำหรับการเปิดสมุดบันทึก OneNote. ให้นำเข้าชื่อเนมสเปซที่จำเป็นก่อนเริ่มทำงานกับ API.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 import java.io.IOException;
 import java.util.List;
 
 import com.aspose.note.Document;
 import com.aspose.note.Notebook;
-```
 ```
 
 ## ขั้นตอนที่ 1: ระบุไดเรกทอรีเอกสาร
@@ -100,10 +97,7 @@ import com.aspose.note.Notebook;
 ตัวแปร `String notebookPath` บอก Aspose.Note ว่าโฟลเดอร์สมุดบันทึกตั้งอยู่ที่ใดบนดิสก์.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 String dataDir = "Your Document Directory";
-```
 ```
 
 ## ขั้นตอนที่ 2: โหลดสมุดบันทึก
@@ -111,10 +105,7 @@ String dataDir = "Your Document Directory";
 `Notebook.load(notebookPath)` สร้างอินสแตนซ์ `Notebook` ที่แสดงสมุดบันทึกทั้งหมดในหน่วยความจำ, เปิดเผยโหนดลูกสำหรับแต่ละส่วนและหน้า.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
-```
 ```
 
 ## ขั้นตอนที่ 3: ดึงเอกสารทั้งหมด
@@ -122,10 +113,7 @@ Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
 การเรียก `notebook.getChildNodes()` จะคืนคอลเลกชันของอ็อบเจ็กต์ `Document` (หน้า) ทั้งหมดภายในสมุดบันทึก. วิธีนี้ทำงานอย่างมีประสิทธิภาพแม้สำหรับสมุดบันทึกที่มี **สูงสุด 10,000 หน้า**, ขอบคุณสถาปัตยกรรม lazy‑loading ของ Aspose.Note.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
-```
 ```
 
 ## ขั้นตอนที่ 4: แสดงชื่อเอกสาร
@@ -133,12 +121,9 @@ List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
 วนลูปผ่านคอลเลกชัน `Document` และพิมพ์ชื่อของแต่ละหน้า `Document.getDisplayName()` คืนชื่อหน้าตามที่ปรากฏใน OneNote, เหมาะสำหรับแสดงใน UI หรือบันทึก. เมธอด `Document.getName()` ให้ชื่อที่แสดงใน OneNote อย่างแม่นยำ.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 for (Document document : allDocuments) {
     System.out.println(document.getDisplayName());
 }
-```
 ```
 
 ## ประโยชน์เชิงปริมาณของ Aspose.Note

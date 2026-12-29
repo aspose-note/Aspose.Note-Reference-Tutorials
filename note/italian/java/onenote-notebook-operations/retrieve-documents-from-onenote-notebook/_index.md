@@ -85,14 +85,11 @@ Recuperare pagine OneNote programmaticamente significa usare codice—qui Java e
 La classe `Notebook` è il punto di ingresso di Aspose.Note per aprire un blocco appunti OneNote. Importa gli spazi dei nomi richiesti prima di iniziare a lavorare con l'API.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 import java.io.IOException;
 import java.util.List;
 
 import com.aspose.note.Document;
 import com.aspose.note.Notebook;
-```
 ```
 
 ## Passo 1: Specifica la directory dei documenti
@@ -100,10 +97,7 @@ import com.aspose.note.Notebook;
 La variabile `String notebookPath` indica ad Aspose.Note dove si trova la cartella del blocco appunti sul disco.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 String dataDir = "Your Document Directory";
-```
 ```
 
 ## Passo 2: Carica il blocco appunti
@@ -111,10 +105,7 @@ String dataDir = "Your Document Directory";
 `Notebook.load(notebookPath)` crea un'istanza `Notebook` che rappresenta l'intero blocco appunti in memoria, esponendo i nodi figli per ogni sezione e pagina.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
-```
 ```
 
 ## Passo 3: Ottieni tutti i documenti
@@ -122,10 +113,7 @@ Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
 Chiamare `notebook.getChildNodes()` restituisce una collezione di tutti gli oggetti `Document` (pagine) all'interno del blocco appunti. Questo metodo funziona in modo efficiente anche per blocchi appunti con **fino a 10.000 pagine**, grazie all'architettura di caricamento lazy di Aspose.Note.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
-```
 ```
 
 ## Passo 4: Visualizza i nomi dei documenti
@@ -133,12 +121,9 @@ List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
 Itera sulla collezione `Document` e stampa il titolo di ciascuna pagina. `Document.getDisplayName()` restituisce il titolo della pagina così come appare in OneNote, adatto per la visualizzazione in UI o log. Il metodo `Document.getName()` fornisce il nome esatto mostrato in OneNote.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 for (Document document : allDocuments) {
     System.out.println(document.getDisplayName());
 }
-```
 ```
 
 ## Benefici quantificati di Aspose.Note

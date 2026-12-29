@@ -86,14 +86,11 @@ A OneNote oldalak programozott lekérése azt jelenti, hogy kódot – itt Java 
 A `Notebook` osztály az Aspose.Note belépési pontja egy OneNote jegyzetfüzet megnyitásához. Importálja a szükséges névtereket, mielőtt elkezdené használni az API-t.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 import java.io.IOException;
 import java.util.List;
 
 import com.aspose.note.Document;
 import com.aspose.note.Notebook;
-```
 ```
 
 ## 1. lépés: Dokumentumkönyvtár megadása
@@ -101,10 +98,7 @@ import com.aspose.note.Notebook;
 A `String notebookPath` változó megadja az Aspose.Note számára, hogy a jegyzetfüzet mappa hol található a lemezen.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 String dataDir = "Your Document Directory";
-```
 ```
 
 ## 2. lépés: Jegyzetfüzet betöltése
@@ -112,10 +106,7 @@ String dataDir = "Your Document Directory";
 `Notebook.load(notebookPath)` egy `Notebook` példányt hoz létre, amely a teljes jegyzetfüzetet memóriában reprezentálja, és minden szekció és oldal gyermekcsomópontjait elérhetővé teszi.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
-```
 ```
 
 ## 3. lépés: Az összes dokumentum lekérése
@@ -123,10 +114,7 @@ Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
 A `notebook.getChildNodes()` hívás egy gyűjteményt ad vissza az összes `Document` objektumról (oldalról) a jegyzetfüzetben. Ez a metódus hatékonyan működik még olyan jegyzetfüzetek esetén is, amelyek **akár 10 000 oldalt** tartalmaznak, köszönhetően az Aspose.Note lazy‑loading architektúrájának.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
-```
 ```
 
 ## 4. lépés: Dokumentumnevek megjelenítése
@@ -134,12 +122,9 @@ List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
 Iteráljon a `Document` gyűjteményen, és írja ki minden oldal címét. A `Document.getDisplayName()` visszaadja az oldal címét, ahogyan az a OneNote-ban megjelenik, ami alkalmas UI‑ban vagy naplózásokban való megjelenítésre. A `Document.getName()` metódus a OneNote-ban látható pontos nevet adja.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 for (Document document : allDocuments) {
     System.out.println(document.getDisplayName());
 }
-```
 ```
 
 ## Az Aspose.Note számszerű előnyei

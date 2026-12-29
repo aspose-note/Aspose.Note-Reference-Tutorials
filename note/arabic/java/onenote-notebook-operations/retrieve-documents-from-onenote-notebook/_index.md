@@ -85,14 +85,11 @@ weight: 25
 فئة `Notebook` هي نقطة الدخول في Aspose.Note لفتح دفتر ملاحظات OneNote. استورد المساحات الاسمية المطلوبة قبل البدء في العمل مع الـ API.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 import java.io.IOException;
 import java.util.List;
 
 import com.aspose.note.Document;
 import com.aspose.note.Notebook;
-```
 ```
 
 ## الخطوة 1: تحديد دليل المستند
@@ -100,10 +97,7 @@ import com.aspose.note.Notebook;
 المتغير `String notebookPath` يخبر Aspose.Note بمكان وجود مجلد دفتر الملاحظات على القرص.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 String dataDir = "Your Document Directory";
-```
 ```
 
 ## الخطوة 2: تحميل دفتر الملاحظات
@@ -111,10 +105,7 @@ String dataDir = "Your Document Directory";
 `Notebook.load(notebookPath)` ينشئ كائن `Notebook` يمثل دفتر الملاحظات بالكامل في الذاكرة، ويكشف عن العقد الفرعية لكل قسم وصفحة.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
-```
 ```
 
 ## الخطوة 3: الحصول على جميع المستندات
@@ -122,10 +113,7 @@ Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
 استدعاء `notebook.getChildNodes()` يُعيد مجموعة من جميع كائنات `Document` (الصفحات) داخل دفتر الملاحظات. تعمل هذه الطريقة بكفاءة حتى مع دفاتر ملاحظات تحتوي على **ما يصل إلى 10,000 صفحة**، بفضل بنية التحميل الكسول في Aspose.Note.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
-```
 ```
 
 ## الخطوة 4: عرض أسماء المستندات
@@ -133,12 +121,9 @@ List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
 قم بالتكرار على مجموعة `Document` واطبع عنوان كل صفحة. تُعيد `Document.getDisplayName()` عنوان الصفحة كما يظهر في OneNote، وهو مناسب للعرض في واجهة المستخدم أو السجلات. طريقة `Document.getName()` توفر الاسم الدقيق كما يظهر في OneNote.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 for (Document document : allDocuments) {
     System.out.println(document.getDisplayName());
 }
-```
 ```
 
 ## الفوائد الكمية لـ Aspose.Note

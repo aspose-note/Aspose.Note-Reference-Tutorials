@@ -85,14 +85,11 @@ Programové načítání stránek OneNote znamená použití kódu – zde Java 
 `Notebook` třída je vstupním bodem Aspose.Note pro otevření sešitu OneNote. Naimportujte požadované jmenné prostory před tím, než začnete pracovat s API.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 import java.io.IOException;
 import java.util.List;
 
 import com.aspose.note.Document;
 import com.aspose.note.Notebook;
-```
 ```
 
 ## Krok 1: Zadejte adresář dokumentů
@@ -100,10 +97,7 @@ import com.aspose.note.Notebook;
 Proměnná `String notebookPath` říká Aspose.Note, kde se na disku nachází složka sešitu.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 String dataDir = "Your Document Directory";
-```
 ```
 
 ## Krok 2: Načíst sešit
@@ -111,10 +105,7 @@ String dataDir = "Your Document Directory";
 `Notebook.load(notebookPath)` vytvoří instanci `Notebook`, která představuje celý sešit v paměti a zpřístupňuje podřízené uzly pro každou sekci a stránku.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
-```
 ```
 
 ## Krok 3: Získat všechny dokumenty
@@ -122,10 +113,7 @@ Notebook rootNotebook = new Notebook(dataDir + "test.onetoc2");
 Volání `notebook.getChildNodes()` vrací kolekci všech objektů `Document` (stránek) uvnitř sešitu. Tato metoda funguje efektivně i pro sešity s **až 10 000 stránkami**, díky architektuře lazy‑loading v Aspose.Note.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
-```
 ```
 
 ## Krok 4: Zobrazit názvy dokumentů
@@ -133,12 +121,9 @@ List<Document> allDocuments = rootNotebook.getChildNodes(Document.class);
 Iterujte přes kolekci `Document` a vytiskněte název každé stránky. `Document.getDisplayName()` vrací název stránky tak, jak se zobrazuje v OneNote, vhodný pro zobrazení v UI nebo logy. Metoda `Document.getName()` poskytuje přesný název, jak je zobrazen v OneNote.
 
 ```java
-// No actual code block is added to preserve original structure.
-```java
 for (Document document : allDocuments) {
     System.out.println(document.getDisplayName());
 }
-```
 ```
 
 ## Kvantifikované výhody Aspose.Note
