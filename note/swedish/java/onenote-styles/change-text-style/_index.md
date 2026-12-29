@@ -178,9 +178,9 @@ Genom att följa stegen ovan vet du nu **how to change font size onenote**‑fil
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Note 23.10 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-05  
+**Testad med:** Aspose.Note 23.10 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

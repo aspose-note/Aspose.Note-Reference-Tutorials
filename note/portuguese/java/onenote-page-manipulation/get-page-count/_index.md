@@ -171,9 +171,9 @@ System.out.printf("Total Pages: %s", count);
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Última atualização:** 2026-08-08  
+**Testado com:** Aspose.Note for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

@@ -169,9 +169,9 @@ A: `ImageSaveOptions` のインスタンスを作成し、`Resolution`（DPI）�
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.Note 24.9 for .NET  
-**Author:** Aspose
+**最終更新日:** 2026-10-15  
+**テスト環境:** Aspose.Note 24.9 for .NET  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

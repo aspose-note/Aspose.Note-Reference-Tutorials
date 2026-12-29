@@ -180,9 +180,9 @@ A: Anda dapat membeli perpustakaan tersebut dari [Aspose.Note purchase page](htt
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.Note 24.11 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-13  
+**Diuji Dengan:** Aspose.Note 24.11 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

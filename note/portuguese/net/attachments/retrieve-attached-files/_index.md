@@ -124,6 +124,6 @@ Agora você sabe como **carregar documento OneNote**, **extrair arquivos anexado
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-04-03  
+**Testado com:** Aspose.Note 24.11 for .NET  
+**Autor:** Aspose  

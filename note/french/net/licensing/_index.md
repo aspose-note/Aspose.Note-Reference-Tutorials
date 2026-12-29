@@ -91,6 +91,6 @@ R : Appelez `License.SetMeteredLicenseUsage(0)` après avoir validé votre cycle
 
 ---
 
-**Last Updated:** 2026-05-05  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-05-05  
+**Testé avec :** Aspose.Note 24.11 for .NET  
+**Auteur :** Aspose  

@@ -145,6 +145,6 @@ A10: Győződjön meg róla, hogy a forráskép megfelelő felbontású, és ker
 
 ---
 
-**Last Updated:** 2026-05-05  
-**Tested With:** Aspose.Note 23.12 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-05-05  
+**Tesztelve:** Aspose.Note 23.12 for .NET  
+**Szerző:** Aspose  

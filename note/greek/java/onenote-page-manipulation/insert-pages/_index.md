@@ -228,9 +228,9 @@ System.out.println("Files Saved Successfully!");
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-08-08  
+**Δοκιμή με:** Aspose.Note for Java 24.11  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικές Εκπαιδεύσεις
 

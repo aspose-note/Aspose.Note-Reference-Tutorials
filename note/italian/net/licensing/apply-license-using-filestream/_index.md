@@ -151,9 +151,9 @@ R: Sì, le licenze temporanee sono disponibili [qui](https://purchase.aspose.com
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-20  
+**Testato con:** Aspose.Note 24.11 for .NET  
+**Autore:** Aspose  
 
 ## Tutorial Correlati
 

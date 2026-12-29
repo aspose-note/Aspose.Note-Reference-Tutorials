@@ -91,6 +91,6 @@ A: Zavolejte `License.SetMeteredLicenseUsage(0)` po ověření vašeho fakturač
 
 ---
 
-**Last Updated:** 2026-05-05  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-05-05  
+**Testováno s:** Aspose.Note 24.11 for .NET  
+**Autor:** Aspose  

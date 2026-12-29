@@ -173,9 +173,9 @@ A: 可前往 [Aspose.Note Forum](https://forum.aspose.com/c/note/28) 取得社�
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**最後更新：** 2026-09-19  
+**測試環境：** Aspose.Note for Java 24.12  
+**作者：** Aspose
 
 ```java
 import java.io.IOException;

@@ -131,9 +131,9 @@ A: Aspose.Note licenceket [itt](https://purchase.aspose.com/buy) vásárolhat.
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-05-15  
+**Tesztelve:** Aspose.Note 24.11 for .NET  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 

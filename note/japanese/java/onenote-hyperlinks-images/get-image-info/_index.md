@@ -229,9 +229,9 @@ A5: [Temporary license/](https://purchase.aspose.com/temporary-license/) から�
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**最終更新日:** 2026-07-19  
+**テスト環境:** Aspose.Note for Java 26.4  
+**作者:** Aspose  
 
 ---
 

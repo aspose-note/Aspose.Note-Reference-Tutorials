@@ -124,9 +124,9 @@ Pelajari cara mengambil lampiran dari OneNote menggunakan Java dengan Aspose.Not
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-19  
+**Diuji Dengan:** Aspose.Note for Java 26.4  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

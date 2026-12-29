@@ -108,6 +108,6 @@ A5: Αν αξιολογείτε το προϊόν, μπορείτε να απο�
 
 ---
 
-**Last Updated:** 2025-12-31  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2025-12-31  
+**Δοκιμή με:** Aspose.Note 26.4 for Java  
+**Συγγραφέας:** Aspose

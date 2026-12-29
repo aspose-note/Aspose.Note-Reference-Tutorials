@@ -193,9 +193,9 @@ A: Tidak. JAR Aspose.Note yang sama bekerja dengan Java 8, 11, 17, dan ver
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-29  
+**Diuji Dengan:** Aspose.Note for Java 24.12  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -156,9 +156,9 @@ A: แต่ละบทแนะนำที่เชื่อมโยงม�
 
 ---
 
-**Last Updated:** 2026-05-10  
-**Tested With:** Aspose.Note for Java latest release  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-05-10  
+**ทดสอบด้วย:** Aspose.Note for Java latest release  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

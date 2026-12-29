@@ -116,6 +116,6 @@ A: ライブラリは [here](https://purchase.aspose.com/buy) から購入でき
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**最終更新日:** 2026-03-05  
+**テスト環境:** Aspose.Note for Java 24.11 (latest at time of writing)  
+**作者:** Aspose  

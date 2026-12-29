@@ -176,9 +176,9 @@ doc.appendChildLast(page);
 **प्र: क्या शीर्षक की भाषा या लोकेल सेट करने का कोई तरीका है?**  
 उ: `RichText` ऑब्जेक्ट की `LanguageId` प्रॉपर्टी को समायोजित करके आप शीर्षक की भाषा सेट कर सकते हैं।
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-29  
+**परीक्षित संस्करण:** Aspose.Note for Java 24.12  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल्स
 

@@ -91,6 +91,6 @@ A: Hívd meg a `License.SetMeteredLicenseUsage(0)`‑t a számlázási ciklus el
 
 ---
 
-**Last Updated:** 2026-05-05  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-05-05  
+**Tesztelve:** Aspose.Note 24.11 for .NET  
+**Szerző:** Aspose  

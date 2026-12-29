@@ -129,9 +129,9 @@ A: Aspose erbjuder eviga licenser och prenumerationsmodeller. En gratis provvers
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-05-25  
+**Testad med:** Aspose.Note for Java 24.12  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

@@ -230,9 +230,9 @@ A: यह PDF, HTML, PNG, JPEG और कई अन्य एक्सपोर�
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.Note for Java 26.5 (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-18  
+**परीक्षित संस्करण:** Aspose.Note for Java 26.5 (latest at time of writing)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

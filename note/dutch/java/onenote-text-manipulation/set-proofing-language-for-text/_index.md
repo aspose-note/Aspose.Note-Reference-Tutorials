@@ -163,9 +163,9 @@ A: Bekijk de [documentation](https://reference.aspose.com/note/java/) voor een v
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-09-29  
+**Getest met:** Aspose.Note for Java 24.12  
+**Auteur:** Aspose  
 
 ```java
 outlineElem.appendChildLast(text);

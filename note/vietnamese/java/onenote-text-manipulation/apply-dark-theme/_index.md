@@ -129,6 +129,6 @@ Thông qua hướng dẫn từng bước này, bạn có thể dễ dàng **chuy
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Note for Java 24.5  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-03-03  
+**Kiểm tra với:** Aspose.Note for Java 24.5  
+**Tác giả:** Aspose

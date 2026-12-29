@@ -115,4 +115,4 @@ A5 : Si vous évaluez le produit, vous pouvez obtenir une licence temporaire [
 
 **Dernière mise à jour :** 2025-12-31  
 **Testé avec :** Aspose.Note 26.4 pour Java  
-**Author:** Aspose
+**Auteur :** Aspose

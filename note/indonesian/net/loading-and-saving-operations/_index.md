@@ -172,9 +172,9 @@ A: Tentu saja. Gunakan `PdfSaveOptions` untuk mengatur `Author`, `Title`, `Subje
 **Q: Apakah saya memerlukan lisensi terpisah untuk setiap platform .NET?**  
 A: Tidak. Satu lisensi Aspose.Note untuk .NET mencakup .NET Framework, .NET Core, dan aplikasi .NET 5/6/7.
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Note 24.12 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-05-20  
+**Diuji Dengan:** Aspose.Note 24.12 for .NET  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

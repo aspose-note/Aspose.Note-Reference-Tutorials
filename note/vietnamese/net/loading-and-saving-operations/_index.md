@@ -173,9 +173,9 @@ A: Không. Một giấy phép Aspose.Note cho .NET duy nhất bao phủ .NET Fra
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Note 24.12 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-05-20  
+**Kiểm tra với:** Aspose.Note 24.12 for .NET  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

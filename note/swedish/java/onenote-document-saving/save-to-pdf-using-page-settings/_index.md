@@ -214,9 +214,9 @@ Du vet nu **hur man ställer in PDF-sidstorlek** när du konverterar OneNote til
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-11-19  
+**Testad med:** Aspose.Note for Java 26.4  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -173,9 +173,9 @@ Du har nu lärt dig hur du **ändrar OneNote‑sidans bakgrund** och **modifiera
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Note för Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-19  
+**Testad med:** Aspose.Note för Java 24.12  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

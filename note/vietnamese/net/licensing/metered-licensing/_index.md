@@ -150,9 +150,9 @@ A: Mặc dù giấy phép tính theo mức có thể có lợi cho nhiều ứng
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-05-20  
+**Kiểm tra với:** Aspose.Note 24.11 for .NET  
+**Tác giả:** Aspose
 
 ```csharp
 Console.WriteLine($"Credit before operation: {Metered.GetConsumptionCredit():F2}");

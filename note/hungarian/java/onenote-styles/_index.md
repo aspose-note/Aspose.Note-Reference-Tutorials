@@ -151,9 +151,9 @@ Most már rendelkezik egy teljes, termelés‑kész útmutatóval arról, **hogy
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-06-05  
+**Tesztelve:** Aspose.Note for Java 24.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

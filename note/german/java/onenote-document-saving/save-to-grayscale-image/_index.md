@@ -149,9 +149,9 @@ Sie haben nun **wie man OneNote exportiert** gelernt, indem Sie eine OneNote‑D
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Note 27.0 for Java  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-30  
+**Getestet mit:** Aspose.Note 27.0 for Java  
+**Autor:** Aspose  
 
 ---
 

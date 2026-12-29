@@ -123,6 +123,6 @@ Você agora dominou **como extrair tarefa** detalhes do OneNote usando Aspose.No
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Última atualização:** 2026-03-27  
+**Testado com:** Aspose.Note for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  

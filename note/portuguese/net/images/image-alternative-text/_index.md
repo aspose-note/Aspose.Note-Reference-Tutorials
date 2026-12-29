@@ -146,6 +146,6 @@ Adicionar texto alternativo a imagens é um pequeno passo que faz uma grande dif
 
 ---
 
-**Last Updated:** 2026-04-09  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-04-09  
+**Testado com:** Aspose.Note 24.11 for .NET  
+**Autor:** Aspose  

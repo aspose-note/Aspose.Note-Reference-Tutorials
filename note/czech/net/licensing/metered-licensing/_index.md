@@ -150,9 +150,9 @@ A: Zatímco měřené licencování může být výhodné pro mnoho aplikací, j
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-05-20  
+**Testováno s:** Aspose.Note 24.11 for .NET  
+**Autor:** Aspose
 
 ```csharp
 Console.WriteLine($"Credit before operation: {Metered.GetConsumptionCredit():F2}");

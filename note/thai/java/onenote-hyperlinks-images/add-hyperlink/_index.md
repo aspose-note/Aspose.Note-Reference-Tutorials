@@ -215,9 +215,9 @@ A: ใบอนุญาตประเมินผลชั่วคราว�
 
 ---
 
-**Last Updated:** 2026-07-29  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-07-29  
+**ทดสอบด้วย:** Aspose.Note for Java 26.4  
+**ผู้เขียน:** Aspose
 
 ```java
 import java.io.IOException;

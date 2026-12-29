@@ -164,9 +164,9 @@ A: De bibliotheek draait op elk OS met een Java 8+ runtime, vereist minder dan
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Note 24.11 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-10  
+**Getest met:** Aspose.Note 24.11 for Java  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

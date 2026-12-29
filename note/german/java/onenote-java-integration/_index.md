@@ -123,9 +123,9 @@ A: Nein, Aspose.Note arbeitet unabhängig von der OneNote‑Anwendung; es liest 
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-19  
+**Getestet mit:** Aspose.Note for Java 26.4  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

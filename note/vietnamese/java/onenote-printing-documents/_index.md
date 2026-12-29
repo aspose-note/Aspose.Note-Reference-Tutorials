@@ -164,9 +164,9 @@ Bạn đã có một lộ trình hoàn chỉnh, sẵn sàng cho môi trường s
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Note for Java 24.10  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-05-31  
+**Kiểm tra với:** Aspose.Note for Java 24.10  
+**Tác giả:** Aspose  
 
 ## Hướng Dẫn In Tài Liệu OneNote
 

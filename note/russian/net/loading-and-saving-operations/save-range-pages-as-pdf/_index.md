@@ -178,9 +178,9 @@ oneFile.Save(dataDir, opts);
 
 ---
 
-**Last Updated:** 2026-10-10  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-10  
+**Тестировано с:** Aspose.Note 24.11 for .NET  
+**Автор:** Aspose
 
 ## Связанные руководства
 

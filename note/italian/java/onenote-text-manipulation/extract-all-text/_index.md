@@ -112,8 +112,8 @@ R: Visita il [forum Aspose.Note](https://forum.aspose.com/c/note/28) per support
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note per Java 24.10  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-05  
+**Testato con:** Aspose.Note per Java 24.10  
+**Autore:** Aspose  
 
 ---

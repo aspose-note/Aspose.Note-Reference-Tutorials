@@ -179,9 +179,9 @@ Aspose 커뮤니티의 도움을 받으려면 지원 포럼 [Aspose.Note 지원 
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-26  
+**테스트 환경:** Aspose.Note for Java 24.12  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

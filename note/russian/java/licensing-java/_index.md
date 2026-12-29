@@ -165,9 +165,9 @@ A: Aspose provides a REST API for purchasing additional credits programmatically
 A: No. The credit validation requires an online call to Aspose’s licensing server. For offline scenarios, use a perpetual license instead.
 
 ---
-**Last Updated:** 2026-12-09  
-**Tested With:** Aspose.Note for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-12-09  
+**Тестировано с:** Aspose.Note for Java 24.12 (latest at time of writing)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

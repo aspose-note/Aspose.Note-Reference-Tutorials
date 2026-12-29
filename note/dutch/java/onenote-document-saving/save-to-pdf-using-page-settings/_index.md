@@ -216,9 +216,9 @@ Je weet nu **hoe je PDF-paginagrootte kunt instellen** bij het converteren van O
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-11-19  
+**Getest met:** Aspose.Note for Java 26.4  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

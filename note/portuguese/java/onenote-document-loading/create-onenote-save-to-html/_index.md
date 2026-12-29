@@ -254,9 +254,9 @@ Agora você sabe **como exportar fontes** enquanto **converte OneNote para HTML*
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Última atualização:** 2026-09-19  
+**Testado com:** Aspose.Note for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

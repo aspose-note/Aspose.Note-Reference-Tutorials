@@ -228,9 +228,9 @@ A: Ya. Anda dapat mengatur margin halaman, warna latar belakang, font default, d
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.Note untuk Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-08-08  
+**Diuji Dengan:** Aspose.Note untuk Java 24.11  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

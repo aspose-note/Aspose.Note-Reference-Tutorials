@@ -108,6 +108,6 @@ A4: ご質問や問題がある場合は、サポートフォーラム [here](ht
 **Q5: Aspose.Note for Java を使用する際に一時的なライセンスは必要ですか？**  
 A5: 製品を評価する場合は、[here](https://purchase.aspose.com/temporary-license/) から一時ライセンスを取得できます。
 
-**Last Updated:** 2025-12-31  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose
+**最終更新日:** 2025-12-31  
+**テスト環境:** Aspose.Note 26.4 for Java  
+**作者:** Aspose

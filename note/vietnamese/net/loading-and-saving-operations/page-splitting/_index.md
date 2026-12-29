@@ -171,9 +171,9 @@ Trong hướng dẫn này, bạn đã học cách chuyển đổi OneNote sang P
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-20  
+**Kiểm tra với:** Aspose.Note 24.11 for .NET  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

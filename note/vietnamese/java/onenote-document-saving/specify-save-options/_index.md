@@ -216,9 +216,9 @@ A7: Có, `PdfSaveOptions` hỗ trợ các cài đặt bổ sung như watermark, 
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.Note for Java 26.4 (latest)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-11-05  
+**Kiểm tra với:** Aspose.Note for Java 26.4 (latest)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

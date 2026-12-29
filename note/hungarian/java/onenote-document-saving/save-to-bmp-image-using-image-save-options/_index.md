@@ -102,6 +102,6 @@ A: Igen, az Aspose technikai támogatást és egy dedikált fórumot kínál. L�
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-03-05  
+**Tesztelve:** Aspose.Note for Java 26.4  
+**Szerző:** Aspose  

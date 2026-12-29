@@ -182,9 +182,9 @@ A: ไปที่ [temporary license page](https://purchase.aspose.com/temporar
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.Note 24.11 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-08-13  
+**ทดสอบด้วย:** Aspose.Note 24.11 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

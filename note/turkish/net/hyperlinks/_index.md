@@ -123,9 +123,9 @@ Bu adımları izleyerek **Aspose.Note for .NET belgelerine nasıl bağlantı ekl
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-05-20  
+**Test Edilen:** Aspose.Note 24.11 for .NET  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

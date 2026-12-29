@@ -90,6 +90,6 @@ Erfahren Sie, wie Sie Bilder nahtlos in Aspose.Note‑Dokumente mit .NET einfüg
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Note for .NET (latest release)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-04-06  
+**Getestet mit:** Aspose.Note for .NET (latest release)  
+**Autor:** Aspose  

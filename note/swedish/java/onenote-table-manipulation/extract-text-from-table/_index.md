@@ -183,9 +183,9 @@ Genom att utnyttja Aspose.Note för Java kan du **extrahera text från onenote**
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Note 24.11 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-10  
+**Testad med:** Aspose.Note 24.11 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -174,9 +174,9 @@ Anda kini telah mempelajari cara **mengubah latar belakang halaman OneNote** dan
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Note untuk Java 24.12  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-19  
+**Diuji Dengan:** Aspose.Note untuk Java 24.12  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -259,9 +259,9 @@ By following the patterns above, you can **save OneNote as HTML** in a single li
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-20  
+**Getestet mit:** Aspose.Note 24.11 for .NET  
+**Autor:** Aspose
 
 ```csharp
 public static void SaveAsHTMLToMemoryStreamWithCallBacksToSaveResources()

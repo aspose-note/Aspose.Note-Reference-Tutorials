@@ -161,9 +161,9 @@ A: Ya, panggil `options.setResolution(300)` (atau nilai DPI apa pun) sebelum mem
 **Q: Bisakah saya memproses beberapa halaman OneNote dalam loop?**  
 A: Tentu—iterasi melalui `document.getPages()` dan terapkan logika binarisasi serta penyimpanan yang sama pada setiap halaman, menyimpan hasil dengan nama file yang berbeda.
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-09-19  
+**Diuji Dengan:** Aspose.Note for Java 26.4  
+**Penulis:** Aspose  
 
 ```java
 // Save the document.

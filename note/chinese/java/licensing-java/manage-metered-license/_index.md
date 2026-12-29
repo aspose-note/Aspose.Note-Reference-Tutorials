@@ -239,9 +239,9 @@ A: 请在 Aspose 社区论坛提问 [Aspose community forums](https://forum.aspo
 
 ---
 
-**Last Updated:** 2026-12-25  
-**Tested With:** Aspose.Note for Java 24.12（撰写时最新）  
-**Author:** Aspose
+**最后更新：** 2026-12-25  
+**测试环境：** Aspose.Note for Java 24.12（撰写时最新）  
+**作者：** Aspose
 
 ## 相关教程
 

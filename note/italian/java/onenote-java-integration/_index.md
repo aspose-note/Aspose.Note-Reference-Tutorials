@@ -123,9 +123,9 @@ A: No, Aspose.Note funziona indipendentemente dall'applicazione OneNote; legge e
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-07-19  
+**Testato con:** Aspose.Note for Java 26.4  
+**Autore:** Aspose
 
 ## Tutorial Correlati
 

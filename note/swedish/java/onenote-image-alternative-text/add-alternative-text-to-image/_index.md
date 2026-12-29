@@ -165,6 +165,6 @@ Genom att följa den här guiden vet du nu **how to create OneNote document**, *
 
 ---
 
-**Last Updated:** 2025-12-23  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Senast uppdaterad:** 2025-12-23  
+**Testad med:** Aspose.Note for Java 26.4  
+**Författare:** Aspose  

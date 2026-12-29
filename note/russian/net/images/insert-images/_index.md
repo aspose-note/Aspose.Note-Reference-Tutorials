@@ -135,6 +135,6 @@ A10: Убедитесь, что исходное изображение имее
 
 ---
 
-**Last Updated:** 2026-05-05  
-**Tested With:** Aspose.Note 23.12 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-05-05  
+**Тестировано с:** Aspose.Note 23.12 for .NET  
+**Автор:** Aspose  

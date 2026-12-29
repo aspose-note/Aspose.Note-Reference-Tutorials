@@ -128,6 +128,6 @@ Bạn đã học cách **cải thiện hiệu suất OneNote** bằng cách tậ
 
 ---
 
-**Last Updated:** 2025-12-31  
-**Tested With:** Aspose.Note for Java 26.4 (latest)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2025-12-31  
+**Kiểm tra với:** Aspose.Note for Java 26.4 (latest)  
+**Tác giả:** Aspose  

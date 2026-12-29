@@ -241,9 +241,9 @@ A: Задавайте вопросы на форумах сообщества As
 
 ---
 
-**Last Updated:** 2026-12-25  
-**Tested With:** Aspose.Note for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-12-25  
+**Тестировано с:** Aspose.Note for Java 24.12 (latest at time of writing)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

@@ -276,9 +276,9 @@ Anda kini telah melihat cara **set paragraph style**, **add outline element**, d
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.Note for Java 26.5 (latest release)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-18  
+**Diuji Dengan:** Aspose.Note for Java 26.5 (latest release)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

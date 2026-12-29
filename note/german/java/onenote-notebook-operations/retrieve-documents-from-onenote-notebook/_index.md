@@ -158,9 +158,9 @@ A: Die Aspose.Note‑Dokumentation und das offizielle Beispiel‑Repository enth
 
 ---
 
-**Last Updated:** 2026-07-29  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-29  
+**Getestet mit:** Aspose.Note for Java 24.11  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

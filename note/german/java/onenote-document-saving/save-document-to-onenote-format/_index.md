@@ -206,9 +206,9 @@ In diesem Leitfaden haben wir alles behandelt, was Sie wissen müssen, um **expo
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-08-29  
+**Getestet mit:** Aspose.Note 26.4 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

@@ -141,9 +141,9 @@ doc.save(dstStream, SaveFormat.Pdf);
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-04  
+**تم الاختبار مع:** Aspose.Note for Java 26.4  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

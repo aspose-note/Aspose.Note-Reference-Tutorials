@@ -155,6 +155,6 @@ try {
 
 ---
 
-**Last Updated:** 2025-12-21  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Последнее обновление:** 2025-12-21  
+**Тестировано с:** Aspose.Note for Java 26.4  
+**Автор:** Aspose  

@@ -125,9 +125,9 @@ Leer hoe u alternatieve tekst kunt toevoegen aan afbeeldingen in OneNote‑docum
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.Note Java API (latest stable release)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-15  
+**Getest met:** Aspose.Note Java API (latest stable release)  
+**Auteur:** Aspose  
 
 ## Gerelateerde Tutorials
 

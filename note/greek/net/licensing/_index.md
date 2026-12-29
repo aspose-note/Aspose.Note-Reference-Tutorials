@@ -91,6 +91,6 @@ A: Καλέστε `License.SetMeteredLicenseUsage(0)` μετά την επαλή
 
 ---
 
-**Last Updated:** 2026-05-05  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-05-05  
+**Δοκιμή με:** Aspose.Note 24.11 for .NET  
+**Συγγραφέας:** Aspose  

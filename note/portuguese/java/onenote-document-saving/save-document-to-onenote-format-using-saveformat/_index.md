@@ -157,9 +157,9 @@ Neste guia demonstramos como **criar arquivo onenote java** usando a opção `Sa
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Note for Java 26.4 (latest)  
-**Author:** Aspose
+**Última atualização:** 2026-08-24  
+**Testado com:** Aspose.Note for Java 26.4 (latest)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

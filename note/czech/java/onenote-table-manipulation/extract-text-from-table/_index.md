@@ -184,9 +184,9 @@ Využitím Aspose.Note pro Java můžete **extrahovat text z onenote** tabulek r
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Note 24.11 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-10  
+**Testováno s:** Aspose.Note 24.11 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

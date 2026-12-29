@@ -188,9 +188,9 @@ A: Lisensi sementara disediakan melalui halaman lisensi sementara Aspose di situ
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.Note for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-14  
+**Diuji Dengan:** Aspose.Note for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

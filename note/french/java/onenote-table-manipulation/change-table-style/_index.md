@@ -180,9 +180,9 @@ R : Vous pouvez acheter la bibliothèque depuis la [page d'achat d'Aspose.Note
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.Note 24.11 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-13  
+**Testé avec :** Aspose.Note 24.11 for Java  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

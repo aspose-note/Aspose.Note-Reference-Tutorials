@@ -136,6 +136,6 @@ V tomto tutoriálu jsme pokryli **how to add onenote** podřízené uzly pomocí
 
 ---
 
-**Last Updated:** 2025-12-25  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Poslední aktualizace:** 2025-12-25  
+**Testováno s:** Aspose.Note for Java 26.4  
+**Autor:** Aspose  

@@ -150,5 +150,5 @@ C: Hayır. Çatışma bayrağını değiştirmek yalnızca sayfanın kaydetme s�
 ---
 
 **Son Güncelleme:** 2026-04-30  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose  
+**Test Edilen:** Aspose.Note for Java 24.11  
+**Yazar:** Aspose  

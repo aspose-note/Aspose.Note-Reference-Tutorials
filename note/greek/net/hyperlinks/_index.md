@@ -124,9 +124,9 @@ A: Εφαρμόστε ένα στυλ `RichText` στην παράγραφο π�
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-05-20  
+**Δοκιμή με:** Aspose.Note 24.11 for .NET  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Σεμινάρια
 

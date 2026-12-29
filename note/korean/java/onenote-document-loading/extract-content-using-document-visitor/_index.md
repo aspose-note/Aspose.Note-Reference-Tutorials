@@ -244,9 +244,9 @@ A: `myConverter.GetText()`가 `String`을 반환하면 표준 Java I/O(`Files.wr
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Note for Java 24.10  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-19  
+**테스트 환경:** Aspose.Note for Java 24.10  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

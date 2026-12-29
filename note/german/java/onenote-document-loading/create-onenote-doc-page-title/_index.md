@@ -241,9 +241,9 @@ A: Besuchen Sie das [Aspose.Noteâ€‘Forum](https://forum.aspose.com/c/note/28) fÃ
 
 ---
 
-**Last Updated:** 2026-07-14  
-**Tested With:** Aspose.Note for Java 26.4 (latest at time of writing)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-14  
+**Getestet mit:** Aspose.Note for Java 26.4 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

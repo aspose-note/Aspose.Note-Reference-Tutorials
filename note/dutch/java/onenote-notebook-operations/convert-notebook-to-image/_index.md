@@ -121,6 +121,6 @@ A5: Voor meer documentatie, voorbeelden en community‑ondersteuning, bezoek het
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Note for Java 24.8  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-24  
+**Getest met:** Aspose.Note for Java 24.8  
+**Auteur:** Aspose  

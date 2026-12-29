@@ -135,6 +135,6 @@ A: Ürünü **[buradan](https://purchase.aspose.com/buy)** satın alarak projele
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Note for Java (latest release)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-08  
+**Test Edilen:** Aspose.Note for Java (latest release)  
+**Yazar:** Aspose  

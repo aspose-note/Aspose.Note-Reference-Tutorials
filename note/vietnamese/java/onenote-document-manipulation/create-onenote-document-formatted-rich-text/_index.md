@@ -230,9 +230,9 @@ Trong hướng dẫn này, chúng ta đã trình bày cách **tạo tài liệu 
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.Note for Java 26.5 (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-18  
+**Kiểm tra với:** Aspose.Note for Java 26.5 (latest at time of writing)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

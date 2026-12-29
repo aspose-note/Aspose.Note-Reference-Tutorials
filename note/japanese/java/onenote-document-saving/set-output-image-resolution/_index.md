@@ -177,9 +177,9 @@ A: Aspose.Note コミュニティフォーラム [Aspose.Note community forum](h
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Note for Java 27.5 (latest at time of writing)  
-**Author:** Aspose  
+**最終更新日:** 2026-10-31  
+**テスト環境:** Aspose.Note for Java 27.5 (latest at time of writing)  
+**作者:** Aspose  
 
 ```java
 doc.save(dataDir + "SetOutputImageResolution_out.jpeg", imageSaveOptions);

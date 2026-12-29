@@ -175,9 +175,9 @@ A: 有，您可從 [here](https://releases.aspose.com/) 下載 Aspose.Note for J
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**最後更新：** 2026-08-03  
+**測試環境：** Aspose.Note for Java 24.12  
+**作者：** Aspose  
 
 ---
 

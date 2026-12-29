@@ -171,9 +171,9 @@ A: Ja, du kan besöka [Aspose.Note forum](https://forum.aspose.com/c/note/28) f�
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Note for Java (latest release)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-05-25  
+**Testad med:** Aspose.Note for Java (latest release)  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

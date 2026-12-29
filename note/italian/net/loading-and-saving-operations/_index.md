@@ -174,9 +174,9 @@ Personalizza il salvataggio di font, CSS e immagini. Istruzioni dettagliate sono
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Note 24.12 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-05-20  
+**Testato con:** Aspose.Note 24.12 for .NET  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

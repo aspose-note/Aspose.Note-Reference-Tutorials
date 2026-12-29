@@ -146,9 +146,9 @@ weight: 29
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.Note for Java (latest)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-03  
+**Δοκιμή με:** Aspose.Note for Java (latest)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

@@ -134,6 +134,6 @@ By following this tutorial you now know how to **convert OneNote to text**, **lo
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**Última actualización:** 2026-03-08  
+**Probado con:** Aspose.Note for Java 24.12  
+**Autor:** Aspose  

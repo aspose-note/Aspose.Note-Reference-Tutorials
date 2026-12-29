@@ -165,6 +165,6 @@ doc.Save(dataDir);
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-03  
+**Diuji Dengan:** Aspose.Note 24.11 for .NET  
+**Penulis:** Aspose  

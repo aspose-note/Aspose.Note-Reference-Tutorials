@@ -132,6 +132,6 @@ A5：如有任何問題或需要協助，您可前往 [Aspose.Note 論壇](https
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Note 24.12 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-04-06  
+**測試環境：** Aspose.Note 24.12 for .NET  
+**作者：** Aspose  

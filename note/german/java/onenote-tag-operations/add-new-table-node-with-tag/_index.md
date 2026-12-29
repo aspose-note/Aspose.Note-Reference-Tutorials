@@ -174,9 +174,9 @@ A: Besuchen Sie das [Aspose.Note Forum](https://forum.aspose.com/c/note/28) für
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-19  
+**Getestet mit:** Aspose.Note for Java 24.12  
+**Autor:** Aspose
 
 ```java
 import java.io.IOException;

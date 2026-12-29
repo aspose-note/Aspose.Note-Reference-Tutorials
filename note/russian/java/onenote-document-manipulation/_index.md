@@ -82,6 +82,6 @@ A: Посетите официальную документацию API Aspose.N
 
 ---
 
-**Last Updated:** 2026-02-15  
-**Tested With:** Aspose.Note for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-02-15  
+**Тестировано с:** Aspose.Note for Java 23.12 (latest at time of writing)  
+**Автор:** Aspose

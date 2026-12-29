@@ -207,6 +207,6 @@ Organiser vos carnets OneNote avec une structure hiérarchique claire et les exp
 
 ---
 
-**Last Updated:** 2026-04-30  
-**Tested With:** Aspose.Note for Java 24.11 (latest)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-04-30  
+**Testé avec :** Aspose.Note for Java 24.11 (latest)  
+**Auteur :** Aspose  

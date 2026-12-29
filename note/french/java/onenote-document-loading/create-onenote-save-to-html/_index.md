@@ -255,9 +255,9 @@ Vous savez maintenant **comment exporter les polices** tout en **convertissant O
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-19  
+**Testé avec :** Aspose.Note for Java 24.12  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

@@ -150,9 +150,9 @@ Aspose.Note поддерживает **50+ входных форматов** (в
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Последнее обновление:** 2026-05-20  
+**Тестировано с:** Aspose.Note 24.11 for .NET  
+**Автор:** Aspose
 
 ```csharp
 Console.WriteLine($"Credit before operation: {Metered.GetConsumptionCredit():F2}");

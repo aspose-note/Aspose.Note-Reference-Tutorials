@@ -178,9 +178,9 @@ Aspose.Note के साथ **visitor pattern java** लागू करके,
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested with:** Aspose.Note for Java 27.0  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-18  
+**परीक्षित संस्करण:** Aspose.Note for Java 27.0  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

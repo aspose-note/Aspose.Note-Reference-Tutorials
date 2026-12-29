@@ -132,9 +132,9 @@ A: Có, tutorial “Tạo Bảng với Cột Khóa” bao gồm đoạn mã sẵ
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-15  
+**Kiểm tra với:** Aspose.Note for Java 24.11  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

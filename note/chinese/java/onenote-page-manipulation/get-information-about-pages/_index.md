@@ -175,9 +175,9 @@ The loop prints each page’s **last modified time**, creation time, title, hier
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**最后更新：** 2026-08-03  
+**测试环境：** Aspose.Note for Java 24.12  
+**作者：** Aspose  
 
 ---
 

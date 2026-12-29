@@ -171,9 +171,9 @@ W tym samouczku nauczyłeś się, jak konwertować OneNote do PDF z podziałem s
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-20  
+**Testowano z:** Aspose.Note 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

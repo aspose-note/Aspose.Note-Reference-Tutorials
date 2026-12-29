@@ -150,9 +150,9 @@ Ora disponi di una guida completa, pronta per la produzione, su **come personali
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-05  
+**Testato con:** Aspose.Note for Java 24.12  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

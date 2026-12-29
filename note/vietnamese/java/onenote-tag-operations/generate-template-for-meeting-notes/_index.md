@@ -236,9 +236,9 @@ Bạn có thể đặt trạng thái hộp kiểm bằng cách thêm thẻ `Note
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-26  
+**Kiểm tra với:** Aspose.Note for Java 24.11 (latest at time of writing)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

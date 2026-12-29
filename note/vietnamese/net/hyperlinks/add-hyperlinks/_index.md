@@ -161,6 +161,6 @@ A: Thư viện hoạt động với OneNote 2010 và các phiên bản sau, bao 
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Note for .NET 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-03  
+**Kiểm tra với:** Aspose.Note for .NET 24.11  
+**Tác giả:** Aspose  

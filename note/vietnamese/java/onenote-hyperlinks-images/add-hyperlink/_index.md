@@ -215,9 +215,9 @@ A: Giấy phép đánh giá tạm thời đủ cho việc phát triển và th�
 
 ---
 
-**Last Updated:** 2026-07-29  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-29  
+**Kiểm tra với:** Aspose.Note for Java 26.4  
+**Tác giả:** Aspose
 
 ```java
 import java.io.IOException;

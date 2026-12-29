@@ -189,9 +189,9 @@ Seguindo os passos acima, você pode **convert onenote page image** para PNG, JP
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Note 23.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-06-25  
+**Testado com:** Aspose.Note 23.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

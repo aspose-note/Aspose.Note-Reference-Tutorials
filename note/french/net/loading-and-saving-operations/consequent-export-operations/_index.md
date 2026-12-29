@@ -193,9 +193,9 @@ R : Consultez la [documentation](https://docs.aspose.com/note/net/) d’Aspose
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.Note 23.12 for .NET  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-29  
+**Testé avec :** Aspose.Note 23.12 for .NET  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

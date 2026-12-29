@@ -127,6 +127,6 @@ Aspose.Note Java API はプラットフォームに依存しないため、互�
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Note for Java 24.5  
-**Author:** Aspose
+**最終更新日:** 2026-03-03  
+**テスト環境:** Aspose.Note for Java 24.5  
+**作者:** Aspose

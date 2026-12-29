@@ -156,9 +156,9 @@ A: Visita il forum della community Aspose.Note **[Aspose.Note forum](https://for
 
 ---
 
-**Last Updated:** 2026-08-13  
+**Ultimo aggiornamento:** 2026-08-13  
 **Testato con:** Aspose.Note per Java 23.12 (ultima versione al momento della stesura)  
-**Author:** Aspose
+**Autore:** Aspose
 
 ```java
 for (Page pageRevision : revisions) {

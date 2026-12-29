@@ -229,9 +229,9 @@ Menambahkan **hyperlink ke gambar** di OneNote menggunakan Java adalah kemenanga
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-24  
+**Diuji Dengan:** Aspose.Note for Java 26.4  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

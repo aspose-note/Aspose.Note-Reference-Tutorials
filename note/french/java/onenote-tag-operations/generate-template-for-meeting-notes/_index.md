@@ -238,9 +238,9 @@ Vous pouvez définir l’état de la case en ajoutant une balise `NoteCheckBox` 
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-26  
+**Testé avec :** Aspose.Note for Java 24.11 (latest at time of writing)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

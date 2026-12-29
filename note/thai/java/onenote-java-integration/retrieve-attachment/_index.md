@@ -153,6 +153,6 @@ A: มี, นักพัฒนาสามารถเข้าถึงกา
 
 ---
 
-**Last Updated:** 2025-12-31  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2025-12-31  
+**ทดสอบด้วย:** Aspose.Note for Java 26.4  
+**ผู้เขียน:** Aspose  

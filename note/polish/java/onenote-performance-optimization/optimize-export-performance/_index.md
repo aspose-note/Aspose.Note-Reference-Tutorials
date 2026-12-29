@@ -253,9 +253,9 @@ O4: Oczywiście. Możesz kontrolować jakość obrazu, DPI, poziom zgodności PD
 **P5: Czy dostępne jest wsparcie techniczne dla użytkowników Aspose.Note?**  
 O5: Aspose oferuje dedykowane wsparcie techniczne z czasem odpowiedzi poniżej 4 godzin dla klientów posiadających licencję, a także obszerną dokumentację i przykłady kodu.
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-05-31  
+**Testowano z:** Aspose.Note for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

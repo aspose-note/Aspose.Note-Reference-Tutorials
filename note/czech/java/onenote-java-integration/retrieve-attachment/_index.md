@@ -153,6 +153,6 @@ A: Ano, vývojáři mají přístup k rozsáhlé podpoře prostřednictvím fór
 
 ---
 
-**Last Updated:** 2025-12-31  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Poslední aktualizace:** 2025-12-31  
+**Testováno s:** Aspose.Note for Java 26.4  
+**Autor:** Aspose  

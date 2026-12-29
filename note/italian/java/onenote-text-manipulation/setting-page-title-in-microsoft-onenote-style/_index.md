@@ -181,9 +181,9 @@ R: Puoi impostare la lingua regolando la proprietà `LanguageId` dell'oggetto `R
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-29  
+**Testato con:** Aspose.Note for Java 24.12  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

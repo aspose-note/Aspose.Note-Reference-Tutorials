@@ -137,6 +137,6 @@ In deze tutorial hebben we **how to add onenote** onderknooppunten behandeld met
 
 ---
 
-**Last Updated:** 2025-12-25  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2025-12-25  
+**Getest met:** Aspose.Note for Java 26.4  
+**Auteur:** Aspose  

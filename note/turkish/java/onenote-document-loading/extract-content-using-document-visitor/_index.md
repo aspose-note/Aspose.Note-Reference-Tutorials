@@ -247,9 +247,9 @@ C: `myConverter.GetText()` bir `String` döndürdükten sonra, standart Java I/O
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Note for Java 24.10  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-19  
+**Test Edilen:** Aspose.Note for Java 24.10  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

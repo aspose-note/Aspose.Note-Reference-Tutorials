@@ -181,9 +181,9 @@ Sie haben nun gelernt, wie man **java generate pdf**, **save onenote pdf** und s
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-07-24  
+**Getestet mit:** Aspose.Note 26.4 for Java  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

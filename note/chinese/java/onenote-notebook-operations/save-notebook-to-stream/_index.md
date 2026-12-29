@@ -125,6 +125,6 @@ if (notebook.getCount() > 0) {
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**最后更新：** 2026-04-24  
+**测试环境：** Aspose.Note for Java 24.12  
+**作者：** Aspose  

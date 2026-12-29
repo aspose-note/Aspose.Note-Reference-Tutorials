@@ -181,9 +181,9 @@ Envuelve la lógica anterior en una rutina de iteración de archivos y maneja ca
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Última actualización:** 2026-10-26  
+**Probado con:** Aspose.Note for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

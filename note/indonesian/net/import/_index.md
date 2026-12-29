@@ -147,9 +147,9 @@ A: Ya, file .one yang dihasilkan sepenuhnya kompatibel dengan klien desktop maup
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.Note 24.11 untuk .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-05-15  
+**Diuji Dengan:** Aspose.Note 24.11 untuk .NET  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

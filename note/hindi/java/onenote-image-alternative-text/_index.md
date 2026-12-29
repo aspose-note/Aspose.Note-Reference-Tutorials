@@ -125,9 +125,9 @@ Java के साथ Aspose.Note का उपयोग करके OneNote �
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.Note Java API (latest stable release)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-05-15  
+**परीक्षित संस्करण:** Aspose.Note Java API (latest stable release)  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल्स
 

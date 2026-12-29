@@ -170,9 +170,9 @@ En este tutorial aprendió cómo convertir OneNote a PDF con división de págin
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-10-20  
+**Probado con:** Aspose.Note 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

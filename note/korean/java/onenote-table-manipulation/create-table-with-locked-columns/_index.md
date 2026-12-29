@@ -181,9 +181,9 @@ A: 테스트 목적의 임시 라이선스는 [임시 라이선스 페이지](ht
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.Note 24.11 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-13  
+**테스트 환경:** Aspose.Note 24.11 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

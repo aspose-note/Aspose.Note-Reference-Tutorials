@@ -230,9 +230,9 @@ I den här guiden demonstrerade vi hur man **skapar ett OneNote‑dokument**, ti
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.Note for Java 26.5 (latest at time of writing)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-18  
+**Testad med:** Aspose.Note for Java 26.5 (latest at time of writing)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

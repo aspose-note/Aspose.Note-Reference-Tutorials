@@ -151,9 +151,9 @@ A: 您可在 [Aspose.Note purchase page](https://purchase.aspose.com/buy) 購買
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**最後更新：** 2026-11-19  
+**測試環境：** Aspose.Note for Java 26.4  
+**作者：** Aspose
 
 ## 相關教學
 

@@ -168,9 +168,9 @@ A: The library works with Java 8 and later versions, including Java 11, Java
 
 ---
 
-**Last Updated:** 2026-07-29  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-07-29  
+**Testowano z:** Aspose.Note for Java 26.4  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

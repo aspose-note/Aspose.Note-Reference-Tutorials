@@ -179,9 +179,9 @@ Dengan mengikuti langkah-langkah di atas, Anda kini tahu **how to change font si
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Note 23.10 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-05  
+**Diuji Dengan:** Aspose.Note 23.10 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

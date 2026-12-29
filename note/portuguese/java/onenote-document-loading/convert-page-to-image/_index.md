@@ -180,9 +180,9 @@ A: A biblioteca pode renderizar imagens de até 10.000 × 10.000 pixels, lim
 
 ---
 
-**Last Updated:** 2026-12-25  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Última atualização:** 2026-12-25  
+**Testado com:** Aspose.Note for Java 26.4  
+**Autor:** Aspose  
 
 ## Tutoriais relacionados
 

@@ -180,9 +180,9 @@ A: [Aspose.Note purchase page](https://purchase.aspose.com/buy)에서 라이브�
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.Note 24.11 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-13  
+**테스트 환경:** Aspose.Note 24.11 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

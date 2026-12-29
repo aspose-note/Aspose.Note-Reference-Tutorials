@@ -154,9 +154,9 @@ A: Duik in de Aspose.Note‑documentatie voor een schat aan voorbeeld‑document
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-06-15  
+**Getest met:** Aspose.Note for Java 24.11 (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde Tutorials
 

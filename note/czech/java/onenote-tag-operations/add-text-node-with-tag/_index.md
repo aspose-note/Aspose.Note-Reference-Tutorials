@@ -206,9 +206,9 @@ A: Dokumentace je k dispozici na stránce [Aspose.Note Java API documentation](h
 
 ---
 
-**Last Updated:** 2026-09-24  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-24  
+**Testováno s:** Aspose.Note for Java 24.11  
+**Autor:** Aspose
 
 ## Související tutoriály
 

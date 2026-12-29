@@ -130,6 +130,6 @@ for (RichText richTextNode : allRichTextNodes) {
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Последнее обновление:** 2026-04-24  
+**Тестировано с:** Aspose.Note for Java 26.4  
+**Автор:** Aspose  

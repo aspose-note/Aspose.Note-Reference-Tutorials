@@ -171,9 +171,9 @@ A: You can request a [temporary license](https://purchase.aspose.com/temporary-l
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-11-19  
+**Testowano z:** Aspose.Note 26.4 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

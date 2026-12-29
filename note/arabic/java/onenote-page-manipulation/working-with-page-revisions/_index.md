@@ -137,9 +137,9 @@ oneNoteDoc.save("updated.one");
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**آخر تحديث:** 2026-05-25  
+**تم الاختبار مع:** Aspose.Note for Java 24.12  
+**المؤلف:** Aspose  
 
 ```java
 pageRevisionInfo.setAuthorMostRecent("New Author");

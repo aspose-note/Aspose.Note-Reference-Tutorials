@@ -213,9 +213,9 @@ A: Absolutely. Use `document.save(outputStream, new OneSaveOptions())` to write 
 **Q: 대용량 노트북을 효율적으로 처리하는 전용 API가 있나요?**  
 A: The library’s streaming API combined with `ImageSaveOptions` and the Splitting Algorithm ensures memory‑efficient processing of large notebooks.
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-24  
+**테스트 환경:** Aspose.Note 26.4 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

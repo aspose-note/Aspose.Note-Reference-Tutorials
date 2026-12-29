@@ -217,9 +217,9 @@ A: The library’s streaming API combined with `ImageSaveOptions` and the Splitt
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-08-24  
+**Тестировано с:** Aspose.Note 26.4 for Java  
+**Автор:** Aspose
 
 ## Связанные руководства
 

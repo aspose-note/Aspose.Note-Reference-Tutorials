@@ -170,9 +170,9 @@ A: Ano, iterujte přes `doc.getChildNodes(Page.class)` a pro každou stránku za
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-08  
+**Testováno s:** Aspose.Note for Java 24.12  
+**Autor:** Aspose
 
 ## Související tutoriály
 

@@ -214,6 +214,6 @@ Most már van egy teljes, vég‑től‑végig példád arra, hogyan **create on
 
 ---
 
-**Last Updated:** 2025-1221  
-**Tested With:** Aspose.Note for Java 26.4 (latest at time of writing)  
-**Author:** Aspose  
+**Utolsó frissítés:** 2025-1221  
+**Tesztelve:** Aspose.Note for Java 26.4 (latest at time of writing)  
+**Szerző:** Aspose  

@@ -110,6 +110,6 @@ notebook.save(dataDir, notebookSaveOptions);
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Note for Java (latest)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-03-24  
+**Δοκιμή με:** Aspose.Note for Java (latest)  
+**Συγγραφέας:** Aspose

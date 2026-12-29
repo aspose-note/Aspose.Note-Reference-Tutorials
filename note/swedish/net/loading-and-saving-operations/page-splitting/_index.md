@@ -170,9 +170,9 @@ I denna handledning har du lärt dig hur du konverterar OneNote till PDF med sid
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-20  
+**Testad med:** Aspose.Note 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

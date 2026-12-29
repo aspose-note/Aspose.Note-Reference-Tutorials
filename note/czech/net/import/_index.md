@@ -147,9 +147,9 @@ A: Ano, generované .one soubory jsou plně kompatibilní jak s desktopovým kli
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-05-15  
+**Testováno s:** Aspose.Note 24.11 for .NET  
+**Autor:** Aspose
 
 ## Související tutoriály
 

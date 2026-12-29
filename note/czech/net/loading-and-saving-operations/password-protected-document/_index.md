@@ -154,9 +154,9 @@ Práce s dokumenty chráněnými heslem v Aspose.Note pro .NET je jednoduchá d�
 
 ---
 
-**Last Updated:** 2026-10-10  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-10-10  
+**Testováno s:** Aspose.Note 24.11 for .NET  
+**Autor:** Aspose
 
 ## Související tutoriály
 

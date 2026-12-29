@@ -170,9 +170,9 @@ In this tutorial you learned how to convert OneNote to PDF with page splitting u
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-20  
+**Getest met:** Aspose.Note 24.11 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

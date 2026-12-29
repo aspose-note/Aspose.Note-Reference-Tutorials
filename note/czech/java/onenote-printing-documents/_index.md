@@ -165,9 +165,9 @@ Nyní máte kompletní, připravený plán pro **how to print onenote** notebook
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Note for Java 24.10  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-05-31  
+**Testováno s:** Aspose.Note for Java 24.10  
+**Autor:** Aspose  
 
 ## Tutoriály pro tisk dokumentů OneNote
 

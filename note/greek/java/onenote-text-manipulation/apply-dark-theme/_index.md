@@ -130,6 +130,6 @@ doc.save(Paths.get(dataDir, "AsposeDarkTheme.pdf").toString());
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Note for Java 24.5  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-03-03  
+**Δοκιμή με:** Aspose.Note for Java 24.5  
+**Συγγραφέας:** Aspose

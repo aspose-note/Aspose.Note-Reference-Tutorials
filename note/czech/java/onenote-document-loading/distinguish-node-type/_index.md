@@ -184,9 +184,9 @@ A: Ano, můžete si vyzkoušet funkce Aspose.Note pro Java pomocí bezplatné zk
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Note for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-09  
+**Testováno s:** Aspose.Note for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

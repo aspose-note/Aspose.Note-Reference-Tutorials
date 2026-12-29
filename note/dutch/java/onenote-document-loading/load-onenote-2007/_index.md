@@ -189,9 +189,9 @@ A: Tijdelijke licenties worden verstrekt via de Aspose‑tijdelijke‑licentiepa
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.Note for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-14  
+**Getest met:** Aspose.Note for Java 24.12 (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

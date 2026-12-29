@@ -190,9 +190,9 @@ A: Εξερευνήστε την [Aspose.Note documentation](https://reference.a
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.Note 24.12 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-15  
+**Δοκιμή με:** Aspose.Note 24.12 for .NET  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Σεμινάρια
 

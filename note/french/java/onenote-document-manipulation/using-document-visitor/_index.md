@@ -178,9 +178,9 @@ En appliquant le **pattern visiteur Java** avec Aspose.Note, vous disposez déso
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested with:** Aspose.Note for Java 27.0  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-18  
+**Testé avec :** Aspose.Note for Java 27.0  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

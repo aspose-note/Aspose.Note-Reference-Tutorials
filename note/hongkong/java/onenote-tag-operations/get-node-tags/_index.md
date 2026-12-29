@@ -179,9 +179,9 @@ Aspose.Note 支援多種 OneNote 檔案格式，確保在不同版本間的相�
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**最後更新：** 2026-10-26  
+**測試環境：** Aspose.Note for Java 24.12  
+**作者：** Aspose
 
 ## 相關教學
 

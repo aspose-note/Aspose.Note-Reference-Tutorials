@@ -170,9 +170,9 @@ Console.WriteLine("\nOneNote document converted successfully to image in BMP for
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.Note 24.9 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-15  
+**ทดสอบด้วย:** Aspose.Note 24.9 for .NET  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

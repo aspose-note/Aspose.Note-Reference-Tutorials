@@ -121,6 +121,6 @@ A5: Aby uzyskać dalszą dokumentację, przykłady i wsparcie społeczności, od
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Note for Java 24.8  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-24  
+**Testowano z:** Aspose.Note for Java 24.8  
+**Autor:** Aspose  

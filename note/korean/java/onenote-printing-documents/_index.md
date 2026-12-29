@@ -163,9 +163,9 @@ A: 필요 없습니다. Aspose.Note는 OneNote 클라이언트와 독립적으�
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Note for Java 24.10  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-05-31  
+**테스트 환경:** Aspose.Note for Java 24.10  
+**작성자:** Aspose  
 
 ## OneNote 문서 인쇄 튜토리얼
 ### [OneNote에서 문서 인쇄 - Aspose.Note](./print-documents/)

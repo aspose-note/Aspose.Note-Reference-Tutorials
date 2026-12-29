@@ -123,6 +123,6 @@ Sie haben nun **how to extract task** Details aus OneNote mit Aspose.Note für J
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-27  
+**Getestet mit:** Aspose.Note for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  

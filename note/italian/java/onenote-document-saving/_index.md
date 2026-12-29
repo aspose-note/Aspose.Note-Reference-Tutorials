@@ -215,9 +215,9 @@ R: Assolutamente. Usa `document.save(outputStream, new OneSaveOptions())` per sc
 **D: Esiste un'API dedicata al salvataggio di documenti OneNote che gestisce grandi blocchi appunti in modo efficiente?**  
 R: L'API di streaming della libreria combinata con `ImageSaveOptions` e lo Splitting Algorithm garantisce una elaborazione a consumo di memoria ottimizzato per grandi blocchi appunti.
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-08-24  
+**Testato con:** Aspose.Note 26.4 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

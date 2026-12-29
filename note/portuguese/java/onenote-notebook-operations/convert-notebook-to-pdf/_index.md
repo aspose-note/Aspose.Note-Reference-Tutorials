@@ -182,9 +182,9 @@ Você agora aprendeu como **java generate pdf**, **save onenote pdf** e até **c
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-07-24  
+**Testado com:** Aspose.Note 26.4 for Java  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

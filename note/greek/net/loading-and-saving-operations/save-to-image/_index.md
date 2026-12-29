@@ -170,9 +170,9 @@ A: Δημιουργήστε μια παρουσία `ImageSaveOptions`, ορίσ
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.Note 24.9 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-15  
+**Δοκιμή με:** Aspose.Note 24.9 for .NET  
+**Συγγραφέας:** Aspose
 
 ## Σχετικές οδηγίες
 

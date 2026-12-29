@@ -120,6 +120,6 @@ A5: Для дополнительной документации, примеро
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Note for Java 24.8  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-24  
+**Тестировано с:** Aspose.Note for Java 24.8  
+**Автор:** Aspose  

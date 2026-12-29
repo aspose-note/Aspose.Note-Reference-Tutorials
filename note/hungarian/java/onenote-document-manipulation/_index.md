@@ -82,6 +82,6 @@ A: Látogassa meg a hivatalos Aspose.Note for Java API dokumentációt az Aspose
 
 ---
 
-**Last Updated:** 2026-02-15  
-**Tested With:** Aspose.Note for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-02-15  
+**Tesztelve:** Aspose.Note for Java 23.12 (latest at time of writing)  
+**Szerző:** Aspose

@@ -174,6 +174,6 @@ C5: Aspose.Note topluluk forumlarından [here](https://forum.aspose.com/c/note/2
 
 ---
 
-**Last Updated:** 2026-04-01  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-04-01  
+**Test Edilen:** Aspose.Note 24.11 for .NET  
+**Yazar:** Aspose  

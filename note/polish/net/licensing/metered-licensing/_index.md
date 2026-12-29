@@ -150,9 +150,9 @@ A: Choć licencjonowanie metrowe może być korzystne dla wielu aplikacji, jego 
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-05-20  
+**Testowano z:** Aspose.Note 24.11 for .NET  
+**Autor:** Aspose
 
 ```csharp
 Console.WriteLine($"Credit before operation: {Metered.GetConsumptionCredit():F2}");

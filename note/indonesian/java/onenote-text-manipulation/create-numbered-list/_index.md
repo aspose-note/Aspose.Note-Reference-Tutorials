@@ -155,6 +155,6 @@ Dalam tutorial ini kami menunjukkan cara **menyimpan OneNote sebagai PDF** sambi
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-03-05  
+**Diuji Dengan:** Aspose.Note for Java 24.11  
+**Penulis:** Aspose

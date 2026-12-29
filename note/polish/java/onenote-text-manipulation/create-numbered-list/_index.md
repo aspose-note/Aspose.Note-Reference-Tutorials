@@ -155,6 +155,6 @@ W tym samouczku pokazaliśmy, jak **zapisanie OneNote jako PDF** jednocześnie t
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-03-05  
+**Testowano z:** Aspose.Note for Java 24.11  
+**Autor:** Aspose

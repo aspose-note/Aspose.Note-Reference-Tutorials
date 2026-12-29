@@ -180,9 +180,9 @@ Aspose.Note for Java を使用すれば、数ステップで **OneNote を PDF �
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose
+**最終更新日:** 2026-10-26  
+**テスト環境:** Aspose.Note for Java 24.11  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

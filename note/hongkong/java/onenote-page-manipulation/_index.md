@@ -142,9 +142,9 @@ weight: 29
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.Note for Java (latest)  
-**Author:** Aspose
+**最後更新：** 2026-08-03  
+**測試環境：** Aspose.Note for Java (latest)  
+**作者：** Aspose
 
 ## 相關教學
 

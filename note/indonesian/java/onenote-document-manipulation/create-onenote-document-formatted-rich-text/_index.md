@@ -230,9 +230,9 @@ Dalam panduan ini kami menunjukkan cara **membuat dokumen OneNote**, menerapkan 
 
 ---
 
-**Last Updated:** 2026-08-18  
+**Terakhir Diperbarui:** 2026-08-18  
 **Diuji Dengan:** Aspose.Note for Java 26.5 (latest at time of writing)  
-**Author:** Aspose
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

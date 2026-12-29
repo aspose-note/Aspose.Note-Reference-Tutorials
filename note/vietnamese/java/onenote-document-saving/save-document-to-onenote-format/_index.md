@@ -206,9 +206,9 @@ Trong hướng dẫn này, chúng tôi đã trình bày mọi thứ bạn cần 
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-29  
+**Kiểm tra với:** Aspose.Note 26.4 for Java  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

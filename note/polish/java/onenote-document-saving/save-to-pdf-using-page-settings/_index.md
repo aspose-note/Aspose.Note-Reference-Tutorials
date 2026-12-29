@@ -215,9 +215,9 @@ Teraz wiesz **jak ustawić rozmiar strony PDF** przy konwertowaniu OneNote do PD
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-11-19  
+**Testowano z:** Aspose.Note for Java 26.4  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

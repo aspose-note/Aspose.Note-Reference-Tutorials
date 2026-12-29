@@ -144,9 +144,9 @@ Door de bovenstaande stappen te volgen, weet je nu **hoe je een licentie toepast
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Note 24.10 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-20  
+**Getest met:** Aspose.Note 24.10 for .NET  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

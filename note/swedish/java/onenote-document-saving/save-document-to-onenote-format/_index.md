@@ -206,9 +206,9 @@ I den här guiden har vi gått igenom allt du behöver veta för att **exportera
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-29  
+**Testad med:** Aspose.Note 26.4 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

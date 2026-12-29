@@ -181,9 +181,9 @@ Door deze stappen te volgen weet je nu **hoe je DPI kunt verhogen** en effectief
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Note for Java 27.5 (latest at time of writing)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-10-31  
+**Getest met:** Aspose.Note for Java 27.5 (latest at time of writing)  
+**Auteur:** Aspose  
 
 ```java
 doc.save(dataDir + "SetOutputImageResolution_out.jpeg", imageSaveOptions);

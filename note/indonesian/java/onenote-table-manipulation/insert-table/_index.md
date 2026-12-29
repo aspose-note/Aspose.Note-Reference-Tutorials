@@ -118,9 +118,9 @@ Anda kini tahu cara **menambahkan tabel ke OneNote** dan **menyesuaikan kolom ta
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-15  
+**Diuji Dengan:** Aspose.Note for Java 24.12  
+**Penulis:** Aspose  
 
 ```java
 import com.aspose.note.*;

@@ -216,9 +216,9 @@ C: Kesinlikle. `document.save(outputStream, new OneSaveOptions())` kullanarak ve
 **S: Büyük defterleri verimli bir şekilde işleyen özel bir onenote belge kaydetme API'si var mı?**  
 C: Kütüphanenin akış API'si, `ImageSaveOptions` ve Splitting Algorithm birleşimi, büyük defterlerin bellek‑verimli işlenmesini sağlar.
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-24  
+**Test Edilen:** Aspose.Note 26.4 for Java  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

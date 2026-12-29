@@ -138,6 +138,6 @@ I den här handledningen har vi gått igenom **how to add onenote** undernoder m
 
 ---
 
-**Last Updated:** 2025-12-25  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Senast uppdaterad:** 2025-12-25  
+**Testad med:** Aspose.Note for Java 26.4  
+**Författare:** Aspose  

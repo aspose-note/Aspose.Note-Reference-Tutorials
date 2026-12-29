@@ -112,6 +112,6 @@ A: सपोर्ट और डिस्कशन के लिए [Aspose.Note
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note for Java 24.10  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-03-05  
+**परीक्षित संस्करण:** Aspose.Note for Java 24.10  
+**लेखक:** Aspose

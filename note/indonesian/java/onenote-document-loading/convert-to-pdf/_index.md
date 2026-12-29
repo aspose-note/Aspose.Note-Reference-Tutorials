@@ -196,9 +196,9 @@ System.out.println("File saved: " + dataDir + "ConvertToPdf_out.pdf");
 
 ---
 
-**Last Updated:** 2026-07-14  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-14  
+**Diuji Dengan:** Aspose.Note for Java 26.4  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

@@ -225,9 +225,9 @@ A: Ja, Sie können eine kostenlose Testversion von Aspose.Note über die [websit
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Note 24.12 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-05  
+**Getestet mit:** Aspose.Note 24.12 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

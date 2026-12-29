@@ -155,9 +155,9 @@ A: Umfangreiche Dokumentation, Tutorials und Community‑Foren finden Sie auf de
 
 ---
 
-**Last updated:** 2026-09-04  
-**Tested with:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-04  
+**Getestet mit:** Aspose.Note for Java 26.4  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

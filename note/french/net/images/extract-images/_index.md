@@ -133,6 +133,6 @@ En suivant les étapes ci‑dessus, vous savez maintenant **comment extraire des
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Note 24.12 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-04-06  
+**Testé avec :** Aspose.Note 24.12 for .NET  
+**Auteur :** Aspose  

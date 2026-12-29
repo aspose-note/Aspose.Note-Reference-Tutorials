@@ -101,6 +101,6 @@ A: 예, Aspose는 기술 지원 및 전용 포럼을 운영합니다. 도움말�
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-05  
+**테스트 환경:** Aspose.Note for Java 26.4  
+**작성자:** Aspose  

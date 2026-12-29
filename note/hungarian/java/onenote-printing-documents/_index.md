@@ -164,9 +164,9 @@ Most már egy teljes, termelésre kész útmutatóval rendelkezel a **hogyan nyo
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Note for Java 24.10  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-05-31  
+**Tesztelve:** Aspose.Note for Java 24.10  
+**Szerző:** Aspose  
 
 ## OneNote dokumentumok nyomtatása oktatóanyagok
 ### [OneNote dokumentumok nyomtatása – Aspose.Note](./print-documents/)

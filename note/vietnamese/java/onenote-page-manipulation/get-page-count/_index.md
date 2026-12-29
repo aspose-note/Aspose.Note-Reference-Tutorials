@@ -170,9 +170,9 @@ A: Có, lặp qua `doc.getChildNodes(Page.class)` và gọi `page.getTitle()` ch
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-08  
+**Kiểm tra với:** Aspose.Note for Java 24.12  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

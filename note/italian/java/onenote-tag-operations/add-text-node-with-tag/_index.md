@@ -208,9 +208,9 @@ A: La documentazione è disponibile nella documentazione API Java di Aspose.Note
 
 ---
 
-**Last Updated:** 2026-09-24  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-24  
+**Testato con:** Aspose.Note for Java 24.11  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

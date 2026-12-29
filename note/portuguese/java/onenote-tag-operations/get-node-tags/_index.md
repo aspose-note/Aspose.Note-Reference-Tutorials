@@ -180,9 +180,9 @@ Envolva a lógica acima em uma rotina de iteração de arquivos e trate cada doc
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Última atualização:** 2026-10-26  
+**Testado com:** Aspose.Note for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

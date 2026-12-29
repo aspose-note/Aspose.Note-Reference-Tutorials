@@ -180,9 +180,9 @@ Döngü içinde `noteTag.getStatus()` kontrol ederek yalnızca istenen durumlar�
 ### *Birden fazla OneNote dosyasını toplu olarak işleyebilir miyim?*
 Yukarıdaki mantığı bir dosya yineleme rutinine sarın ve her belgeyi sırasıyla işleyin.
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-26  
+**Test Edilen:** Aspose.Note for Java 24.12  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

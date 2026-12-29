@@ -164,6 +164,6 @@ A: Aspose.Note 本身沒有硬性限制，但極大檔案可能影響記憶體�
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-04-03  
+**測試環境：** Aspose.Note 24.11 for .NET  
+**作者：** Aspose  

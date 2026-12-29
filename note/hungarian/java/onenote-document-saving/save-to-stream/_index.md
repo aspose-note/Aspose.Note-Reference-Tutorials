@@ -179,9 +179,9 @@ V: Az Aspose.Note megnyithatja a jelszóval védett fájlokat a jelszó megadás
 **K: Kezeli a könyvtár a beágyazott képeket és multimédiát a PDF‑re konvertáláskor?**  
 V: Igen, az Aspose.Note megőrzi a képeket, diagramokat és egyéb beágyazott objektumokat a konverzió során, biztosítva, hogy a PDF azonos legyen az eredeti OneNote oldallal.
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Note for Java 26.4 (latest)  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-06-30  
+**Tesztelve:** Aspose.Note for Java 26.4 (latest)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 

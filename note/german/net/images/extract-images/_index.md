@@ -133,6 +133,6 @@ Wenn Sie die obigen Schritte befolgt haben, wissen Sie jetzt **wie man Bilder** 
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Note 24.12 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-04-06  
+**Getestet mit:** Aspose.Note 24.12 for .NET  
+**Autor:** Aspose  

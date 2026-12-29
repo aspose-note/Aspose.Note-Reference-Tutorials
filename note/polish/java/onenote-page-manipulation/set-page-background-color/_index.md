@@ -174,9 +174,9 @@ Teraz wiesz, jak **zmienić tło strony OneNote** i **modyfikować kolor strony 
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-19  
+**Testowano z:** Aspose.Note for Java 24.12  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

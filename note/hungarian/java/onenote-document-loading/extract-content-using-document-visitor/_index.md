@@ -247,9 +247,9 @@ A: Miután a `myConverter.GetText()` egy `String`‑et ad vissza, írja ki egy f
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Note for Java 24.10  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-09-19  
+**Tesztelve:** Aspose.Note for Java 24.10  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

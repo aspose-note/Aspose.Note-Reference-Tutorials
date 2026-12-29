@@ -208,9 +208,9 @@ R: Puede encontrar soporte y asistencia en el [foro de Aspose.Note](https://foru
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-10-15  
+**Probado con:** Aspose.Note 24.11 for .NET  
+**Autor:** Aspose  
 
 ```csharp
 // Save OneNote document

@@ -231,9 +231,9 @@ Dodanie **hiperłącza do obrazu** w OneNote przy użyciu Javy to szybki sposób
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-07-24  
+**Testowano z:** Aspose.Note for Java 26.4  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

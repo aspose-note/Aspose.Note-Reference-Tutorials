@@ -190,9 +190,9 @@ doc.Save(dataDir, new ImageSaveOptions(SaveFormat.Jpeg) { Resolution = 220 });
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Note 23.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-25  
+**ทดสอบด้วย:** Aspose.Note 23.11 for .NET  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

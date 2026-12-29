@@ -123,9 +123,9 @@ Seguendo questi passaggi ora sai **come aggiungere un collegamento ipertestuale*
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-05-20  
+**Testato con:** Aspose.Note 24.11 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

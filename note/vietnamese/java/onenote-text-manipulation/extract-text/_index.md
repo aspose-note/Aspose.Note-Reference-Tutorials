@@ -134,6 +134,6 @@ Bằng cách làm theo hướng dẫn này, bạn hiện đã biết cách **con
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-08  
+**Kiểm tra với:** Aspose.Note for Java 24.12  
+**Tác giả:** Aspose  

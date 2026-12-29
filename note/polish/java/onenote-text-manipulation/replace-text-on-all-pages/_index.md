@@ -206,9 +206,9 @@ A: Yes, you can buy Aspose.Note for Java from the [Aspose.Note purchase page](ht
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-29  
+**Testowano z:** Aspose.Note for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

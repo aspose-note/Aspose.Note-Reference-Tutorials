@@ -241,9 +241,9 @@ Bạn đã có một quy trình hoàn chỉnh, sẵn sàng cho môi trường s�
 
 ---
 
-**Last Updated:** 2026-12-25  
-**Tested With:** Aspose.Note cho Java 24.12 (phiên bản mới nhất tại thời điểm viết)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-12-25  
+**Kiểm tra với:** Aspose.Note cho Java 24.12 (phiên bản mới nhất tại thời điểm viết)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

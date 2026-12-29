@@ -113,6 +113,6 @@ A: Látogasson el az [Aspose.Note fórumra](https://forum.aspose.com/c/note/28) 
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note for Java 24.10  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-03-05  
+**Tesztelve:** Aspose.Note for Java 24.10  
+**Szerző:** Aspose

@@ -171,9 +171,9 @@ A: Igen, meglátogathatod a [Aspose.Note fórumot](https://forum.aspose.com/c/no
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Note for Java (latest release)  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-05-25  
+**Tesztelve:** Aspose.Note for Java (latest release)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 

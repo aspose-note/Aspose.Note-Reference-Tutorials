@@ -137,9 +137,9 @@ Dowiedz się, jak wstawiać obrazy do dokumentów OneNote przy użyciu Javy i bi
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-30  
+**Testowano z:** Aspose.Note for Java 26.4  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

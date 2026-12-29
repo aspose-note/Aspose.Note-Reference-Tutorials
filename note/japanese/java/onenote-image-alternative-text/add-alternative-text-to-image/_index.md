@@ -164,6 +164,6 @@ A: Yes. Load the existing document with `new Document(<filePath>)`, then follow 
 
 ---
 
-**Last Updated:** 2025-12-23  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**最終更新日:** 2025-12-23  
+**テスト環境:** Aspose.Note for Java 26.4  
+**作者:** Aspose  

@@ -181,9 +181,9 @@ A: Да, Aspose.Note — это чистая Java‑библиотека и не
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose  
+**Последнее обновление:** 2026-07-24  
+**Тестировано с:** Aspose.Note 26.4 for Java  
+**Автор:** Aspose  
 
 ## Похожие руководства
 

@@ -137,9 +137,9 @@ Durch die Nutzung von Aspose.Note für Java können Sie vollständig **track cha
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-05-25  
+**Getestet mit:** Aspose.Note for Java 24.12  
+**Autor:** Aspose  
 
 ```java
 pageRevisionInfo.setAuthorMostRecent("New Author");

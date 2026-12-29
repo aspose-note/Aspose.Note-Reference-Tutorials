@@ -190,6 +190,6 @@ System.out.printf("File saved: %s\n", dataDir + "CreateChineseNumberedList_out.p
 **س: ما نسخة Aspose.Note المطلوبة؟**  
 **ج:** أحدث إصدار مستقر (حتى 2026) يدعم جميع الميزات المعروضة هنا.
 
-**Last Updated:** 2026-03-08  
-**Tested With:** تم الاختبار مع Aspose.Note for Java 24.12  
-**Author:** المؤلف Aspose  
+**آخر تحديث:** 2026-03-08  
+**تم الاختبار مع:** تم الاختبار مع Aspose.Note for Java 24.12  
+**المؤلف:** المؤلف Aspose  

@@ -129,6 +129,6 @@ A5: Anda dapat menemukan dukungan dan bantuan di [forum Aspose.Note](https://for
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-24  
+**Diuji Dengan:** Aspose.Note for Java 26.4  
+**Penulis:** Aspose  

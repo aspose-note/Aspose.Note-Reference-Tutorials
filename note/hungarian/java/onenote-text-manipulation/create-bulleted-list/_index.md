@@ -182,9 +182,9 @@ Aspose.Note for Java makes it straightforward to **convert OneNote to PDF**, sty
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-10-26  
+**Tesztelve:** Aspose.Note for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

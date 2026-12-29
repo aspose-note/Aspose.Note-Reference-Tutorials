@@ -144,6 +144,6 @@ A: Verwerk de PDF in delen (bijv. één pagina per keer) en maak tussenliggende 
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Note 26.4 for .NET & Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-30  
+**Getest met:** Aspose.Note 26.4 for .NET & Java  
+**Auteur:** Aspose  

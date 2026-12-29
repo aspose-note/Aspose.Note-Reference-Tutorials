@@ -107,6 +107,6 @@ A5：是的，您可以从 [here](https://releases.aspose.com/) 获取 Aspose.No
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Note for Java (latest)  
-**Author:** Aspose
+**最后更新：** 2026-03-24  
+**测试环境：** Aspose.Note for Java (latest)  
+**作者：** Aspose

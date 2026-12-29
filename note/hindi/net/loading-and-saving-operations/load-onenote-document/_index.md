@@ -252,9 +252,9 @@ A: आप [Aspose purchase page](https://purchase.aspose.com/temporary-license/)
 
 ---
 
-**Last updated:** 2026-10-05  
-**Tested with:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-10-05  
+**परीक्षित संस्करण:** Aspose.Note 24.11 for .NET  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

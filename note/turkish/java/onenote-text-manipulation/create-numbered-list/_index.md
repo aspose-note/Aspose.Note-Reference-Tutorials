@@ -155,8 +155,8 @@ Bu öğreticide, Aspose.Note for Java kullanarak **OneNote'u PDF olarak kaydetme
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-05  
+**Test Edilen:** Aspose.Note for Java 24.11  
+**Yazar:** Aspose  
 
 ---

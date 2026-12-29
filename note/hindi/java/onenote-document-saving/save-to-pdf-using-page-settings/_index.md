@@ -211,9 +211,9 @@ oneFile.save(dst, options);
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-11-19  
+**परीक्षित संस्करण:** Aspose.Note for Java 26.4  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

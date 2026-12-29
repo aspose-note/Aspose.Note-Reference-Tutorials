@@ -109,8 +109,8 @@ A5: Да, вы можете получить бесплатную пробную
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Note for Java (latest)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-24  
+**Тестировано с:** Aspose.Note for Java (latest)  
+**Автор:** Aspose  
 
 ---

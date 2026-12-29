@@ -110,8 +110,8 @@ A5: हाँ, आप [here](https://releases.aspose.com/) से Aspose.Note fo
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Note for Java (latest)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-24  
+**परीक्षित संस्करण:** Aspose.Note for Java (latest)  
+**लेखक:** Aspose  
 
 ---

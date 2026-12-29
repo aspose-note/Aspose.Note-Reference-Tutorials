@@ -207,6 +207,6 @@ Organizzare i tuoi blocchi appunti OneNote con una struttura gerarchica chiara e
 
 ---
 
-**Last Updated:** 2026-04-30  
-**Tested With:** Aspose.Note for Java 24.11 (latest)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-30  
+**Testato con:** Aspose.Note for Java 24.11 (latest)  
+**Autore:** Aspose  

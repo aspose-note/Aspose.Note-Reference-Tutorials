@@ -146,6 +146,6 @@ Az alternatív szöveg hozzáadása a képekhez egy kis lépés, amely nagy kül
 
 ---
 
-**Last Updated:** 2026-04-09  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-04-09  
+**Tesztelve:** Aspose.Note 24.11 for .NET  
+**Szerző:** Aspose  

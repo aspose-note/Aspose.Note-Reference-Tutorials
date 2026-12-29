@@ -177,9 +177,9 @@ System.out.println(doc.getFileFormat());
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-29  
+**परीक्षित संस्करण:** Aspose.Note for Java 26.4  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

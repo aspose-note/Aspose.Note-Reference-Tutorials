@@ -117,6 +117,6 @@ Grattis! Du har nu lärt dig hur du utför **onenote‑tabellformatering** genom
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note för Java 24.11 (senaste vid skrivtillfället)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-05  
+**Testad med:** Aspose.Note för Java 24.11 (senaste vid skrivtillfället)  
+**Författare:** Aspose  

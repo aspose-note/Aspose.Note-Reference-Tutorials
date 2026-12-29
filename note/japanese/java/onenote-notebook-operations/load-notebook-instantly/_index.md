@@ -128,6 +128,6 @@ Aspose.Note for Java のインスタントローディングを活用するこ�
 
 ---
 
-**Last Updated:** 2025-12-31  
-**Tested With:** Aspose.Note for Java 26.4 (latest)  
-**Author:** Aspose  
+**最終更新日:** 2025-12-31  
+**テスト環境:** Aspose.Note for Java 26.4 (latest)  
+**作者:** Aspose  

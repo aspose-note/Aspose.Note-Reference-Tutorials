@@ -134,6 +134,6 @@ Postępując zgodnie z tym samouczkiem, teraz wiesz, jak **konwertować OneNote 
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-08  
+**Testowano z:** Aspose.Note for Java 24.12  
+**Autor:** Aspose  

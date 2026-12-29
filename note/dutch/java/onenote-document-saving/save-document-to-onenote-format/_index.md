@@ -206,9 +206,9 @@ In deze gids hebben we alles behandeld wat je moet weten om **document als oneno
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-29  
+**Getest met:** Aspose.Note 26.4 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

@@ -180,9 +180,9 @@ A: Aspose.Note のドキュメントポータルを訪れ、完全な API リフ
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Note 23.10 for Java  
-**Author:** Aspose
+**最終更新日:** 2026-06-05  
+**テスト環境:** Aspose.Note 23.10 for Java  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

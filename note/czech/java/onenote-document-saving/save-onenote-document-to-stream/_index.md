@@ -154,9 +154,9 @@ Nyní máte kompletní, připravenou pro produkci metodu, jak **convert .one fil
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-04  
+**Testováno s:** Aspose.Note for Java 26.4  
+**Autor:** Aspose
 
 ## Související tutoriály
 

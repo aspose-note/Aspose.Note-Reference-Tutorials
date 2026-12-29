@@ -117,6 +117,6 @@ Congratulations! You’ve successfully learned how to perform **onenote table fo
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-05  
+**परीक्षित संस्करण:** Aspose.Note for Java 24.11 (latest at time of writing)  
+**लेखक:** Aspose  

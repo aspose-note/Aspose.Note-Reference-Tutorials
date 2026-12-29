@@ -135,9 +135,9 @@ A: Kaydetme sonrası dosyayı OneNote'ta açın ve görsele tıklayın; bağlant
 **Q: Tek bir görsele birden fazla bağlantı eklemenin bir yolu var mı?**  
 A: Bir görsel yalnızca bir bağlantı tutabilir. Birden fazla bağlantı sağlamak için ayrı tıklanabilir bölgeler içeren bir birleşik görsel kullanmayı veya ayrı görsel nesneleri eklemeyi düşünebilirsiniz.
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-30  
+**Test Edilen:** Aspose.Note for Java 26.4  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

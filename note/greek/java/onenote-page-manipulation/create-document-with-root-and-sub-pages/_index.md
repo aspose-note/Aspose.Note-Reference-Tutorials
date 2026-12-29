@@ -207,6 +207,6 @@ try {
 
 ---
 
-**Last Updated:** 2026-04-30  
-**Tested With:** Aspose.Note for Java 24.11 (latest)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-04-30  
+**Δοκιμή με:** Aspose.Note for Java 24.11 (latest)  
+**Συγγραφέας:** Aspose  

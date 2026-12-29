@@ -243,9 +243,9 @@ Most már rendelkezik egy teljes, termelésre kész munkafolyamattal a **save On
 
 ---
 
-**Last Updated:** 2026-12-25  
-**Tested With:** Aspose.Note for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-12-25  
+**Tesztelve:** Aspose.Note for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

@@ -184,9 +184,9 @@ Az Aspose.Note for Java használatával gyorsan és megbízhatóan **kivonhat sz
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Note 24.11 for Java  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-06-10  
+**Tesztelve:** Aspose.Note 24.11 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

@@ -254,9 +254,9 @@ Ebben az oktatóanyagban megtanultuk, hogyan **mentsük a OneNote-ot PDF-be** mi
 
 ---
 
-**Last updated:** 2026-10-31  
-**Tested with:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-10-31  
+**Tesztelve:** Aspose.Note for Java 26.4  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

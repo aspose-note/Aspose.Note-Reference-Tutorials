@@ -127,6 +127,6 @@ In questo tutorial abbiamo coperto **how to add hyperlink** a un'immagine usando
 
 ---
 
-**Last Updated:** 2026-04-09  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-09  
+**Testato con:** Aspose.Note 24.11 for .NET  
+**Autore:** Aspose  

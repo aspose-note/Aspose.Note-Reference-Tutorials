@@ -133,6 +133,6 @@ Seguendo i passaggi sopra, ora sai **come estrarre immagini** dai documenti Aspo
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Note 24.12 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-06  
+**Testato con:** Aspose.Note 24.12 for .NET  
+**Autore:** Aspose  

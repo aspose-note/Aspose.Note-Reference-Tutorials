@@ -231,9 +231,9 @@ Een **hyperlink toevoegen aan afbeelding** in OneNote met Java is een snelle win
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-24  
+**Getest met:** Aspose.Note for Java 26.4  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

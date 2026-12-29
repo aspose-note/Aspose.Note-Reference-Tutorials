@@ -174,9 +174,9 @@ A: 커뮤니티 지원은 [Aspose.Note Forum](https://forum.aspose.com/c/note/28
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-19  
+**테스트 환경:** Aspose.Note for Java 24.12  
+**작성자:** Aspose
 
 ```java
 import java.io.IOException;

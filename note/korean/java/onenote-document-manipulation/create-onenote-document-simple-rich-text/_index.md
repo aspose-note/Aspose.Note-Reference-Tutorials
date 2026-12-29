@@ -280,9 +280,9 @@ A: 공식 Aspose.Note 문서와 [지원 포럼](https://forum.aspose.com/c/note/
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.Note for Java 26.5 (latest release)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-18  
+**테스트 환경:** Aspose.Note for Java 26.5 (latest release)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

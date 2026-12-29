@@ -156,9 +156,9 @@ A: Aspose.Note 문서와 공식 샘플 저장소에 PDF, HTML, 이미지 형식�
 
 ---
 
-**Last Updated:** 2026-07-29  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-07-29  
+**테스트 환경:** Aspose.Note for Java 24.11  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

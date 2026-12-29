@@ -118,6 +118,6 @@ A4: Ja, je kunt een gratis proefversie downloaden via [hier](https://releases.as
 **Q5: Hoe kan ik een tijdelijke licentie voor Aspose.Note voor Java verkrijgen?**  
 A5: Je kunt een tijdelijke licentie aanvragen via de [pagina voor tijdelijke licenties](https://purchase.aspose.com/temporary-license/).
 
-**Last Updated:** 2025-12-31  
+**Laatst bijgewerkt:** 2025-12-31  
 **Getest met:** Aspose.Note for Java 26.4 (latest)  
 **Auteur:** Aspose  

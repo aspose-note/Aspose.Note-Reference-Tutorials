@@ -145,6 +145,6 @@ A10: Certifique‑se de que a imagem original tem resolução suficiente e evite
 
 ---
 
-**Last Updated:** 2026-05-05  
-**Tested With:** Aspose.Note 23.12 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-05-05  
+**Testado com:** Aspose.Note 23.12 for .NET  
+**Autor:** Aspose  

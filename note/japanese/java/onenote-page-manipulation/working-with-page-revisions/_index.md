@@ -136,9 +136,9 @@ Aspose.Note for Java を活用すれば、**track changes onenote** を完全に
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**最終更新日:** 2026-05-25  
+**テスト環境:** Aspose.Note for Java 24.12  
+**作者:** Aspose  
 
 ```java
 pageRevisionInfo.setAuthorMostRecent("New Author");

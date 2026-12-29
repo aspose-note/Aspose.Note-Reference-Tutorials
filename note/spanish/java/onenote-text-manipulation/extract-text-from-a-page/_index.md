@@ -121,8 +121,8 @@ Si necesitas una licencia temporal, puedes obtener una [here](https://purchase.a
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Note for Java 24.10 (latest at time of writing)  
-**Author:** Aspose  
+**Última actualización:** 2026-03-08  
+**Probado con:** Aspose.Note for Java 24.10 (latest at time of writing)  
+**Autor:** Aspose  
 
 ---

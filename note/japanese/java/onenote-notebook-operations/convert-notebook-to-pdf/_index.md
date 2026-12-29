@@ -180,9 +180,9 @@ A: はい、Aspose.Note は純粋な Java ライブラリであり、サーバ�
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-07-24  
+**テスト環境:** Aspose.Note 26.4 for Java  
+**作者:** Aspose  
 
 ## 関連チュートリアル
 

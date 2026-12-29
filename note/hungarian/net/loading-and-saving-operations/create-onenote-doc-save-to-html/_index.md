@@ -259,9 +259,9 @@ A fenti minták követésével **save OneNote as HTML**‑t valósíthat meg egy
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-06-20  
+**Tesztelve:** Aspose.Note 24.11 for .NET  
+**Szerző:** Aspose
 
 ```csharp
 public static void SaveAsHTMLToMemoryStreamWithCallBacksToSaveResources()

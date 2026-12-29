@@ -123,6 +123,6 @@ A: Du kan begära en tillfällig licens från Aspose för att utvärdera API:ets
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-04-03  
+**Testad med:** Aspose.Note 24.11 for .NET  
+**Författare:** Aspose  

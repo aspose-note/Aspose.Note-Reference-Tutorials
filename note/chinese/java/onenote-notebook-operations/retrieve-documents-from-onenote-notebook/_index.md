@@ -155,9 +155,9 @@ A: Aspose.Note 文档及官方示例仓库中提供了导出页面为 PDF、HTML
 
 ---
 
-**Last Updated:** 2026-07-29  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose
+**最后更新：** 2026-07-29  
+**测试环境：** Aspose.Note for Java 24.11  
+**作者：** Aspose
 
 ## 相关教程
 

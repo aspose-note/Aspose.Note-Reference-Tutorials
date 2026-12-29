@@ -147,9 +147,9 @@ A: Ja, de genererade .one‑filerna är fullt kompatibla med både skrivbordskli
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-05-15  
+**Testad med:** Aspose.Note 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -230,9 +230,9 @@ Adicionar um **hiperlink a imagem** no OneNote usando Java é uma solução ráp
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Última atualização:** 2026-07-24  
+**Testado com:** Aspose.Note for Java 26.4  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

@@ -189,7 +189,7 @@ C: Geçici lisanslar, resmi web sitesindeki Aspose geçici‑lisans sayfası üz
 
 ---
 
-**Last Updated:** 2026-09-14  
+**Son Güncelleme:** 2026-09-14  
 **Test Edilen:** Aspose.Note for Java 24.12 (yazım anındaki en son sürüm)  
 **Yazar:** Aspose
 

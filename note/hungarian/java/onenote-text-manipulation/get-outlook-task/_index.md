@@ -124,6 +124,6 @@ Most már elsajátította, **hogyan vonjon ki feladat** részleteket a OneNote�
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-03-27  
+**Tesztelve:** Aspose.Note for Java 24.11 (latest at time of writing)  
+**Szerző:** Aspose  

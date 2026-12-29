@@ -130,6 +130,6 @@ A5: Μπορείτε να βρείτε υποστήριξη και βοήθει�
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-04-24  
+**Δοκιμή με:** Aspose.Note for Java 26.4  
+**Συγγραφέας:** Aspose  

@@ -180,9 +180,9 @@ Sie können `noteTag.getStatus()` innerhalb der Schleife prüfen und nur die gew
 ### *Kann ich mehrere OneNote‑Dateien stapelweise verarbeiten?*
 Umwickeln Sie die obige Logik in einer Dateischleife und verarbeiten Sie jedes Dokument nacheinander.
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Note für Java 24.12  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-26  
+**Getestet mit:** Aspose.Note für Java 24.12  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

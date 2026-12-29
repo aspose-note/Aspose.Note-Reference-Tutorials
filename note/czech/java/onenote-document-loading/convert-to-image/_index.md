@@ -203,9 +203,9 @@ A: Ne. Veškeré zpracování probíhá lokálně; nejsou kontaktovány žádné
 **Q: Jak se zachází s OneNote soubory chráněnými heslem?**  
 A: Heslo předáte konstruktoru `Document`: `new Document(path, password)`.
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-04  
+**Testováno s:** Aspose.Note for Java 24.12  
+**Autor:** Aspose
 
 ## Související tutoriály
 

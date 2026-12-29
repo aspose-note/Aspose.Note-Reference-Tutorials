@@ -117,6 +117,6 @@ Gratulacje! Pomyślnie nauczyłeś się, jak wykonać **formatowanie tabel w One
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-05  
+**Testowano z:** Aspose.Note for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  

@@ -138,6 +138,6 @@ In this tutorial we’ve covered **how to add onenote** child nodes using Aspose
 
 ---
 
-**Last Updated:** 2025-12-25  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Последнее обновление:** 2025-12-25  
+**Тестировано с:** Aspose.Note for Java 26.4  
+**Автор:** Aspose  

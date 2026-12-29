@@ -208,9 +208,9 @@ A: Aktifkan lisensi terukur, gunakan kembali instance `Document` bila memungkink
 
 ---
 
-**Last Updated:** 2026-07-14  
-**Tested With:** Aspose.Note for Java latest release  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-14  
+**Diuji Dengan:** Aspose.Note for Java latest release  
+**Penulis:** Aspose  
 
 ## Related Tutorials
 

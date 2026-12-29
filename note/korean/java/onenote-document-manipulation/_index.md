@@ -81,6 +81,6 @@ A: Aspose 웹사이트의 공식 Aspose.Note for Java API 문서를 방문하세
 
 ---
 
-**Last Updated:** 2026-02-15  
-**Tested With:** Aspose.Note for Java 23.12 (작성 시 최신 버전)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-02-15  
+**테스트 환경:** Aspose.Note for Java 23.12 (작성 시 최신 버전)  
+**작성자:** Aspose

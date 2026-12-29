@@ -207,6 +207,6 @@ Organizar seus cadernos OneNote com uma estrutura hierárquica clara e exportá�
 
 ---
 
-**Last Updated:** 2026-04-30  
-**Tested With:** Aspose.Note for Java 24.11 (latest)  
-**Author:** Aspose  
+**Última atualização:** 2026-04-30  
+**Testado com:** Aspose.Note for Java 24.11 (latest)  
+**Autor:** Aspose  

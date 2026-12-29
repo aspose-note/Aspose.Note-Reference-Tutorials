@@ -131,6 +131,6 @@ A5: Puoi trovare supporto e assistenza sul [forum Aspose.Note](https://forum.asp
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-24  
+**Testato con:** Aspose.Note for Java 26.4  
+**Autore:** Aspose  

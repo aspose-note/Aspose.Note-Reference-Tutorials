@@ -151,9 +151,9 @@ Ahora tienes una guía completa y lista para producción sobre **cómo personali
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Última actualización:** 2026-06-05  
+**Probado con:** Aspose.Note for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

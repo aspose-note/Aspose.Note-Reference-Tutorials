@@ -155,6 +155,6 @@ A: आप लाइसेंस [here](https://purchase.aspose.com/buy) से �
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-03-05  
+**परीक्षित संस्करण:** Aspose.Note for Java 24.11  
+**लेखक:** Aspose

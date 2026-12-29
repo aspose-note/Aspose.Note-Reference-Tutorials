@@ -124,6 +124,6 @@ O: Możesz poprosić Aspose o tymczasową licencję, aby ocenić pełne możliwo
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-04-03  
+**Testowano z:** Aspose.Note 24.11 for .NET  
+**Autor:** Aspose  

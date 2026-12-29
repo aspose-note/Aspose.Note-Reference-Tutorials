@@ -312,9 +312,9 @@ A: आप समुदाय सहायता के लिए [Aspose.Note fo
 
 ---  
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-06-20  
+**परीक्षित संस्करण:** Aspose.Note 24.11 for .NET  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल्स
 

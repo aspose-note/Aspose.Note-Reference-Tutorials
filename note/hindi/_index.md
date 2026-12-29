@@ -144,6 +144,6 @@ A: PDF को टुकड़ों में प्रोसेस करें
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Note 26.4 for .NET & Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-06-30  
+**परीक्षित संस्करण:** Aspose.Note 26.4 for .NET & Java  
+**लेखक:** Aspose  

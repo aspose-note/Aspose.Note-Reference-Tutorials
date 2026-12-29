@@ -125,6 +125,6 @@ A: Anda dapat menemukan dokumen contoh dalam dokumentasi Aspose.Note [here](http
 
 ---
 
-**Last Updated:** 2026-04-01  
-**Tested With:** Aspose.Note for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-01  
+**Diuji Dengan:** Aspose.Note for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose  

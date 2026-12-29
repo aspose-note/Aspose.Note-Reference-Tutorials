@@ -214,9 +214,9 @@ Sie wissen jetzt **wie man die PDF‑Seitengröße** beim Konvertieren von OneNo
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-11-19  
+**Getestet mit:** Aspose.Note for Java 26.4  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

@@ -170,9 +170,9 @@ Konwersja OneNote do BMP przy użyciu Aspose.Note dla .NET jest prosta, szybka i
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.Note 24.9 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-15  
+**Testowano z:** Aspose.Note 24.9 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

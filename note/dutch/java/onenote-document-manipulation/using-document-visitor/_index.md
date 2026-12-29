@@ -178,9 +178,9 @@ Door het **visitor pattern java** toe te passen met Aspose.Note, heb je nu een s
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested with:** Aspose.Note for Java 27.0  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-18  
+**Getest met:** Aspose.Note for Java 27.0  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

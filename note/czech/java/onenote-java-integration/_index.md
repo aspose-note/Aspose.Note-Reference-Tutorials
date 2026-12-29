@@ -121,9 +121,9 @@ A: Rozhodně – tutoriál „Připojit soubor a nastavit ikonu“ ukazuje, jak 
 **Q: Musím na server nainstalovat OneNote pro použití API?**  
 A: Ne, Aspose.Note funguje nezávisle na aplikaci OneNote; čte a zapisuje formáty souborů OneNote přímo.
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-07-19  
+**Testováno s:** Aspose.Note for Java 26.4  
+**Autor:** Aspose
 
 ## Související tutoriály
 

@@ -192,9 +192,9 @@ C: Aspose.Note [belgelendirme](https://docs.aspose.com/note/net/) ve Aspose topl
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.Note 23.12 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-29  
+**Test Edilen:** Aspose.Note 23.12 for .NET  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

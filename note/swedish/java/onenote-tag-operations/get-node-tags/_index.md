@@ -181,9 +181,9 @@ Gå till supportforumet [Aspose.Note support forum](https://forum.aspose.com/c/n
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-26  
+**Testad med:** Aspose.Note for Java 24.12  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

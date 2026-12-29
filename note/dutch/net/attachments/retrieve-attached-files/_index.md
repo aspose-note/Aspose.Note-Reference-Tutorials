@@ -124,6 +124,6 @@ A: Je kunt een tijdelijke licentie aanvragen bij Aspose om de volledige mogelijk
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-04-03  
+**Getest met:** Aspose.Note 24.11 for .NET  
+**Auteur:** Aspose  

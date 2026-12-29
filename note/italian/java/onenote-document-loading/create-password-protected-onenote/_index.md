@@ -137,9 +137,9 @@ A: Assolutamente. È progettato per elaborazioni ad alte prestazioni lato server
 Ora sai **how to password protect OneNote** creando un file protetto da password usando Java e Aspose.Note. La tecnica è rapida da implementare, richiede poco codice e fornisce una protezione forte per qualsiasi contenuto sensibile del notebook. Esplora ulteriori funzionalità di Aspose.Note come la manipolazione di sezioni, l'inserimento di immagini o l'elaborazione batch per migliorare ulteriormente il tuo flusso di lavoro documentale.
 
 ---
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.Note for Java (latest at time of writing)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-14  
+**Testato con:** Aspose.Note for Java (latest at time of writing)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

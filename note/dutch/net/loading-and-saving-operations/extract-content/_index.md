@@ -237,9 +237,9 @@ A: Ja, Aspose biedt toegewijde technische ondersteuning via hun forum om gebruik
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-25  
+**Getest met:** Aspose.Note 24.11 for .NET  
+**Auteur:** Aspose  
 
 ```csharp
 MyOneNoteToTxtWriter myConverter = new MyOneNoteToTxtWriter();

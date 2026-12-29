@@ -284,9 +284,9 @@ A: Η επίσημη τεκμηρίωση του Aspose.Note και το [suppor
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.Note for Java 26.5 (latest release)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-18  
+**Δοκιμή με:** Aspose.Note for Java 26.5 (latest release)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά σεμινάρια
 

@@ -215,9 +215,9 @@ C: Geçici bir değerlendirme lisansı geliştirme ve test için yeterlidir, anc
 
 ---
 
-**Last Updated:** 2026-07-29  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Son Güncelleme:** 2026-07-29  
+**Test Edilen:** Aspose.Note for Java 26.4  
+**Yazar:** Aspose
 
 ```java
 import java.io.IOException;

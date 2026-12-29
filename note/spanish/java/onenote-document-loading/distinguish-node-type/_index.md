@@ -184,9 +184,9 @@ R: Sí, puedes explorar las funciones de Aspose.Note for Java con una prueba gra
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Note for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Última actualización:** 2026-09-09  
+**Probado con:** Aspose.Note for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

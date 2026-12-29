@@ -153,6 +153,6 @@ A: हाँ, डेवलपर्स Aspose.Note फ़ोरम पर व्
 
 ---
 
-**Last Updated:** 2025-12-31  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2025-12-31  
+**परीक्षित संस्करण:** Aspose.Note for Java 26.4  
+**लेखक:** Aspose  

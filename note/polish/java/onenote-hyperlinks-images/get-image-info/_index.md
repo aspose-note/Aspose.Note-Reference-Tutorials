@@ -239,9 +239,9 @@ Postępując zgodnie z powyższymi krokami, możesz efektywnie **jak uzyskać wy
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-07-19  
+**Testowano z:** Aspose.Note for Java 26.4  
+**Autor:** Aspose  
 
 ---
 

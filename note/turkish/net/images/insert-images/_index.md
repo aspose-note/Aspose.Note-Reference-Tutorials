@@ -145,6 +145,6 @@ A10: Kaynak görüntünün yeterli çözünürlüğe sahip olduğundan emin olun
 
 ---
 
-**Last Updated:** 2026-05-05  
-**Tested With:** Aspose.Note 23.12 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-05-05  
+**Test Edilen:** Aspose.Note 23.12 for .NET  
+**Yazar:** Aspose  

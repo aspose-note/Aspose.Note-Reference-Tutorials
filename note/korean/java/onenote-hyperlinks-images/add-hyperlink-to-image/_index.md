@@ -228,9 +228,9 @@ Java를 사용하여 OneNote에 **hyperlink to image**를 추가하면 노트북
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**마지막 업데이트:** 2026-07-24  
+**테스트 환경:** Aspose.Note for Java 26.4  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

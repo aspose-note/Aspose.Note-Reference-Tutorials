@@ -157,9 +157,9 @@ Dalam panduan ini kami menunjukkan cara **membuat file onenote java** menggunaka
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Note for Java 26.4 (latest)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-24  
+**Diuji Dengan:** Aspose.Note for Java 26.4 (latest)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

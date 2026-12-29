@@ -207,9 +207,9 @@ W tym przewodniku omówiliśmy wszystko, co musisz wiedzieć, aby **wyeksportowa
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-29  
+**Testowano z:** Aspose.Note 26.4 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

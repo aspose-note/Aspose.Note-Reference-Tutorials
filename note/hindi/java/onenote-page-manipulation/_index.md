@@ -145,9 +145,9 @@ Aspose.Note for Java का उपयोग करके OneNote दस्ता
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.Note for Java (latest)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-03  
+**परीक्षित संस्करण:** Aspose.Note for Java (latest)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल्स
 

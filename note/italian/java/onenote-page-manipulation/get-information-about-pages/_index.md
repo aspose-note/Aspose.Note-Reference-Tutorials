@@ -177,9 +177,9 @@ Hai appena completato un **aspose java tutorial** che estrae dettagliati **aspos
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-08-03  
+**Testato con:** Aspose.Note for Java 24.12  
+**Autore:** Aspose  
 
 ---
 

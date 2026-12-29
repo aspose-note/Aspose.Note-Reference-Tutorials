@@ -153,9 +153,9 @@ A: Bạn có thể tìm tài liệu đầy đủ, hướng dẫn và diễn đà
 
 ---
 
-**Last updated:** 2026-09-04  
-**Tested with:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-04  
+**Kiểm tra với:** Aspose.Note for Java 26.4  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

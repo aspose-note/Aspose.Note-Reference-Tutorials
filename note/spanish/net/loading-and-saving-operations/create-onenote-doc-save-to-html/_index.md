@@ -259,9 +259,9 @@ Siguiendo los patrones anteriores, puedes **guardar OneNote como HTML** en una s
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-06-20  
+**Probado con:** Aspose.Note 24.11 for .NET  
+**Autor:** Aspose
 
 ```csharp
 public static void SaveAsHTMLToMemoryStreamWithCallBacksToSaveResources()

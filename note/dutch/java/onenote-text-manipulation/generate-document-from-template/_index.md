@@ -132,6 +132,6 @@ Yes, you can access a [free trial](https://releases.aspose.com/) to explore the 
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-08  
+**Getest met:** Aspose.Note for Java 24.12  
+**Auteur:** Aspose  

@@ -123,8 +123,8 @@ A: Odwiedź [forum Aspose.Note](https://forum.aspose.com/c/note/28) w celu uzysk
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note for Java 24.10  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-05  
+**Testowano z:** Aspose.Note for Java 24.10  
+**Autor:** Aspose  
 
 ---

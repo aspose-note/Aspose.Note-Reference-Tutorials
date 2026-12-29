@@ -171,9 +171,9 @@ Minden szükséges információt lefedtünk a **OneNote oldal képének renderel
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Note for Java 26.4 (latest at time of writing)  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-11-19  
+**Tesztelve:** Aspose.Note for Java 26.4 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

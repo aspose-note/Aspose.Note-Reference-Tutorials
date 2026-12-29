@@ -142,6 +142,6 @@ A: Ano. Označte položky značkou „Task“ a poté zavolejte API integrace Ou
 **Q: Jaké jsou výkonnostní úvahy pro velké PDF?**  
 A: Zpracovávejte PDF po částech (např. po jedné stránce) a uvolňujte mezilehlé objekty, aby byl nízký odběr paměti.
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Note 26.4 for .NET & Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-06-30  
+**Testováno s:** Aspose.Note 26.4 for .NET & Java  
+**Autor:** Aspose  

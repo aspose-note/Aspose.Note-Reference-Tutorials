@@ -167,9 +167,9 @@ Most már rendelkezik egy teljes, termelésre kész megoldással a **jelszóval 
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Note 24.12 for Java  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-06-25  
+**Tesztelve:** Aspose.Note 24.12 for Java  
+**Szerző:** Aspose  
 
 ---
 

@@ -118,9 +118,9 @@ Nyní víte, jak **add table to OneNote** a **customize OneNote table columns** 
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-06-15  
+**Testováno s:** Aspose.Note for Java 24.12  
+**Autor:** Aspose  
 
 ```java
 import com.aspose.note.*;

@@ -145,9 +145,9 @@ Genom att följa stegen ovan vet du nu **hur man tillämpar licens** från en s�
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Note 24.10 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-20  
+**Testad med:** Aspose.Note 24.10 for .NET  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

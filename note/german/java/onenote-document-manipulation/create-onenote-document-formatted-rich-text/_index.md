@@ -230,9 +230,9 @@ In this guide we demonstrated how to **create a OneNote document**, apply **rich
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.Note for Java 26.5 (latest at time of writing)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-08-18  
+**Getestet mit:** Aspose.Note for Java 26.5 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

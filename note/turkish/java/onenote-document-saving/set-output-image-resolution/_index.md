@@ -183,9 +183,9 @@ Bu adımları izleyerek **DPI'yi nasıl artıracağınızı** ve Aspose.Note for
 
 ---
 
-**Last Updated:** 2026-10-31  
+**Son Güncelleme:** 2026-10-31  
 **Test Edilen:** Aspose.Note for Java 27.5 (yazım zamanındaki en yeni sürüm)  
-**Author:** Aspose  
+**Yazar:** Aspose  
 
 ```java
 doc.save(dataDir + "SetOutputImageResolution_out.jpeg", imageSaveOptions);

@@ -134,6 +134,6 @@ A fenti lépések követésével most már hatékonyan tudja, **hogyan kell kép
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Note 24.12 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-04-06  
+**Tesztelve:** Aspose.Note 24.12 for .NET  
+**Szerző:** Aspose  

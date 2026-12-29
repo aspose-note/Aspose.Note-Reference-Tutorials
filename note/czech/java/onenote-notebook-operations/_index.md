@@ -121,9 +121,9 @@ A: Každý odkazovaný návod obsahuje kompletní, spustitelný Java příklad, 
 
 ---
 
-**Last Updated:** 2026-05-10  
-**Tested With:** Aspose.Note for Java latest release  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-05-10  
+**Testováno s:** Aspose.Note for Java latest release  
+**Autor:** Aspose
 
 ## Související návody
 

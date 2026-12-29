@@ -228,9 +228,9 @@ A: It supports PDF, HTML, PNG, JPEG, and several other export formats, giving yo
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.Note for Java 26.5 (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-18  
+**테스트 환경:** Aspose.Note for Java 26.5 (latest at time of writing)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

@@ -161,6 +161,6 @@ A: Du kan hitta omfattande dokumentation, forum och support på den [Aspose Foru
 
 ---
 
-**Last Updated:** 2026-04-13  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-04-13  
+**Testad med:** Aspose.Note 24.11 for .NET  
+**Författare:** Aspose  

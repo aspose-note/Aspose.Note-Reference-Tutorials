@@ -208,9 +208,9 @@ A: डॉक्यूमेंटेशन यहाँ उपलब्ध ह�
 
 ---
 
-**Last Updated:** 2026-09-24  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-24  
+**परीक्षित संस्करण:** Aspose.Note for Java 24.11  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

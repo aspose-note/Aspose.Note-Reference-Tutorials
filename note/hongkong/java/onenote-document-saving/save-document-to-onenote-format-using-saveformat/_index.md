@@ -161,9 +161,9 @@ A5: Yes, you can obtain a temporary license for Aspose.Note for Java from the [t
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Note for Java 26.4 (latest)  
-**Author:** Aspose
+**最後更新：** 2026-08-24  
+**測試環境：** Aspose.Note for Java 26.4 (latest)  
+**作者：** Aspose
 
 ## 相關教學
 

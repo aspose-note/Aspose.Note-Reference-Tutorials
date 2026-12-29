@@ -120,6 +120,6 @@ A5: Untuk dokumentasi lebih lanjut, contoh, dan dukungan komunitas, kunjungi [As
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Note for Java 24.8  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-24  
+**Diuji Dengan:** Aspose.Note for Java 24.8  
+**Penulis:** Aspose  

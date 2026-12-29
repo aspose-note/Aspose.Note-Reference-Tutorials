@@ -154,9 +154,9 @@ Att hantera lösenordsskyddade dokument i Aspose.Note för .NET är enkelt med d
 
 ---
 
-**Last Updated:** 2026-10-10  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-10  
+**Testad med:** Aspose.Note 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

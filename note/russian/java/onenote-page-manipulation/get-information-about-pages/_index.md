@@ -177,9 +177,9 @@ A: Да, вы можете скачать бесплатную пробную в
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**Последнее обновление:** 2026-08-03  
+**Тестировано с:** Aspose.Note for Java 24.12  
+**Автор:** Aspose  
 
 ---
 

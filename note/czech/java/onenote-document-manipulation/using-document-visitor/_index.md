@@ -176,9 +176,9 @@ Použitím **visitor pattern java** s Aspose.Note nyní máte čistý, rozšiři
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested with:** Aspose.Note for Java 27.0  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-18  
+**Testováno s:** Aspose.Note for Java 27.0  
+**Autor:** Aspose
 
 ## Související tutoriály
 

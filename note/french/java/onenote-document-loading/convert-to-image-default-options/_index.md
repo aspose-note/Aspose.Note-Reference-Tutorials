@@ -161,9 +161,9 @@ En suivant ces étapes concises, vous savez maintenant **comment convertir OneNo
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-24  
+**Testé avec :** Aspose.Note for Java 26.4  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

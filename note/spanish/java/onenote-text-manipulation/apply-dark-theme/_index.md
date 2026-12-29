@@ -129,6 +129,6 @@ Siguiendo esta guía paso a paso, puedes convertir fácilmente **OneNote a PDF**
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Note for Java 24.5  
-**Author:** Aspose
+**Última actualización:** 2026-03-03  
+**Probado con:** Aspose.Note for Java 24.5  
+**Autor:** Aspose

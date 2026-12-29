@@ -236,7 +236,7 @@ d.save(Paths.get(dataDir, "meetingNotes.one").toString());
 
 ---
 
-**Last Updated:** 2026-10-26  
+**آخر تحديث:** 2026-10-26  
 **تم الاختبار مع:** Aspose.Note for Java 24.11 (latest at time of writing)  
 **المؤلف:** Aspose
 

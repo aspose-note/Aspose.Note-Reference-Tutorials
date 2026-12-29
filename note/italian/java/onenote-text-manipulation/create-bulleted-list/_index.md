@@ -181,9 +181,9 @@ Aspose.Note per Java rende semplice **convertire OneNote in PDF**, formattare og
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-26  
+**Testato con:** Aspose.Note for Java 24.11  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

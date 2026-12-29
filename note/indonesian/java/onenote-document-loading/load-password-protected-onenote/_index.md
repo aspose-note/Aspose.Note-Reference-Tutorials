@@ -176,9 +176,9 @@ A: Setelah dokumen berhasil dimuat, Anda dapat menelusuri halamannya dan mengeks
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-29  
+**Diuji Dengan:** Aspose.Note for Java 26.4  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

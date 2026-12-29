@@ -154,6 +154,6 @@ Most már rendelkezik egy teljes, termelés‑kész példával, amely megmutatja
 
 ---
 
-**Last Updated:** 2025-12-21  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Utolsó frissítés:** 2025-12-21  
+**Tesztelve:** Aspose.Note for Java 26.4  
+**Szerző:** Aspose  

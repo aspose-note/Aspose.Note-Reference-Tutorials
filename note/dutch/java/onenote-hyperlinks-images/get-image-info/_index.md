@@ -237,9 +237,9 @@ Door de bovenstaande stappen te volgen, kun je efficiënt **hoe je afbeeldingsaf
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-07-19  
+**Getest met:** Aspose.Note for Java 26.4  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

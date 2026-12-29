@@ -131,6 +131,6 @@ A5: สำหรับคำถามหรือการสนับสนุ�
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Note 24.12 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-04-06  
+**ทดสอบด้วย:** Aspose.Note 24.12 for .NET  
+**ผู้เขียน:** Aspose  

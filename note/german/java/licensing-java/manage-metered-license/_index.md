@@ -243,9 +243,9 @@ Sie haben nun einen vollständigen, produktionsbereiten Workflow, um **OneNote a
 
 ---
 
-**Last Updated:** 2026-12-25  
-**Tested With:** Aspose.Note for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-12-25  
+**Getestet mit:** Aspose.Note for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

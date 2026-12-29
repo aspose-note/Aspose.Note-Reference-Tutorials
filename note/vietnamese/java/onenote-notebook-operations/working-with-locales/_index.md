@@ -155,9 +155,9 @@ Bằng cách thực hiện các bước này, bạn đã học được **cách 
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.Note 24.11 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-08-03  
+**Kiểm tra với:** Aspose.Note 24.11 for Java  
+**Tác giả:** Aspose  
 
 ---
 

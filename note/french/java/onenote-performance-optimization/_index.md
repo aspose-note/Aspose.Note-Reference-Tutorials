@@ -129,9 +129,9 @@ A: Aspose propose des licences perpétuelles et des modèles d'abonnement. Un es
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-05-25  
+**Testé avec :** Aspose.Note for Java 24.12  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

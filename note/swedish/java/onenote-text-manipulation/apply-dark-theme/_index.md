@@ -132,6 +132,6 @@ Genom att följa denna steg‑för‑steg‑guide kan du enkelt **convert OneNot
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Note for Java 24.5  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-03-03  
+**Testad med:** Aspose.Note for Java 24.5  
+**Författare:** Aspose

@@ -120,6 +120,6 @@ A5: Pro další dokumentaci, příklady a komunitní podporu navštivte [forum A
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Note for Java 24.8  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-24  
+**Testováno s:** Aspose.Note for Java 24.8  
+**Autor:** Aspose  

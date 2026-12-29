@@ -125,6 +125,6 @@ A: Bạn có thể tìm tài liệu mẫu trong tài liệu Aspose.Note [here](h
 
 ---
 
-**Last Updated:** 2026-04-01  
-**Tested With:** Aspose.Note for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-01  
+**Kiểm tra với:** Aspose.Note for Java 24.12 (latest at time of writing)  
+**Tác giả:** Aspose  

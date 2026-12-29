@@ -164,9 +164,9 @@ A: ライブラリは Java 8+ ランタイムがあれば任意の OS で動�
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Note 24.11 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-06-10  
+**テスト環境:** Aspose.Note 24.11 for Java  
+**作者:** Aspose  
 
 ## 関連チュートリアル
 

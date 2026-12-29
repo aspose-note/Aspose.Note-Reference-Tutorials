@@ -155,8 +155,8 @@ A: Je kunt uitgebreide documentatie, tutorials en community‑forums vinden op d
 
 ---
 
-**Last updated:** 2026-09-04  
-**Tested with:** Aspose.Note for Java 26.4  
+**Laatst bijgewerkt:** 2026-09-04  
+**Getest met:** Aspose.Note for Java 26.4  
 **Auteur:** Aspose
 
 ## Gerelateerde tutorials

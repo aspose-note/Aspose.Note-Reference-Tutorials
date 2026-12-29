@@ -245,9 +245,9 @@ A: После того как `myConverter.GetText()` вернёт `String`, з�
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Note for Java 24.10  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-19  
+**Тестировано с:** Aspose.Note for Java 24.10  
+**Автор:** Aspose
 
 ## Связанные руководства
 

@@ -124,6 +124,6 @@ A: Μπορείτε να ζητήσετε προσωρινή άδεια από �
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-04-03  
+**Δοκιμή με:** Aspose.Note 24.11 for .NET  
+**Συγγραφέας:** Aspose  

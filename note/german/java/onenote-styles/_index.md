@@ -149,9 +149,9 @@ Sie haben nun einen vollständigen, produktionsbereiten Leitfaden, **wie man One
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-05  
+**Getestet mit:** Aspose.Note for Java 24.12  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

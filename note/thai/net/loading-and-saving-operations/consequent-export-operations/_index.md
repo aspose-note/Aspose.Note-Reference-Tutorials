@@ -191,9 +191,9 @@ doc.Save(dataDir + "ConsequentExportOperations_out.bmp");
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.Note 23.12 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-29  
+**ทดสอบด้วย:** Aspose.Note 23.12 for .NET  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

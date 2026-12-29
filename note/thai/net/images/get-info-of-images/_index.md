@@ -117,6 +117,6 @@ A: เยี่ยมชมฟอรั่ม Aspose.Note [here](https://forum.a
 
 ---
 
-**Last Updated:** 2026-04-09  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-04-09  
+**ทดสอบด้วย:** Aspose.Note 24.11 for .NET  
+**ผู้เขียน:** Aspose  

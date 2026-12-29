@@ -158,9 +158,9 @@ A8: ใช่—ใช้คอนสตรัคเตอร์ `Document` ท�
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-04  
+**ทดสอบด้วย:** Aspose.Note for Java 26.4  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

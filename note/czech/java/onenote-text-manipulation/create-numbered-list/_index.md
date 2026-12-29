@@ -155,6 +155,6 @@ V tomto tutoriálu jsme ukázali, jak **uložit OneNote jako PDF** a zároveň v
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-03-05  
+**Testováno s:** Aspose.Note for Java 24.11  
+**Autor:** Aspose

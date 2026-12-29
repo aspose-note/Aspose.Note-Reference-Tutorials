@@ -155,9 +155,9 @@ Podle těchto kroků jste se naučili **nastavit locale**, **načíst dokument O
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.Note 24.11 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-08-03  
+**Testováno s:** Aspose.Note 24.11 for Java  
+**Autor:** Aspose  
 
 ---
 

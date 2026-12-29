@@ -161,9 +161,9 @@ C: API'lerin ve örnek projelerin tam listesi için [belgelendirme](https://refe
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-09-29  
+**Test Edilen:** Aspose.Note for Java 24.12  
+**Yazar:** Aspose  
 
 ```java
 outlineElem.appendChildLast(text);

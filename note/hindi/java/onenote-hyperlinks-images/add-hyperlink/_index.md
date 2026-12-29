@@ -214,9 +214,9 @@ System.out.printf("File saved: %s\n", dataDir + "AddHyperlink_out.pdf");
 **प्रश्न: विकास उपयोग के लिए लाइसेंस चाहिए क्या?**  
 उत्तर: विकास और परीक्षण के लिए एक अस्थायी मूल्यांकन लाइसेंस पर्याप्त है, लेकिन उत्पादन परिनियोजन के लिए पूर्ण लाइसेंस आवश्यक है।
 
-**Last Updated:** 2026-07-29  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-07-29  
+**परीक्षित संस्करण:** Aspose.Note for Java 26.4  
+**लेखक:** Aspose
 
 ```java
 import java.io.IOException;

@@ -130,6 +130,6 @@ A5: Bạn có thể tìm hỗ trợ và trợ giúp tại [diễn đàn Aspose.N
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-24  
+**Kiểm tra với:** Aspose.Note for Java 26.4  
+**Tác giả:** Aspose  

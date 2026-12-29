@@ -249,9 +249,9 @@ A: 예, Aspose 웹사이트에서 무료 체험판을 다운로드할 수 있습
 
 ---
 
-**Last updated:** 2026-10-31  
-**Tested with:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-31  
+**테스트 환경:** Aspose.Note for Java 26.4  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

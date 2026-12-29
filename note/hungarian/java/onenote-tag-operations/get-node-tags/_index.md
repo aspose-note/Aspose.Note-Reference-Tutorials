@@ -182,9 +182,9 @@ Csomagolja be a fenti logikát egy fájl‑iterációs rutinba, és kezelje a do
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-10-26  
+**Tesztelve:** Aspose.Note for Java 24.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

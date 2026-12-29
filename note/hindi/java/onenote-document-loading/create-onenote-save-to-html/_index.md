@@ -254,9 +254,9 @@ document.save(Paths.get(savingCallbacks.getRootFolder(), "document.html").toStri
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-19  
+**परीक्षित संस्करण:** Aspose.Note for Java 24.12  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

@@ -109,8 +109,8 @@ A5: Ya, Anda dapat memperoleh percobaan gratis Aspose.Note for Java dari [here](
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Note for Java (latest)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-24  
+**Diuji Dengan:** Aspose.Note for Java (latest)  
+**Penulis:** Aspose  
 
 ---

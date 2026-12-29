@@ -111,8 +111,8 @@ A: เยี่ยมชม [Aspose.Note forum](https://forum.aspose.com/c/note/
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note for Java 24.10  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-05  
+**ทดสอบด้วย:** Aspose.Note for Java 24.10  
+**ผู้เขียน:** Aspose  
 
 ---

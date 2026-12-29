@@ -128,6 +128,6 @@ The conversion preserves the page order and basic formatting, but complex OneNot
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Note for Java 24.5  
-**Author:** Aspose
+**آخر تحديث:** 2026-03-03  
+**تم الاختبار مع:** Aspose.Note for Java 24.5  
+**المؤلف:** Aspose

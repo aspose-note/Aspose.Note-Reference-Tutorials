@@ -153,6 +153,6 @@ Bạn giờ đã có một ví dụ hoàn chỉnh, sẵn sàng cho môi trườn
 
 ---
 
-**Last Updated:** 2025-12-21  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2025-12-21  
+**Kiểm tra với:** Aspose.Note for Java 26.4  
+**Tác giả:** Aspose  

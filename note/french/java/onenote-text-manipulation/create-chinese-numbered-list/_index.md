@@ -191,6 +191,6 @@ La dernière version stable (en 2026) prend en charge toutes les fonctionnalité
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-08  
+**Testé avec :** Aspose.Note for Java 24.12  
+**Auteur :** Aspose  

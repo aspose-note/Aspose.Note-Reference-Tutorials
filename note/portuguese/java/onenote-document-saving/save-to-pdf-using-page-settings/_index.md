@@ -215,9 +215,9 @@ Agora você sabe **como definir o tamanho da página PDF** ao converter OneNote 
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Última atualização:** 2026-11-19  
+**Testado com:** Aspose.Note for Java 26.4  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

@@ -255,9 +255,9 @@ R5: Aspose ofrece soporte técnico dedicado con un tiempo de respuesta inferior 
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Última actualización:** 2026-05-31  
+**Probado con:** Aspose.Note for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

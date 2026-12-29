@@ -191,9 +191,9 @@ A: 아니요. 호환되는 Maven/Gradle 설정만 사용하면 동일한 Aspose.
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-29  
+**테스트 환경:** Aspose.Note for Java 24.12  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

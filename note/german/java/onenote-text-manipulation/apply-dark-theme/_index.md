@@ -139,6 +139,6 @@ Indem Sie dieser Schritt‑für‑Schritt‑Anleitung folgen, können Sie mühel
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Note for Java 24.5  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-03-03  
+**Getestet mit:** Aspose.Note for Java 24.5  
+**Autor:** Aspose

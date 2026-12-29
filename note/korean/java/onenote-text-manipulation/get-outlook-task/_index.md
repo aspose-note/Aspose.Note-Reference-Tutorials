@@ -123,6 +123,6 @@ A: 임시 라이선스는 [here](https://purchase.aspose.com/temporary-license/)
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-27  
+**테스트 환경:** Aspose.Note for Java 24.11 (latest at time of writing)  
+**작성자:** Aspose  

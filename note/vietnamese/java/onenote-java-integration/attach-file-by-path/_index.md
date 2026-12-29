@@ -238,9 +238,9 @@ A: Một giấy phép Aspose.Note hợp lệ là bắt buộc cho triển khai s
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-24  
+**Kiểm tra với:** Aspose.Note for Java 26.4  
+**Tác giả:** Aspose
 
 ```java
 import com.aspose.note.*;

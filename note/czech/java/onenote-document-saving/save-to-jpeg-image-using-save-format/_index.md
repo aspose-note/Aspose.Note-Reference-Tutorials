@@ -170,7 +170,7 @@ Probrali jsme vše, co potřebujete k **vykreslení obrázku stránky OneNote** 
 
 ---
 
-**Last Updated:** 2026-11-19  
+**Poslední aktualizace:** 2026-11-19  
 **Testováno s:** Aspose.Note pro Java 26.4 (nejnovější v době psaní)  
 **Autor:** Aspose
 

@@ -186,9 +186,9 @@ A: Không. Cùng một file JAR Aspose.Note hoạt động với Java 8, 11,
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-29  
+**Kiểm tra với:** Aspose.Note for Java 24.12  
+**Tác giả:** Aspose
 
 ## Các tutorial liên quan
 

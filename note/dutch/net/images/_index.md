@@ -90,6 +90,6 @@ Leer hoe je naadloos afbeeldingen in Aspose.Note‑documenten kunt invoegen met 
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Note for .NET (latest release)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-04-06  
+**Getest met:** Aspose.Note for .NET (latest release)  
+**Auteur:** Aspose  

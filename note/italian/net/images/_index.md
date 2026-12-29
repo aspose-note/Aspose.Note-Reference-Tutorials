@@ -90,6 +90,6 @@ Scopri come inserire immagini nei documenti Aspose.Note usando .NET per un conte
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Note per .NET (latest release)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-06  
+**Testato con:** Aspose.Note per .NET (latest release)  
+**Autore:** Aspose  

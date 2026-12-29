@@ -171,9 +171,9 @@ Bu öğreticide, Aspose.Note for .NET kullanarak OneNote'u PDF'ye sayfa bölme i
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-20  
+**Test Edilen:** Aspose.Note 24.11 for .NET  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

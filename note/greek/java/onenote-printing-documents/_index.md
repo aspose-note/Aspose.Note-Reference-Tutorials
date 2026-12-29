@@ -161,9 +161,9 @@ Aspose.Note εκθέτει ένα πλούσιο σύνολο ιδιοτήτων
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Note for Java 24.10  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-05-31  
+**Δοκιμή με:** Aspose.Note for Java 24.10  
+**Συγγραφέας:** Aspose  
 
 ## OneNote Εκτύπωση Εγγράφων Tutorials
 ### [Εκτύπωση Εγγράφων στο OneNote - Aspose.Note](./print-documents/)

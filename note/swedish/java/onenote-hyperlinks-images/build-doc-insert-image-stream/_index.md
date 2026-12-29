@@ -213,6 +213,6 @@ You now have a complete, end‑to‑end example of how to **create onenote docum
 
 ---
 
-**Last Updated:** 2025-12-21  
-**Tested With:** Aspose.Note for Java 26.4 (latest at time of writing)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2025-12-21  
+**Testad med:** Aspose.Note for Java 26.4 (latest at time of writing)  
+**Författare:** Aspose  

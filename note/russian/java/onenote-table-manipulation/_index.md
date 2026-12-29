@@ -132,9 +132,9 @@ A: Да, в руководстве «Create Table with Locked Columns» вклю
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose  
+**Последнее обновление:** 2026-06-15  
+**Тестировано с:** Aspose.Note for Java 24.11  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

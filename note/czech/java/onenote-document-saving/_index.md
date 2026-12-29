@@ -219,9 +219,9 @@ A: Streamingové API knihovny v kombinaci s `ImageSaveOptions` a Splitting Algor
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-24  
+**Testováno s:** Aspose.Note 26.4 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

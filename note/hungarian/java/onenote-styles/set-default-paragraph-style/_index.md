@@ -223,9 +223,9 @@ A: Igen, egyszerűen adja hozzá az Aspose.Note JAR‑t a projekt classpath‑é
 **Q: Elérhető-e próba verzió az Aspose.Note‑ból?**  
 A: Igen, ingyenes próba verziót a [website](https://releases.aspose.com/) oldalról tölthet le.
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Note 24.12 for Java  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-06-05  
+**Tesztelve:** Aspose.Note 24.12 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

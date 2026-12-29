@@ -176,9 +176,9 @@ A: Jakmile je dokument úspěšně načten, můžete procházet jeho stránky a 
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-29  
+**Testováno s:** Aspose.Note for Java 26.4  
+**Autor:** Aspose
 
 ## Související tutoriály
 

@@ -191,9 +191,9 @@ Aspose.Note for Java ทำให้การทำงานที่ซับ�
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-29  
+**ทดสอบด้วย:** Aspose.Note for Java 24.12  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

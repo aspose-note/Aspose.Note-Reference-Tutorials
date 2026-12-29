@@ -222,9 +222,9 @@ A: Ja, lägg bara till Aspose.Note‑JAR‑filen i projektets classpath och impo
 **Q: Finns en provversion av Aspose.Note?**  
 A: Ja, du kan få en gratis provversion av Aspose.Note från [website](https://releases.aspose.com/).
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Note 24.12 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-05  
+**Testad med:** Aspose.Note 24.12 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

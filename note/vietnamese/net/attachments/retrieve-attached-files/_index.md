@@ -124,6 +124,6 @@ A: Bạn có thể yêu cầu giấy phép tạm thời từ Aspose để đánh
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-03  
+**Kiểm tra với:** Aspose.Note 24.11 for .NET  
+**Tác giả:** Aspose  

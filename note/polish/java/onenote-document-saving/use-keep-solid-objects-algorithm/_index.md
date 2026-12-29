@@ -152,9 +152,9 @@ A: Licencję na Aspose.Note for Java możesz zakupić na [Aspose.Note purchase p
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-11-19  
+**Testowano z:** Aspose.Note for Java 26.4  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

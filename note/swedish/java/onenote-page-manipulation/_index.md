@@ -145,9 +145,9 @@ Learn how to manage page revisions in OneNote documents using Aspose.Note for Ja
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.Note for Java (latest)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-03  
+**Testad med:** Aspose.Note for Java (latest)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

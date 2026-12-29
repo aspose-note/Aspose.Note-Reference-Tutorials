@@ -123,9 +123,9 @@ Siguiendo estos pasos ahora sabes **cómo agregar hipervínculo** a documentos A
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-05-20  
+**Probado con:** Aspose.Note 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

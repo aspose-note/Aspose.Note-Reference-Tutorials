@@ -130,6 +130,6 @@ A5: Támogatást és segítséget a [Aspose.Note forum](https://forum.aspose.com
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-04-24  
+**Tesztelve:** Aspose.Note for Java 26.4  
+**Szerző:** Aspose  

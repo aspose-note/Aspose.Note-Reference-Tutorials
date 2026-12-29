@@ -194,9 +194,9 @@ Vi har visat **how to convert OneNote to PNG** med ett justerbart, fast tröskel
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Note for Java 26.4 (latest)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-29  
+**Testad med:** Aspose.Note for Java 26.4 (latest)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

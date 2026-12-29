@@ -112,8 +112,8 @@ A: Truy cập [Aspose.Note forum](https://forum.aspose.com/c/note/28) để đư
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note for Java 24.10  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-05  
+**Kiểm tra với:** Aspose.Note for Java 24.10  
+**Tác giả:** Aspose  
 
 ---

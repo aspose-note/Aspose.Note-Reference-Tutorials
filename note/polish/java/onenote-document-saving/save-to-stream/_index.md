@@ -178,9 +178,9 @@ A: Yes, Aspose.Note preserves images, charts, and other embedded objects during 
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Note for Java 26.4 (latest)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-30  
+**Testowano z:** Aspose.Note for Java 26.4 (latest)  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

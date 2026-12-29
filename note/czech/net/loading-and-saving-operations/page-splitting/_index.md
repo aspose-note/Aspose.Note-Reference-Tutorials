@@ -170,9 +170,9 @@ V tomto tutoriálu jste se naučili, jak převést OneNote do PDF s rozdělením
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-10-20  
+**Testováno s:** Aspose.Note 24.11 for .NET  
+**Autor:** Aspose
 
 ## Související tutoriály
 

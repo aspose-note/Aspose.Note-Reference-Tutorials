@@ -253,9 +253,9 @@ Menguasai Aspose.Note untuk Java membuka peluang menarik dalam manipulasi dokume
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.Note 24.11 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-13  
+**Diuji Dengan:** Aspose.Note 24.11 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

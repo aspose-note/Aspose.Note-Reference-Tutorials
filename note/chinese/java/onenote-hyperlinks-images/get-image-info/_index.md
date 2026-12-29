@@ -232,9 +232,9 @@ A5: 您可以从 [Temporary license/](https://purchase.aspose.com/temporary-lice
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**最后更新：** 2026-07-19  
+**测试环境：** Aspose.Note for Java 26.4  
+**作者：** Aspose  
 
 ---
 

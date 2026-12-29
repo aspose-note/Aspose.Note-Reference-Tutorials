@@ -118,6 +118,6 @@ Tebrikler! Aspose.Note for Java kullanarak OneNote'ta hücre arka plan renklerin
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-05  
+**Test Edilen:** Aspose.Note for Java 24.11 (latest at time of writing)  
+**Yazar:** Aspose  

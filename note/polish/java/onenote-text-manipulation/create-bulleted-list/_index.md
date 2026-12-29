@@ -181,9 +181,9 @@ Aspose.Note dla Javy ułatwia **konwersję OneNote na PDF**, stylizowanie każde
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-26  
+**Testowano z:** Aspose.Note for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

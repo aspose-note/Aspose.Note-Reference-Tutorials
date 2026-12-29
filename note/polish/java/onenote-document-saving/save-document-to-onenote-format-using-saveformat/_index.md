@@ -159,9 +159,9 @@ In this guide we demonstrated how to **create onenote file java** using the `Sav
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Note for Java 26.4 (latest)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-24  
+**Testowano z:** Aspose.Note for Java 26.4 (latest)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

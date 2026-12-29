@@ -180,9 +180,9 @@ Verpak de bovenstaande logica in een bestands‑iteratieroutine en verwerk elk d
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-26  
+**Getest met:** Aspose.Note for Java 24.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

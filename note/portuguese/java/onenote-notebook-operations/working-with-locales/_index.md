@@ -155,9 +155,9 @@ Seguindo estas etapas você aprendeu **como definir o locale**, **carregar um do
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.Note 24.11 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-08-03  
+**Testado com:** Aspose.Note 24.11 for Java  
+**Autor:** Aspose  
 
 ---
 

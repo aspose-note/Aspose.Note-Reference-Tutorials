@@ -165,9 +165,9 @@ A: Aspose menyediakan REST API untuk membeli kredit tambahan secara programatis.
 A: Tidak. Validasi kredit memerlukan panggilan online ke server lisensi Aspose. Untuk skenario offline, gunakan lisensi permanen.
 
 ---
-**Last Updated:** 2026-12-09  
-**Tested With:** Aspose.Note for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-12-09  
+**Diuji Dengan:** Aspose.Note for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

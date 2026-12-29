@@ -158,9 +158,9 @@ A: Recupera la collezione di tag del nodo, rimuovi il tag indesiderato e salva i
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.Note for Java (latest)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-15  
+**Testato con:** Aspose.Note for Java (latest)  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

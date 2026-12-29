@@ -190,9 +190,9 @@ Aspose.Note for Java का उपयोग करके Microsoft OneNote श�
 **प्र: क्या प्रत्येक Java संस्करण के लिए लाइब्रेरी को पुनः इंस्टॉल करना पड़ता है?**  
 **उ:** नहीं। वही Aspose.Note JAR Java 8, 11, 17 और बाद के संस्करणों के साथ काम करता है, बशर्ते आप संगत Maven/Gradle कॉन्फ़िगरेशन का उपयोग करें।
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-29  
+**परीक्षित संस्करण:** Aspose.Note for Java 24.12  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल्स
 

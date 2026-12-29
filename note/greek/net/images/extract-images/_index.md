@@ -128,6 +128,6 @@ A5: Για οποιεσδήποτε ερωτήσεις ή βοήθεια σχε�
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Note 24.12 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-04-06  
+**Δοκιμή με:** Aspose.Note 24.12 for .NET  
+**Συγγραφέας:** Aspose  

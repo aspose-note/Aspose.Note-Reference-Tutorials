@@ -143,6 +143,6 @@ A: Process the PDF in chunks (e.g., one page at a time) and dispose of intermedi
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Note 26.4 for .NET & Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-30  
+**ทดสอบด้วย:** Aspose.Note 26.4 for .NET & Java  
+**ผู้เขียน:** Aspose  

@@ -154,9 +154,9 @@ A: Sì, puoi aprire un file protetto fornendo la password al momento della creaz
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-09  
+**Testato con:** Aspose.Note for Java 24.11  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

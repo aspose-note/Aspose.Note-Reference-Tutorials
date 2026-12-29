@@ -122,6 +122,6 @@ C: Evet, Aspose.Note'ın özelliklerini ve işlevlerini keşfetmek için ücrets
 **S: Aspose.Note için geçici bir lisans nasıl alabilirim?**  
 C: Aspose'tan geçici bir lisans talep ederek API'nin tam yeteneklerini geliştirme ortamınızda değerlendirebilirsiniz.
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-04-03  
+**Test Edilen:** Aspose.Note 24.11 for .NET  
+**Yazar:** Aspose  

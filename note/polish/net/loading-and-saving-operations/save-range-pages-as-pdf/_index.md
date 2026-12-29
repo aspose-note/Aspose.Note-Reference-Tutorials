@@ -177,9 +177,9 @@ A5: Aby uzyskać dodatkowe wsparcie, dokumentację i interakcję ze społecznoś
 
 ---
 
-**Last Updated:** 2026-10-10  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-10  
+**Testowano z:** Aspose.Note 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

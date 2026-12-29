@@ -145,6 +145,6 @@ A10: Đảm bảo hình ảnh nguồn có độ phân giải đủ và tránh ph
 
 ---
 
-**Last Updated:** 2026-05-05  
-**Tested With:** Aspose.Note 23.12 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-05-05  
+**Kiểm tra với:** Aspose.Note 23.12 for .NET  
+**Tác giả:** Aspose  

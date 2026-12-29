@@ -172,9 +172,9 @@ A: Aspose.Note 포럼을 방문하거나 공식 API 레퍼런스를 참고하고
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-19  
+**테스트 환경:** Aspose.Note for Java 24.12  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

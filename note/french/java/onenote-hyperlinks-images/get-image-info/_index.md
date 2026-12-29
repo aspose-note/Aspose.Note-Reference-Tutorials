@@ -238,9 +238,9 @@ En suivant les étapes décrites ci‑dessus, vous pouvez efficacement **comment
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-07-19  
+**Testé avec :** Aspose.Note for Java 26.4  
+**Auteur :** Aspose  
 
 ---
 

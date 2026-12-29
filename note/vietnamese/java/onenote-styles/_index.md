@@ -149,9 +149,9 @@ Bạn đã có một hướng dẫn hoàn chỉnh, sẵn sàng cho môi trườn
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-05  
+**Kiểm tra với:** Aspose.Note for Java 24.12  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

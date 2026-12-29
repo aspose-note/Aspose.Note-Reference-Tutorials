@@ -143,6 +143,6 @@ A: Xử lý PDF theo từng khối (ví dụ, một trang một lần) và giả
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Note 26.4 for .NET & Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-30  
+**Kiểm tra với:** Aspose.Note 26.4 for .NET & Java  
+**Tác giả:** Aspose  

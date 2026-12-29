@@ -124,9 +124,9 @@ Tìm hiểu cách thêm văn bản thay thế cho hình ảnh trong tài liệu 
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.Note Java API (latest stable release)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-05-15  
+**Kiểm tra với:** Aspose.Note Java API (latest stable release)  
+**Tác giả:** Aspose  
 
 ## Các hướng dẫn liên quan
 

@@ -181,9 +181,9 @@ Aspose.Note สำหรับ Java ทำให้การ **แปลง OneN
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-26  
+**ทดสอบด้วย:** Aspose.Note for Java 24.11  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

@@ -155,9 +155,9 @@ A: はい、`Document` オブジェクトを構築する際にパスワードを
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose
+**最終更新日:** 2026-09-09  
+**テスト環境:** Aspose.Note for Java 24.11  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

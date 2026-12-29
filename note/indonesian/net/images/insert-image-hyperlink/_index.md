@@ -124,6 +124,6 @@ Dalam tutorial ini kami membahas **how to add hyperlink** ke sebuah gambar mengg
 
 ---
 
-**Last Updated:** 2026-04-09  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-09  
+**Diuji Dengan:** Aspose.Note 24.11 for .NET  
+**Penulis:** Aspose  

@@ -197,9 +197,9 @@ oneFile.save(dataDir, options);
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Note for Java 26.4 (latest)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-29  
+**Δοκιμή με:** Aspose.Note for Java 26.4 (latest)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Σεμινάρια
 

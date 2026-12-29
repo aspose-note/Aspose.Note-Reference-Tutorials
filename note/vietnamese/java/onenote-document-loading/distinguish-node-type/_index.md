@@ -181,9 +181,9 @@ A: Bạn có thể tham khảo [tài liệu](https://reference.aspose.com/note/j
 **Q: Có bản dùng thử miễn phí cho Aspose.Note cho Java không?**  
 A: Có, bạn có thể khám phá các tính năng của Aspose.Note cho Java với bản dùng thử miễn phí tại [tải xuống bản dùng thử miễn phí Aspose](https://releases.aspose.com/).
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Note for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-09  
+**Kiểm tra với:** Aspose.Note for Java 24.12 (latest at time of writing)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

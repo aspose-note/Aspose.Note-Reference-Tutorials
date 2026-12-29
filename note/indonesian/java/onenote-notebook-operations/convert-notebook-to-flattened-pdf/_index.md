@@ -122,6 +122,6 @@ A10: Biasanya, pemipihan mengurangi ukuran file karena objek interaktif dihapus,
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-24  
+**Diuji Dengan:** Aspose.Note for Java 24.12  
+**Penulis:** Aspose  

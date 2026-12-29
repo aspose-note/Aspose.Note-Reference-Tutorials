@@ -149,9 +149,9 @@ A: API mengembalikan `FileFormat.Unknown`; Anda harus meminta pengguna memverifi
 
 ---
 
-**Last Updated:** 2026-10-05  
-**Tested With:** Aspose.Note 24.9 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-05  
+**Diuji Dengan:** Aspose.Note 24.9 for .NET  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

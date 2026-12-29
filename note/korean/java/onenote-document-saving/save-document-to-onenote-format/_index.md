@@ -207,9 +207,9 @@ doc.save(dataDir + "SaveDocToOneNoteFormat_out.one");
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-29  
+**테스트 환경:** Aspose.Note 26.4 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

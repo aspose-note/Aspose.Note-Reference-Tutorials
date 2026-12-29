@@ -258,9 +258,9 @@ Genom att följa mönstren ovan kan du **spara OneNote som HTML** i en enda kodr
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-20  
+**Testad med:** Aspose.Note 24.11 for .NET  
+**Författare:** Aspose
 
 ```csharp
 public static void SaveAsHTMLToMemoryStreamWithCallBacksToSaveResources()

@@ -145,6 +145,6 @@ Görsellere alt metin eklemek, erişilebilirlik, SEO ve genel kullanıcı deneyi
 
 ---
 
-**Last Updated:** 2026-04-09  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-04-09  
+**Test Edilen:** Aspose.Note 24.11 for .NET  
+**Yazar:** Aspose  

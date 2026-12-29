@@ -179,9 +179,9 @@ System.out.printf("File saved: %s\n", "Your Document Directory/ChangeTextStyle_o
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Note 23.10 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-05  
+**Δοκιμή με:** Aspose.Note 23.10 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

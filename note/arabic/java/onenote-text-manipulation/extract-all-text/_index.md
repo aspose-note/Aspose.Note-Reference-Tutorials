@@ -111,6 +111,6 @@ A: زر [Aspose.Note forum](https://forum.aspose.com/c/note/28) للحصول ع�
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note for Java 24.10  
-**Author:** Aspose
+**آخر تحديث:** 2026-03-05  
+**تم الاختبار مع:** Aspose.Note for Java 24.10  
+**المؤلف:** Aspose

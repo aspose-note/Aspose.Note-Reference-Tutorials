@@ -179,9 +179,9 @@ In deze tutorial hebben we stap voor stap behandeld **how to java delete onenote
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-03  
+**Getest met:** Aspose.Note 26.4 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

@@ -172,9 +172,9 @@ A: แน่นอน ลูปผ่านคอลเลกชันของ�
 
 ---
 
-**Last Updated:** 2026-12-20  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-12-20  
+**ทดสอบด้วย:** Aspose.Note for Java 26.4  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

@@ -85,6 +85,6 @@ A: Odwiedź oficjalną dokumentację API Aspose.Note for Java na stronie Aspose.
 
 ---
 
-**Last Updated:** 2026-02-15  
-**Tested With:** Aspose.Note for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-02-15  
+**Testowano z:** Aspose.Note for Java 23.12 (latest at time of writing)  
+**Autor:** Aspose

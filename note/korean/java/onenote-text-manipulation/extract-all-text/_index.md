@@ -112,8 +112,8 @@ A: 지원 및 토론을 위해 [Aspose.Note forum](https://forum.aspose.com/c/no
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note for Java 24.10  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-05  
+**테스트 환경:** Aspose.Note for Java 24.10  
+**작성자:** Aspose  
 
 ---

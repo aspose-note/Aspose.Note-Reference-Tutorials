@@ -134,6 +134,6 @@ A: 제품을 구매하려면 **[여기](https://purchase.aspose.com/buy)**에서
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Note for Java (latest release)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-08  
+**테스트 환경:** Aspose.Note for Java (latest release)  
+**작성자:** Aspose  

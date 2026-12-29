@@ -253,9 +253,9 @@ Opanowanie Aspose.Note for Java otwiera ekscytujące możliwości w manipulacji 
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.Note 24.11 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-13  
+**Testowano z:** Aspose.Note 24.11 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

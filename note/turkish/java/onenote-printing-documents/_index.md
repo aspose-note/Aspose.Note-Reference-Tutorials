@@ -163,9 +163,9 @@ Artık Aspose.Note for Java kullanarak **how to print onenote** defterlerini nas
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Note for Java 24.10  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-05-31  
+**Test Edilen:** Aspose.Note for Java 24.10  
+**Yazar:** Aspose  
 
 ## OneNote Belgelerini Yazdırma Öğreticileri
 ### [OneNote'ta Belgeleri Yazdırma - Aspose.Note](./print-documents/)

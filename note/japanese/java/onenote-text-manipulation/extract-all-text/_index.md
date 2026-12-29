@@ -111,8 +111,8 @@ A: サポートやディスカッションは [Aspose.Note フォーラム](http
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note for Java 24.10  
-**Author:** Aspose  
+**最終更新日:** 2026-03-05  
+**テスト環境:** Aspose.Note for Java 24.10  
+**作者:** Aspose  
 
 ---

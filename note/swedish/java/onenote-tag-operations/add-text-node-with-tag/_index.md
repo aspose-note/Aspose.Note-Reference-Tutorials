@@ -208,9 +208,9 @@ A: Dokumentationen finns i [Aspose.Note Java API‑dokumentation](https://refere
 
 ---
 
-**Last Updated:** 2026-09-24  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-24  
+**Testad med:** Aspose.Note for Java 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

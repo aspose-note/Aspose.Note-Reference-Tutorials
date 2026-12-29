@@ -149,9 +149,9 @@ A5: Поддержку можно получить на форуме Aspose.Note
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Note 27.0 for Java  
-**Author:** Aspose  
+**Последнее обновление:** 2026-06-30  
+**Тестировано с:** Aspose.Note 27.0 for Java  
+**Автор:** Aspose  
 
 ---
 

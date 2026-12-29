@@ -88,6 +88,6 @@ weight: 23
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Note for .NET (latest release)  
-**Author:** Aspose  
+**最后更新：** 2026-04-06  
+**测试环境：** Aspose.Note for .NET (latest release)  
+**作者：** Aspose  

@@ -238,9 +238,9 @@ Sie können den Checkbox‑Zustand setzen, indem Sie ein `NoteCheckBox`‑Tag mi
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-26  
+**Getestet mit:** Aspose.Note for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

@@ -184,9 +184,9 @@ By leveraging Aspose.Note for Java, you can **extract text from onenote** tables
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Note 24.11 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-06-10  
+**Testé avec :** Aspose.Note 24.11 for Java  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

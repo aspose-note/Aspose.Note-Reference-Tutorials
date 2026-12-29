@@ -176,9 +176,9 @@ A: Ja. De API is platform‑onafhankelijk en werkt even goed in servlet‑contai
 **Q: Ondersteunt de bibliotheek het extraheren van afbeeldingen uit een wachtwoordbeveiligd notitieblok?**  
 A: Zodra het document succesvol is geladen, kun je de pagina's doorlopen en afbeeldingen extraheren met de standaard Aspose.Note‑API (zie “Hoe afbeeldingen uit OneNote te extraheren” hierboven).
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-29  
+**Getest met:** Aspose.Note for Java 26.4  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

@@ -121,6 +121,6 @@ A5: For further documentation, examples, and community support, visit the [Aspos
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Note for Java 24.8  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-24  
+**Kiểm tra với:** Aspose.Note for Java 24.8  
+**Tác giả:** Aspose  

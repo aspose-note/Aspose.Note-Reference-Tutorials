@@ -223,9 +223,9 @@ weight: 10
 
 ---
 
-**Last Updated:** 2026-07-14  
-**Tested With:** Aspose.Note for Java latest release  
-**Author:** Aspose  
+**آخر تحديث:** 2026-07-14  
+**تم الاختبار مع:** Aspose.Note for Java latest release  
+**المؤلف:** Aspose  
 
 ## دروس ذات صلة
 

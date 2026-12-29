@@ -191,9 +191,9 @@ Anda sekarang memiliki metode lengkap dan siap produksi untuk **convert note to 
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.Note 24.12 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-15  
+**Diuji Dengan:** Aspose.Note 24.12 for .NET  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -167,9 +167,9 @@ Anda kini memiliki pendekatan lengkap dan siap produksi untuk **password protect
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Note 24.12 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-25  
+**Diuji Dengan:** Aspose.Note 24.12 for Java  
+**Penulis:** Aspose  
 
 ---
 

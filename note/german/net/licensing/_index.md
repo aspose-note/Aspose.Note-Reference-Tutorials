@@ -91,6 +91,6 @@ A: Rufen Sie `License.SetMeteredLicenseUsage(0)` nach Validierung Ihres Abrechnu
 
 ---
 
-**Last Updated:** 2026-05-05  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-05-05  
+**Getestet mit:** Aspose.Note 24.11 for .NET  
+**Autor:** Aspose  

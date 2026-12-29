@@ -167,9 +167,9 @@ Sie haben nun einen vollständigen, produktionsreifen Ansatz, um **OneNote**‑D
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Note 24.12 for Java  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-25  
+**Getestet mit:** Aspose.Note 24.12 for Java  
+**Autor:** Aspose  
 
 ---
 

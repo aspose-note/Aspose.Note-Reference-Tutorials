@@ -243,7 +243,7 @@ Anda kini memiliki alur kerja lengkap yang siap produksi untuk **save OneNote as
 
 ---
 
-**Last Updated:** 2026-12-25  
+**Terakhir Diperbarui:** 2026-12-25  
 **Diuji Dengan:** Aspose.Note for Java 24.12 (terbaru pada saat penulisan)  
 **Penulis:** Aspose
 

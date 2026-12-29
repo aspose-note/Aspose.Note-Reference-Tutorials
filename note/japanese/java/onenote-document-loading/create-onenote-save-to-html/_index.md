@@ -253,9 +253,9 @@ Aspose.Note for Java を使用して **OneNote を HTML に変換** しながら
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**最終更新日:** 2026-09-19  
+**テスト環境:** Aspose.Note for Java 24.12  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

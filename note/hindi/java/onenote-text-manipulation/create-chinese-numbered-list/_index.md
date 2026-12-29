@@ -191,6 +191,6 @@ System.out.printf("File saved: %s\n", dataDir + "CreateChineseNumberedList_out.p
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-08  
+**परीक्षित संस्करण:** Aspose.Note for Java 24.12  
+**लेखक:** Aspose  

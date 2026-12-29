@@ -188,9 +188,9 @@ A: いいえ。同じ Aspose.Note JAR が Java 8、11、17 以降で動作し�
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**最終更新日:** 2026-09-29  
+**テスト環境:** Aspose.Note for Java 24.12  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

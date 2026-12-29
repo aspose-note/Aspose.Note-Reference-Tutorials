@@ -124,6 +124,6 @@ A: [Aspose.Note forums](https://forum.aspose.com/c/note/28) で質問やガイ�
 
 ---
 
-**Last Updated:** 2026-04-09  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-04-09  
+**テスト環境:** Aspose.Note 24.11 for .NET  
+**作者:** Aspose  

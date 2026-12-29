@@ -234,9 +234,9 @@ Aspose.Note ทำงานร่วมกับผลิตภัณฑ์ Aspo
 ### มีวิธีโปรแกรมมาร์คทำเครื่องหมายกล่องตรวจสอบว่าเสร็จแล้วหรือไม่?
 คุณสามารถตั้งค่าคุณสมบัติ `Checked` ของแท็ก `NoteCheckBox` ให้เป็น `true` เพื่อทำเครื่องหมายว่าเสร็จแล้ว.
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-26  
+**ทดสอบด้วย:** Aspose.Note for Java 24.11 (latest at time of writing)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

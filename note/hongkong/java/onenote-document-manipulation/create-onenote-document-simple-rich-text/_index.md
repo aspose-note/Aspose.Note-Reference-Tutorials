@@ -281,9 +281,9 @@ You’ve now seen how to **set paragraph style**, **add outline element**, and *
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.Note for Java 26.5 (latest release)  
-**Author:** Aspose
+**最後更新：** 2026-08-18  
+**測試環境：** Aspose.Note for Java 26.5 (latest release)  
+**作者：** Aspose
 
 ## 相關教學
 

@@ -275,9 +275,9 @@ Du har nu sett hur man **set paragraph style**, **add outline element** och **ex
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.Note for Java 26.5 (latest release)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-18  
+**Testad med:** Aspose.Note for Java 26.5 (latest release)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

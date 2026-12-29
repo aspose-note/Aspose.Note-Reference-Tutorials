@@ -109,6 +109,6 @@ R5: Sí, puede obtener una prueba gratuita de Aspose.Note para Java desde [here]
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Note for Java (latest)  
-**Author:** Aspose
+**Última actualización:** 2026-03-24  
+**Probado con:** Aspose.Note for Java (latest)  
+**Autor:** Aspose

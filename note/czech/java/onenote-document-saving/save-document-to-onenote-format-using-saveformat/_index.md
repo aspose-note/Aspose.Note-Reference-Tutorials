@@ -158,9 +158,9 @@ V tomto průvodci jsme ukázali, jak **vytvořit soubor OneNote v Javě** pomoc�
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Note for Java 26.4 (latest)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-24  
+**Testováno s:** Aspose.Note for Java 26.4 (latest)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

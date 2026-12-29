@@ -171,9 +171,9 @@ A: Truy cập [Aspose.Note Java Documentation](https://reference.aspose.com/note
 **Q: Làm sao tôi có thể nhận hỗ trợ cho Aspose.Note cho Java?**  
 A: Truy cập [Aspose.Note Forum](https://forum.aspose.com/c/note/28) để được cộng đồng hỗ trợ hoặc mua gói hỗ trợ tại [purchase a support plan](https://purchase.aspose.com/buy) để nhận trợ giúp chuyên biệt.
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-19  
+**Kiểm tra với:** Aspose.Note for Java 24.12  
+**Tác giả:** Aspose
 
 ```java
 import java.io.IOException;

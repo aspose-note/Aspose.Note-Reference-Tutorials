@@ -156,6 +156,6 @@ Vous disposez maintenant d’un exemple complet, prêt pour la production, qui m
 
 ---
 
-**Last Updated:** 2025-12-21  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Dernière mise à jour :** 2025-12-21  
+**Testé avec :** Aspose.Note for Java 26.4  
+**Auteur :** Aspose  

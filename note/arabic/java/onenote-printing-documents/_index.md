@@ -164,9 +164,9 @@ notebook.print(options);
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Note for Java 24.10  
-**Author:** Aspose  
+**آخر تحديث:** 2026-05-31  
+**تم الاختبار مع:** Aspose.Note for Java 24.10  
+**المؤلف:** Aspose  
 
 ## دروس طباعة مستندات OneNote
 

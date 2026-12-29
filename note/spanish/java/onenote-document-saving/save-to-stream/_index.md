@@ -180,9 +180,9 @@ R: Sí, Aspose.Note preserva imágenes, gráficos y otros objetos incrustados du
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Note for Java 26.4 (latest)  
-**Author:** Aspose  
+**Última actualización:** 2026-06-30  
+**Probado con:** Aspose.Note for Java 26.4 (latest)  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

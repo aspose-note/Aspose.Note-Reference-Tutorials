@@ -247,9 +247,9 @@ A: API 자체는 동기식이지만, Java의 `CompletableFuture`나 스레드 �
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.Note for Java 26.4 (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-11-05  
+**테스트 환경:** Aspose.Note for Java 26.4 (latest at time of writing)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

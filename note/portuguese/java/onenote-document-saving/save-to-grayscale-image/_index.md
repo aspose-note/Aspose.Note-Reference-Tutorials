@@ -147,9 +147,9 @@ Agora você aprendeu **como exportar onenote** carregando um arquivo OneNote, co
 
 ---
 
-**Last Updated:** 2026-06-30  
-**Tested With:** Aspose.Note 27.0 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-06-30  
+**Testado com:** Aspose.Note 27.0 for Java  
+**Autor:** Aspose  
 
 ---
 

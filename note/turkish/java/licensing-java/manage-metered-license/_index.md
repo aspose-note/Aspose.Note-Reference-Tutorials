@@ -241,9 +241,9 @@ Artık Java'da ölçülen bir lisansı yönetirken **OneNote'u PDF olarak kaydet
 
 ---
 
-**Last Updated:** 2026-12-25  
-**Tested With:** Aspose.Note for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-12-25  
+**Test Edilen:** Aspose.Note for Java 24.12 (latest at time of writing)  
+**Yazar:** Aspose
 
 ## İlgili öğreticiler
 

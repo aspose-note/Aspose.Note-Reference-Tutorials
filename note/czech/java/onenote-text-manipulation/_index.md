@@ -192,9 +192,9 @@ Naučte se, jak nastavit názvy stránek ve stylu Microsoft OneNote pomocí Aspo
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-29  
+**Testováno s:** Aspose.Note for Java 24.12  
+**Autor:** Aspose
 
 ## Související tutoriály
 

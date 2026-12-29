@@ -149,9 +149,9 @@ Masz teraz kompletny, gotowy do produkcji przewodnik, jak **dostosować OneNote*
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-05  
+**Testowano z:** Aspose.Note for Java 24.12  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

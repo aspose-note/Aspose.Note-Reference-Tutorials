@@ -123,9 +123,9 @@ weight: 22
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-05-20  
+**ทดสอบด้วย:** Aspose.Note 24.11 for .NET  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

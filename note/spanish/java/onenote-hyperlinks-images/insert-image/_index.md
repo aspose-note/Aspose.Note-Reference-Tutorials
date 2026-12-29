@@ -154,6 +154,6 @@ Ahora tiene un ejemplo completo y listo para producción que muestra **cómo agr
 
 ---
 
-**Last Updated:** 2025-12-21  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Última actualización:** 2025-12-21  
+**Probado con:** Aspose.Note for Java 26.4  
+**Autor:** Aspose  

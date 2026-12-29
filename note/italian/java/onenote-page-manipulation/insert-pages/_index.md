@@ -227,9 +227,9 @@ A: Sì. Puoi impostare i margini della pagina, i colori di sfondo, i font predef
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-08-08  
+**Testato con:** Aspose.Note for Java 24.11  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

@@ -156,9 +156,9 @@ Al seguir estos pasos has aprendido **how to set locale**, **load a OneNote docu
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.Note 24.11 for Java  
-**Author:** Aspose  
+**Última actualización:** 2026-08-03  
+**Probado con:** Aspose.Note 24.11 for Java  
+**Autor:** Aspose  
 
 ---
 

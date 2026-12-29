@@ -215,9 +215,9 @@ A: 臨時評估授權足以支援開發與測試，但正式上線時需購買�
 
 ---
 
-**Last Updated:** 2026-07-29  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**最後更新：** 2026-07-29  
+**測試環境：** Aspose.Note for Java 26.4  
+**作者：** Aspose
 
 ```java
 import java.io.IOException;

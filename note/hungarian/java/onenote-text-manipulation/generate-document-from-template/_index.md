@@ -132,6 +132,6 @@ Igen, elérhető egy [free trial](https://releases.aspose.com/), amellyel a funk
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-03-08  
+**Tesztelve:** Aspose.Note for Java 24.12  
+**Szerző:** Aspose  

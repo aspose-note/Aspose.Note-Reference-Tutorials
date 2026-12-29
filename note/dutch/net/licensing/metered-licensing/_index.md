@@ -150,9 +150,9 @@ Aspose.Note ondersteunt **50+ invoerformaten** (inclusief `.one`, `.onepkg`, `.o
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-05-20  
+**Getest met:** Aspose.Note 24.11 for .NET  
+**Auteur:** Aspose
 
 ```csharp
 Console.WriteLine($"Credit before operation: {Metered.GetConsumptionCredit():F2}");

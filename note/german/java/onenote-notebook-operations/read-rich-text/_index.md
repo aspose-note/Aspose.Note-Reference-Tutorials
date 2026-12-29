@@ -130,6 +130,6 @@ A5: Unterstützung und Hilfe finden Sie im [Aspose.Note Forum](https://forum.asp
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-04-24  
+**Getestet mit:** Aspose.Note for Java 26.4  
+**Autor:** Aspose  

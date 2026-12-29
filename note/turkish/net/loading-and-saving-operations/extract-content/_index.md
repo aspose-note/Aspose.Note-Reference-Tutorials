@@ -237,9 +237,9 @@ C: Evet, Aspose forumları aracılığıyla kullanıcıların sorunlarını ve s
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-25  
+**Test Edilen:** Aspose.Note 24.11 for .NET  
+**Yazar:** Aspose  
 
 ```csharp
 MyOneNoteToTxtWriter myConverter = new MyOneNoteToTxtWriter();

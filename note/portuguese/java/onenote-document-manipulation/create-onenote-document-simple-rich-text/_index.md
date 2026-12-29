@@ -282,9 +282,9 @@ Você viu como **definir estilo de parágrafo**, **adicionar elemento de outline
 
 ---
 
-**Last Updated:** 2026-08-18  
+**Última atualização:** 2026-08-18  
 **Testado com:** Aspose.Note for Java 26.5 (última versão)  
-**Author:** Aspose
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

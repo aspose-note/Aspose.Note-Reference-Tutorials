@@ -169,9 +169,9 @@ R: La libreria funziona con Java 8 e versioni successive, incluse Java 11, J
 
 ---
 
-**Last Updated:** 2026-07-29  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-07-29  
+**Testato con:** Aspose.Note for Java 26.4  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

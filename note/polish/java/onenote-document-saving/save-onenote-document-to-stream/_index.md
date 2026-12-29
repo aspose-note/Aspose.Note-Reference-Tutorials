@@ -156,9 +156,9 @@ Masz teraz kompletną, gotową do produkcji metodę **convert .one file to pdf**
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-04  
+**Testowano z:** Aspose.Note for Java 26.4  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

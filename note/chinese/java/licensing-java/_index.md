@@ -163,9 +163,9 @@ weight: 24
 答：不能。信用验证需要在线调用 Aspose 的授权服务器。离线场景请使用永久授权。
 
 ---
-**Last Updated:** 2026-12-09  
-**Tested With:** Aspose.Note for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**最后更新：** 2026-12-09  
+**测试环境：** Aspose.Note for Java 24.12 (latest at time of writing)  
+**作者：** Aspose
 
 ## 相关教程
 

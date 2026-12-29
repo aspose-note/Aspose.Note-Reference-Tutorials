@@ -254,9 +254,9 @@ Du vet nu **hur man exporterar typsnitt** medan du **konverterar OneNote till HT
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-19  
+**Testad med:** Aspose.Note for Java 24.12  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

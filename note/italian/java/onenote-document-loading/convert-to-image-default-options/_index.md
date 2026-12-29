@@ -160,9 +160,9 @@ Seguendo questi passaggi concisi, ora sai **come convertire OneNote in PNG** usa
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-08-24  
+**Testato con:** Aspose.Note for Java 26.4  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

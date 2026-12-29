@@ -129,5 +129,5 @@ Instant loading I/O ऑपरेशनों की संख्या को �
 ---
 
 **अंतिम अपडेट:** 2025-12-31  
-**Tested With:** Aspose.Note for Java 26.4 (latest)  
-**Author:** Aspose  
+**परीक्षित संस्करण:** Aspose.Note for Java 26.4 (latest)  
+**लेखक:** Aspose  

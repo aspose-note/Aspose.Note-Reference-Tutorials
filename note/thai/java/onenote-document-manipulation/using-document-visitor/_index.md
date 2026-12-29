@@ -176,9 +176,9 @@ A5: มี, คุณสามารถพบเอกสารได้ที�
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested with:** Aspose.Note for Java 27.0  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-08-18  
+**ทดสอบด้วย:** Aspose.Note for Java 27.0  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

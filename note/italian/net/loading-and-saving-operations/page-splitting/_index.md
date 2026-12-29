@@ -171,9 +171,9 @@ In questo tutorial hai imparato come convertire OneNote in PDF con divisione del
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-20  
+**Testato con:** Aspose.Note 24.11 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

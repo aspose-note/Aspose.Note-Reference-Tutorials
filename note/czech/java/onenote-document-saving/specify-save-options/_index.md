@@ -215,9 +215,9 @@ A7: Ano, `PdfSaveOptions` podporuje další nastavení, jako jsou vodoznaky, ši
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.Note for Java 26.4 (latest)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-11-05  
+**Testováno s:** Aspose.Note for Java 26.4 (latest)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

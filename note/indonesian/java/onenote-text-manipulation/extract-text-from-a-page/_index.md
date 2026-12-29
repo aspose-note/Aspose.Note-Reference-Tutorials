@@ -121,6 +121,6 @@ Jika Anda memerlukan lisensi sementara, Anda dapat memperolehnya [di sini](https
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Note for Java 24.10 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-03-08  
+**Diuji Dengan:** Aspose.Note for Java 24.10 (latest at time of writing)  
+**Penulis:** Aspose

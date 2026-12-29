@@ -131,9 +131,9 @@ A: Ja, handledningen “Create Table with Locked Columns” innehåller ett fär
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-15  
+**Testad med:** Aspose.Note for Java 24.11  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

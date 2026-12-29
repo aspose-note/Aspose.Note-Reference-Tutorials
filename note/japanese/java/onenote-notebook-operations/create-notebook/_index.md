@@ -166,9 +166,9 @@ A: このライブラリは Java 8 以降（Java 11、Java 17、その他�
 
 ---
 
-**Last Updated:** 2026-07-29  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**最終更新日:** 2026-07-29  
+**テスト環境:** Aspose.Note for Java 26.4  
+**作者:** Aspose  
 
 ## Related Tutorials
 

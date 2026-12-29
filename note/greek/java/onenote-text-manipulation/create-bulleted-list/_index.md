@@ -182,9 +182,9 @@ A: Αποκτήστε μια προσωρινή άδεια στη [Aspose.Note t
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Note for Java 24.11  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-26  
+**Δοκιμή με:** Aspose.Note for Java 24.11  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

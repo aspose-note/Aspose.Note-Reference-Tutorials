@@ -209,9 +209,9 @@ A: Engedélyezze a mérő licencelést, ahol lehetséges, újrahasználja a `Doc
 
 ---
 
-**Last Updated:** 2026-07-14  
-**Tested With:** Aspose.Note for Java latest release  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-07-14  
+**Tesztelve:** Aspose.Note for Java latest release  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 

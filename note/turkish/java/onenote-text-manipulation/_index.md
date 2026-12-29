@@ -192,9 +192,9 @@ A: Hayır. Aynı Aspose.Note JAR, Java 8, 11, 17 ve sonrası ile uyumlu Ma
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-29  
+**Test Edilen:** Aspose.Note for Java 24.12  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

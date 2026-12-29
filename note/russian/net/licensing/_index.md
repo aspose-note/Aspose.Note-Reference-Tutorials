@@ -91,6 +91,6 @@ A: Вызовите `License.SetMeteredLicenseUsage(0)` после провер�
 
 ---
 
-**Last Updated:** 2026-05-05  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-05-05  
+**Тестировано с:** Aspose.Note 24.11 for .NET  
+**Автор:** Aspose  

@@ -196,9 +196,9 @@ Chúng tôi đã trình bày **cách chuyển đổi OneNote sang PNG** với ng
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Note for Java 26.4 (latest)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-29  
+**Kiểm tra với:** Aspose.Note for Java 26.4 (latest)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

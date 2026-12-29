@@ -133,6 +133,6 @@ Siguiendo los pasos anteriores, ahora sabes **cómo extraer imágenes** de docum
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Note 24.12 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-04-06  
+**Probado con:** Aspose.Note 24.12 for .NET  
+**Autor:** Aspose  

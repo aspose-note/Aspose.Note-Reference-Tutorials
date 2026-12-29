@@ -237,9 +237,9 @@ Dodržením výše uvedených kroků můžete efektivně **jak získat obrázek*
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-07-19  
+**Testováno s:** Aspose.Note for Java 26.4  
+**Autor:** Aspose  
 
 ---
 

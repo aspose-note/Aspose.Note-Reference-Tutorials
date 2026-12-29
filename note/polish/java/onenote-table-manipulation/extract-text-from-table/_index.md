@@ -184,9 +184,9 @@ By leveraging Aspose.Note for Java, you can **wyodrębnić tekst z onenote** tab
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Note 24.11 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-10  
+**Testowano z:** Aspose.Note 24.11 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

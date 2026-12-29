@@ -133,6 +133,6 @@ Dengan mengikuti langkah-langkah di atas, Anda kini tahu **cara mengekstrak gamb
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Note 24.12 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-06  
+**Diuji Dengan:** Aspose.Note 24.12 for .NET  
+**Penulis:** Aspose  

@@ -123,6 +123,6 @@ System.out.println("Icon: " + noteTask.getIcon());
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-27  
+**परीक्षित संस्करण:** Aspose.Note for Java 24.11 (latest at time of writing)  
+**लेखक:** Aspose  

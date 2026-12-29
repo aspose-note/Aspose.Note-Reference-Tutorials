@@ -164,6 +164,6 @@ A: Aspose.Note 자체에 강제 제한은 없지만, 매우 큰 파일은 메모
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-04-03  
+**테스트 환경:** Aspose.Note 24.11 for .NET  
+**작성자:** Aspose  

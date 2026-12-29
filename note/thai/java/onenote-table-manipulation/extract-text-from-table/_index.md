@@ -184,9 +184,9 @@ A: คุณสามารถซื้อไลเซนส์เต็มไ�
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Note 24.11 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-06-10  
+**ทดสอบด้วย:** Aspose.Note 24.11 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

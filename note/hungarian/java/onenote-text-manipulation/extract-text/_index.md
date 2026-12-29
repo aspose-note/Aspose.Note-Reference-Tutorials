@@ -135,6 +135,6 @@ Az útmutató követésével most már tudod, hogyan **konvertálj OneNote-ot sz
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-03-08  
+**Tesztelve:** Aspose.Note for Java 24.12  
+**Szerző:** Aspose  

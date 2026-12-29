@@ -205,9 +205,9 @@ A: Yes, you can visit the [Aspose.Note forum](https://forum.aspose.com/c/note/28
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-05-31  
+**Testad med:** Aspose.Note for Java 24.11 (latest at time of writing)  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

@@ -190,9 +190,9 @@ Je hebt nu een volledige, productie‑klare methode om **convert note to png** t
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.Note 24.12 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-15  
+**Getest met:** Aspose.Note 24.12 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

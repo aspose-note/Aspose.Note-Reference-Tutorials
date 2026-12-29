@@ -168,9 +168,9 @@ In diesem Tutorial haben Sie gelernt, wie man **OneNote in PNG konvertiert** und
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-15  
+**Getestet mit:** Aspose.Note 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

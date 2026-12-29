@@ -233,9 +233,9 @@ A **hiperhivatkozás hozzáadása képre** a OneNote-ban Java használatával gy
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-07-24  
+**Tesztelve:** Aspose.Note for Java 26.4  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

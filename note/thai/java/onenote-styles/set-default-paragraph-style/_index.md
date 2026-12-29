@@ -222,9 +222,9 @@ A: มี, คุณสามารถเข้าถึงรุ่นทดล
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Note 24.12 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-05  
+**ทดสอบด้วย:** Aspose.Note 24.12 for Java  
+**ผู้เขียน:** Aspose  
 
 ## บทเรียนที่เกี่ยวข้อง
 

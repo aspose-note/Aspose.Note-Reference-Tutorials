@@ -164,9 +164,9 @@ We hebben alles behandeld wat je nodig hebt om **OneNote‑pagina‑afbeelding t
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Note for Java 26.4 (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-11-19  
+**Getest met:** Aspose.Note for Java 26.4 (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

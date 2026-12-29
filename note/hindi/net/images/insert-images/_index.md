@@ -145,6 +145,6 @@ A10: सुनिश्चित करें कि स्रोत छवि �
 
 ---
 
-**Last Updated:** 2026-05-05  
-**Tested With:** Aspose.Note 23.12 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-05-05  
+**परीक्षित संस्करण:** Aspose.Note 23.12 for .NET  
+**लेखक:** Aspose  

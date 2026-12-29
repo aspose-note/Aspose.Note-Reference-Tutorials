@@ -128,6 +128,6 @@ A5: คุณสามารถหาแหล่งสนับสนุนแ�
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-04-24  
+**ทดสอบด้วย:** Aspose.Note for Java 26.4  
+**ผู้เขียน:** Aspose  

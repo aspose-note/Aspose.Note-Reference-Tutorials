@@ -105,6 +105,6 @@ A5: 如果您正在评估产品，可以在 [here](https://purchase.aspose.com/t
 
 ---
 
-**Last Updated:** 2025-12-31  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose
+**最后更新：** 2025-12-31  
+**测试环境：** Aspose.Note 26.4 for Java  
+**作者：** Aspose

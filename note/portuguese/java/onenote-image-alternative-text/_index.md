@@ -125,7 +125,7 @@ Aprenda como adicionar texto alternativo a imagens em documentos OneNote usando 
 
 ---
 
-**Last Updated:** 2026-05-15  
+**Última atualização:** 2026-05-15  
 **Testado com:** Aspose.Note Java API (latest stable release)  
 **Autor:** Aspose  
 

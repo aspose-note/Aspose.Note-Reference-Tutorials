@@ -259,9 +259,9 @@ Seguendo i modelli sopra, puoi **salvare OneNote come HTML** con una singola rig
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-20  
+**Testato con:** Aspose.Note 24.11 for .NET  
+**Autore:** Aspose
 
 ```csharp
 public static void SaveAsHTMLToMemoryStreamWithCallBacksToSaveResources()

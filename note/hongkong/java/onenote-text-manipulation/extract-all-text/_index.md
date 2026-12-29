@@ -110,8 +110,8 @@ A: 請前往 [Aspose.Note forum](https://forum.aspose.com/c/note/28) 取得支�
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Note for Java 24.10  
-**Author:** Aspose  
+**最後更新：** 2026-03-05  
+**測試環境：** Aspose.Note for Java 24.10  
+**作者：** Aspose  
 
 ---

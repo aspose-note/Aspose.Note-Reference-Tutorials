@@ -121,6 +121,6 @@ A5: További dokumentációért, példákért és közösségi támogatásért l
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Note for Java 24.8  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-03-24  
+**Tesztelve:** Aspose.Note for Java 24.8  
+**Szerző:** Aspose  

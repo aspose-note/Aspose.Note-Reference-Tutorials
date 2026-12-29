@@ -230,9 +230,9 @@ Ebben az útmutatóban bemutattuk, hogyan **hozzunk létre egy OneNote dokumentu
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.Note for Java 26.5 (latest at time of writing)  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-08-18  
+**Tesztelve:** Aspose.Note for Java 26.5 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó bemutatók
 

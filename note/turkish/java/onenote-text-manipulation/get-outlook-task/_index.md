@@ -124,6 +124,6 @@ Artık Aspose.Note for Java kullanarak OneNote'tan **how to extract task** detay
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-27  
+**Test Edilen:** Aspose.Note for Java 24.11 (latest at time of writing)  
+**Yazar:** Aspose  

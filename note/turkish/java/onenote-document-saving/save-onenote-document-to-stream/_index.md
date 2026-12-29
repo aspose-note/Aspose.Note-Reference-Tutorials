@@ -137,9 +137,9 @@ Artık Aspose.Note for Java kullanarak **.one dosyasını pdf'ye dönüştürmek
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-04  
+**Test Edilen:** Aspose.Note for Java 26.4  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 - [Java ile OneNote Dosyası Yükleme: Aspose.Note ile OneNote Belgelerini Yükleme](/note/java/onenote-document-loading/load-onenote-document/)

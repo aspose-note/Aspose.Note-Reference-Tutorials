@@ -206,9 +206,9 @@ A: 메터링 라이선스를 활성화하고, 가능한 경우 `Document` 인스
 
 ---
 
-**Last Updated:** 2026-07-14  
-**Tested With:** Aspose.Note for Java latest release  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-07-14  
+**테스트 환경:** Aspose.Note for Java latest release  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

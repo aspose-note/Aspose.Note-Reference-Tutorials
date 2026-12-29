@@ -131,9 +131,9 @@ A: **Aspose 커뮤니티 포럼**([here](https://forum.aspose.com/c/note/28))에
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-26  
+**테스트 환경:** Aspose.Note 24.11 for .NET  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

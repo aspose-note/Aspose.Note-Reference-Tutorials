@@ -100,6 +100,6 @@ notebook.loadChildDocument(dataDir + "Locked Pass2.one", documentLoadOptions2);
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-04-24  
+**ทดสอบด้วย:** Aspose.Note 26.4 for Java  
+**ผู้เขียน:** Aspose  

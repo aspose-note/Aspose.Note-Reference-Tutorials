@@ -189,9 +189,9 @@ A fenti lépések követésével **convert onenote page image** PNG, JPEG vagy m
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Note 23.11 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-06-25  
+**Tesztelve:** Aspose.Note 23.11 for .NET  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

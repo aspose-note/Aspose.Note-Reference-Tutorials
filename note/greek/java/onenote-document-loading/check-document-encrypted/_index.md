@@ -181,9 +181,9 @@ public static void CheckIfDocumentFromFileIsEncrypted() throws IOException {
 
 ---  
 
-**Last Updated:** 2026-12-20  
-**Tested With:** Aspose.Note 26.4 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-12-20  
+**Δοκιμή με:** Aspose.Note 26.4 for Java  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά tutorials
 

@@ -183,9 +183,9 @@ A: Visite a [página de licença temporária](https://purchase.aspose.com/tempor
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.Note 24.11 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-08-13  
+**Testado com:** Aspose.Note 24.11 for Java  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

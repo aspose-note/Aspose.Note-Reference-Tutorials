@@ -156,9 +156,9 @@ A: 有，您可加入位於 [Aspose.Note for Java Support](https://forum.aspose.
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**最後更新：** 2026-08-24  
+**測試環境：** Aspose.Note for Java 26.4  
+**作者：** Aspose
 
 ## 相關教學
 

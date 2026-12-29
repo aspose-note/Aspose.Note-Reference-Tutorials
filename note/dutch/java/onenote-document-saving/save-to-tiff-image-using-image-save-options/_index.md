@@ -252,9 +252,9 @@ Je hebt nu een complete **Java TIFF-conversietoolkit** die je in staat stelt **T
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.Note for Java 26.4 (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-11-05  
+**Getest met:** Aspose.Note for Java 26.4 (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

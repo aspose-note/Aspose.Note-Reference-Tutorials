@@ -160,9 +160,9 @@ Seguindo estes passos concisos, você agora sabe **como converter OneNote para P
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose
+**Última atualização:** 2026-08-24  
+**Testado com:** Aspose.Note for Java 26.4  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

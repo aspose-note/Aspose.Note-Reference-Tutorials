@@ -101,6 +101,6 @@ A: Rozhodně. Je navržen pro vysoký výkon, serverové zpracování a zahrnuje
 Nyní víte, **jak přidat heslo do OneNote** vytvořením souboru chráněného heslem pomocí Javy a Aspose.Note. Tento postup je rychlý, vyžaduje minimální kód a poskytuje silnou ochranu pro jakýkoli citlivý obsah sešitu. Neváhejte prozkoumat další funkce Aspose.Note, jako je manipulace s oddíly, vkládání obrázků nebo hromadné zpracování, a dále tak vylepšit svůj pracovní tok s dokumenty.
 
 ---
-**Last Updated:** 2026-02-07  
+**Poslední aktualizace:** 2026-02-07  
 **Testováno s:** Aspose.Note for Java (latest at time of writing)  
 **Autor:** Aspose  

@@ -146,6 +146,6 @@ Thêm alt text cho hình ảnh là một bước nhỏ nhưng tạo ra sự khá
 
 ---
 
-**Last Updated:** 2026-04-09  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-09  
+**Kiểm tra với:** Aspose.Note 24.11 for .NET  
+**Tác giả:** Aspose  

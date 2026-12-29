@@ -155,9 +155,9 @@ A: Bağlantılı her öğretici, belirli API çağrısını gösteren eksiksiz, 
 
 ---
 
-**Last Updated:** 2026-05-10  
-**Tested With:** Aspose.Note for Java latest release  
-**Author:** Aspose
+**Son Güncelleme:** 2026-05-10  
+**Test Edilen:** Aspose.Note for Java latest release  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

@@ -164,9 +164,9 @@ Kami telah membahas semua yang Anda perlukan untuk **merender gambar halaman One
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Note for Java 26.4 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-11-19  
+**Diuji Dengan:** Aspose.Note for Java 26.4 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

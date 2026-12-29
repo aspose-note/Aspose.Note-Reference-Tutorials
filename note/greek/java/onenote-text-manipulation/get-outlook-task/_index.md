@@ -124,6 +124,6 @@ System.out.println("Icon: " + noteTask.getIcon());
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Note for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-27  
+**Δοκιμή με:** Aspose.Note for Java 24.11 (latest at time of writing)  
+**Συγγραφέας:** Aspose  

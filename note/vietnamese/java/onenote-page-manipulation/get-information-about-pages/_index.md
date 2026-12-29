@@ -177,9 +177,9 @@ Bạn đã hoàn thành một **aspose java tutorial** để trích xuất chi t
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.Note for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-08-03  
+**Kiểm tra với:** Aspose.Note for Java 24.12  
+**Tác giả:** Aspose  
 
 ---
 

@@ -170,9 +170,9 @@ A: Die Bibliothek funktioniert mit Java 8 und neueren Versionen, einschließli
 
 ---
 
-**Last Updated:** 2026-07-29  
-**Tested With:** Aspose.Note for Java 26.4  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-07-29  
+**Getestet mit:** Aspose.Note for Java 26.4  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

@@ -191,9 +191,9 @@ A: Да — укажите `SaveFormat.Png` в `ImageSaveOptions` и вызов�
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Note 23.11 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-06-25  
+**Тестировано с:** Aspose.Note 23.11 for .NET  
+**Автор:** Aspose  
 
 ## Связанные учебники
 

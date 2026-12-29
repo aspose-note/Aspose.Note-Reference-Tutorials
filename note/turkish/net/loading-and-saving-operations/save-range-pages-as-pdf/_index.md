@@ -172,9 +172,9 @@ A5: Ek destek, dokümantasyon ve topluluk etkileşimi için [Aspose.Note Forum](
 
 ---
 
-**Last Updated:** 2026-10-10  
-**Tested With:** Aspose.Note 24.11 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-10  
+**Test Edilen:** Aspose.Note 24.11 for .NET  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

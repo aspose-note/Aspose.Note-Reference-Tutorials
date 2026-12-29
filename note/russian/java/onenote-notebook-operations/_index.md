@@ -154,9 +154,9 @@ A: Passwords up to 128 characters are fully supported, matching industry‑stand
 **Q: Where can I find sample code for each operation?**  
 A: Each linked tutorial contains a complete, runnable Java example that demonstrates the specific API call.
 
-**Last Updated:** 2026-05-10  
-**Tested With:** Aspose.Note for Java latest release  
-**Author:** Aspose
+**Последнее обновление:** 2026-05-10  
+**Тестировано с:** Aspose.Note for Java latest release  
+**Автор:** Aspose
 
 ## Связанные учебники
 
