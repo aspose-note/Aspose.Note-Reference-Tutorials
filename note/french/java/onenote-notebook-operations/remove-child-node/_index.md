@@ -159,11 +159,13 @@ Vous pouvez obtenir une licence temporaire pour Aspose.Note depuis [here](https:
 ### Q5 : Où puis‑je trouver la documentation détaillée d'Aspose.Note for Java ?
 Vous pouvez accéder à la documentation complète d'Aspose.Note for Java [here](https://reference.aspose.com/note/java/).
 
-**Q supplémentaire :** **Does removing a node also delete its child pages?**  
-**R :** Oui. Lorsque vous supprimez un nœud de section, toutes les pages contenues dans cette section sont supprimées dans le cadre de l'opération.
+### La suppression d'un nœud supprime-t-elle aussi ses pages enfants ?
 
-**Q supplémentaire :** **Can I undo a removal after calling `removeChild`?**  
-**R :** Pas directement. Conservez une sauvegarde du carnet ou du nœud spécifique avant la suppression si vous devez le restaurer plus tard.
+Oui. Lorsque vous supprimez un nœud de section, toutes les pages contenues dans cette section sont supprimées dans le cadre de l'opération.
+
+### Puis‑je annuler une suppression après avoir appelé `removeChild` ?
+
+Pas directement. Conservez une sauvegarde du carnet ou du nœud spécifique avant la suppression si vous devez le restaurer plus tard.
 
 ## Conclusion
 

@@ -162,8 +162,7 @@ A: Seek assistance from the Aspose.Note community at the [Aspose.Note Forum](htt
 **Q: Is there a trial version available?**  
 A: Yes, you can explore the capabilities of Aspose.Note with a free trial from the [Aspose releases page](https://releases.aspose.com/).
 
-**Q: How do I**  
-A: set page title java** for multiple pages in a loop?**
+**Q: How do I set page title java for multiple pages in a loop?**  
 A: Create a new `Title` object for each iteration, assign the appropriate `RichText` values, and call `page.setTitle(title)` before appending the page.
 
 **Q: Can I change the title after the document is saved?**  
@@ -172,8 +171,7 @@ A: Yes, load the `.one` file, modify the `Title` object on the desired `Page`, a
 **Q: Does Aspose.Note support adding images to the title area?**  
 A: The title area itself is limited to text, date, and time. To include images, add them as separate `OutlineElement` objects on the page.
 
-**Q: What is the best way to**  
-A: append page to document** without overwriting existing content?**
+**Q: What is the best way to append page to document without overwriting existing content?**  
 A: Use `doc.appendChildLast(page)` which adds the new page to the end of the notebook while preserving existing pages.
 
 **Q: Is there a way to set the title language or locale?**  

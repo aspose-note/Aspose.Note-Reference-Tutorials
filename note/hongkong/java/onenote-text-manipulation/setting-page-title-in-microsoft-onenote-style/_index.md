@@ -157,8 +157,7 @@ A: 可在 [Aspose.Note Forum](https://forum.aspose.com/c/note/28) 向社群尋�
 **Q: 有提供試用版嗎？**  
 A: 有，您可從 [Aspose releases page](https://releases.aspose.com/) 下載免費試用版，體驗 Aspose.Note 的功能。
 
-**Q: 如何在迴圈中為多個頁面**  
-A: set page title java**？**
+**Q: 如何在迴圈中為多個頁面 set page title java？**  
 A: 為每次迭代建立新的 `Title` 物件，指派相應的 `RichText` 值，然後在附加頁面前呼叫 `page.setTitle(title)`。
 
 **Q: 可以在文件儲存後變更標題嗎？**  
@@ -167,8 +166,7 @@ A: 可以，載入 `.one` 檔案後，修改目標 `Page` 上的 `Title` 物件�
 **Q: Aspose.Note 支援在標題區域加入圖片嗎？**  
 A: 標題區域僅限文字、日期與時間。若需加入圖片，請將其作為獨立的 `OutlineElement` 物件加入頁面。
 
-**Q: 在不覆寫現有內容的情況下，最佳的**  
-A: append page to document** 方法是什麼？**
+**Q: 在不覆寫現有內容的情況下，最佳的 append page to document 方法是什麼？**  
 A: 使用 `doc.appendChildLast(page)`，可將新頁面加入筆記本末端，同時保留現有頁面。
 
 **Q: 有辦法設定標題的語言或地區嗎？**  

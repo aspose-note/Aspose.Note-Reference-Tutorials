@@ -101,24 +101,19 @@ W tym przewodniku przedstawiliśmy, jak używać Aspose.Note dla Javy do **konwe
 
 ## Frequently Asked Questions
 
-### Q: Can I extract text from password‑protected OneNote files?
-**Czy mogę wyodrębnić tekst z chronionych hasłem plików OneNote?**  
+### Q: Czy mogę wyodrębnić tekst z chronionych hasłem plików OneNote?
 A: Obecnie Aspose.Note dla Javy nie obsługuje wyodrębniania tekstu z chronionych hasłem plików OneNote.
 
-### Q: Is Aspose.Note for Java compatible with all versions of OneNote?
-**Czy Aspose.Note dla Javy jest kompatybilny ze wszystkimi wersjami OneNote?**  
+### Q: Czy Aspose.Note dla Javy jest kompatybilny ze wszystkimi wersjami OneNote?
 A: Aspose.Note dla Javy obsługuje Microsoft OneNote 2010 i późniejsze wersje.
 
-### Q: How can I obtain a temporary license for Aspose.Note for Java?
-**Jak mogę uzyskać tymczasową licencję dla Aspose.Note dla Javy?**  
+### Q: Jak mogę uzyskać tymczasową licencję dla Aspose.Note dla Javy?
 A: Tymczasową licencję możesz uzyskać [tutaj](https://purchase.aspose.com/temporary-license/).
 
-### Q: Are there any limitations on the size of OneNote files for text extraction?
-**Czy istnieją ograniczenia dotyczące rozmiaru plików OneNote przy wyodrębnianiu tekstu?**  
+### Q: Czy istnieją ograniczenia dotyczące rozmiaru plików OneNote przy wyodrębnianiu tekstu?
 A: Aspose.Note dla Javy jest zaprojektowany tak, aby efektywnie obsługiwać duże pliki OneNote, ale bardzo duże pliki mogą wpływać na wydajność.
 
-### Q: Where can I find additional support or community discussions?
-**Gdzie mogę znaleźć dodatkowe wsparcie lub dyskusje społeczności?**  
+### Q: Gdzie mogę znaleźć dodatkowe wsparcie lub dyskusje społeczności?
 A: Odwiedź [forum Aspose.Note](https://forum.aspose.com/c/note/28) w celu uzyskania wsparcia i dyskusji.
 
 ---

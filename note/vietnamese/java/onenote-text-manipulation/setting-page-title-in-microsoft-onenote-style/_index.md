@@ -159,8 +159,7 @@ A: Tìm sự trợ giúp từ cộng đồng Aspose.Note tại [Aspose.Note Foru
 **Q: Có phiên bản dùng thử không?**  
 A: Có, bạn có thể khám phá khả năng của Aspose.Note với bản dùng thử miễn phí từ [Aspose releases page](https://releases.aspose.com/).
 
-**Q: Làm thế nào để**  
-A: set page title java** cho nhiều trang trong một vòng lặp?**
+**Q: Làm thế nào để set page title java cho nhiều trang trong một vòng lặp?**  
 A: Tạo một đối tượng `Title` mới cho mỗi vòng lặp, gán các giá trị `RichText` phù hợp, và gọi `page.setTitle(title)` trước khi thêm trang.
 
 **Q: Tôi có thể thay đổi tiêu đề sau khi tài liệu đã được lưu không?**  
@@ -169,8 +168,7 @@ A: Có, tải file `.one`, sửa đổi đối tượng `Title` trên `Page` mon
 **Q: Aspose.Note có hỗ trợ thêm hình ảnh vào khu vực tiêu đề không?**  
 A: Khu vực tiêu đề chỉ giới hạn ở văn bản, ngày và giờ. Để chèn hình ảnh, thêm chúng như các đối tượng `OutlineElement` riêng biệt trên trang.
 
-**Q: Cách tốt nhất để**  
-A: append page to document** mà không ghi đè nội dung hiện có là gì?**
+**Q: Cách tốt nhất để append page to document mà không ghi đè nội dung hiện có là gì?**  
 A: Sử dụng `doc.appendChildLast(page)` để thêm trang mới vào cuối sổ ghi chú mà vẫn giữ nguyên các trang hiện có.
 
 **Q: Có cách nào để đặt ngôn ngữ hoặc locale cho tiêu đề không?**  
